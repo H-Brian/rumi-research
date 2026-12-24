@@ -4,6 +4,10 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## Recent study
+
+**[Can a judge predict robot success without watching the robot?](studies/robot-judge-audit/)** · December 24, 2026. A duration-only model matched 463 of 495 human-scored ArmnetBench outcomes on two SO-101 tasks, holding out each policy family in turn. On a matched 84-attempt sample, it matched 78 labels, versus 68 for a two-camera endpoint classifier. That classifier produced a positive signal at some point in 39 of 42 terminal failures; three consecutive positives did not reduce that count. Endpoint failure is not independently timed false-stop evidence. These are independent reanalyses of public recordings, not measurements of a published reward model or policy performance. [Methods and reproducible code](studies/robot-judge-audit/).
+
 ## Emerging Technology
 
 We borrow ideas from other fields and compare them with the simplest method a builder could use. Before a test, define the decision, baseline, independent outcome and stopping rule. Publish the cost, code, failures and limits alongside the result.

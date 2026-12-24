@@ -1,0 +1,2384 @@
+{
+  "primary_two_tasks": {
+    "overall": {
+      "task_majority": {
+        "n": 495,
+        "success": 202,
+        "failure": 293,
+        "tp": 40,
+        "tn": 213,
+        "fp": 80,
+        "fn": 162,
+        "accuracy": 0.5111111111111111,
+        "balanced_accuracy": 0.46249112965904104,
+        "auc": 0.4937907613286926
+      },
+      "duration": {
+        "n": 495,
+        "success": 202,
+        "failure": 293,
+        "tp": 183,
+        "tn": 280,
+        "fp": 13,
+        "fn": 19,
+        "accuracy": 0.9353535353535354,
+        "balanced_accuracy": 0.930785996688406,
+        "auc": 0.9567887676139628
+      },
+      "task_policy": {
+        "n": 495,
+        "success": 202,
+        "failure": 293,
+        "tp": 120,
+        "tn": 173,
+        "fp": 120,
+        "fn": 82,
+        "accuracy": 0.591919191919192,
+        "balanced_accuracy": 0.59225154597371,
+        "auc": 0.5543625181630791
+      },
+      "duration_task": {
+        "n": 495,
+        "success": 202,
+        "failure": 293,
+        "tp": 181,
+        "tn": 282,
+        "fp": 11,
+        "fn": 21,
+        "accuracy": 0.9353535353535354,
+        "balanced_accuracy": 0.9292484709221775,
+        "auc": 0.9591288480383875
+      }
+    },
+    "per_task": {
+      "eye_drops_to_basket": {
+        "task_majority": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 40,
+          "tn": 40,
+          "fp": 80,
+          "fn": 80,
+          "accuracy": 0.3333333333333333,
+          "balanced_accuracy": 0.3333333333333333,
+          "auc": 0.3208333333333333
+        },
+        "duration": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 114,
+          "tn": 108,
+          "fp": 12,
+          "fn": 6,
+          "accuracy": 0.925,
+          "balanced_accuracy": 0.925,
+          "auc": 0.9589236111111111
+        },
+        "task_policy": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 120,
+          "tn": 0,
+          "fp": 120,
+          "fn": 0,
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.5,
+          "auc": 0.5041666666666668
+        },
+        "duration_task": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 110,
+          "tn": 110,
+          "fp": 10,
+          "fn": 10,
+          "accuracy": 0.9166666666666666,
+          "balanced_accuracy": 0.9166666666666666,
+          "auc": 0.9573958333333333
+        }
+      },
+      "ring_insert": {
+        "task_majority": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 0,
+          "tn": 173,
+          "fp": 0,
+          "fn": 82,
+          "accuracy": 0.6784313725490196,
+          "balanced_accuracy": 0.5,
+          "auc": 0.2710771182856337
+        },
+        "duration": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 69,
+          "tn": 172,
+          "fp": 1,
+          "fn": 13,
+          "accuracy": 0.9450980392156862,
+          "balanced_accuracy": 0.9178415339066686,
+          "auc": 0.9571055970675313
+        },
+        "task_policy": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 0,
+          "tn": 173,
+          "fp": 0,
+          "fn": 82,
+          "accuracy": 0.6784313725490196,
+          "balanced_accuracy": 0.5,
+          "auc": 0.3376920907937403
+        },
+        "duration_task": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 71,
+          "tn": 172,
+          "fp": 1,
+          "fn": 11,
+          "accuracy": 0.9529411764705882,
+          "balanced_accuracy": 0.9300366558578881,
+          "auc": 0.9546383758635273
+        }
+      }
+    },
+    "by_policy": {
+      "act": {
+        "task_majority": {
+          "n": 60,
+          "success": 34,
+          "failure": 26,
+          "tp": 0,
+          "tn": 26,
+          "fp": 0,
+          "fn": 34,
+          "accuracy": 0.43333333333333335,
+          "balanced_accuracy": 0.5,
+          "auc": 0.5678733031674208
+        },
+        "duration": {
+          "n": 60,
+          "success": 34,
+          "failure": 26,
+          "tp": 32,
+          "tn": 26,
+          "fp": 0,
+          "fn": 2,
+          "accuracy": 0.9666666666666667,
+          "balanced_accuracy": 0.9705882352941176,
+          "auc": 0.9830316742081447
+        },
+        "task_policy": {
+          "n": 60,
+          "success": 34,
+          "failure": 26,
+          "tp": 19,
+          "tn": 15,
+          "fp": 11,
+          "fn": 15,
+          "accuracy": 0.5666666666666667,
+          "balanced_accuracy": 0.5678733031674208,
+          "auc": 0.5678733031674208
+        },
+        "duration_task": {
+          "n": 60,
+          "success": 34,
+          "failure": 26,
+          "tp": 32,
+          "tn": 26,
+          "fp": 0,
+          "fn": 2,
+          "accuracy": 0.9666666666666667,
+          "balanced_accuracy": 0.9705882352941176,
+          "auc": 0.9830316742081449
+        }
+      },
+      "diffusion": {
+        "task_majority": {
+          "n": 60,
+          "success": 20,
+          "failure": 40,
+          "tp": 13,
+          "tn": 23,
+          "fp": 17,
+          "fn": 7,
+          "accuracy": 0.6,
+          "balanced_accuracy": 0.6125,
+          "auc": 0.6124999999999999
+        },
+        "duration": {
+          "n": 60,
+          "success": 20,
+          "failure": 40,
+          "tp": 19,
+          "tn": 39,
+          "fp": 1,
+          "fn": 1,
+          "accuracy": 0.9666666666666667,
+          "balanced_accuracy": 0.9624999999999999,
+          "auc": 0.9937499999999999
+        },
+        "task_policy": {
+          "n": 60,
+          "success": 20,
+          "failure": 40,
+          "tp": 13,
+          "tn": 23,
+          "fp": 17,
+          "fn": 7,
+          "accuracy": 0.6,
+          "balanced_accuracy": 0.6125,
+          "auc": 0.6124999999999999
+        },
+        "duration_task": {
+          "n": 60,
+          "success": 20,
+          "failure": 40,
+          "tp": 18,
+          "tn": 39,
+          "fp": 1,
+          "fn": 2,
+          "accuracy": 0.95,
+          "balanced_accuracy": 0.9375,
+          "auc": 0.9937499999999999
+        }
+      },
+      "grootn1.7": {
+        "task_majority": {
+          "n": 60,
+          "success": 38,
+          "failure": 22,
+          "tp": 0,
+          "tn": 22,
+          "fp": 0,
+          "fn": 38,
+          "accuracy": 0.36666666666666664,
+          "balanced_accuracy": 0.5,
+          "auc": 0.5358851674641147
+        },
+        "duration": {
+          "n": 60,
+          "success": 38,
+          "failure": 22,
+          "tp": 36,
+          "tn": 17,
+          "fp": 5,
+          "fn": 2,
+          "accuracy": 0.8833333333333333,
+          "balanced_accuracy": 0.8600478468899522,
+          "auc": 0.9485645933014354
+        },
+        "task_policy": {
+          "n": 60,
+          "success": 38,
+          "failure": 22,
+          "tp": 20,
+          "tn": 12,
+          "fp": 10,
+          "fn": 18,
+          "accuracy": 0.5333333333333333,
+          "balanced_accuracy": 0.5358851674641147,
+          "auc": 0.5358851674641147
+        },
+        "duration_task": {
+          "n": 60,
+          "success": 38,
+          "failure": 22,
+          "tp": 36,
+          "tn": 19,
+          "fp": 3,
+          "fn": 2,
+          "accuracy": 0.9166666666666666,
+          "balanced_accuracy": 0.9055023923444976,
+          "auc": 0.9641148325358851
+        }
+      },
+      "molmoact2": {
+        "task_majority": {
+          "n": 120,
+          "success": 26,
+          "failure": 94,
+          "tp": 20,
+          "tn": 54,
+          "fp": 40,
+          "fn": 6,
+          "accuracy": 0.6166666666666667,
+          "balanced_accuracy": 0.6718494271685762,
+          "auc": 0.6718494271685762
+        },
+        "duration": {
+          "n": 120,
+          "success": 26,
+          "failure": 94,
+          "tp": 24,
+          "tn": 93,
+          "fp": 1,
+          "fn": 2,
+          "accuracy": 0.975,
+          "balanced_accuracy": 0.9562193126022913,
+          "auc": 0.9928396072013093
+        },
+        "task_policy": {
+          "n": 120,
+          "success": 26,
+          "failure": 94,
+          "tp": 20,
+          "tn": 54,
+          "fp": 40,
+          "fn": 6,
+          "accuracy": 0.6166666666666667,
+          "balanced_accuracy": 0.6718494271685762,
+          "auc": 0.6718494271685762
+        },
+        "duration_task": {
+          "n": 120,
+          "success": 26,
+          "failure": 94,
+          "tp": 24,
+          "tn": 93,
+          "fp": 1,
+          "fn": 2,
+          "accuracy": 0.975,
+          "balanced_accuracy": 0.9562193126022913,
+          "auc": 0.9545826513911619
+        }
+      },
+      "pi0": {
+        "task_majority": {
+          "n": 60,
+          "success": 26,
+          "failure": 34,
+          "tp": 0,
+          "tn": 34,
+          "fp": 0,
+          "fn": 26,
+          "accuracy": 0.5666666666666667,
+          "balanced_accuracy": 0.5,
+          "auc": 0.7714932126696834
+        },
+        "duration": {
+          "n": 60,
+          "success": 26,
+          "failure": 34,
+          "tp": 23,
+          "tn": 30,
+          "fp": 4,
+          "fn": 3,
+          "accuracy": 0.8833333333333333,
+          "balanced_accuracy": 0.8834841628959276,
+          "auc": 0.9366515837104071
+        },
+        "task_policy": {
+          "n": 60,
+          "success": 26,
+          "failure": 34,
+          "tp": 21,
+          "tn": 25,
+          "fp": 9,
+          "fn": 5,
+          "accuracy": 0.7666666666666667,
+          "balanced_accuracy": 0.7714932126696833,
+          "auc": 0.7714932126696834
+        },
+        "duration_task": {
+          "n": 60,
+          "success": 26,
+          "failure": 34,
+          "tp": 23,
+          "tn": 30,
+          "fp": 4,
+          "fn": 3,
+          "accuracy": 0.8833333333333333,
+          "balanced_accuracy": 0.8834841628959276,
+          "auc": 0.9377828054298641
+        }
+      },
+      "pi0.5": {
+        "task_majority": {
+          "n": 60,
+          "success": 34,
+          "failure": 26,
+          "tp": 0,
+          "tn": 26,
+          "fp": 0,
+          "fn": 34,
+          "accuracy": 0.43333333333333335,
+          "balanced_accuracy": 0.5,
+          "auc": 0.6018099547511313
+        },
+        "duration": {
+          "n": 60,
+          "success": 34,
+          "failure": 26,
+          "tp": 27,
+          "tn": 26,
+          "fp": 0,
+          "fn": 7,
+          "accuracy": 0.8833333333333333,
+          "balanced_accuracy": 0.8970588235294117,
+          "auc": 0.9762443438914027
+        },
+        "task_policy": {
+          "n": 60,
+          "success": 34,
+          "failure": 26,
+          "tp": 20,
+          "tn": 16,
+          "fp": 10,
+          "fn": 14,
+          "accuracy": 0.6,
+          "balanced_accuracy": 0.6018099547511313,
+          "auc": 0.6018099547511313
+        },
+        "duration_task": {
+          "n": 60,
+          "success": 34,
+          "failure": 26,
+          "tp": 25,
+          "tn": 26,
+          "fp": 0,
+          "fn": 9,
+          "accuracy": 0.85,
+          "balanced_accuracy": 0.8676470588235294,
+          "auc": 0.9796380090497737
+        }
+      },
+      "smolvla": {
+        "task_majority": {
+          "n": 75,
+          "success": 24,
+          "failure": 51,
+          "tp": 7,
+          "tn": 28,
+          "fp": 23,
+          "fn": 17,
+          "accuracy": 0.4666666666666667,
+          "balanced_accuracy": 0.420343137254902,
+          "auc": 0.420343137254902
+        },
+        "duration": {
+          "n": 75,
+          "success": 24,
+          "failure": 51,
+          "tp": 22,
+          "tn": 49,
+          "fp": 2,
+          "fn": 2,
+          "accuracy": 0.9466666666666667,
+          "balanced_accuracy": 0.9387254901960784,
+          "auc": 0.9656862745098039
+        },
+        "task_policy": {
+          "n": 75,
+          "success": 24,
+          "failure": 51,
+          "tp": 7,
+          "tn": 28,
+          "fp": 23,
+          "fn": 17,
+          "accuracy": 0.4666666666666667,
+          "balanced_accuracy": 0.420343137254902,
+          "auc": 0.420343137254902
+        },
+        "duration_task": {
+          "n": 75,
+          "success": 24,
+          "failure": 51,
+          "tp": 23,
+          "tn": 49,
+          "fp": 2,
+          "fn": 1,
+          "accuracy": 0.96,
+          "balanced_accuracy": 0.9595588235294118,
+          "auc": 0.9665032679738562
+        }
+      }
+    },
+    "durations": {
+      "eye_drops_to_basket": {
+        "failure": {
+          "n": 120,
+          "p25": 20.9375,
+          "median": 22.025,
+          "p75": 24.0
+        },
+        "successful": {
+          "n": 120,
+          "p25": 7.15,
+          "median": 7.8,
+          "p75": 9.3625
+        }
+      },
+      "ring_insert": {
+        "failure": {
+          "n": 173,
+          "p25": 22.55,
+          "median": 24.6,
+          "p75": 27.8
+        },
+        "successful": {
+          "n": 82,
+          "p25": 10.6625,
+          "median": 11.775,
+          "p75": 13.6375
+        }
+      }
+    }
+  },
+  "secondary_all_tasks": {
+    "overall": {
+      "task_majority": {
+        "n": 2047,
+        "success": 515,
+        "failure": 1532,
+        "tp": 40,
+        "tn": 1452,
+        "fp": 80,
+        "fn": 475,
+        "accuracy": 0.7288715192965315,
+        "balanced_accuracy": 0.5127252908818981,
+        "auc": 0.6411132094603158
+      },
+      "duration": {
+        "n": 2047,
+        "success": 515,
+        "failure": 1532,
+        "tp": 449,
+        "tn": 1362,
+        "fp": 170,
+        "fn": 66,
+        "accuracy": 0.8847093307278945,
+        "balanced_accuracy": 0.8804393013764606,
+        "auc": 0.9354565388222769
+      },
+      "task_policy": {
+        "n": 2047,
+        "success": 515,
+        "failure": 1532,
+        "tp": 346,
+        "tn": 847,
+        "fp": 685,
+        "fn": 169,
+        "accuracy": 0.5828041035661944,
+        "balanced_accuracy": 0.61235836142868,
+        "auc": 0.6674712920479606
+      },
+      "duration_task": {
+        "n": 2047,
+        "success": 515,
+        "failure": 1532,
+        "tp": 459,
+        "tn": 1372,
+        "fp": 160,
+        "fn": 56,
+        "accuracy": 0.8944797264289204,
+        "balanced_accuracy": 0.8934117468123399,
+        "auc": 0.9435169459301883
+      }
+    },
+    "per_task": {
+      "block_stack": {
+        "task_majority": {
+          "n": 255,
+          "success": 37,
+          "failure": 218,
+          "tp": 0,
+          "tn": 218,
+          "fp": 0,
+          "fn": 37,
+          "accuracy": 0.8549019607843137,
+          "balanced_accuracy": 0.5,
+          "auc": 0.19501611703446564
+        },
+        "duration": {
+          "n": 255,
+          "success": 37,
+          "failure": 218,
+          "tp": 29,
+          "tn": 183,
+          "fp": 35,
+          "fn": 8,
+          "accuracy": 0.8313725490196079,
+          "balanced_accuracy": 0.8116166625340937,
+          "auc": 0.9097446069923134
+        },
+        "task_policy": {
+          "n": 255,
+          "success": 37,
+          "failure": 218,
+          "tp": 0,
+          "tn": 218,
+          "fp": 0,
+          "fn": 37,
+          "accuracy": 0.8549019607843137,
+          "balanced_accuracy": 0.5,
+          "auc": 0.1782791966278205
+        },
+        "duration_task": {
+          "n": 255,
+          "success": 37,
+          "failure": 218,
+          "tp": 29,
+          "tn": 198,
+          "fp": 20,
+          "fn": 8,
+          "accuracy": 0.8901960784313725,
+          "balanced_accuracy": 0.8460203322588644,
+          "auc": 0.8916439375154971
+        }
+      },
+      "cable_clip": {
+        "task_majority": {
+          "n": 270,
+          "success": 0,
+          "failure": 270,
+          "tp": 0,
+          "tn": 270,
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "auc": null
+        },
+        "duration": {
+          "n": 270,
+          "success": 0,
+          "failure": 270,
+          "tp": 0,
+          "tn": 252,
+          "fp": 18,
+          "fn": 0,
+          "accuracy": 0.9333333333333333,
+          "balanced_accuracy": null,
+          "auc": null
+        },
+        "task_policy": {
+          "n": 270,
+          "success": 0,
+          "failure": 270,
+          "tp": 0,
+          "tn": 270,
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "auc": null
+        },
+        "duration_task": {
+          "n": 270,
+          "success": 0,
+          "failure": 270,
+          "tp": 0,
+          "tn": 264,
+          "fp": 6,
+          "fn": 0,
+          "accuracy": 0.9777777777777777,
+          "balanced_accuracy": null,
+          "auc": null
+        }
+      },
+      "cable_unclip": {
+        "task_majority": {
+          "n": 240,
+          "success": 93,
+          "failure": 147,
+          "tp": 0,
+          "tn": 147,
+          "fp": 0,
+          "fn": 93,
+          "accuracy": 0.6125,
+          "balanced_accuracy": 0.5,
+          "auc": 0.28275181040158
+        },
+        "duration": {
+          "n": 240,
+          "success": 93,
+          "failure": 147,
+          "tp": 79,
+          "tn": 128,
+          "fp": 19,
+          "fn": 14,
+          "accuracy": 0.8625,
+          "balanced_accuracy": 0.8601053324555629,
+          "auc": 0.9416282642089094
+        },
+        "task_policy": {
+          "n": 240,
+          "success": 93,
+          "failure": 147,
+          "tp": 93,
+          "tn": 0,
+          "fp": 147,
+          "fn": 0,
+          "accuracy": 0.3875,
+          "balanced_accuracy": 0.5,
+          "auc": 0.4144173798551679
+        },
+        "duration_task": {
+          "n": 240,
+          "success": 93,
+          "failure": 147,
+          "tp": 85,
+          "tn": 100,
+          "fp": 47,
+          "fn": 8,
+          "accuracy": 0.7708333333333334,
+          "balanced_accuracy": 0.7971253017335966,
+          "auc": 0.9354838709677419
+        }
+      },
+      "eye_drops_to_basket": {
+        "task_majority": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 40,
+          "tn": 40,
+          "fp": 80,
+          "fn": 80,
+          "accuracy": 0.3333333333333333,
+          "balanced_accuracy": 0.3333333333333333,
+          "auc": 0.3208333333333333
+        },
+        "duration": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 116,
+          "tn": 102,
+          "fp": 18,
+          "fn": 4,
+          "accuracy": 0.9083333333333333,
+          "balanced_accuracy": 0.9083333333333333,
+          "auc": 0.9646180555555556
+        },
+        "task_policy": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 120,
+          "tn": 0,
+          "fp": 120,
+          "fn": 0,
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.5,
+          "auc": 0.45833333333333337
+        },
+        "duration_task": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 115,
+          "tn": 105,
+          "fp": 15,
+          "fn": 5,
+          "accuracy": 0.9166666666666666,
+          "balanced_accuracy": 0.9166666666666667,
+          "auc": 0.9625347222222221
+        }
+      },
+      "eye_drops_to_shelf": {
+        "task_majority": {
+          "n": 299,
+          "success": 79,
+          "failure": 220,
+          "tp": 0,
+          "tn": 220,
+          "fp": 0,
+          "fn": 79,
+          "accuracy": 0.7357859531772575,
+          "balanced_accuracy": 0.5,
+          "auc": 0.138463751438435
+        },
+        "duration": {
+          "n": 299,
+          "success": 79,
+          "failure": 220,
+          "tp": 76,
+          "tn": 189,
+          "fp": 31,
+          "fn": 3,
+          "accuracy": 0.8862876254180602,
+          "balanced_accuracy": 0.9105581127733027,
+          "auc": 0.9785960874568469
+        },
+        "task_policy": {
+          "n": 299,
+          "success": 79,
+          "failure": 220,
+          "tp": 43,
+          "tn": 53,
+          "fp": 167,
+          "fn": 36,
+          "accuracy": 0.3210702341137124,
+          "balanced_accuracy": 0.3926064441887227,
+          "auc": 0.20750863060989647
+        },
+        "duration_task": {
+          "n": 299,
+          "success": 79,
+          "failure": 220,
+          "tp": 74,
+          "tn": 212,
+          "fp": 8,
+          "fn": 5,
+          "accuracy": 0.9565217391304348,
+          "balanced_accuracy": 0.9501726121979286,
+          "auc": 0.9743958573072498
+        }
+      },
+      "ring_insert": {
+        "task_majority": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 0,
+          "tn": 173,
+          "fp": 0,
+          "fn": 82,
+          "accuracy": 0.6784313725490196,
+          "balanced_accuracy": 0.5,
+          "auc": 0.2710771182856337
+        },
+        "duration": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 71,
+          "tn": 172,
+          "fp": 1,
+          "fn": 11,
+          "accuracy": 0.9529411764705882,
+          "balanced_accuracy": 0.9300366558578881,
+          "auc": 0.9590088819963345
+        },
+        "task_policy": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 82,
+          "tn": 0,
+          "fp": 173,
+          "fn": 0,
+          "accuracy": 0.3215686274509804,
+          "balanced_accuracy": 0.5,
+          "auc": 0.3271182856337234
+        },
+        "duration_task": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 72,
+          "tn": 167,
+          "fp": 6,
+          "fn": 10,
+          "accuracy": 0.9372549019607843,
+          "balanced_accuracy": 0.9216833497814747,
+          "auc": 0.9541449316227266
+        }
+      },
+      "tool_insert": {
+        "task_majority": {
+          "n": 257,
+          "success": 54,
+          "failure": 203,
+          "tp": 0,
+          "tn": 203,
+          "fp": 0,
+          "fn": 54,
+          "accuracy": 0.7898832684824902,
+          "balanced_accuracy": 0.5,
+          "auc": 0.21811713191023532
+        },
+        "duration": {
+          "n": 257,
+          "success": 54,
+          "failure": 203,
+          "tp": 44,
+          "tn": 176,
+          "fp": 27,
+          "fn": 10,
+          "accuracy": 0.8560311284046692,
+          "balanced_accuracy": 0.8409049443532202,
+          "auc": 0.8484309432585294
+        },
+        "task_policy": {
+          "n": 257,
+          "success": 54,
+          "failure": 203,
+          "tp": 0,
+          "tn": 203,
+          "fp": 0,
+          "fn": 54,
+          "accuracy": 0.7898832684824902,
+          "balanced_accuracy": 0.5,
+          "auc": 0.23061485130450646
+        },
+        "duration_task": {
+          "n": 257,
+          "success": 54,
+          "failure": 203,
+          "tp": 45,
+          "tn": 166,
+          "fp": 37,
+          "fn": 9,
+          "accuracy": 0.8210116731517509,
+          "balanced_accuracy": 0.8255336617405583,
+          "auc": 0.840311986863711
+        }
+      },
+      "tool_removal": {
+        "task_majority": {
+          "n": 231,
+          "success": 50,
+          "failure": 181,
+          "tp": 0,
+          "tn": 181,
+          "fp": 0,
+          "fn": 50,
+          "accuracy": 0.7835497835497836,
+          "balanced_accuracy": 0.5,
+          "auc": 0.24187845303867406
+        },
+        "duration": {
+          "n": 231,
+          "success": 50,
+          "failure": 181,
+          "tp": 34,
+          "tn": 160,
+          "fp": 21,
+          "fn": 16,
+          "accuracy": 0.8398268398268398,
+          "balanced_accuracy": 0.7819889502762432,
+          "auc": 0.9058011049723756
+        },
+        "task_policy": {
+          "n": 231,
+          "success": 50,
+          "failure": 181,
+          "tp": 8,
+          "tn": 103,
+          "fp": 78,
+          "fn": 42,
+          "accuracy": 0.4805194805194805,
+          "balanced_accuracy": 0.3645303867403315,
+          "auc": 0.298121546961326
+        },
+        "duration_task": {
+          "n": 231,
+          "success": 50,
+          "failure": 181,
+          "tp": 39,
+          "tn": 160,
+          "fp": 21,
+          "fn": 11,
+          "accuracy": 0.8614718614718615,
+          "balanced_accuracy": 0.8319889502762431,
+          "auc": 0.8867955801104972
+        }
+      }
+    },
+    "by_policy": {
+      "act": {
+        "task_majority": {
+          "n": 321,
+          "success": 67,
+          "failure": 254,
+          "tp": 0,
+          "tn": 254,
+          "fp": 0,
+          "fn": 67,
+          "accuracy": 0.7912772585669782,
+          "balanced_accuracy": 0.5,
+          "auc": 0.7748266541309202
+        },
+        "duration": {
+          "n": 321,
+          "success": 67,
+          "failure": 254,
+          "tp": 59,
+          "tn": 245,
+          "fp": 9,
+          "fn": 8,
+          "accuracy": 0.9470404984423676,
+          "balanced_accuracy": 0.9225819720296157,
+          "auc": 0.9405041720531203
+        },
+        "task_policy": {
+          "n": 321,
+          "success": 67,
+          "failure": 254,
+          "tp": 52,
+          "tn": 156,
+          "fp": 98,
+          "fn": 15,
+          "accuracy": 0.6479750778816199,
+          "balanced_accuracy": 0.6951463156657657,
+          "auc": 0.7748266541309202
+        },
+        "duration_task": {
+          "n": 321,
+          "success": 67,
+          "failure": 254,
+          "tp": 59,
+          "tn": 248,
+          "fp": 6,
+          "fn": 8,
+          "accuracy": 0.956386292834891,
+          "balanced_accuracy": 0.9284874838406394,
+          "auc": 0.9576624750264426
+        }
+      },
+      "diffusion": {
+        "task_majority": {
+          "n": 237,
+          "success": 53,
+          "failure": 184,
+          "tp": 13,
+          "tn": 167,
+          "fp": 17,
+          "fn": 40,
+          "accuracy": 0.759493670886076,
+          "balanced_accuracy": 0.5764458572600493,
+          "auc": 0.5372231337161608
+        },
+        "duration": {
+          "n": 237,
+          "success": 53,
+          "failure": 184,
+          "tp": 40,
+          "tn": 180,
+          "fp": 4,
+          "fn": 13,
+          "accuracy": 0.9282700421940928,
+          "balanced_accuracy": 0.8664889253486465,
+          "auc": 0.9303732567678424
+        },
+        "task_policy": {
+          "n": 237,
+          "success": 53,
+          "failure": 184,
+          "tp": 27,
+          "tn": 91,
+          "fp": 93,
+          "fn": 26,
+          "accuracy": 0.4978902953586498,
+          "balanced_accuracy": 0.5019995898277276,
+          "auc": 0.5372231337161608
+        },
+        "duration_task": {
+          "n": 237,
+          "success": 53,
+          "failure": 184,
+          "tp": 46,
+          "tn": 172,
+          "fp": 12,
+          "fn": 7,
+          "accuracy": 0.919831223628692,
+          "balanced_accuracy": 0.9013535684987695,
+          "auc": 0.9610336341263331
+        }
+      },
+      "grootn1.7": {
+        "task_majority": {
+          "n": 228,
+          "success": 83,
+          "failure": 145,
+          "tp": 0,
+          "tn": 145,
+          "fp": 0,
+          "fn": 83,
+          "accuracy": 0.6359649122807017,
+          "balanced_accuracy": 0.5,
+          "auc": 0.7074781886165351
+        },
+        "duration": {
+          "n": 228,
+          "success": 83,
+          "failure": 145,
+          "tp": 79,
+          "tn": 66,
+          "fp": 79,
+          "fn": 4,
+          "accuracy": 0.6359649122807017,
+          "balanced_accuracy": 0.703489821354383,
+          "auc": 0.9105941005400914
+        },
+        "task_policy": {
+          "n": 228,
+          "success": 83,
+          "failure": 145,
+          "tp": 61,
+          "tn": 86,
+          "fp": 59,
+          "fn": 22,
+          "accuracy": 0.6447368421052632,
+          "balanced_accuracy": 0.6640216036560034,
+          "auc": 0.7108018280016618
+        },
+        "duration_task": {
+          "n": 228,
+          "success": 83,
+          "failure": 145,
+          "tp": 80,
+          "tn": 83,
+          "fp": 62,
+          "fn": 3,
+          "accuracy": 0.7149122807017544,
+          "balanced_accuracy": 0.7681346073950976,
+          "auc": 0.9032820938928127
+        }
+      },
+      "molmoact2": {
+        "task_majority": {
+          "n": 473,
+          "success": 71,
+          "failure": 402,
+          "tp": 20,
+          "tn": 362,
+          "fp": 40,
+          "fn": 51,
+          "accuracy": 0.8076109936575053,
+          "balanced_accuracy": 0.5910938266414407,
+          "auc": 0.7255097750683204
+        },
+        "duration": {
+          "n": 473,
+          "success": 71,
+          "failure": 402,
+          "tp": 65,
+          "tn": 347,
+          "fp": 55,
+          "fn": 6,
+          "accuracy": 0.8710359408033826,
+          "balanced_accuracy": 0.8893385186742344,
+          "auc": 0.9445378740102306
+        },
+        "task_policy": {
+          "n": 473,
+          "success": 71,
+          "failure": 402,
+          "tp": 43,
+          "tn": 265,
+          "fp": 137,
+          "fn": 28,
+          "accuracy": 0.6511627906976745,
+          "balanced_accuracy": 0.632418891458202,
+          "auc": 0.7255097750683204
+        },
+        "duration_task": {
+          "n": 473,
+          "success": 71,
+          "failure": 402,
+          "tp": 66,
+          "tn": 341,
+          "fp": 61,
+          "fn": 5,
+          "accuracy": 0.8604651162790697,
+          "balanced_accuracy": 0.8889180856281971,
+          "auc": 0.9634398430383295
+        }
+      },
+      "pi0": {
+        "task_majority": {
+          "n": 234,
+          "success": 87,
+          "failure": 147,
+          "tp": 0,
+          "tn": 147,
+          "fp": 0,
+          "fn": 87,
+          "accuracy": 0.6282051282051282,
+          "balanced_accuracy": 0.5,
+          "auc": 0.6396903589021816
+        },
+        "duration": {
+          "n": 234,
+          "success": 87,
+          "failure": 147,
+          "tp": 76,
+          "tn": 140,
+          "fp": 7,
+          "fn": 11,
+          "accuracy": 0.9230769230769231,
+          "balanced_accuracy": 0.9129720853858785,
+          "auc": 0.9630932832903276
+        },
+        "task_policy": {
+          "n": 234,
+          "success": 87,
+          "failure": 147,
+          "tp": 43,
+          "tn": 71,
+          "fp": 76,
+          "fn": 44,
+          "accuracy": 0.48717948717948717,
+          "balanced_accuracy": 0.488623035421065,
+          "auc": 0.6396903589021816
+        },
+        "duration_task": {
+          "n": 234,
+          "success": 87,
+          "failure": 147,
+          "tp": 76,
+          "tn": 140,
+          "fp": 7,
+          "fn": 11,
+          "accuracy": 0.9230769230769231,
+          "balanced_accuracy": 0.9129720853858785,
+          "auc": 0.960669325201345
+        }
+      },
+      "pi0.5": {
+        "task_majority": {
+          "n": 235,
+          "success": 109,
+          "failure": 126,
+          "tp": 0,
+          "tn": 126,
+          "fp": 0,
+          "fn": 109,
+          "accuracy": 0.5361702127659574,
+          "balanced_accuracy": 0.5,
+          "auc": 0.6637905926896752
+        },
+        "duration": {
+          "n": 235,
+          "success": 109,
+          "failure": 126,
+          "tp": 91,
+          "tn": 119,
+          "fp": 7,
+          "fn": 18,
+          "accuracy": 0.8936170212765957,
+          "balanced_accuracy": 0.8896534148827726,
+          "auc": 0.9446992864424059
+        },
+        "task_policy": {
+          "n": 235,
+          "success": 109,
+          "failure": 126,
+          "tp": 80,
+          "tn": 58,
+          "fp": 68,
+          "fn": 29,
+          "accuracy": 0.5872340425531914,
+          "balanced_accuracy": 0.5971312072229503,
+          "auc": 0.6637905926896752
+        },
+        "duration_task": {
+          "n": 235,
+          "success": 109,
+          "failure": 126,
+          "tp": 92,
+          "tn": 121,
+          "fp": 5,
+          "fn": 17,
+          "accuracy": 0.9063829787234042,
+          "balanced_accuracy": 0.9021770787825834,
+          "auc": 0.9610455803116353
+        }
+      },
+      "smolvla": {
+        "task_majority": {
+          "n": 319,
+          "success": 45,
+          "failure": 274,
+          "tp": 7,
+          "tn": 251,
+          "fp": 23,
+          "fn": 38,
+          "accuracy": 0.8087774294670846,
+          "balanced_accuracy": 0.5358069748580698,
+          "auc": 0.6935117599351177
+        },
+        "duration": {
+          "n": 319,
+          "success": 45,
+          "failure": 274,
+          "tp": 39,
+          "tn": 265,
+          "fp": 9,
+          "fn": 6,
+          "accuracy": 0.9529780564263323,
+          "balanced_accuracy": 0.9169099756690997,
+          "auc": 0.9545417680454177
+        },
+        "task_policy": {
+          "n": 319,
+          "success": 45,
+          "failure": 274,
+          "tp": 40,
+          "tn": 120,
+          "fp": 154,
+          "fn": 5,
+          "accuracy": 0.5015673981191222,
+          "balanced_accuracy": 0.6634225466342254,
+          "auc": 0.6928629359286294
+        },
+        "duration_task": {
+          "n": 319,
+          "success": 45,
+          "failure": 274,
+          "tp": 40,
+          "tn": 267,
+          "fp": 7,
+          "fn": 5,
+          "accuracy": 0.9623824451410659,
+          "balanced_accuracy": 0.9316707218167072,
+          "auc": 0.9565287915652879
+        }
+      }
+    },
+    "durations": {
+      "block_stack": {
+        "failure": {
+          "n": 218,
+          "p25": 21.75,
+          "median": 22.625,
+          "p75": 23.7375
+        },
+        "successful": {
+          "n": 37,
+          "p25": 10.8,
+          "median": 12.2,
+          "p75": 16.0
+        }
+      },
+      "cable_clip": {
+        "failure": {
+          "n": 270,
+          "p25": 42.6125,
+          "median": 45.25,
+          "p75": 49.8375
+        }
+      },
+      "cable_unclip": {
+        "failure": {
+          "n": 147,
+          "p25": 20.7,
+          "median": 23.9,
+          "p75": 34.225
+        },
+        "successful": {
+          "n": 93,
+          "p25": 8.65,
+          "median": 10.0,
+          "p75": 14.8
+        }
+      },
+      "eye_drops_to_basket": {
+        "failure": {
+          "n": 120,
+          "p25": 20.9375,
+          "median": 22.025,
+          "p75": 24.0
+        },
+        "successful": {
+          "n": 120,
+          "p25": 7.15,
+          "median": 7.8,
+          "p75": 9.3625
+        }
+      },
+      "eye_drops_to_shelf": {
+        "failure": {
+          "n": 220,
+          "p25": 20.85,
+          "median": 23.4,
+          "p75": 24.2625
+        },
+        "successful": {
+          "n": 79,
+          "p25": 8.425,
+          "median": 8.9,
+          "p75": 10.075
+        }
+      },
+      "ring_insert": {
+        "failure": {
+          "n": 173,
+          "p25": 22.55,
+          "median": 24.6,
+          "p75": 27.8
+        },
+        "successful": {
+          "n": 82,
+          "p25": 10.6625,
+          "median": 11.775,
+          "p75": 13.6375
+        }
+      },
+      "tool_insert": {
+        "failure": {
+          "n": 203,
+          "p25": 21.75,
+          "median": 23.45,
+          "p75": 31.35
+        },
+        "successful": {
+          "n": 54,
+          "p25": 15.65,
+          "median": 16.575000000000003,
+          "p75": 17.849999999999998
+        }
+      },
+      "tool_removal": {
+        "failure": {
+          "n": 181,
+          "p25": 27.2,
+          "median": 32.0,
+          "p75": 33.25
+        },
+        "successful": {
+          "n": 50,
+          "p25": 12.5875,
+          "median": 15.65,
+          "p75": 19.8625
+        }
+      }
+    }
+  },
+  "secondary_strict_all": {
+    "overall": {
+      "task_majority": {
+        "n": 2099,
+        "success": 515,
+        "failure": 1584,
+        "tp": 40,
+        "tn": 1504,
+        "fp": 80,
+        "fn": 475,
+        "accuracy": 0.7355883754168652,
+        "balanced_accuracy": 0.5135824262037855,
+        "auc": 0.6475783318623125
+      },
+      "duration": {
+        "n": 2099,
+        "success": 515,
+        "failure": 1584,
+        "tp": 448,
+        "tn": 1396,
+        "fp": 188,
+        "fn": 67,
+        "accuracy": 0.8785135778942353,
+        "balanced_accuracy": 0.8756080219672453,
+        "auc": 0.9339033539276258
+      },
+      "task_policy": {
+        "n": 2099,
+        "success": 515,
+        "failure": 1584,
+        "tp": 359,
+        "tn": 878,
+        "fp": 706,
+        "fn": 156,
+        "accuracy": 0.5893282515483563,
+        "balanced_accuracy": 0.625690153966853,
+        "auc": 0.6767511277826812
+      },
+      "duration_task": {
+        "n": 2099,
+        "success": 515,
+        "failure": 1584,
+        "tp": 458,
+        "tn": 1410,
+        "fp": 174,
+        "fn": 57,
+        "accuracy": 0.889947594092425,
+        "balanced_accuracy": 0.8897359517505148,
+        "auc": 0.9410402569383152
+      }
+    },
+    "per_task": {
+      "block_stack": {
+        "task_majority": {
+          "n": 255,
+          "success": 37,
+          "failure": 218,
+          "tp": 0,
+          "tn": 218,
+          "fp": 0,
+          "fn": 37,
+          "accuracy": 0.8549019607843137,
+          "balanced_accuracy": 0.5,
+          "auc": 0.19501611703446564
+        },
+        "duration": {
+          "n": 255,
+          "success": 37,
+          "failure": 218,
+          "tp": 29,
+          "tn": 183,
+          "fp": 35,
+          "fn": 8,
+          "accuracy": 0.8313725490196079,
+          "balanced_accuracy": 0.8116166625340937,
+          "auc": 0.9098685841805108
+        },
+        "task_policy": {
+          "n": 255,
+          "success": 37,
+          "failure": 218,
+          "tp": 0,
+          "tn": 218,
+          "fp": 0,
+          "fn": 37,
+          "accuracy": 0.8549019607843137,
+          "balanced_accuracy": 0.5,
+          "auc": 0.17270022315893874
+        },
+        "duration_task": {
+          "n": 255,
+          "success": 37,
+          "failure": 218,
+          "tp": 29,
+          "tn": 198,
+          "fp": 20,
+          "fn": 8,
+          "accuracy": 0.8901960784313725,
+          "balanced_accuracy": 0.8460203322588644,
+          "auc": 0.8917679147036945
+        }
+      },
+      "cable_clip": {
+        "task_majority": {
+          "n": 270,
+          "success": 0,
+          "failure": 270,
+          "tp": 0,
+          "tn": 270,
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "auc": null
+        },
+        "duration": {
+          "n": 270,
+          "success": 0,
+          "failure": 270,
+          "tp": 0,
+          "tn": 252,
+          "fp": 18,
+          "fn": 0,
+          "accuracy": 0.9333333333333333,
+          "balanced_accuracy": null,
+          "auc": null
+        },
+        "task_policy": {
+          "n": 270,
+          "success": 0,
+          "failure": 270,
+          "tp": 0,
+          "tn": 270,
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "auc": null
+        },
+        "duration_task": {
+          "n": 270,
+          "success": 0,
+          "failure": 270,
+          "tp": 0,
+          "tn": 264,
+          "fp": 6,
+          "fn": 0,
+          "accuracy": 0.9777777777777777,
+          "balanced_accuracy": null,
+          "auc": null
+        }
+      },
+      "cable_unclip": {
+        "task_majority": {
+          "n": 240,
+          "success": 93,
+          "failure": 147,
+          "tp": 0,
+          "tn": 147,
+          "fp": 0,
+          "fn": 93,
+          "accuracy": 0.6125,
+          "balanced_accuracy": 0.5,
+          "auc": 0.28275181040158
+        },
+        "duration": {
+          "n": 240,
+          "success": 93,
+          "failure": 147,
+          "tp": 78,
+          "tn": 130,
+          "fp": 17,
+          "fn": 15,
+          "accuracy": 0.8666666666666667,
+          "balanced_accuracy": 0.8615317094579767,
+          "auc": 0.9415551166703241
+        },
+        "task_policy": {
+          "n": 240,
+          "success": 93,
+          "failure": 147,
+          "tp": 93,
+          "tn": 0,
+          "fp": 147,
+          "fn": 0,
+          "accuracy": 0.3875,
+          "balanced_accuracy": 0.5,
+          "auc": 0.4144173798551679
+        },
+        "duration_task": {
+          "n": 240,
+          "success": 93,
+          "failure": 147,
+          "tp": 85,
+          "tn": 97,
+          "fp": 50,
+          "fn": 8,
+          "accuracy": 0.7583333333333333,
+          "balanced_accuracy": 0.7869212201009436,
+          "auc": 0.9354838709677419
+        }
+      },
+      "eye_drops_to_basket": {
+        "task_majority": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 40,
+          "tn": 40,
+          "fp": 80,
+          "fn": 80,
+          "accuracy": 0.3333333333333333,
+          "balanced_accuracy": 0.3333333333333333,
+          "auc": 0.3208333333333333
+        },
+        "duration": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 116,
+          "tn": 102,
+          "fp": 18,
+          "fn": 4,
+          "accuracy": 0.9083333333333333,
+          "balanced_accuracy": 0.9083333333333333,
+          "auc": 0.9640624999999999
+        },
+        "task_policy": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 120,
+          "tn": 0,
+          "fp": 120,
+          "fn": 0,
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.5,
+          "auc": 0.4125
+        },
+        "duration_task": {
+          "n": 240,
+          "success": 120,
+          "failure": 120,
+          "tp": 115,
+          "tn": 105,
+          "fp": 15,
+          "fn": 5,
+          "accuracy": 0.9166666666666666,
+          "balanced_accuracy": 0.9166666666666667,
+          "auc": 0.9624652777777778
+        }
+      },
+      "eye_drops_to_shelf": {
+        "task_majority": {
+          "n": 299,
+          "success": 79,
+          "failure": 220,
+          "tp": 0,
+          "tn": 220,
+          "fp": 0,
+          "fn": 79,
+          "accuracy": 0.7357859531772575,
+          "balanced_accuracy": 0.5,
+          "auc": 0.138463751438435
+        },
+        "duration": {
+          "n": 299,
+          "success": 79,
+          "failure": 220,
+          "tp": 76,
+          "tn": 189,
+          "fp": 31,
+          "fn": 3,
+          "accuracy": 0.8862876254180602,
+          "balanced_accuracy": 0.9105581127733027,
+          "auc": 0.9784234752589183
+        },
+        "task_policy": {
+          "n": 299,
+          "success": 79,
+          "failure": 220,
+          "tp": 57,
+          "tn": 7,
+          "fp": 213,
+          "fn": 22,
+          "accuracy": 0.2140468227424749,
+          "balanced_accuracy": 0.376668584579977,
+          "auc": 0.20750863060989647
+        },
+        "duration_task": {
+          "n": 299,
+          "success": 79,
+          "failure": 220,
+          "tp": 74,
+          "tn": 212,
+          "fp": 8,
+          "fn": 5,
+          "accuracy": 0.9565217391304348,
+          "balanced_accuracy": 0.9501726121979286,
+          "auc": 0.9742807825086307
+        }
+      },
+      "ring_insert": {
+        "task_majority": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 0,
+          "tn": 173,
+          "fp": 0,
+          "fn": 82,
+          "accuracy": 0.6784313725490196,
+          "balanced_accuracy": 0.5,
+          "auc": 0.2710771182856337
+        },
+        "duration": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 71,
+          "tn": 172,
+          "fp": 1,
+          "fn": 11,
+          "accuracy": 0.9529411764705882,
+          "balanced_accuracy": 0.9300366558578881,
+          "auc": 0.9592908501339349
+        },
+        "task_policy": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 82,
+          "tn": 0,
+          "fp": 173,
+          "fn": 0,
+          "accuracy": 0.3215686274509804,
+          "balanced_accuracy": 0.5,
+          "auc": 0.3271182856337234
+        },
+        "duration_task": {
+          "n": 255,
+          "success": 82,
+          "failure": 173,
+          "tp": 72,
+          "tn": 167,
+          "fp": 6,
+          "fn": 10,
+          "accuracy": 0.9372549019607843,
+          "balanced_accuracy": 0.9216833497814747,
+          "auc": 0.9538629634851262
+        }
+      },
+      "tool_insert": {
+        "task_majority": {
+          "n": 300,
+          "success": 54,
+          "failure": 246,
+          "tp": 0,
+          "tn": 246,
+          "fp": 0,
+          "fn": 54,
+          "accuracy": 0.82,
+          "balanced_accuracy": 0.5,
+          "auc": 0.22673893405600723
+        },
+        "duration": {
+          "n": 300,
+          "success": 54,
+          "failure": 246,
+          "tp": 44,
+          "tn": 202,
+          "fp": 44,
+          "fn": 10,
+          "accuracy": 0.82,
+          "balanced_accuracy": 0.8179765130984643,
+          "auc": 0.8237729599518219
+        },
+        "task_policy": {
+          "n": 300,
+          "success": 54,
+          "failure": 246,
+          "tp": 0,
+          "tn": 246,
+          "fp": 0,
+          "fn": 54,
+          "accuracy": 0.82,
+          "balanced_accuracy": 0.5,
+          "auc": 0.25383920505871727
+        },
+        "duration_task": {
+          "n": 300,
+          "success": 54,
+          "failure": 246,
+          "tp": 44,
+          "tn": 201,
+          "fp": 45,
+          "fn": 10,
+          "accuracy": 0.8166666666666667,
+          "balanced_accuracy": 0.815943992773261,
+          "auc": 0.8091689250225834
+        }
+      },
+      "tool_removal": {
+        "task_majority": {
+          "n": 240,
+          "success": 50,
+          "failure": 190,
+          "tp": 0,
+          "tn": 190,
+          "fp": 0,
+          "fn": 50,
+          "accuracy": 0.7916666666666666,
+          "balanced_accuracy": 0.5,
+          "auc": 0.24105263157894738
+        },
+        "duration": {
+          "n": 240,
+          "success": 50,
+          "failure": 190,
+          "tp": 34,
+          "tn": 166,
+          "fp": 24,
+          "fn": 16,
+          "accuracy": 0.8333333333333334,
+          "balanced_accuracy": 0.776842105263158,
+          "auc": 0.9012631578947369
+        },
+        "task_policy": {
+          "n": 240,
+          "success": 50,
+          "failure": 190,
+          "tp": 7,
+          "tn": 137,
+          "fp": 53,
+          "fn": 43,
+          "accuracy": 0.6,
+          "balanced_accuracy": 0.4305263157894737,
+          "auc": 0.29473684210526313
+        },
+        "duration_task": {
+          "n": 240,
+          "success": 50,
+          "failure": 190,
+          "tp": 39,
+          "tn": 166,
+          "fp": 24,
+          "fn": 11,
+          "accuracy": 0.8541666666666666,
+          "balanced_accuracy": 0.8268421052631579,
+          "auc": 0.8805263157894737
+        }
+      }
+    },
+    "by_policy": {
+      "act": {
+        "task_majority": {
+          "n": 330,
+          "success": 67,
+          "failure": 263,
+          "tp": 0,
+          "tn": 263,
+          "fp": 0,
+          "fn": 67,
+          "accuracy": 0.796969696969697,
+          "balanced_accuracy": 0.5,
+          "auc": 0.7919811588445604
+        },
+        "duration": {
+          "n": 330,
+          "success": 67,
+          "failure": 263,
+          "tp": 59,
+          "tn": 253,
+          "fp": 10,
+          "fn": 8,
+          "accuracy": 0.9454545454545454,
+          "balanced_accuracy": 0.9212871006185801,
+          "auc": 0.939731002780773
+        },
+        "task_policy": {
+          "n": 330,
+          "success": 67,
+          "failure": 263,
+          "tp": 52,
+          "tn": 165,
+          "fp": 98,
+          "fn": 15,
+          "accuracy": 0.6575757575757576,
+          "balanced_accuracy": 0.701747914420294,
+          "auc": 0.7919811588445604
+        },
+        "duration_task": {
+          "n": 330,
+          "success": 67,
+          "failure": 263,
+          "tp": 59,
+          "tn": 256,
+          "fp": 7,
+          "fn": 8,
+          "accuracy": 0.9545454545454546,
+          "balanced_accuracy": 0.926990522671812,
+          "auc": 0.952811985698882
+        }
+      },
+      "diffusion": {
+        "task_majority": {
+          "n": 240,
+          "success": 53,
+          "failure": 187,
+          "tp": 13,
+          "tn": 170,
+          "fp": 17,
+          "fn": 40,
+          "accuracy": 0.7625,
+          "balanced_accuracy": 0.5771869639794168,
+          "auc": 0.5378367470487337
+        },
+        "duration": {
+          "n": 240,
+          "success": 53,
+          "failure": 187,
+          "tp": 40,
+          "tn": 183,
+          "fp": 4,
+          "fn": 13,
+          "accuracy": 0.9291666666666667,
+          "balanced_accuracy": 0.8666633034002624,
+          "auc": 0.9289173645444455
+        },
+        "task_policy": {
+          "n": 240,
+          "success": 53,
+          "failure": 187,
+          "tp": 27,
+          "tn": 94,
+          "fp": 93,
+          "fn": 26,
+          "accuracy": 0.5041666666666667,
+          "balanced_accuracy": 0.5060538795277973,
+          "auc": 0.5378367470487337
+        },
+        "duration_task": {
+          "n": 240,
+          "success": 53,
+          "failure": 187,
+          "tp": 45,
+          "tn": 184,
+          "fp": 3,
+          "fn": 8,
+          "accuracy": 0.9541666666666667,
+          "balanced_accuracy": 0.9165069115124609,
+          "auc": 0.9585309252345878
+        }
+      },
+      "grootn1.7": {
+        "task_majority": {
+          "n": 240,
+          "success": 83,
+          "failure": 157,
+          "tp": 0,
+          "tn": 157,
+          "fp": 0,
+          "fn": 83,
+          "accuracy": 0.6541666666666667,
+          "balanced_accuracy": 0.5,
+          "auc": 0.7221625354922876
+        },
+        "duration": {
+          "n": 240,
+          "success": 83,
+          "failure": 157,
+          "tp": 78,
+          "tn": 68,
+          "fp": 89,
+          "fn": 5,
+          "accuracy": 0.6083333333333333,
+          "balanced_accuracy": 0.6864400276264293,
+          "auc": 0.9042283784820812
+        },
+        "task_policy": {
+          "n": 240,
+          "success": 83,
+          "failure": 157,
+          "tp": 61,
+          "tn": 98,
+          "fp": 59,
+          "fn": 22,
+          "accuracy": 0.6625,
+          "balanced_accuracy": 0.6795717903460978,
+          "auc": 0.7221625354922876
+        },
+        "duration_task": {
+          "n": 240,
+          "success": 83,
+          "failure": 157,
+          "tp": 80,
+          "tn": 83,
+          "fp": 74,
+          "fn": 3,
+          "accuracy": 0.6791666666666667,
+          "balanced_accuracy": 0.7462589210344563,
+          "auc": 0.8964008901849436
+        }
+      },
+      "molmoact2": {
+        "task_majority": {
+          "n": 480,
+          "success": 71,
+          "failure": 409,
+          "tp": 20,
+          "tn": 369,
+          "fp": 40,
+          "fn": 51,
+          "accuracy": 0.8104166666666667,
+          "balanced_accuracy": 0.5919453149213127,
+          "auc": 0.7283136471641585
+        },
+        "duration": {
+          "n": 480,
+          "success": 71,
+          "failure": 409,
+          "tp": 65,
+          "tn": 352,
+          "fp": 57,
+          "fn": 6,
+          "accuracy": 0.86875,
+          "balanced_accuracy": 0.8880643272839974,
+          "auc": 0.9445228830193877
+        },
+        "task_policy": {
+          "n": 480,
+          "success": 71,
+          "failure": 409,
+          "tp": 57,
+          "tn": 226,
+          "fp": 183,
+          "fn": 14,
+          "accuracy": 0.5895833333333333,
+          "balanced_accuracy": 0.6776920692861325,
+          "auc": 0.7283136471641585
+        },
+        "duration_task": {
+          "n": 480,
+          "success": 71,
+          "failure": 409,
+          "tp": 66,
+          "tn": 343,
+          "fp": 66,
+          "fn": 5,
+          "accuracy": 0.8520833333333333,
+          "balanced_accuracy": 0.8841041358173491,
+          "auc": 0.96475429594683
+        }
+      },
+      "pi0": {
+        "task_majority": {
+          "n": 239,
+          "success": 87,
+          "failure": 152,
+          "tp": 0,
+          "tn": 152,
+          "fp": 0,
+          "fn": 87,
+          "accuracy": 0.6359832635983264,
+          "balanced_accuracy": 0.5,
+          "auc": 0.6432622504537205
+        },
+        "duration": {
+          "n": 239,
+          "success": 87,
+          "failure": 152,
+          "tp": 76,
+          "tn": 144,
+          "fp": 8,
+          "fn": 11,
+          "accuracy": 0.9205020920502092,
+          "balanced_accuracy": 0.9104658197217181,
+          "auc": 0.9630973986690865
+        },
+        "task_policy": {
+          "n": 239,
+          "success": 87,
+          "failure": 152,
+          "tp": 43,
+          "tn": 75,
+          "fp": 77,
+          "fn": 44,
+          "accuracy": 0.49372384937238495,
+          "balanced_accuracy": 0.49383696309739866,
+          "auc": 0.6432622504537205
+        },
+        "duration_task": {
+          "n": 239,
+          "success": 87,
+          "failure": 152,
+          "tp": 76,
+          "tn": 144,
+          "fp": 8,
+          "fn": 11,
+          "accuracy": 0.9205020920502092,
+          "balanced_accuracy": 0.9104658197217181,
+          "auc": 0.9611312764670297
+        }
+      },
+      "pi0.5": {
+        "task_majority": {
+          "n": 240,
+          "success": 109,
+          "failure": 131,
+          "tp": 0,
+          "tn": 131,
+          "fp": 0,
+          "fn": 109,
+          "accuracy": 0.5458333333333333,
+          "balanced_accuracy": 0.5,
+          "auc": 0.6649275159324883
+        },
+        "duration": {
+          "n": 240,
+          "success": 109,
+          "failure": 131,
+          "tp": 91,
+          "tn": 123,
+          "fp": 8,
+          "fn": 18,
+          "accuracy": 0.8916666666666667,
+          "balanced_accuracy": 0.8868968415155123,
+          "auc": 0.9435184536732264
+        },
+        "task_policy": {
+          "n": 240,
+          "success": 109,
+          "failure": 131,
+          "tp": 80,
+          "tn": 61,
+          "fp": 70,
+          "fn": 29,
+          "accuracy": 0.5875,
+          "balanced_accuracy": 0.5997969045451362,
+          "auc": 0.6649275159324883
+        },
+        "duration_task": {
+          "n": 240,
+          "success": 109,
+          "failure": 131,
+          "tp": 92,
+          "tn": 125,
+          "fp": 6,
+          "fn": 17,
+          "accuracy": 0.9041666666666667,
+          "balanced_accuracy": 0.8991175852650746,
+          "auc": 0.9603613698438267
+        }
+      },
+      "smolvla": {
+        "task_majority": {
+          "n": 330,
+          "success": 45,
+          "failure": 285,
+          "tp": 7,
+          "tn": 262,
+          "fp": 23,
+          "fn": 38,
+          "accuracy": 0.8151515151515152,
+          "balanced_accuracy": 0.5374269005847954,
+          "auc": 0.7011695906432748
+        },
+        "duration": {
+          "n": 330,
+          "success": 45,
+          "failure": 285,
+          "tp": 39,
+          "tn": 273,
+          "fp": 12,
+          "fn": 6,
+          "accuracy": 0.9454545454545454,
+          "balanced_accuracy": 0.9122807017543859,
+          "auc": 0.9529044834307993
+        },
+        "task_policy": {
+          "n": 330,
+          "success": 45,
+          "failure": 285,
+          "tp": 39,
+          "tn": 159,
+          "fp": 126,
+          "fn": 6,
+          "accuracy": 0.6,
+          "balanced_accuracy": 0.712280701754386,
+          "auc": 0.7666666666666666
+        },
+        "duration_task": {
+          "n": 330,
+          "success": 45,
+          "failure": 285,
+          "tp": 40,
+          "tn": 275,
+          "fp": 10,
+          "fn": 5,
+          "accuracy": 0.9545454545454546,
+          "balanced_accuracy": 0.9269005847953216,
+          "auc": 0.9554775828460039
+        }
+      }
+    },
+    "durations": {
+      "block_stack": {
+        "failure": {
+          "n": 218,
+          "p25": 21.75,
+          "median": 22.625,
+          "p75": 23.7375
+        },
+        "successful": {
+          "n": 37,
+          "p25": 10.8,
+          "median": 12.2,
+          "p75": 16.0
+        }
+      },
+      "cable_clip": {
+        "failure": {
+          "n": 270,
+          "p25": 42.6125,
+          "median": 45.25,
+          "p75": 49.8375
+        }
+      },
+      "cable_unclip": {
+        "failure": {
+          "n": 147,
+          "p25": 20.7,
+          "median": 23.9,
+          "p75": 34.225
+        },
+        "successful": {
+          "n": 93,
+          "p25": 8.65,
+          "median": 10.0,
+          "p75": 14.8
+        }
+      },
+      "eye_drops_to_basket": {
+        "failure": {
+          "n": 120,
+          "p25": 20.9375,
+          "median": 22.025,
+          "p75": 24.0
+        },
+        "successful": {
+          "n": 120,
+          "p25": 7.15,
+          "median": 7.8,
+          "p75": 9.3625
+        }
+      },
+      "eye_drops_to_shelf": {
+        "failure": {
+          "n": 220,
+          "p25": 20.85,
+          "median": 23.4,
+          "p75": 24.2625
+        },
+        "successful": {
+          "n": 79,
+          "p25": 8.425,
+          "median": 8.9,
+          "p75": 10.075
+        }
+      },
+      "ring_insert": {
+        "failure": {
+          "n": 173,
+          "p25": 22.55,
+          "median": 24.6,
+          "p75": 27.8
+        },
+        "successful": {
+          "n": 82,
+          "p25": 10.6625,
+          "median": 11.775,
+          "p75": 13.6375
+        }
+      },
+      "tool_insert": {
+        "failure": {
+          "n": 203,
+          "p25": 21.75,
+          "median": 23.45,
+          "p75": 31.35
+        },
+        "suboptimal": {
+          "n": 43,
+          "p25": 17.4,
+          "median": 21.5,
+          "p75": 23.924999999999997
+        },
+        "successful": {
+          "n": 54,
+          "p25": 15.65,
+          "median": 16.575000000000003,
+          "p75": 17.849999999999998
+        }
+      },
+      "tool_removal": {
+        "failure": {
+          "n": 181,
+          "p25": 27.2,
+          "median": 32.0,
+          "p75": 33.25
+        },
+        "suboptimal": {
+          "n": 9,
+          "p25": 18.05,
+          "median": 25.55,
+          "p75": 32.4
+        },
+        "successful": {
+          "n": 50,
+          "p25": 12.5875,
+          "median": 15.65,
+          "p75": 19.8625
+        }
+      }
+    }
+  },
+  "software": {
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "cpu_wall_seconds": 3.9179789789995993
+}

@@ -1,0 +1,7 @@
+Linux-6.18.64-x86_64-with-glibc2.41
+Python 3.12.16
+ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
+numpy==2.3.5
+pandas==2.2.3
+pyarrow==25.0.1
+scikit-learn==1.8.0
