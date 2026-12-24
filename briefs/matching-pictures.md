@@ -2,11 +2,13 @@
 
 [Rumi Robotics](https://rumirobotics.com/) · [Research Briefs](README.md) · December 24, 2026
 
-**A wrist video opened normally but failed on 2,498 later requests. In separate controlled tests, even files with the right picture count could pair commands with the wrong images.**
+**A wrist video opened normally but failed on 2,498 later requests. A harder problem to catch is a picture that loads perfectly and belongs to a different command.**
 
 *Published recordings and controlled faults*
 
-A robot learning from camera footage needs to see the scene that went with each movement. We found three ways a quick check can miss a problem.
+To teach a robot to pick up a pen, you pair the wrist camera’s view just before the gripper closes with the command to close. Shift the video forward and that command might appear next to a picture of the pen already in the gripper. Both records are genuine. Together they give a misleading lesson about when to close.
+
+If the robot struggles, it’s tempting to collect more examples or try a larger model. Checking the pictures first can reveal a problem you’d carry into the next training run.
 
 ## The file opens, but later images fail
 
@@ -28,7 +30,9 @@ Repeating a picture restored the count. Nightbench flagged the repetition in bot
 
 ## A merge can return a convincing wrong answer
 
-We deliberately combined 12 public attempts with different video clocks. Of 2,668 command rows, 2,426 raised read errors and 241 matched the inputs. At command 2,250, the reader quietly returned both pictures from command 256. Keeping separate video files preserved all 2,668 pairs in the same test.
+We deliberately combined 12 public attempts whose videos used different units for measuring time. Of 2,668 command rows, 2,426 raised read errors and 241 matched the inputs. At command 2,250, the reader quietly returned both pictures from command 256.
+
+Skipping every row with a read error would still have kept that mismatch. Keeping the videos in separate files preserved all 2,668 pairs in the same test. **Checking a merge against its original files can catch mistakes that a successful read hides.**
 
 ## What builders can do
 

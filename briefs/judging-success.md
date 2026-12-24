@@ -2,11 +2,13 @@
 
 [Rumi Robotics](https://rumirobotics.com/) · [Research Briefs](README.md) · December 24, 2026
 
-**Video length alone matched 463 of 495 human ratings. A second AI check caught one mistaken approval but rejected 11 more good attempts.**
+**A program matched 463 of 495 human ratings using only video length. That score looks promising until you need an answer while the robot is still moving.**
 
 *Public SO-101 recordings*
 
-A robot tries to put a ring on a peg. A program watches the attempt and decides whether the ring landed on the peg. Researchers often call that software a **judge**. Before using its answer to keep a training example or stop a robot, we wanted to know what evidence it actually needed.
+You’ve recorded hundreds of attempts to put a ring on a peg. Which ones worked? Researchers call a program that decides whether a robot succeeded a **judge**. If it can handle the easy cases, a person can spend more time on the difficult ones.
+
+Suppose the camera stops when the ring lands on the peg but runs until a timeout when the robot misses. A program could learn that short clips usually mean success without ever locating the ring. A robot deciding whether to stop mid-attempt has no way to know the final length of the video.
 
 ## A stopwatch did surprisingly well
 
@@ -27,7 +29,7 @@ We then showed the image program the videos as they unfolded. **It signaled succ
 
 ## Would another camera or another AI help?
 
-In a separate comparison on 56 additional attempts, 28 succeeded and 28 failed. Here each method judged the ending.
+We compared three ways to judge the ending of 56 additional attempts. Half succeeded and half failed.
 
 | Method | Failures accepted out of 28 | Successes rejected out of 28 |
 |---|---:|---:|
@@ -35,7 +37,11 @@ In a separate comparison on 56 additional attempts, 28 succeeded and 28 failed. 
 | Front and overhead cameras together | 2 | 7 |
 | Front camera with a second AI review | 0 | 16 |
 
-Hugging Face’s SmolVLM-256M could veto an approval. It caught the one bad approval and rejected 11 more successful attempts. A stricter filter would have thrown away recordings worth keeping.
+We let Hugging Face’s SmolVLM-256M veto an approval from the front camera. It caught the one mistaken approval and rejected 11 additional successes.
+
+## Which clips deserve a human review?
+
+One option is to send the disputed clips to a person before discarding them. In this sample that would mean **12 clips to review out of 56**, with a chance to recover 11 good examples. The second AI could only veto approvals, so those 12 clips leave out the five successes the first program rejected. We’d spot-check those initial rejections too.
 
 ## What builders can do
 

@@ -2,11 +2,13 @@
 
 [Rumi Robotics](https://rumirobotics.com/) · [Research Briefs](README.md) · December 24, 2026
 
-**A person resetting the scene can make a successful placement look like a failure. Extra footage can also give the robot credit for a later movement.**
+**The last frame can show someone setting up the next attempt. Looking back four seconds cleared seven false alarms in 67 bowl placements.**
 
 *Two public recording collections*
 
-A robot puts one bowl inside another. A person separates them to prepare for the next attempt. The camera keeps running. If you inspect only the last picture, the bowls are apart again.
+A robot puts one bowl inside another. A person separates them to prepare for the next attempt. The camera keeps running. By the last picture, the bowls are apart again.
+
+Now imagine testing a software update. Before the update, the operator waited for the camera to stop. Afterward, they reset the bowls immediately. A test based on the last picture could persuade you to roll back the update simply because the operator got faster.
 
 ## A reset can hide a success
 
@@ -18,7 +20,9 @@ Shisso Robotics documented this problem in its bowl recordings. We used the open
 | Both ends of the final four seconds | 3 | 23 |
 | Any of 21 samples in that window | 3 | 23 |
 
-The two-picture check accepted a placement if it looked successful at either end of the window. All seven recovered successes had a known reset. We tried this comparison after seeing the earlier results. A robot that drops a bowl after briefly placing it could fool this rule.
+The two-picture check accepted a placement if it looked successful at either end of the window. All seven recovered successes had a known reset. We tried this comparison after seeing the earlier results.
+
+If a person watched every flagged clip, their review list would shrink from **33 recordings to 26**. The seven saved reviews came from good placements. A robot that drops a bowl after briefly placing it could fool this rule, so the remaining question is who moved the bowl last.
 
 ## Extra seconds can add a movement
 

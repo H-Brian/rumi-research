@@ -2,13 +2,13 @@
 
 [Rumi Robotics](https://rumirobotics.com/) · [Research Briefs](README.md) · December 24, 2026
 
-**A simulator sometimes predicted an arm’s movement more accurately with the wrong motor setting. That advantage faded when we changed the commands.**
+**A virtual arm can help you try a new move before you run it on your robot. In our tests, even a convincing replay could hide a wrong motor setting.**
 
 *SO-101 recordings and simulation*
 
-Imagine borrowing a robot arm without its settings. You can ask it to move and watch how quickly each joint responds. Could AI use that short history to build an accurate virtual copy of the arm?
+Suppose your robot keeps knocking over a cup. In a simulator you can try moving more slowly or closing the gripper a little sooner without setting the cup back up after every attempt. But if the virtual wrist responds faster than the real one, the timing that looks best on screen could be wrong for your arm.
 
-We tested three parts of that idea. Simple methods matched or beat the AI approaches we tried.
+**Calibration** means adjusting the virtual arm so it moves like the real one. Could AI do that from a few seconds of movement, even if you lost the motor settings? We tested three parts of that idea on the SO-101, a small robot arm. Simple methods matched or beat the AI approaches we tried.
 
 ## 1. Predict the next second
 
@@ -18,11 +18,13 @@ We also asked T0-beta to correct the simulator’s predictions. It beat the simp
 
 ## 2. Identify the motor settings
 
-Could the model tell whether a motor was set to speed up gradually or respond more quickly? We trained it on 12,000 simulated movements. It identified the correct setting in 1,942 of 2,000 new simulated cases. Then we gave it ten seconds of actual commands and joint angles at a time.
+Could a program tell whether a motor was set to speed up gradually or respond more quickly? We trained a separate model on 12,000 simulated movements. It identified the correct setting in 1,942 of 2,000 new simulated cases. Then we gave it ten seconds of actual commands and joint angles at a time.
 
 A simple rule asked how quickly each joint got halfway to its target. It made the same 54 decisions as the model. **Both got 48 right.** Both missed the changes in the same two joints in all three starting poses.
 
-Here’s the catch. We fitted the simulator separately under each possible setting. On all six mistakes, the fit using the wrong setting predicted the next movement more accurately. When we kept those fits and tried other commands, that happened only three times in nine comparisons. A good fit to one movement can give you false confidence about the motor.
+We adjusted the simulator separately for each possible setting. In all six cases where the model guessed wrong, the simulator with the wrong setting actually predicted the next movement more accurately. When we kept those adjustments and tried different commands, the wrong setting won only three of nine comparisons.
+
+For the cup, that means the virtual wrist could reproduce the original reach beautifully and still mislead you about when to close the gripper on a slower reach.
 
 ## 3. Choose the next calibration move
 
@@ -40,7 +42,7 @@ Even choosing the best pair with hindsight could improve the two simulation scor
 
 ## What builders can do
 
-Save the motor settings and original timestamps with each recording. Check a calibration on a second pattern of commands. Compare any new model with a simple delay estimate before paying for more computing time.
+Keep the motor settings and timestamps. Save a different movement for the final check, such as a slower reach the simulator has never seen. Compare the predictions with a simple estimate of how long each motor takes to respond.
 
 ## Where the evidence ends
 

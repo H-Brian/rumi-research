@@ -2,11 +2,13 @@
 
 [Rumi Robotics](https://rumirobotics.com/) · [Research Briefs](README.md) · December 24, 2026
 
-**Keeping late corrections led to 42 more pickups in 512 simulated attempts. With an earlier handoff, the difference shrank to five.**
+**A demonstration that needed help can contain the very move a robot needs to learn. Keeping late corrections led to 42 more pickups in 512 simulated attempts.**
 
 *Public SO-101 recordings and simulated pickups*
 
-A robot reaches toward a pen. A person takes over for the last part of the grasp. One training example can include 100 consecutive commands, so checking who started the movement can miss the person who finished it.
+A robot reaches for a pen and stops just short. A person nudges the gripper forward and closes it. If you’re measuring how often the robot works alone, that pickup needed help. If you’re teaching it what to do the next time it stops short, the nudge may be the most useful part of the recording.
+
+The same clip can serve both purposes if you keep track of who was in control. That gets tricky when a model learns a sequence of moves from one picture. In our test, each example could span 100 commands, enough to include a change of operator.
 
 ## A handoff can appear in many examples
 
@@ -16,7 +18,7 @@ We retrained the last part of a model on the same starting images, once keeping 
 
 ## Test what the student can do alone
 
-In a separate cube simulation, one program began a demonstration and a second, better-trained program sometimes took over. After learning from those demonstrations, each student attempted the same 512 starts unaided. A pickup counted only if the cube stayed lifted at the end.
+To count completed pickups, we ran a separate cube simulation. One program began a demonstration and a second program trained on more examples sometimes took over. We trained new programs, called students, with or without the corrections. Each group of students tried the same 512 starts unaided. A pickup counted only if the cube stayed lifted at the end.
 
 | Control changed | Keep corrections | Ignore corrections |
 |---|---:|---:|
@@ -31,7 +33,7 @@ An early handoff could exclude the whole final training example because it began
 
 ## What builders can do
 
-Record who controlled the arm at each step. Inspect the examples that cover the grasp, then test the trained robot without help. Report completed pickups alongside command prediction error.
+Mark an assisted attempt as such when reporting performance. Save the exact point of takeover for training. Before throwing away a whole recording, check which grasp examples your training program would lose.
 
 ## Where the evidence ends
 

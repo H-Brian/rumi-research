@@ -2,11 +2,13 @@
 
 [Rumi Robotics](https://rumirobotics.com/) · [Research Briefs](README.md) · December 24, 2026
 
-**Two simulators disagreed on 35 of 256 pushes. Changing the allowed distance by one centimeter reversed which one counted more hits.**
+**Two simulators disagreed on 35 of 256 pushes. Allowing one more centimeter of error reversed which simulator counted more hits.**
 
 *Matched MuJoCo and Bullet simulations*
 
-If two virtual robots start in the same place and run the same program, how often do they get the same result? We compared MuJoCo and Bullet, two programs that simulate forces and collisions. We also asked how much the definition of success changes the answer.
+Suppose you have one afternoon with a robot arm. You could use a simulator to try hundreds of starting positions overnight, then spend your time at the workbench on the pushes the virtual arm missed. How much would your practice list depend on the simulator you chose?
+
+We compared MuJoCo and Bullet, two programs that calculate how objects move and collide. Then we took the saved results and changed how close the cube had to get to count as a hit.
 
 ## Keep the paths and move the cutoff
 
@@ -18,7 +20,9 @@ We ran one trained controller on 256 matched tabletop layouts. Each simulator ga
 | 20 millimeters | 96 | 79 |
 | 30 millimeters | 127 | 130 |
 
-At our original 20-millimeter cutoff, MuJoCo alone counted 26 hits and Bullet alone counted nine. At 30 millimeters the totals looked almost identical, yet the simulators disagreed on **33 individual layouts**.
+At our original 20-millimeter cutoff, MuJoCo alone counted 26 hits and Bullet alone counted nine. Moving the cutoff out by one centimeter reversed which simulator counted more hits, without rerunning a single push.
+
+At 30 millimeters the totals differed by only three, yet the simulators disagreed on **33 individual layouts**. Those 33 give you a shortlist for the workbench. Try a few alongside cases where both simulators agree, and see which pushes the real arm struggles with.
 
 We also found that the cube sank slightly into the tabletop in many Bullet runs under the original settings. Increasing the physics update rate removed that particular warning. A gap in the push scores remained.
 

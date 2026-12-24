@@ -2,11 +2,13 @@
 
 [Rumi Robotics](https://rumirobotics.com/) · [Research Briefs](README.md) · December 24, 2026
 
-**In published simulation logs, 1,217 of 1,578 attempts failed the task even though every command reported success. What evidence would settle the question?**
+**A robot can follow every instruction and leave a box empty. In one simulation archive, 1,217 of 1,578 attempts with all commands marked successful still failed the task.**
 
 *Simulator logs, scripted cases and staged images*
 
-An arm moves over a bin. The gripper opens on command. The object bounces out. The software can truthfully report that the gripper opened while the person waiting for a delivery still has an empty bin.
+Imagine a packing station. An arm moves over a box, opens its gripper and reports that the command worked. The part bounces out. Should the next machine seal the box?
+
+A signal that the gripper opened is useful for diagnosing a stuck gripper. To decide whether to seal the box, you need evidence that the part stayed inside. We looked at how often those two kinds of success come apart in simulated tasks and what extra information can help a program tell the difference.
 
 ## Check the outcome separately
 
@@ -27,7 +29,9 @@ We staged 680 images in MuJoCo to test whether a puck reached a fixed spot on a 
 | Initial calibration | 85 | 169 | 46 |
 | Extra reference and timing checks | 43 | 99 | 246 |
 
-The extra checks reduced the number of wrong approvals. They also left many more scenes unresolved. Even a perfect overhead position measurement would leave the question of support and release open.
+The extra checks cut wrong approvals by 42. They also left **200 more scenes unresolved**. If every uncertain case pauses the next machine, that trade-off matters. A builder needs to know how often someone would have to intervene as well as how often an empty box might get through.
+
+Even a perfect overhead position measurement would leave a question open. Is the object resting on the surface or still in the gripper?
 
 ## What builders can do
 
