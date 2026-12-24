@@ -1,0 +1,289 @@
+{
+  "source": "KarinaKKarinaK/ActuatorID.jl",
+  "revision": "3435bd3f3f95c191fe59a960542ca69f32857cd5",
+  "files": [
+    {
+      "path": "src/ActuatorID.jl",
+      "bytes": 1304,
+      "blob": "7b64bf43b210c4cdf607ae1151fe7ed160c127e9",
+      "sha256": "70b7fc802194e63784814ce1f833f387c79fec0ab27d067d2160c84969f19fdf"
+    },
+    {
+      "path": "src/arm.jl",
+      "bytes": 10909,
+      "blob": "0e55f23d3e90d14123885da0920d46d4267ef3fc",
+      "sha256": "b25f7218bb0c75bb9048891d53e53b33644ed88653730370ba88f59ad2f7cd5b"
+    },
+    {
+      "path": "src/arm_fit.jl",
+      "bytes": 35138,
+      "blob": "52ba83b9fb282dfa2ad5baa4e1507cb31c7d8f0d",
+      "sha256": "e9617dea4ee0c06949a97103387261e5d8e08bcdb729cba9d001388ded4b54e9"
+    },
+    {
+      "path": "src/design.jl",
+      "bytes": 3892,
+      "blob": "3a974df5e36a842501c43fda6f7577598586097b",
+      "sha256": "1c95d2dbcb8f8bd627ff29896de74417348f361d4db51043a5c847e5a8fe8601"
+    },
+    {
+      "path": "src/drift.jl",
+      "bytes": 1494,
+      "blob": "9deebffdc2500d1722e689fab76b0609235bd704",
+      "sha256": "9d2bab6f57ef057aeedbbf3a66db587745a5e226579e36114996adb82fc39af9"
+    },
+    {
+      "path": "src/explore.jl",
+      "bytes": 9276,
+      "blob": "4d94436c566e03728b3b84e41f4862746432422f",
+      "sha256": "5ab6f9618cf4933664943401f586101ca11602e1a9fba6ebae65ea21335dc8ac"
+    },
+    {
+      "path": "src/export.jl",
+      "bytes": 6501,
+      "blob": "0c271dab9b07709a5d0585217be15f6650718f5a",
+      "sha256": "029e4d81eb1a670a363df17ef15eda05f093aff1b3706c333c114aa256f3bc59"
+    },
+    {
+      "path": "src/firmware.jl",
+      "bytes": 18970,
+      "blob": "c1e2dbdd881d72937c2d9ae688de7ee645e11bdc",
+      "sha256": "60803893c3003b011fff583dd16dafcf3f9d46a34b1e5d2c16a3838389787f21"
+    },
+    {
+      "path": "src/fit.jl",
+      "bytes": 13092,
+      "blob": "8264723e5b41196a558d9c3a34bf4b84887aa730",
+      "sha256": "a905099165e3e3678ad8d978441ad46a0d1fe8ad518f48699be5dbc8d57fcd34"
+    },
+    {
+      "path": "src/io.jl",
+      "bytes": 1568,
+      "blob": "01313a1368f612b513ce57ff936416d4a55cc6b0",
+      "sha256": "d6a355a8a570556080eabdca8dba7fa9e6a0bbae783ffebbca0b940d51ffc72e"
+    },
+    {
+      "path": "src/learned.jl",
+      "bytes": 7415,
+      "blob": "20d6d957971553e14bca1c0a07570edde122a589",
+      "sha256": "d2035c7bf3cf7c955402de4070c6c69e5157c0650e71842b9f518784cce9685f"
+    },
+    {
+      "path": "src/model.jl",
+      "bytes": 9273,
+      "blob": "873295d4821d0f1e1c8fe0899270b47dd5f62d0d",
+      "sha256": "0fc82a69d51d8fed3dc284e5d6626e461508a9684343037e9bf83fe2ad4c5715"
+    },
+    {
+      "path": "src/optimize.jl",
+      "bytes": 3044,
+      "blob": "d7c123fe3e620718fda75fe7ce20a9e318bb685c",
+      "sha256": "101ec6c3a5b99a43b89baf04bccb3176729550652786cce523be329c62a76626"
+    },
+    {
+      "path": "src/precompile.jl",
+      "bytes": 1899,
+      "blob": "58f9a2bc3b1e6c00ff7c97a3e8d518ce383e676d",
+      "sha256": "c45c69fcf89ba8af9e9a4c65a7314bbd48c6697919adc42addaabafe55565d67"
+    },
+    {
+      "path": "src/report.jl",
+      "bytes": 5847,
+      "blob": "2c90bf6623b0c3ff615c87b46da02182f220f3d0",
+      "sha256": "d79234dee117a73d605fa48519a5aa453ca9f4bcf25f1d285b52dc0f8819eb88"
+    },
+    {
+      "path": "src/signals.jl",
+      "bytes": 1620,
+      "blob": "9aacb12deaed766294d4a9bd1a08f1203edfd831",
+      "sha256": "f6fe9b3214f17b35f72c5b27ed2f438292dedf74bd5f8b60703872a4df99c09e"
+    },
+    {
+      "path": "src/tsit5.jl",
+      "bytes": 10413,
+      "blob": "0f8bac45f0bf11ae87c61b96c5d052cd436aa07a",
+      "sha256": "ce3ea472791f10b1642d11fa27c06911dd203624f350e0eb13363197169d1d0a"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1085,
+      "blob": "04d991c3d61ba1e3c88bf2defae3d6aac2fb1ee7",
+      "sha256": "c70fec1224842b2db087fbc88b42f48a73c6b2b4409c0417d8eaf16050e640b0"
+    },
+    {
+      "path": "Project.toml",
+      "bytes": 950,
+      "blob": "e69a97c823bb44358663b8145601d28d15cc707a",
+      "sha256": "1284ec196460c8659bfd82082e0b9191abda4f1e4604583e99537386939f394e"
+    },
+    {
+      "path": "python/actuatorid/so101.toml",
+      "bytes": 3233,
+      "blob": "a2301de393c8f083b78c98b092fe8f4b0210b70b",
+      "sha256": "69df504e81de857ec3a0f7e6310e767b09219ed600c96f92495ec06c81d0f346"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/manual/follower.toml",
+      "bytes": 1432,
+      "blob": "9cbf0f6ee2df266decc7ae33eeb7ae0d42ccf9f3",
+      "sha256": "10c76ffbb6f7e566368729f7d337c2a9f687731c6775980d08de9ad68b9eb6f3"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/manual/leader.toml",
+      "bytes": 1431,
+      "blob": "9ab0119fdd34b9295976093284f80f305bc46b10",
+      "sha256": "46808cfd2522d9fd0946e5ef62d33ce4be35e8d07684bfaad971b0f5f2577f94"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_b/high_random31.csv",
+      "bytes": 338042,
+      "blob": "cd21ff475b0729d67e31b77afe64e32ffdcd8b8d",
+      "sha256": "1f77e49aaddbe8bf0c2b5686d6eb791ef2eb036b6cf5fc255faafb8906a4c51e"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_b/high_random34.csv",
+      "bytes": 337918,
+      "blob": "0a3f5c69c0163e196f590d17864991d0d2c97299",
+      "sha256": "45f3cd126b3836fd4cc085f65d7ca575b598376ff10d76d0607a0785b8a6032f"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_b/mid_random30.csv",
+      "bytes": 337962,
+      "blob": "615c9f80d2836b687bfc67e12209f66730377f81",
+      "sha256": "c523ba308cbb471050b21ec31221e87908e96c184f5d2eba09bcec21c4e81b1c"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_b/mid_random33.csv",
+      "bytes": 339011,
+      "blob": "60b1d95632489ef07ceee90088f503a6e666d8a0",
+      "sha256": "a248abff6757ea0d29fb5c6152b9c9a670e935974f552d397d2192ab8969b081"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_b/side_random32.csv",
+      "bytes": 333424,
+      "blob": "b4e8b52ed50c9b9917223cde4f7d78f964d9eaa7",
+      "sha256": "164b900dcf8f98feaa32c834878af4e5aab607cc199abbdd0af9386b87257033"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_b/side_random35.csv",
+      "bytes": 332596,
+      "blob": "f7b6451d417a25f90140da5fd18d68fb51afe431",
+      "sha256": "570f032ebddf1c77e75262b0785c818a789a154fa9401ce1512b2dc285b33724"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_c/high_random41.csv",
+      "bytes": 335524,
+      "blob": "137e9d47278083162e6219280662aeba466d1f5a",
+      "sha256": "73103c717e504e181586508d104e26e8c43a013598ad63e77a8ac45299dddde2"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_c/high_random44.csv",
+      "bytes": 336734,
+      "blob": "f9da5671a979682ea993d3884a76adb58831df0b",
+      "sha256": "ba004923c7f59170a30ee029bb1750ad0ba66a13f6123bde3cfa4e2702296b30"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_c/mid_random40.csv",
+      "bytes": 338057,
+      "blob": "48966c104af2dfa43bcf817ebae49706300ba49f",
+      "sha256": "59dde6c24cecc4c791747b35c42c5ecdd05fe4c47de4908556f6e246b7a7e476"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_c/mid_random43.csv",
+      "bytes": 335151,
+      "blob": "40a15d25f7644b554dedaf425946aafd398a9c0f",
+      "sha256": "3ec1ac6de9f94300428bc9c5cacc9e366e976565bffc5b772c9017e6efa8d2d2"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_c/side_random42.csv",
+      "bytes": 331765,
+      "blob": "da430fe6269a81544df1d47eb8b9bdf46089247b",
+      "sha256": "9227e76dd77a9e363d0752df82e9ec60159c5a2014b13e9cf1ca9b79204f0220"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/leader_heldout_c/side_random45.csv",
+      "bytes": 330158,
+      "blob": "31c53965a4cdc8124291b47592ad03ccf9a04f74",
+      "sha256": "80f32615c32dc0a81767f5f862b1e3ef2b4c0e41fd4bc5c008ac7dfa899efda7"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_b/high_random31.csv",
+      "bytes": 338246,
+      "blob": "5c0f32e4c5e17641c6fb0e58dfc61862cf1907f3",
+      "sha256": "5b3a9b52753014d781edea5a3b52cfd3d1233a7c968918afd45354b3292dadd7"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_b/high_random34.csv",
+      "bytes": 337012,
+      "blob": "fcfe897aea8e65f70e70ca59f070c4a0b405fbf0",
+      "sha256": "4c721c55bd95b28428a4e4f19bcb42025efdfb1712b5162b939689efa51f721a"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_b/mid_random30.csv",
+      "bytes": 337696,
+      "blob": "820631bcdef91eaa2f4fcda1d38c74276cf34a25",
+      "sha256": "fe1e2057b40920808b7dfe2789ecd2f8bcf74f0079b24411419d1e442a8b5ee5"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_b/mid_random33.csv",
+      "bytes": 337475,
+      "blob": "a905e9f142b2a87a397752995ffc7ffab8bb1670",
+      "sha256": "3b80161e1e4c829137e1d7053c75255ba7835667462b3b30556a343557efc26a"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_b/side_random32.csv",
+      "bytes": 332759,
+      "blob": "75adfafccf4e6a4174325755c91b1793dfa2a12a",
+      "sha256": "a8b7f9150fb0f10db207ce47a557fe1a1182d96376b222328b78b45ac2bd1a96"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_b/side_random35.csv",
+      "bytes": 331714,
+      "blob": "c0a977dc27c9a3eaf7cd1fa3fb197941501b3a2b",
+      "sha256": "7107ad4e00b01d1ff677e6e23836c81f0367f289303cbcb0fcc6bd50c9e0b723"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_c/high_random41.csv",
+      "bytes": 337790,
+      "blob": "6352b23cb847c4c1a52e167d8a0bd549eef92c1e",
+      "sha256": "73209bd4bd4bebda460dc67af43cd785592ce6f06d8fd14940bb4ae46d10d963"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_c/high_random44.csv",
+      "bytes": 338898,
+      "blob": "be33b67d7a5548124f11ebb620aada28508ebe7c",
+      "sha256": "9b509d17b12e40bc0be3360b9ab61e383544c7fd5d25da9014ed6eac50fa5a91"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_c/mid_random40.csv",
+      "bytes": 337814,
+      "blob": "19d9c6a9cc07e93851473d679a813b23e73f1e0f",
+      "sha256": "5838f78bee0dc176c727112430e29ab58844d6f7cb43144adb8dce3f73ce4514"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_c/mid_random43.csv",
+      "bytes": 333091,
+      "blob": "fea005c37ca09be29ae971580768ba0c77a421fd",
+      "sha256": "48be7531afa65aeb93ac85b75d28afa158d7716ab948cf58c790dddea8ff739d"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_c/side_random42.csv",
+      "bytes": 332434,
+      "blob": "34b445946399995c8ded8994def81d31f2282ff5",
+      "sha256": "cb06074b004d8cda681bcde675c07a1e8d83343dd9460b51bff2f9892e92fd96"
+    },
+    {
+      "path": "hardware/logs_2026_12_15/more/follower_heldout_c/side_random45.csv",
+      "bytes": 330929,
+      "blob": "5241a008dc998639efd413b20d1ab6e480b0b58d",
+      "sha256": "b40ff41f654403f2b17ed0d8cd610e2da94b9cce502738ca74c79465ef3d2e9c"
+    }
+  ],
+  "model": {
+    "source": "theforecastingcompany/t0-beta-onnx-int8",
+    "revision": "e6ae67765865ed371e2924a90e808415e5e05d43",
+    "path": "t0-beta-grouped-int8.onnx",
+    "bytes": 269126244,
+    "sha256": "9d3e164e9895d718d9104a9e0a9b22fce3b34e2a6e4cfeb2ff26591568fc002c"
+  }
+}

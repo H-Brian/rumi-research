@@ -23,6 +23,8 @@ Choose a pilot for the decision it could change. The lab publishes exploratory s
 3. Prefer a one- or two-evening pilot. Define an independent outcome, simple baseline, cost and reason to stop before running it.
 4. Record informative failures and limits. Promote a check into Nightbench when others can repeat it and it changes a practical decision.
 
+**Completed pilot · [Forecasting joint motion](studies/forecasting-vs-physics/)** A frozen T0-beta model lost to a simple delay estimate on 24 of 24 scheduled movements. Its corrections beat a constant correction to calibrated physics on 4 of 24. Stop this approach for now. Preserve original command timestamps and test simple per-joint baselines before adding a learned correction.
+
 **Completed pilot · [Choosing moments for video review](https://github.com/H-Brian/nightbench/tree/main/experiments/frame_budget/).** A TimeTD-inspired novelty proxy helped at some budgets. Keep uniform sampling as a control, report large timing gaps alongside averages and use complete recordings. [GAM preparation](https://github.com/H-Brian/nightbench/tree/main/experiments/event_timing/) found that 40 of 44 successful bowl attempts already had a positive cue at the start of the final four seconds. GAM inference remains pending.
 
 **Training follow-up · [Can two frames teach a push?](https://github.com/H-Brian/nightbench/tree/main/experiments/demo_budget/)** Randomly keeping 5% of synthetic marker observations beat the full-data baseline in two batches. Test stronger baselines and real camera features before recommending data deletion.
