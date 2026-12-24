@@ -1,0 +1,10 @@
+test_disabled_or_absent (test_audio.AudioSidecars.test_disabled_or_absent) ... ok
+test_exact_byte_input_and_atomic_failure (test_audio.AudioSidecars.test_exact_byte_input_and_atomic_failure) ... ok
+test_invalid_arrays (test_audio.AudioSidecars.test_invalid_arrays) ... ok
+test_reject_invalid_bitstream (test_audio.AudioSidecars.test_reject_invalid_bitstream) ... ok
+test_source_recording (test_audio.AudioSidecars.test_source_recording) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.938s
+
+OK

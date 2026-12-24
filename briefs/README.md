@@ -4,6 +4,12 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [Why did a 102-second robot recording last only 46 seconds?](reassemble-audio.md)
+
+The wrist microphone file opened normally. A converter had treated each byte of an MP3 as a sound sample. We could recover the recording by decoding the MP3 first.
+
+*Published REASSEMBLE recordings*
+
 ## [Can AI teach a robot how its own body works?](robot-calibration.md)
 
 A virtual arm can help you try a new move before you run it on your robot. In our tests, even a convincing replay could hide a wrong motor setting.

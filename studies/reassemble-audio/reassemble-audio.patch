@@ -1,0 +1,311 @@
+diff --git a/README.md b/README.md
+index 8462627..a152ce2 100644
+--- a/README.md
++++ b/README.md
+@@ -23,7 +23,7 @@ If you just want to *use* the data, grab the HF dataset above — you don't need
+ ## Prerequisites
+ 
+ - A clone of [`huggingface/lerobot`](https://github.com/huggingface/lerobot) with the `dataset` extra installed (these scripts import `lerobot.datasets`). Drop `scripts/*.py` into `examples/port_datasets/` or run them against an installed `lerobot`.
+-- `ffmpeg` on `PATH` (video decode/encode).
++- `ffmpeg` on `PATH` (video decode/encode and MP3 decoding with `--audio`).
+ - Python deps beyond lerobot: `h5py`, `soundfile`. With `uv`: `uv run --with h5py --with soundfile python scripts/port_reassemble.py ...`
+ - **Disk:** `data.zip` is ~59 GB; uncompressed total is ~264 GB. Do **not** bulk-unzip — the porter streams one h5 at a time from the zip.
+ - **RAM:** a few GB peak (streaming). The binding constraint when parallelising is RAM, not CPU.
+@@ -122,7 +122,11 @@ that grid forces real tradeoffs — read these before relying on the data:
+   force/torque (~1.7 kHz measured, ~0.5 kHz base) is therefore **downsampled** in the frame stream.
+ - **Audio is not a frame feature.** LeRobot has no standalone audio slot and v3 packs several
+   episodes per mp4, so audio is written as per-episode sidecars
+-  `audio/episode_XXXXXX/{hand,hama1,hama2}.wav` (16 kHz PCM). The dataloader does not return audio.
++  `audio/episode_XXXXXX/{hand,hama1,hama2}.wav`. With `--audio`, FFmpeg decodes the MP3
++  bytes stored as integers in HDF5 to 16 kHz PCM_32 and preserves the channel count.
++  The resulting WAVs have no verified start offset relative to video. The dataloader
++  does not return audio. Regenerate sidecars written by the previous integer-copy
++  path from the original HDF5 before use. Updating the code leaves existing files unchanged.
+ - **Raw events are not a frame feature.** The full sparse event stream is preserved losslessly
+   as `events/episode_XXXXXX.npz` (`events`: N×3 int64, `timestamps`: N float64). The event-camera
+   *render* is kept as the `event_cam` video.
+@@ -178,3 +182,9 @@ Splits (author-preserved, in `meta/splits.json`): **train = 111, test = 37**, 1
+ 
+ *This is an unofficial, community reformatting. It reorganizes and resamples the data; refer to the
+ original TU Wien record for the authoritative, full-rate source.*
++
++### Audio regression check
++
++Run `python -m unittest discover -s tests` from this repository. Set
++`REASSEMBLE_AUDIO_H5` to an original REASSEMBLE HDF5 recording to also compare
++sample counts and channels against a PyAV decode. No downloads are performed.
+diff --git a/REASSEMBLE_to_LeRobot.html b/REASSEMBLE_to_LeRobot.html
+index 469a43a..2214129 100644
+--- a/REASSEMBLE_to_LeRobot.html
++++ b/REASSEMBLE_to_LeRobot.html
+@@ -160,7 +160,7 @@
+   <h3>The three hard parts</h3>
+   <ul class="clean">
+     <li><b>Multi-rate fusion.</b> Cameras, F/T, audio, events and proprioception all run at different rates with separate timestamp arrays. LeRobot is strictly fixed-fps and frame-aligned, so everything must be resampled onto one master clock.</li>
+-    <li><b>Modalities LeRobot doesn't natively model.</b> Standalone <b>audio</b> and a sparse <b>event stream</b> have no first-class LeRobot feature slot. We bridge them (audio muxed into video; events as a sidecar).</li>
++    <li><b>Modalities LeRobot doesn't natively model.</b> Standalone <b>audio</b> and a sparse <b>event stream</b> have no first-class LeRobot feature slot. We bridge them (audio in WAV sidecars; events as a sidecar).</li>
+     <li><b>Going beyond the official converter.</b> The authors' own <code>h5_to_rlds.py</code> keeps only 3 RGB cams + proprioception. We pull the <b>full</b> sensor set straight from the raw h5 — there is no reference implementation for the F/T, audio, and event parts; we write them.</li>
+   </ul>
+ 
+@@ -226,7 +226,7 @@ setsid aria2c -x8 -s8 -c -d . -o data.zip "$B/data.zip/content" &gt; aria.log 2&
+         <li><code>hama1</code> · <code>hama2</code> — exterior RGB, mp4 blob <span class="tag t-ok">video</span></li>
+         <li><code>hand</code> — wrist RGB, mp4 blob <span class="tag t-ok">video · master clock</span></li>
+         <li><code>capture_node</code> — DAVIS event-cam render, mp4 <span class="tag t-ok">video</span></li>
+-        <li><code>hama1/2/hand_audio</code> — mp3 blobs <span class="tag t-warn">mux</span></li>
++        <li><code>hama1/2/hand_audio</code> — mp3 blobs <span class="tag t-warn">decode</span></li>
+         <li><code>events</code> — N×3 <code>(x, y, polarity)</code> sparse <span class="tag t-bad">sidecar</span></li>
+       </ul>
+     </div>
+@@ -319,12 +319,11 @@ ds.push_to_hub(tags=[<span class="st">"reassemble"</span>,<span class="st">"cont
+ 
+   <h3>1 · Multi-rate alignment <span class="tag t-warn">biggest work item</span></h3>
+   <p>LeRobot needs one row per timestep across all features. We adopt the authors' approach: <b>hand-camera timestamps are the master clock</b>; every other sensor is sampled by <b>nearest timestamp</b> (<code>find_closest_timestamps</code>), no interpolation. Videos are decoded and indexed to the same instants.</p>
+-  <div class="note w"><div class="h">Fidelity cost</div>F/T is high-rate (likely ~1 kHz) and audio is far higher; nearest-sampling to ~30 fps <b>throws away the fine contact signal</b> that makes this dataset valuable. Mitigations below (high-rate sidecar / muxed audio) preserve it outside the frame grid.</div>
++  <div class="note w"><div class="h">Fidelity cost</div>F/T is high-rate (likely ~1 kHz) and audio is far higher; nearest-sampling to ~30 fps <b>throws away the fine contact signal</b> that makes this dataset valuable. Mitigations below (high-rate sidecar / separate WAV) preserve it outside the frame grid.</div>
+ 
+   <h3>2 · Audio <span class="tag t-ok">wav sidecar</span></h3>
+-  <p><b>Introspection correction:</b> audio is <b>not mp3</b> — it's stored as raw <code>int64</code> PCM arrays (~16 kHz, no timestamp track) under <code>hama1_audio</code> / <code>hama2_audio</code> / <code>hand_audio</code>. Two facts kill the original mux plan: LeRobot has no standalone audio feature, and <b>v3 packs several episodes into one chunked mp4</b>, so there's no clean per-episode mp4 to mux into. We therefore write audio as a <b>per-episode wav sidecar</b> (<code>audio/episode_XXXXXX/&lt;cam&gt;.wav</code>, PCM_32), lossless and documented in the card.</p>
+-  <pre><button class="copy">copy</button><code><span class="cm"># per camera, straight from h5 (assumed 16 kHz, uniform over recording):</span>
+-soundfile.write(<span class="st">f"audio/episode_{ep:06d}/{cam}.wav"</span>, pcm_i32, <span class="nm">16000</span>, subtype=<span class="st">"PCM_32"</span>)</code></pre>
++  <p>The HDF5 audio arrays contain encoded MP3 bytes. Each integer holds a byte, not an amplitude. Decode the stream with FFmpeg and write one 16 kHz PCM_32 WAV per microphone, keeping the original channel count. These files are separate from the video. Their clock alignment is unverified. Regenerate sidecars from older integer-copy conversions before use.</p>
++  <pre><button class="copy">copy</button><code>_write_audio(h5[key], audio_dir / f"{cam}.wav")</code></pre>
+ 
+   <h3>3 · Event camera <span class="tag t-ok">video kept</span> · <span class="tag t-bad">raw events sidecar</span></h3>
+   <p>The DAVIS render (<code>capture_node</code>) is a normal mp4 → goes in as <code>observation.images.event_cam</code>. The <b>raw event stream</b> (<code>events</code>, N×3, variable count per frame) has <b>no fixed-shape slot</b> in LeRobot's parquet schema. Options, in order of recommendation:</p>
+@@ -394,8 +393,8 @@ setsid uv run python examples/port_datasets/port_reassemble.py \
+     <thead><tr><th>Risk</th><th>Sev</th><th>Mitigation</th></tr></thead>
+     <tbody>
+       <tr><td><b>Disk</b> — 122 GiB free vs 58+58 GiB zip+unzip + port output</td><td><span class="tag t-bad">high</span></td><td>Delete zip post-unzip; batch-port &amp; delete consumed h5; monitor <code>df</code>.</td></tr>
+-      <tr><td><b>Multi-rate downsampling</b> drops contact-scale F/T &amp; audio detail</td><td><span class="tag t-warn">med</span></td><td>Native-rate F/T sidecar + muxed audio preserve full signal off the frame grid.</td></tr>
+-      <tr><td><b>Audio is non-native</b> in LeRobot</td><td><span class="tag t-warn">med</span></td><td>Mux into mp4; document that dataloader won't return audio tensors.</td></tr>
++      <tr><td><b>Multi-rate downsampling</b> drops contact-scale F/T &amp; audio detail</td><td><span class="tag t-warn">med</span></td><td>Native-rate F/T sidecar + WAV sidecars preserve full signal off the frame grid.</td></tr>
++      <tr><td><b>Audio is non-native</b> in LeRobot</td><td><span class="tag t-warn">med</span></td><td>Write WAV sidecars and document that dataloader won't return audio tensors.</td></tr>
+       <tr><td><b>Raw events</b> have no frame-feature slot</td><td><span class="tag t-warn">med</span></td><td>Sidecar npz (+ optional binned video). Confirm Hub upload of extra dirs.</td></tr>
+       <tr><td><b>Schema drift</b> — README vs code disagree on shapes</td><td><span class="tag t-warn">med</span></td><td>Introspect real h5 first; assert shapes; fail loud on mismatch.</td></tr>
+       <tr><td><b>Action semantics</b> — EE-pose abs target may not suit all users</td><td><span class="tag t-info">low</span></td><td>Store joint + EE, abs values; users derive deltas. Document clearly.</td></tr>
+diff --git a/reassemble_card.md b/reassemble_card.md
+index 5c0bf55..61660c1 100644
+--- a/reassemble_card.md
++++ b/reassemble_card.md
+@@ -25,7 +25,7 @@ A LeRobot Dataset v3 port of **REASSEMBLE** — a multimodal dataset for **conta
+ 
+ ## What this is
+ 
+-The original REASSEMBLE ships one HDF5 per recording session (encoded video blobs, raw PCM audio, a sparse event stream, multi-rate proprioception + force/torque, and hierarchical action-segment annotations). This port converts those **149 recordings into 149 LeRobot episodes** (one recording = one long-horizon episode), with all sensors resampled onto a uniform **30 fps** grid whose master clock is the hand-camera timestamps.
++The original REASSEMBLE ships one HDF5 per recording session (encoded video blobs, MP3 bytes stored as integers, a sparse event stream, multi-rate proprioception + force/torque, and hierarchical action-segment annotations). This port converts those **149 recordings into 149 LeRobot episodes** (one recording = one long-horizon episode), with all sensors resampled onto a uniform **30 fps** grid whose master clock is the hand-camera timestamps.
+ 
+ - **Episodes:** 149
+ - **Frames:** 1,433,406 @ 30 fps
+@@ -54,7 +54,7 @@ The original REASSEMBLE ships one HDF5 per recording session (encoded video blob
+ LeRobot is fixed-fps and frame-aligned, so this port makes deliberate tradeoffs:
+ 
+ - **Resampling:** every sensor is nearest-neighbour sampled to 30 fps. High-rate force/torque (~1.7 kHz measured, ~0.5 kHz base) is therefore **downsampled** in the frame stream.
+-- **Audio is not a frame feature.** It's preserved as a per-episode sidecar `audio/episode_XXXXXX/{hand,hama1,hama2}.wav` (16 kHz PCM). The LeRobot dataloader does **not** return audio tensors.
++- **Audio is not a frame feature.** It's preserved as a per-episode sidecar `audio/episode_XXXXXX/{hand,hama1,hama2}.wav`. The target format is 16 kHz PCM_32 WAV with source channels preserved. Earlier conversions, including revision `37d242d`, stored encoded MP3 byte values as samples. Regenerate those files from the original HDF5 with the updated converter before using them. The dataloader does not return audio tensors. Audio-to-video alignment is unverified.
+ - **Raw events are not a frame feature.** The full sparse event stream is preserved losslessly as a per-episode sidecar `events/episode_XXXXXX.npz` (`events`: N×3 int64 `x,y,polarity`; `timestamps`: N float64). The event-camera *render* is available as the `event_cam` video.
+ - **Missing cameras:** a few recordings are missing a camera (e.g. `2025-01-10-16-17-40` has no hand cam — a known issue from the source README). Those frames are **black-filled** for the missing stream to keep the schema consistent.
+ 
+diff --git a/scripts/port_reassemble.py b/scripts/port_reassemble.py
+index 93b690c..06f3d18 100644
+--- a/scripts/port_reassemble.py
++++ b/scripts/port_reassemble.py
+@@ -20,7 +20,7 @@ Source: https://researchdata.tuwien.ac.at/records/0ewrv-8cb44 (DOI 10.48436/0ewr
+ Paper:  https://arxiv.org/abs/2502.05086
+ 
+ REASSEMBLE stores one HDF5 per recording session. Each h5 holds encoded video
+-blobs (3 RGB cams + 1 event-camera render), raw int64 PCM audio, a sparse event
++blobs (3 RGB cams + 1 event-camera render), MP3 bytes in integer arrays, a sparse event
+ stream, multi-rate proprioception + force/torque, and hierarchical action-segment
+ annotations. We map ONE h5 -> ONE LeRobot episode (long-horizon preserved), with
+ per-frame ``task`` taken from the active high-level segment.
+@@ -45,14 +45,13 @@ import gc
+ import io
+ import json
+ import logging
++import subprocess
+ import tempfile
+ import zipfile
+ from pathlib import Path
+ 
+ import numpy as np
+ 
+-from lerobot.datasets import LeRobotDataset
+-
+ REASSEMBLE_ROBOT_TYPE = "franka"
+ 
+ # LeRobot video key -> h5 dataset key (timestamps share the same h5 key name)
+@@ -74,7 +73,7 @@ DEFAULT_VIDEO_HW = {
+ # master clock preference (first present camera wins); some recordings lack `hand`.
+ MASTER_CLOCK_PREFERENCE = ["hand", "hama1", "hama2", "capture_node-camera-image"]
+ AUDIO_KEYS = {"hand": "hand_audio", "hama1": "hama1_audio", "hama2": "hama2_audio"}
+-AUDIO_SAMPLE_RATE = 16000  # no audio timestamps in h5; assume uniform over recording
++AUDIO_SAMPLE_RATE = 16000  # WAV output rate, independent of the source codec rate
+ # robot_state arrays concatenated (in order) into observation.state
+ STATE_PARTS = ["joint_positions", "joint_velocities", "joint_efforts", "gripper_positions", "pose", "velocity"]
+ 
+@@ -278,6 +277,43 @@ def add_episode(dataset, h5, fps: int):
+     return n
+ 
+ 
++def _write_audio(values, path: Path):
++    """REASSEMBLE stores one encoded MP3 byte per integer."""
++    import soundfile as sf
++
++    values = np.asarray(values)
++    if (
++        values.ndim != 1
++        or not values.size
++        or values.dtype.kind not in "iu"
++        or values.min() < 0
++        or values.max() > 255
++    ):
++        raise ValueError(f"{path}: expected a nonempty vector of MP3 bytes")
++
++    # Preserve the source channels. Decode before resampling, without changing
++    # the length to fit any camera clock. Publish only after successful decode.
++    with tempfile.TemporaryDirectory(dir=path.parent) as temp:
++        pending = Path(temp) / "audio.wav"
++        result = subprocess.run(
++            [
++                "ffmpeg", "-nostdin", "-v", "error", "-xerror",
++                "-protocol_whitelist", "pipe", "-f", "mp3", "-i", "pipe:0",
++                "-map", "0:a:0", "-map_metadata", "-1",
++                "-ar", str(AUDIO_SAMPLE_RATE), "-c:a", "pcm_s32le", str(pending),
++            ],
++            input=values.astype(np.uint8, copy=False).tobytes(),
++            stderr=subprocess.PIPE,
++        )
++        if result.returncode:
++            detail = result.stderr.decode(errors="replace").strip()
++            raise ValueError(f"{path}: MP3 decode failed: {detail}")
++        info = sf.info(pending)
++        if not info.frames or info.samplerate != AUDIO_SAMPLE_RATE or info.subtype != "PCM_32":
++            raise ValueError(f"{path}: invalid decoded WAV")
++        pending.replace(path)
++
++
+ def write_sidecars(root: Path, ep_idx: int, h5, raw_events: bool, audio: bool):
+     """Write heavy modalities straight from h5 to disk, freeing each immediately."""
+     if raw_events and "events" in h5:
+@@ -289,15 +325,11 @@ def write_sidecars(root: Path, ep_idx: int, h5, raw_events: bool, audio: bool):
+         del ev, ev_ts
+         gc.collect()
+     if audio:
+-        import soundfile as sf
+-
+         d = root / "audio" / f"episode_{ep_idx:06d}"
+         for cam, key in AUDIO_KEYS.items():
+             if key in h5:
+                 d.mkdir(parents=True, exist_ok=True)
+-                a = np.asarray(h5[key]).ravel().astype(np.int32)
+-                sf.write(d / f"{cam}.wav", a, AUDIO_SAMPLE_RATE, subtype="PCM_32")
+-                del a
++                _write_audio(h5[key], d / f"{cam}.wav")
+         gc.collect()
+ 
+ 
+@@ -362,6 +394,8 @@ def port_reassemble(
+     audio: bool = False,
+     push_to_hub: bool = False,
+ ):
++    from lerobot.datasets import LeRobotDataset
++
+     splits = _load_splits(splits_dir)
+     episode_splits: dict[int, dict] = {}
+     dataset = None
+@@ -405,7 +439,7 @@ def main():
+     p.add_argument("--limit", type=int, default=None, help="Only port the first N recordings (pilot)")
+     p.add_argument("--names", nargs="*", default=None, help="Only these recording stems")
+     p.add_argument("--raw-events", action="store_true", help="Write full raw event sidecars (large)")
+-    p.add_argument("--audio", action="store_true", help="Write per-episode wav audio sidecars")
++    p.add_argument("--audio", action="store_true", help="Decode MP3 to 16 kHz WAV sidecars (requires ffmpeg)")
+     p.add_argument("--push-to-hub", action="store_true")
+     args = p.parse_args()
+     port_reassemble(
+diff --git a/tests/test_audio.py b/tests/test_audio.py
+new file mode 100644
+index 0000000..1f7f852
+--- /dev/null
++++ b/tests/test_audio.py
+@@ -0,0 +1,81 @@
++"""Run with python -m unittest discover -s tests from the repository root."""
++
++import io
++import os
++import tempfile
++import unittest
++from pathlib import Path
++from unittest.mock import patch
++
++import numpy as np
++import soundfile as sf
++
++from scripts.port_reassemble import AUDIO_KEYS, write_sidecars
++
++
++class AudioSidecars(unittest.TestCase):
++    def setUp(self):
++        tmp = tempfile.TemporaryDirectory()
++        self.addCleanup(tmp.cleanup)
++        self.root = Path(tmp.name)
++        self.directory = self.root / "audio/episode_000003"
++
++    def write(self, data, enabled=True):
++        write_sidecars(self.root, 3, data, raw_events=False, audio=enabled)
++
++    def test_disabled_or_absent(self):
++        self.write({"hand_audio": None}, enabled=False)
++        self.write({})
++        self.assertFalse(self.directory.exists())
++
++    def test_invalid_arrays(self):
++        for data in ([], [-1], [256], [[1, 2]], [0.5]):
++            with self.subTest(data=data), self.assertRaises(ValueError):
++                self.write({"hand_audio": np.asarray(data)})
++        self.assertFalse((self.directory / "hand.wav").exists())
++
++    def test_exact_byte_input_and_atomic_failure(self):
++        self.directory.mkdir(parents=True)
++        dst = self.directory / "hand.wav"
++        dst.write_bytes(b"existing")
++        values = np.array([255, 251, 20, 196, 0], dtype=np.int64)
++        with patch("scripts.port_reassemble.subprocess.run") as decoder:
++            decoder.return_value.returncode = 1
++            decoder.return_value.stderr = b"decode error"
++            with self.assertRaisesRegex(ValueError, "decode error"):
++                self.write({"hand_audio": values})
++            self.assertEqual(decoder.call_args.kwargs["input"], bytes([255, 251, 20, 196, 0]))
++        self.assertEqual(dst.read_bytes(), b"existing")
++        self.assertEqual(list(self.directory.iterdir()), [dst])
++
++    def test_reject_invalid_bitstream(self):
++        with self.assertRaisesRegex(ValueError, "MP3 decode failed"):
++            self.write({"hand_audio": np.zeros(4096, dtype=np.int64)})
++        self.assertFalse((self.directory / "hand.wav").exists())
++
++    @unittest.skipUnless(os.getenv("REASSEMBLE_AUDIO_H5"), "set REASSEMBLE_AUDIO_H5 to a source recording")
++    def test_source_recording(self):
++        import av
++        import h5py
++
++        with h5py.File(os.environ["REASSEMBLE_AUDIO_H5"], "r") as h5:
++            self.write(h5)
++            present = [cam for cam, key in AUDIO_KEYS.items() if key in h5]
++            self.assertTrue(present)
++            for cam in present:
++                with self.subTest(camera=cam):
++                    raw = h5[AUDIO_KEYS[cam]][:].astype(np.uint8).tobytes()
++                    with av.open(io.BytesIO(raw), format="mp3") as stream:
++                        track = stream.streams.audio[0]
++                        rate = track.codec_context.sample_rate
++                        channels = len(track.codec_context.layout.channels)
++                        frames = sum(frame.samples for frame in stream.decode(audio=0))
++                    info = sf.info(self.directory / f"{cam}.wav")
++                    self.assertEqual(info.subtype, "PCM_32")
++                    self.assertEqual(info.samplerate, 16000)
++                    self.assertEqual(info.channels, channels)
++                    self.assertAlmostEqual(info.frames, frames * 16000 / rate, delta=1)
++
++
++if __name__ == "__main__":
++    unittest.main()

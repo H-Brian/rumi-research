@@ -1,0 +1,12 @@
+test_broken_chain (test_check.TestProbe.test_broken_chain) ... ok
+test_ignores_riff_metadata (test_check.TestProbe.test_ignores_riff_metadata) ... ok
+test_minimum_eight (test_check.TestProbe.test_minimum_eight) ... ok
+test_never_modifies_file (test_check.TestProbe.test_never_modifies_file) ... ok
+test_silence_and_byte_range_values (test_check.TestProbe.test_silence_and_byte_range_values) ... ok
+test_truncated_file (test_check.TestProbe.test_truncated_file) ... ok
+test_unsupported (test_check.TestProbe.test_unsupported) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
