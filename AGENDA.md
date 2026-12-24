@@ -23,6 +23,8 @@ Choose a pilot for the decision it could change. The lab publishes exploratory s
 3. Prefer a one- or two-evening pilot. Define an independent outcome, simple baseline, cost and reason to stop before running it.
 4. Record informative failures and limits. Promote a check into Nightbench when others can repeat it and it changes a practical decision.
 
+**Completed pilot · [Identifying motor settings](studies/motor-settings/)** The learned selector tied the halfway rule on all 54 decisions and had identical prediction error on separate movements. A wrong setting sometimes predicted movement better, and that advantage weakened on different commands. Stop this selector. Require independent hardware settings and more than one command pattern before claiming parameter recovery.
+
 **Completed pilot · [Forecasting joint motion](studies/forecasting-vs-physics/)** A frozen T0-beta model lost to a simple delay estimate on 24 of 24 scheduled movements. Its corrections beat a constant correction to calibrated physics on 4 of 24. Stop this approach for now. Preserve original command timestamps and test simple per-joint baselines before adding a learned correction.
 
 **Completed pilot · [Choosing moments for video review](https://github.com/H-Brian/nightbench/tree/main/experiments/frame_budget/).** A TimeTD-inspired novelty proxy helped at some budgets. Keep uniform sampling as a control, report large timing gaps alongside averages and use complete recordings. [GAM preparation](https://github.com/H-Brian/nightbench/tree/main/experiments/event_timing/) found that 40 of 44 successful bowl attempts already had a positive cue at the start of the final four seconds. GAM inference remains pending.

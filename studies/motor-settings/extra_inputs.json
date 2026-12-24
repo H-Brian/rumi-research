@@ -1,0 +1,83 @@
+[
+  {
+    "setting": "leader0",
+    "pose": "mid",
+    "group": "other",
+    "path": "hardware/logs_leader2/so101leader_mid_bigrandom2.csv",
+    "bytes": 283656,
+    "blob": "3070ea705b91437d9da8674c7ecf5fd893ee3ed7",
+    "sha256": "aa77efa322e1446dde9ff3faf71078be732ad903ec0cff33d26ca17ecf19e464"
+  },
+  {
+    "setting": "leader254",
+    "pose": "mid",
+    "group": "heldout",
+    "path": "hardware/logs_2026_12_15/manual/leader_heldout/mid_random4.csv",
+    "bytes": 334927,
+    "blob": "42ffdaab204f3c175c5d81ea70babdd7b126516b",
+    "sha256": "5beb2b8208d941cf38828c38887df9e1820622983375a95f30204ed32c45e5c2"
+  },
+  {
+    "setting": "leader254",
+    "pose": "mid",
+    "group": "heldout_warm",
+    "path": "hardware/logs_2026_12_15/manual/leader_heldout_warm/mid_random7.csv",
+    "bytes": 337440,
+    "blob": "da953a80f48aca00612488643952412081f863e5",
+    "sha256": "401133f4dcb7fabd707f1930cd31124a5a6e865f0b437a770deaf45852f75216"
+  },
+  {
+    "setting": "leader0",
+    "pose": "high",
+    "group": "other",
+    "path": "hardware/logs_leader2/so101leader_high_bigrandom2.csv",
+    "bytes": 281925,
+    "blob": "fea514b1b975bf51faa07e59a85ac12eac0ed34e",
+    "sha256": "ad9dfd2b2958d1882eb35a0fecec78f638d395cb91cdb2d9b31f7e7bd07ef0d5"
+  },
+  {
+    "setting": "leader254",
+    "pose": "high",
+    "group": "heldout",
+    "path": "hardware/logs_2026_12_15/manual/leader_heldout/high_random5.csv",
+    "bytes": 334881,
+    "blob": "e4953bf472c229ae9e6f0bffc612f38d36b888e0",
+    "sha256": "7968e74a398714423673b647d13d86ec83387419ad0d1884b72dfa748b243c7b"
+  },
+  {
+    "setting": "leader254",
+    "pose": "high",
+    "group": "heldout_warm",
+    "path": "hardware/logs_2026_12_15/manual/leader_heldout_warm/high_random8.csv",
+    "bytes": 339134,
+    "blob": "350f41e34a2aba46ad165aede2bdd1f9b6f1db37",
+    "sha256": "4d97392a385cb9b7cf537f105f7ee3f32eb5f9df8749e917fe2113ebfa25aa50"
+  },
+  {
+    "setting": "leader0",
+    "pose": "side",
+    "group": "other",
+    "path": "hardware/logs_leader2/so101leader_side_bigrandom3.csv",
+    "bytes": 279912,
+    "blob": "291de55eca19e7a582f2374b870e5876dee09c1f",
+    "sha256": "d69a0949e6b0af16ed95aac4befab1a05098acbbdd03b642848238a4029d6250"
+  },
+  {
+    "setting": "leader254",
+    "pose": "side",
+    "group": "heldout",
+    "path": "hardware/logs_2026_12_15/manual/leader_heldout/side_random6.csv",
+    "bytes": 332158,
+    "blob": "b0fa4138042488390dabb0b871b8c0101cd3c26e",
+    "sha256": "42d563a678b30fead8d7eba5d5247adb96901c3bc029cb0054ab5ff0c2d635e0"
+  },
+  {
+    "setting": "leader254",
+    "pose": "side",
+    "group": "heldout_warm",
+    "path": "hardware/logs_2026_12_15/manual/leader_heldout_warm/side_random9.csv",
+    "bytes": 328049,
+    "blob": "1ef6d3b46955c80553e9d801f916c05434e5986d",
+    "sha256": "be4c070453f712d1333cf4ce520019beb23e7c86262915806ccea7accb92e265"
+  }
+]

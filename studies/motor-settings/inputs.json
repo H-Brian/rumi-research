@@ -1,0 +1,249 @@
+{
+  "repo": "KarinaKKarinaK/ActuatorID.jl",
+  "revision": "3435bd3f3f95c191fe59a960542ca69f32857cd5",
+  "files": [
+    {
+      "setting": "leader0",
+      "pose": "mid",
+      "task": "steps",
+      "path": "hardware/logs_leader2/so101leader_mid_bigsteps.csv",
+      "bytes": 207887,
+      "blob": "78bb56b854f65a629be00df0bb3314226c68900e",
+      "sha256": "3bfd1a3cbf562fc4d8195bef17f9dd8e39e43814763ae99db294517be3e64147"
+    },
+    {
+      "setting": "leader0",
+      "pose": "mid",
+      "task": "small",
+      "path": "hardware/logs_leader2/so101leader_mid_smallsteps.csv",
+      "bytes": 208073,
+      "blob": "fcfe8be544de0769c523b86d98c4ee5dd2eda0da",
+      "sha256": "82dcc9124d6cebc9f7970cba431200119eb1808d204a4cad337943a02a320ea8"
+    },
+    {
+      "setting": "leader0",
+      "pose": "mid",
+      "task": "random1",
+      "path": "hardware/logs_leader2/so101leader_mid_bigrandom1.csv",
+      "bytes": 315606,
+      "blob": "688786f4100ced02bcb0867e80dfe6a9904be1c9",
+      "sha256": "cbb919a7b99f2e08b9e627d68abc6881ab76a8646ac19c4691e442de4eef8cf2"
+    },
+    {
+      "setting": "leader0",
+      "pose": "high",
+      "task": "steps",
+      "path": "hardware/logs_leader2/so101leader_high_bigsteps.csv",
+      "bytes": 206413,
+      "blob": "05c4ca5eaf11895ce47bd1fa3c997dda03cd4ccf",
+      "sha256": "1c702c7440be964ede7779d34cd5e4feebf0d6cf8ce56b12a82c1da3427d0ba6"
+    },
+    {
+      "setting": "leader0",
+      "pose": "high",
+      "task": "small",
+      "path": "hardware/logs_leader2/so101leader_high_smallsteps.csv",
+      "bytes": 207515,
+      "blob": "601812adf5d2279c02d5f8d6158610ec3d7b7e61",
+      "sha256": "d72fa62a6a6021393ed7c6032a99c9ad6c0da2c6445fc41cc5931749d0dcb2cf"
+    },
+    {
+      "setting": "leader0",
+      "pose": "high",
+      "task": "random1",
+      "path": "hardware/logs_leader2/so101leader_high_bigrandom1.csv",
+      "bytes": 295749,
+      "blob": "326cf4b706e9237071dfb510aa5d55b45ce9c622",
+      "sha256": "b906fc79e71c6e10552d30331725ddc3e12761cda1b9e956b2a2ac5eaacde512"
+    },
+    {
+      "setting": "leader0",
+      "pose": "side",
+      "task": "steps",
+      "path": "hardware/logs_leader2/so101leader_side_bigsteps.csv",
+      "bytes": 186780,
+      "blob": "bd34e09df904dbcafd2f904f74250ae08bae6336",
+      "sha256": "0210b89e4d3fee04be330a600fd9bd73a99d8b1f918c1a9f3cd60346205ebb9f"
+    },
+    {
+      "setting": "leader0",
+      "pose": "side",
+      "task": "small",
+      "path": "hardware/logs_leader2/so101leader_side_smallsteps.csv",
+      "bytes": 206956,
+      "blob": "b95f38a0e2a2ff70ae7d80c5097e89e8da3b49be",
+      "sha256": "75d98ad1ea11247b443d4244bc624b9eb9d142444c8d41f64fc7fa94a3e83975"
+    },
+    {
+      "setting": "leader0",
+      "pose": "side",
+      "task": "random1",
+      "path": "hardware/logs_leader2/so101leader_side_bigrandom1.csv",
+      "bytes": 281893,
+      "blob": "24b7059cd4e45f836a45f8910e5b791be56af291",
+      "sha256": "3a3d0894246908ac628b13945520a6899d2128226198a8d4fc83b7aa771841c1"
+    },
+    {
+      "setting": "leader254",
+      "pose": "mid",
+      "task": "steps",
+      "path": "hardware/logs_2026_12_15/manual/leader_logs/mid_steps.csv",
+      "bytes": 209846,
+      "blob": "9a8a7f83424c3aa1ef4ac0a2d017ee703ffac207",
+      "sha256": "77d026a37742f453f4905b2fa975f4885f2ec36679ef716bee6777d49e7beebc"
+    },
+    {
+      "setting": "leader254",
+      "pose": "mid",
+      "task": "small",
+      "path": "hardware/logs_2026_12_15/manual/leader_logs/mid_small.csv",
+      "bytes": 209643,
+      "blob": "d3decac0ad30bc9459c805f9b33e3492b5bb7336",
+      "sha256": "e15fe845ffeba6a53de18133a6a3dc6eb1a54c1789de705c625a8ba9ce79eed3"
+    },
+    {
+      "setting": "leader254",
+      "pose": "mid",
+      "task": "random1",
+      "path": "hardware/logs_2026_12_15/manual/leader_logs/mid_random1.csv",
+      "bytes": 318247,
+      "blob": "17965a053907f503a467942af5d2b3ba0ea33c52",
+      "sha256": "06ee9be527ed5abe534679661d7dfcb47821e6592b3ab9ab6f0ad165ff54d7b6"
+    },
+    {
+      "setting": "leader254",
+      "pose": "high",
+      "task": "steps",
+      "path": "hardware/logs_2026_12_15/manual/leader_logs/high_steps.csv",
+      "bytes": 210696,
+      "blob": "05545bfd10712eb6a17103eb1910bec7c2d8c8f9",
+      "sha256": "ae52d0cdce8f518ea9079db59403ee11f81fabed51217c9b74ac49ba6499e2cf"
+    },
+    {
+      "setting": "leader254",
+      "pose": "high",
+      "task": "small",
+      "path": "hardware/logs_2026_12_15/manual/leader_logs/high_small.csv",
+      "bytes": 210120,
+      "blob": "9cc9b3c593eac14f318984737e35cea9ce87b311",
+      "sha256": "65abb6e40378dc0bc7d1d2d6255e69dd55ac1313f7a3b51786bbac8f3479bbc9"
+    },
+    {
+      "setting": "leader254",
+      "pose": "high",
+      "task": "random1",
+      "path": "hardware/logs_2026_12_15/manual/leader_logs/high_random1.csv",
+      "bytes": 317016,
+      "blob": "0e1fd4332bc79216becce8913ce5fe8831d090fb",
+      "sha256": "bbdddad55c3a8d7979b44bc4810b92969278334a55361cacb9d79a796637263a"
+    },
+    {
+      "setting": "leader254",
+      "pose": "side",
+      "task": "steps",
+      "path": "hardware/logs_2026_12_15/manual/leader_logs/side_steps.csv",
+      "bytes": 206568,
+      "blob": "1609952873bb85f9866e71806cb215d03842007d",
+      "sha256": "3143b05842509bed2ec33f2df2a20eb7219060882523177abcad57ebb23d66c7"
+    },
+    {
+      "setting": "leader254",
+      "pose": "side",
+      "task": "small",
+      "path": "hardware/logs_2026_12_15/manual/leader_logs/side_small.csv",
+      "bytes": 205413,
+      "blob": "88225c1c4653d36471a2f822eee92cec71a5db8e",
+      "sha256": "0856933121a413271a96e4ed6d898c22a51d25b4631df15e8d6c6fb42cd10e68"
+    },
+    {
+      "setting": "leader254",
+      "pose": "side",
+      "task": "random1",
+      "path": "hardware/logs_2026_12_15/manual/leader_logs/side_random1.csv",
+      "bytes": 312349,
+      "blob": "73f60c1fd9996142af43fd59e95de7ec67bc3cc7",
+      "sha256": "daf55f83d7a0fff8930e76575d18bc24b416c7897bc5c8b2cc67cb147bee95d7"
+    },
+    {
+      "setting": "follower254",
+      "pose": "mid",
+      "task": "steps",
+      "path": "hardware/logs_2026_12_15/manual/follower_logs/mid_steps.csv",
+      "bytes": 209147,
+      "blob": "ad2a97706c94924ab78c9ae05235aa0d58ad8129",
+      "sha256": "5ca31a7673c5a83efb2c1217b2376c62c813d8faf962a2bf8e72c7eea578041e"
+    },
+    {
+      "setting": "follower254",
+      "pose": "mid",
+      "task": "small",
+      "path": "hardware/logs_2026_12_15/manual/follower_logs/mid_small.csv",
+      "bytes": 209307,
+      "blob": "bcbe4095b1a2fb1c93fdb0dd59c24a413ae4271f",
+      "sha256": "f45cf9c83307a4990f4120885d2428b3c3291aad8dc0a670b01b0fcedaae91e0"
+    },
+    {
+      "setting": "follower254",
+      "pose": "mid",
+      "task": "random1",
+      "path": "hardware/logs_2026_12_15/manual/follower_logs/mid_random1.csv",
+      "bytes": 315586,
+      "blob": "3db78c50502037b361448fe820a4e477047c6dfe",
+      "sha256": "780d82ed98f5683ed92f75dd562f2a41d4bdbe8d6435a6b8e211a8f157f1f8d2"
+    },
+    {
+      "setting": "follower254",
+      "pose": "high",
+      "task": "steps",
+      "path": "hardware/logs_2026_12_15/manual/follower_logs/high_steps.csv",
+      "bytes": 209504,
+      "blob": "9b500a8d91b9207d0f6663073f6ee1ad33fa04c0",
+      "sha256": "eae6d562be771b07f4ab200bc818c11d51994ecfd521c129f61269d206e9082a"
+    },
+    {
+      "setting": "follower254",
+      "pose": "high",
+      "task": "small",
+      "path": "hardware/logs_2026_12_15/manual/follower_logs/high_small.csv",
+      "bytes": 208934,
+      "blob": "50d1ea3f06a499494758e0f4c3bd661816f3fb0f",
+      "sha256": "0a7735db3e7460506922a05e16c699963afd45a4ce87cf54fb0edc28a6983b74"
+    },
+    {
+      "setting": "follower254",
+      "pose": "high",
+      "task": "random1",
+      "path": "hardware/logs_2026_12_15/manual/follower_logs/high_random1.csv",
+      "bytes": 316085,
+      "blob": "c9a7adf9aaa20c42b8361c51e80c5c4e86af2fa9",
+      "sha256": "b1fca1418facd18681d9f96664b80783ff977699cb673a33aa29f4ed5720028f"
+    },
+    {
+      "setting": "follower254",
+      "pose": "side",
+      "task": "steps",
+      "path": "hardware/logs_2026_12_15/manual/follower_logs/side_steps.csv",
+      "bytes": 206093,
+      "blob": "a4c6785b73865c22ce35d384652525f3875cf919",
+      "sha256": "e79aadfbb63a4aea8348928095dd4f2ae60e525887e2e40cb9e7d381e5939dd6"
+    },
+    {
+      "setting": "follower254",
+      "pose": "side",
+      "task": "small",
+      "path": "hardware/logs_2026_12_15/manual/follower_logs/side_small.csv",
+      "bytes": 205393,
+      "blob": "4f509e4db6f465ddf1d5ec01cc0e7cc4aa8ec79a",
+      "sha256": "0b917c4d29638384effa77e9453a4e2eb0fdddd5f97eb6e79a832bf25c656e88"
+    },
+    {
+      "setting": "follower254",
+      "pose": "side",
+      "task": "random1",
+      "path": "hardware/logs_2026_12_15/manual/follower_logs/side_random1.csv",
+      "bytes": 310552,
+      "blob": "b5151f2bfb0f06c55c3e8b7718f6c89576c5ee40",
+      "sha256": "6e6605f2ff38b6ed57dd111ad2be998c5cdcaf885a2cae0bc835f26968d38d0c"
+    }
+  ]
+}

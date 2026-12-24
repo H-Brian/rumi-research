@@ -1,0 +1,215 @@
+{
+  "plan_sha256": "d57bd2e9a81224febb2c9fba6f9c7faaa5e09688266849b6ba73b955fb236479",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "training_seconds": 2.046286360000522,
+  "simulation_correct": 1942,
+  "simulation_n": 2000,
+  "synthetic_by_class": [
+    970,
+    972
+  ],
+  "steps": {
+    "accuracy": {
+      "standard": {
+        "standard_correct": 39,
+        "fast_correct": 0,
+        "correct": 39,
+        "balanced_accuracy": 0.5,
+        "exact_maps": 6,
+        "fast_to_standard": 0,
+        "unchanged_standard": 3,
+        "exact_pairs": 0
+      },
+      "midpoint": {
+        "standard_correct": 36,
+        "fast_correct": 12,
+        "correct": 48,
+        "balanced_accuracy": 0.8615384615384616,
+        "exact_maps": 3,
+        "fast_to_standard": 9,
+        "unchanged_standard": 3,
+        "exact_pairs": 0
+      },
+      "direct": {
+        "standard_correct": 35,
+        "fast_correct": 12,
+        "correct": 47,
+        "balanced_accuracy": 0.8487179487179488,
+        "exact_maps": 2,
+        "fast_to_standard": 9,
+        "unchanged_standard": 3,
+        "exact_pairs": 0
+      },
+      "trees": {
+        "standard_correct": 36,
+        "fast_correct": 12,
+        "correct": 48,
+        "balanced_accuracy": 0.8615384615384616,
+        "exact_maps": 3,
+        "fast_to_standard": 9,
+        "unchanged_standard": 3,
+        "exact_pairs": 0
+      }
+    },
+    "transfer_mrad": {
+      "standard": {
+        "overall": 19.256586090467103,
+        "leader0": 32.49725964746302,
+        "leader254": 16.799051078585485,
+        "follower254": 8.473447545352805
+      },
+      "midpoint": {
+        "overall": 14.38682171656361,
+        "leader0": 18.543163214835477,
+        "leader254": 16.14385438950255,
+        "follower254": 8.473447545352805
+      },
+      "direct": {
+        "overall": 14.427109065254971,
+        "leader0": 18.543163214835477,
+        "leader254": 16.14385438950255,
+        "follower254": 8.594309591426885
+      },
+      "trees": {
+        "overall": 14.38682171656361,
+        "leader0": 18.543163214835477,
+        "leader254": 16.14385438950255,
+        "follower254": 8.473447545352805
+      },
+      "register": {
+        "overall": 14.961560056034221,
+        "leader0": 19.612181544164372,
+        "leader254": 16.799051078585485,
+        "follower254": 8.473447545352805
+      },
+      "delay": {
+        "overall": 53.6540274384867,
+        "leader0": 49.39767990669353,
+        "leader254": 54.24245374246945,
+        "follower254": 57.32194866629712
+      },
+      "curve": {
+        "overall": 20.80327004399372,
+        "leader0": 19.851360566651415,
+        "leader254": 22.60849187247718,
+        "follower254": 19.949957692852564
+      }
+    },
+    "best_control": "midpoint",
+    "gates": {
+      "standard": true,
+      "fast": false,
+      "better_balance": false,
+      "transfer_gain": false,
+      "no_regression": true
+    },
+    "calibration_steps": 153,
+    "test_steps": 675,
+    "mean_identify_ms_per_log": 95.86136122420106,
+    "mean_grid_fit_ms_per_log": 99.49406033289658
+  },
+  "small": {
+    "accuracy": {
+      "standard": {
+        "standard_correct": 39,
+        "fast_correct": 0,
+        "correct": 39,
+        "balanced_accuracy": 0.5,
+        "exact_maps": 6,
+        "fast_to_standard": 0,
+        "unchanged_standard": 3,
+        "exact_pairs": 0
+      },
+      "midpoint": {
+        "standard_correct": 39,
+        "fast_correct": 6,
+        "correct": 45,
+        "balanced_accuracy": 0.7,
+        "exact_maps": 6,
+        "fast_to_standard": 6,
+        "unchanged_standard": 3,
+        "exact_pairs": 0
+      },
+      "direct": {
+        "standard_correct": 26,
+        "fast_correct": 9,
+        "correct": 35,
+        "balanced_accuracy": 0.6333333333333333,
+        "exact_maps": 0,
+        "fast_to_standard": 5,
+        "unchanged_standard": 3,
+        "exact_pairs": 0
+      },
+      "trees": {
+        "standard_correct": 36,
+        "fast_correct": 6,
+        "correct": 42,
+        "balanced_accuracy": 0.6615384615384616,
+        "exact_maps": 3,
+        "fast_to_standard": 6,
+        "unchanged_standard": 3,
+        "exact_pairs": 0
+      }
+    },
+    "transfer_mrad": {
+      "standard": {
+        "overall": 32.39495986616202,
+        "leader0": 56.87744421991382,
+        "leader254": 29.11645558465217,
+        "follower254": 11.190979793920073
+      },
+      "midpoint": {
+        "overall": 30.663078384267628,
+        "leader0": 51.68179977423064,
+        "leader254": 29.11645558465217,
+        "follower254": 11.190979793920073
+      },
+      "direct": {
+        "overall": 29.15505122397678,
+        "leader0": 49.46577288598131,
+        "leader254": 27.080875992690693,
+        "follower254": 10.918504793258343
+      },
+      "trees": {
+        "overall": 30.532478035971746,
+        "leader0": 51.68179977423064,
+        "leader254": 28.724654539764522,
+        "follower254": 11.190979793920073
+      },
+      "register": {
+        "overall": 27.75755817557264,
+        "leader0": 42.96523914814568,
+        "leader254": 29.11645558465217,
+        "follower254": 11.190979793920073
+      },
+      "delay": {
+        "overall": 60.522367687140914,
+        "leader0": 68.62320451142793,
+        "leader254": 52.48522060651891,
+        "follower254": 60.458677943475905
+      },
+      "curve": {
+        "overall": 36.695645742420176,
+        "leader0": 47.056271808510935,
+        "leader254": 30.604168370858037,
+        "follower254": 32.42649704789155
+      }
+    },
+    "best_control": "direct",
+    "gates": {
+      "standard": true,
+      "fast": false,
+      "better_balance": false,
+      "transfer_gain": false,
+      "no_regression": false
+    },
+    "calibration_steps": 153,
+    "test_steps": 675,
+    "mean_identify_ms_per_log": 50.96019577831612,
+    "mean_grid_fit_ms_per_log": 102.9969856669292
+  },
+  "advance": false,
+  "elapsed_seconds": 7.03356436499962
+}
