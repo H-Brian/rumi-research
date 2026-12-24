@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="504" viewBox="0 0 880 504" role="img">
+<title>Prediction error on 12 additional SO-101 recordings</title>
+<desc>Using the two largest steps averaged 14.68 milliradians of error. Adaptive selection averaged 14.73.</desc>
+<rect width="880" height="504" fill="#FAFBFD" rx="14"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#172B3B">
+<text x="30" y="42" font-size="24" font-weight="700">How well did each pair predict new movements?</text>
+<text x="30" y="73" fill="#495E70" font-size="16">12 additional SO-101 recordings · Mean joint error in milliradians · Lower is better</text>
+<text x="30" y="121" font-size="17">Fixed    0.10 + 0.15</text>
+<rect x="212" y="102" rx="3" width="523.720" height="24" fill="#879BA8"/>
+<text x="747.720" y="121" font-size="17" font-weight="700">24.94</text>
+<text x="30" y="164" font-size="17">Fixed    0.10 + 0.30</text>
+<rect x="212" y="145" rx="3" width="360.251" height="24" fill="#879BA8"/>
+<text x="584.251" y="164" font-size="17" font-weight="700">17.15</text>
+<text x="30" y="207" font-size="17">Fixed    0.10 + 0.45</text>
+<rect x="212" y="188" rx="3" width="369.832" height="24" fill="#879BA8"/>
+<text x="593.832" y="207" font-size="17" font-weight="700">17.61</text>
+<text x="30" y="250" font-size="17">Fixed    0.15 + 0.30</text>
+<rect x="212" y="231" rx="3" width="325.677" height="24" fill="#879BA8"/>
+<text x="549.677" y="250" font-size="17" font-weight="700">15.51</text>
+<text x="30" y="293" font-size="17">Fixed    0.15 + 0.45</text>
+<rect x="212" y="274" rx="3" width="354.760" height="24" fill="#879BA8"/>
+<text x="578.760" y="293" font-size="17" font-weight="700">16.89</text>
+<text x="30" y="336" font-size="17">Fixed    0.30 + 0.45</text>
+<rect x="212" y="317" rx="3" width="308.268" height="24" fill="#127460"/>
+<text x="532.268" y="336" font-size="17" font-weight="700">14.68</text>
+<path d="M30 354H850" stroke="#D9E1E9"/>
+<text x="30" y="393" font-size="17">AI choice</text>
+<rect x="212" y="374" rx="3" width="309.243" height="24" fill="#3558B0"/>
+<text x="533.243" y="393" font-size="17" font-weight="700">14.73</text>
+<text x="30" y="436" font-size="17">Physics choice</text>
+<rect x="212" y="417" rx="3" width="317.240" height="24" fill="#3558B0"/>
+<text x="541.240" y="436" font-size="17" font-weight="700">15.11</text>
+<text x="30" y="478" font-size="15" fill="#495E70">Step sizes in radians. Each method used 0.50 seconds of recorded response per joint.</text>
+</g></svg>

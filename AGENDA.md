@@ -23,6 +23,8 @@ Choose a pilot for the decision it could change. The lab publishes exploratory s
 3. Prefer a one- or two-evening pilot. Define an independent outcome, simple baseline, cost and reason to stop before running it.
 4. Record informative failures and limits. Promote a check into Nightbench when others can repeat it and it changes a practical decision.
 
+**Completed pilot · [Choosing calibration moves](studies/choosing-calibration-moves/)** Adapting a second step gave no consistent prediction gain over a fixed pair. Even choosing with hindsight could cut error by only 6.94% and 1.34% in the two simulations. Stop this four-size experiment. For a wider choice of motions, first measure how much improvement is possible at a matched observation and travel budget.
+
 **Completed pilot · [Identifying motor settings](studies/motor-settings/)** The learned selector tied the halfway rule on all 54 decisions and had identical prediction error on separate movements. A wrong setting sometimes predicted movement better, and that advantage weakened on different commands. Stop this selector. Require independent hardware settings and more than one command pattern before claiming parameter recovery.
 
 **Completed pilot · [Forecasting joint motion](studies/forecasting-vs-physics/)** A frozen T0-beta model lost to a simple delay estimate on 24 of 24 scheduled movements. Its corrections beat a constant correction to calibrated physics on 4 of 24. Stop this approach for now. Preserve original command timestamps and test simple per-joint baselines before adding a learned correction.

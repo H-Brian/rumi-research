@@ -6,6 +6,8 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 ## Recent studies
 
+**[Should a robot choose its second calibration move?](studies/choosing-calibration-moves/)** · December 24, 2026. On 12 additional SO-101 recordings, a learned planner chose the same two movements as a fixed plan in 34 of 36 cases. Of the two changes, one helped and one hurt.
+
 **[Can ten seconds of movement reveal a robot’s motor settings?](studies/motor-settings/)** · December 24, 2026. A model trained in simulation and a simple halfway rule made the same 54 calls on SO-101 recordings. Both got 48 right but caught only three of five motor changes in each pose. Keep a record of the actual settings even when a simulation predicts movement well.
 
 **[Can AI predict where a robot arm will move?](studies/forecasting-vs-physics/)** · December 24, 2026. A simple motor-delay estimate beat T0-beta on all 24 SO-101 recordings. Calibrated physics did better still. Asking T0 to correct the simulator beat adding its average past error on only 4 of 24 recordings. Both arms came from one pair in one session.
