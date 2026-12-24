@@ -1,0 +1,2260 @@
+[
+ {
+  "kind": "native",
+  "repository": "armnet/armnetbench_v01_lerobot_so101",
+  "revision": "1db69c82b589c7172ee31a6b8f7ef58d1fc2c663",
+  "path": "meta/episodes/chunk-000/file-000.parquet",
+  "bytes": 3865933,
+  "sha256": "13500b8e45ec14536dfb2a4bbe29f1be70de7bae521db094c498bb6bcd710b45",
+  "hub_lfs_sha256": "13500b8e45ec14536dfb2a4bbe29f1be70de7bae521db094c498bb6bcd710b45"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "so101/train-00000-of-00001.parquet",
+  "bytes": 11706583,
+  "sha256": "0c249334caef8506ee4d15b5ea4d7b52ecc6afa7662010eadeff5d88d0dfc320",
+  "hub_lfs_sha256": "0c249334caef8506ee4d15b5ea4d7b52ecc6afa7662010eadeff5d88d0dfc320"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000000_front.mp4",
+  "bytes": 459312,
+  "sha256": "d18098e49db022b50c7e20612948525b1a4d0465e5a3b26e54d150e36d1feb6d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000000_top.mp4",
+  "bytes": 1370104,
+  "sha256": "705b3542c03792ddad741206f6edb8e4307577092e078cf135a2159238aee678"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000002_front.mp4",
+  "bytes": 123653,
+  "sha256": "8d5d0d34dcca1c8999da0b5e2ca5c4e0a28429bb048b4bd1cb63baed0e850dd3"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000002_top.mp4",
+  "bytes": 276454,
+  "sha256": "d30efce220a92e1344804d18323945f17496b2e0db13566f3e37d09e400bd768"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000009_front.mp4",
+  "bytes": 63905,
+  "sha256": "a2ff6e12daed15ee7699fe86b07348b9d96a3073bd6150904d389f290e05c3a3"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000009_top.mp4",
+  "bytes": 162286,
+  "sha256": "753ddd8e774291738b2a3dbcefbda8d496bddc5285d44b2c8df1634f70e038c8"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000011_front.mp4",
+  "bytes": 577298,
+  "sha256": "4f95cb6c2877d29e048568ca230c474db1df96fa35e8ccd8089736f533f81449"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000011_top.mp4",
+  "bytes": 1592825,
+  "sha256": "aab5c44ce2bfa23c96fa72f278a83926dc393b9f56bf4215f9966376f2794604"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000013_front.mp4",
+  "bytes": 112370,
+  "sha256": "edc7116bf772c766fb5f97671d40cfb203d5e3934755b50d0bd455d406ce8759"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000013_top.mp4",
+  "bytes": 289257,
+  "sha256": "3d290ff3919132c3d000e3aec07e767e2c7f3e42803ee7ef6e013f02169ec3f3"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000014_front.mp4",
+  "bytes": 73879,
+  "sha256": "c342f5ba75a01f6edf9635cb01adc1c748e6737645dc03957758c0398e745407"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000014_top.mp4",
+  "bytes": 195429,
+  "sha256": "bff729e175ef69777a2d849a4c37b6a0e63fb2a56634dfe6543c10da9bf82623"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000021_front.mp4",
+  "bytes": 629768,
+  "sha256": "213e407e4a846b6230c496946541a440930135ef61d410090d05f70d3a9115fe"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000021_top.mp4",
+  "bytes": 1595771,
+  "sha256": "f0c676135da5b2efd3f55ba2663042fd30e66723f002c500ff61be86deb608f4"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000022_front.mp4",
+  "bytes": 439324,
+  "sha256": "c7a3468f2b7a19aa98d5f1eb9d531822a3297318f7a50d5b966dd0bccf21b07a"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000022_top.mp4",
+  "bytes": 1311080,
+  "sha256": "ac1830d23af0960d5af1058018526d4c23d2e7dc6d4d7c0b98bfc663e3d1f244"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000026_front.mp4",
+  "bytes": 574834,
+  "sha256": "e5c7b37b24a57257475ea92ce85fb4d1d2edc87cbda07ad6fe1709d32a460d22"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000026_top.mp4",
+  "bytes": 1486625,
+  "sha256": "8775479bc292fcf2e04c05361de6a97522cac4d8a02021146f708104fa396e3f"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000028_front.mp4",
+  "bytes": 73641,
+  "sha256": "b2f1f58341a4356a16a7addc2704837b60edb7581a7f0dcd230fbf12df104b18"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000028_top.mp4",
+  "bytes": 185792,
+  "sha256": "b4221f971d386b37879ec7f21036aea1d4a27cfd51c9da28e01b84e188b26d96"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000001_front.mp4",
+  "bytes": 233430,
+  "sha256": "c2806521abab5a7288826cf98c6d86a4046caae472b0737384809391254ec072"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000001_top.mp4",
+  "bytes": 559927,
+  "sha256": "dd7390a31b0e42f2329c9964c41c1c2257110719fd18cb7bc5165fbbc12fa702"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000008_front.mp4",
+  "bytes": 111693,
+  "sha256": "455d51e7f6ec4fecf822fb9c068865154b2249f20e334f820ffcf0aaa5fc0757"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000008_top.mp4",
+  "bytes": 255508,
+  "sha256": "0b415cd4c1169c3fd43b05027c1f08034a4fca0b5e765470f342a806eb21af4d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000009_front.mp4",
+  "bytes": 167183,
+  "sha256": "83d4baf1facc2c90f163f9006b22503509aa904af7a206f67e768e8dc8286d63"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000009_top.mp4",
+  "bytes": 377303,
+  "sha256": "0c62476de89ee6b78b96e1a930db9a234d27bdb6a5039b3caf90fd85cf5abbcd"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000012_front.mp4",
+  "bytes": 84115,
+  "sha256": "8c37baf715024963a66dfbeff71f6befc4ce2a4bca014bd5da9dc668858ae5a5"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000012_top.mp4",
+  "bytes": 178151,
+  "sha256": "e25179f5280deffab033ab3b1e24fe0e1c6738a83568db3ad45de8ce6f9e2b24"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000016_front.mp4",
+  "bytes": 253859,
+  "sha256": "425d069400c307a2c4dd8307b0c18487aaa141467c52061a1ad4b0685a42f1b7"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000016_top.mp4",
+  "bytes": 589485,
+  "sha256": "8c53b274c6671c472bff3c96bc83e68fd2c0cda3b06a04f1e80af782feb46020"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000017_front.mp4",
+  "bytes": 223096,
+  "sha256": "579b4a8e3a8ff1c795caa585ab370260c84f3b2652a83448f0330decbb425964"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000017_top.mp4",
+  "bytes": 495451,
+  "sha256": "0d22e38c1db5fe1e47df2e7463e75d841e623d74a30e9e2165c8452cec0504b7"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000019_front.mp4",
+  "bytes": 192867,
+  "sha256": "f705ba46a31e0c98fcd0ac5f37344227936aaa8aa089b0e81b73f0968c32ce6e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000019_top.mp4",
+  "bytes": 418265,
+  "sha256": "54bb42aaa42ba0447d24902a412fd17b1b983579f730050eceb3b97818dab107"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000020_front.mp4",
+  "bytes": 205565,
+  "sha256": "8ff2f54617036a5446e0b7e544436affe4d06d50eeb32ec25948eea973e73e5b"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000020_top.mp4",
+  "bytes": 466135,
+  "sha256": "05ca3f5d8277e27ec52a4fa653d66b396a8e2bcd8010660614c1543681526c96"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000021_front.mp4",
+  "bytes": 190607,
+  "sha256": "4015f04865179763a295d94299a4889792ccbb5bb4887a0acd9da351154946b7"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000021_top.mp4",
+  "bytes": 458399,
+  "sha256": "44c8aca77022ce61fbb59c3d80be5bbc0e5566fb077dbcce27c20e427cbfdd1f"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000029_front.mp4",
+  "bytes": 244905,
+  "sha256": "2297ded2c0d20a3fd52d1f25709ef7d0b8da166521f79f4adef0b22546bd1731"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000029_top.mp4",
+  "bytes": 564078,
+  "sha256": "b4bb32d80ed6992303c015cad0a34aef07cc5313a2180921c3a2457b4dd0e898"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000002_front.mp4",
+  "bytes": 76792,
+  "sha256": "d082f8e15f8d8451680fd05828ac1d22880d84161961095ca803a54c21102c40"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000002_top.mp4",
+  "bytes": 195025,
+  "sha256": "0fa295a8f9d77253235fc67879af4f417fe5f7e261f711cc3226dbb4e0b4fb71"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000003_front.mp4",
+  "bytes": 262556,
+  "sha256": "2ad609ea4f050584362c682da60f1977d87cf2161ff379c40521fd9370489cf8"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000003_top.mp4",
+  "bytes": 398201,
+  "sha256": "3b5fed0f733d3e4cc003df4ab0fdc7e3c37c6f5f42a7f6f2fed4855f2bf27c9e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000004_front.mp4",
+  "bytes": 69600,
+  "sha256": "ed48ff05bf045e723de20c6cad126eb05619ceed7cb9a0b13ac9ad4af3d64b3c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000004_top.mp4",
+  "bytes": 188759,
+  "sha256": "b8ec2d9e8d197a73dd4e2cfe0907f4bab81569ea97f8ec1d6cef5abcec285be9"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000012_front.mp4",
+  "bytes": 256111,
+  "sha256": "5b21c340819cd48355b86cd5b95490a6a001ad87a168582f59aeb0ccbf5e0e65"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000012_top.mp4",
+  "bytes": 408284,
+  "sha256": "a27add5e0bea2d7607d045bb23ac01a271494ef99c80d0815a275e7f7af4236f"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000013_front.mp4",
+  "bytes": 74856,
+  "sha256": "2ebd8a2fa6b4d4acae897f40236f3720d570f28bdbd82f49fff31992d11882f7"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000013_top.mp4",
+  "bytes": 197827,
+  "sha256": "6ad1f3a1227b32ba4eaf977e6b6f16c598c8e62a2b62af7a2db9f4fbf71a0d99"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000014_front.mp4",
+  "bytes": 75086,
+  "sha256": "7154c6dd61a20ddffec81d74cf4d69756735d3bc77e8ac8a3b50cdd93f7c48c4"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026_ep000014_top.mp4",
+  "bytes": 193756,
+  "sha256": "0b5f830fa3d60543f842cb5559a957654d832e77939ebaf99eebdfdc9c03d38a"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h31m_27-jun-2026_ep000002_front.mp4",
+  "bytes": 204445,
+  "sha256": "bb145ae10dd05a35cd3ec42a59af26e865dfbae39595cef9ab55d324414bdb7f"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h31m_27-jun-2026_ep000002_top.mp4",
+  "bytes": 396907,
+  "sha256": "4e556d4fde4e7a023dac610b95c41f0f4a5b8cc953fa36690f85eaab7e12c921"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h31m_27-jun-2026_ep000005_front.mp4",
+  "bytes": 233207,
+  "sha256": "9cd9e9fc8a8da1aeccff9dc6c89156b73b4e2eb6fcced05f571d6ec1c832b1af"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h31m_27-jun-2026_ep000005_top.mp4",
+  "bytes": 448124,
+  "sha256": "df7b860de52385e65eca442eae98a48c8489b2516b857d413dac26f5fe861bac"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h31m_27-jun-2026_ep000010_front.mp4",
+  "bytes": 260423,
+  "sha256": "a0011188ce95c869c9f48bb7f630490c33362ef16db3dfaccea0d4bc4c81b0fc"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h31m_27-jun-2026_ep000010_top.mp4",
+  "bytes": 419177,
+  "sha256": "d606df14143ea1e81d8051e29f525900270f40347f696808970201e7fdcdf2d4"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h31m_27-jun-2026_ep000013_front.mp4",
+  "bytes": 235468,
+  "sha256": "b4e53600d7bc8338523fd0bf02cdbf6312a6236838a24f2c8f41a66590493a98"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h31m_27-jun-2026_ep000013_top.mp4",
+  "bytes": 452157,
+  "sha256": "b3f5a10431000cf9a4c25c4b26620afe54e6cb5df670e6482b733d0973a1aaba"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_debug_task_cell_3_16h53m_27-jun-2026_ep000012_front.mp4",
+  "bytes": 182250,
+  "sha256": "1ce9ccdfaf13d8187600b01de6727b7773e8344aa4755aebe9ef0171b0b93d0d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_debug_task_cell_3_16h53m_27-jun-2026_ep000012_top.mp4",
+  "bytes": 513285,
+  "sha256": "89b008c1d1d3ce1fa90fbf42dbdf9ceaaac4693152cd803c19a026d3f1d641b8"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_debug_task_cell_3_16h53m_27-jun-2026_ep000022_front.mp4",
+  "bytes": 201096,
+  "sha256": "89064c776d2621940b77363cd4da137c67ba8b9fa28b85e7363b17ce133de16b"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_debug_task_cell_3_16h53m_27-jun-2026_ep000022_top.mp4",
+  "bytes": 555433,
+  "sha256": "b8f36e9a549fd0b235a40ef67f4775c9fb14901058dcdcd45e7e0e9a45c348ff"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_debug_task_cell_3_16h53m_27-jun-2026_ep000025_front.mp4",
+  "bytes": 191052,
+  "sha256": "5be59e87e3b5c38bb621c38e79fa93cbb997c9dc822a5755812f719049aef9e8"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_debug_task_cell_3_16h53m_27-jun-2026_ep000025_top.mp4",
+  "bytes": 338017,
+  "sha256": "b21386e689eb471004913a04994432e26f34bff6bb6bc9454bb42dd8fb70cb03"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000003_front.mp4",
+  "bytes": 461334,
+  "sha256": "9b3901d92480622c8542d0f26d2aaf3c470311bb23a814704117b3653135c9af"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000003_top.mp4",
+  "bytes": 607175,
+  "sha256": "e413b972553756b3e519e3d5c6551c5f672aa059b3089905d15c4346de910ae1"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000005_front.mp4",
+  "bytes": 177502,
+  "sha256": "f3660f8236f18b54e5796428c12ceb7779b3641cdc26f06fe1939e002e67afa5"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000005_top.mp4",
+  "bytes": 202848,
+  "sha256": "e2134f8f7c68c10ec1f169c33b6f82c4fa5574ec8acc3973a411b0ce39935b13"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000014_front.mp4",
+  "bytes": 158247,
+  "sha256": "b31f486d15a43c17daef22e1d4af63836f5f55e57666ef68f1c0e90dcc109efc"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000014_top.mp4",
+  "bytes": 194040,
+  "sha256": "09debfa834bb1e04e318f7fe5287eb8f711bb2ed63a3520f9c349f1f7f84955c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000022_front.mp4",
+  "bytes": 166344,
+  "sha256": "124988391f7df910a84af184cca96c69e5651dd0ae13163429c30a642ec8d7d2"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000022_top.mp4",
+  "bytes": 203605,
+  "sha256": "0bab739edeef6606b09a873e84cbc857422d8a0248a7ea19e79f0b5e9365efb3"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000023_front.mp4",
+  "bytes": 491843,
+  "sha256": "b15ff03bceb489cda8b2818fcc19899142db4b711142b4c667c06211191af127"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000023_top.mp4",
+  "bytes": 630961,
+  "sha256": "f49197901fe5be11df6331320557d2cca8b477718b4f1d21cde52b3cbe3f7db0"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000024_front.mp4",
+  "bytes": 278907,
+  "sha256": "5154181a889d16c864e573c2e9907003aed978e3fcb457315e8a0b1c980dc132"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000024_top.mp4",
+  "bytes": 350363,
+  "sha256": "f41cf8dfd40b2e9f5aba16bb48dc51974c6b2f06365e839c8bd1b71433e34b63"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000027_front.mp4",
+  "bytes": 174137,
+  "sha256": "2e078beba24a60ade91699f4336cfe96f8cce778a7a0e3e74ac7f90ffdbaf493"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000027_top.mp4",
+  "bytes": 215434,
+  "sha256": "465ac10c953479c8f683c217518346ec8680b8577132d727d38440e6e1b9ce20"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h21m_29-jun-2026_ep000000_front.mp4",
+  "bytes": 71723,
+  "sha256": "0ea675f5eee7343d8366960c87c2e8aaa82e29495e1ef6a4d1d9a6a49e4964bf"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h21m_29-jun-2026_ep000000_top.mp4",
+  "bytes": 196195,
+  "sha256": "adbc8850b58c4194602482ecfb95aeccd23c6f19c4a29867a168c436b2b74857"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h21m_29-jun-2026_ep000007_front.mp4",
+  "bytes": 71854,
+  "sha256": "1140dba53f489c04d2938c88a23abb55e8f013c728dd819a6657f15452563d5d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h21m_29-jun-2026_ep000007_top.mp4",
+  "bytes": 187222,
+  "sha256": "08f0be377f67327defbe7598bf6269a5fdb986080c5dff89f1a7ab0de01769f9"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h21m_29-jun-2026_ep000010_front.mp4",
+  "bytes": 84022,
+  "sha256": "a6ca6e63a8611d9fa9d67d3aca316cc058179072447af66b80d67d42a3ad442c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h21m_29-jun-2026_ep000010_top.mp4",
+  "bytes": 219040,
+  "sha256": "ed77f857aa3cace1574ba7d0fe59a0aa60dc3bebe63b14c9e5aff1cd80261427"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h21m_29-jun-2026_ep000011_front.mp4",
+  "bytes": 85589,
+  "sha256": "b13a55a959faca30c92af9794e5d1323996bdc0fd52d4abb1beaea15f4d6d86b"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h21m_29-jun-2026_ep000011_top.mp4",
+  "bytes": 218029,
+  "sha256": "98fc753d6d1831358ae53ebf2681c89c059e0c6913d9fd894cae118258daf958"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000000_front.mp4",
+  "bytes": 312417,
+  "sha256": "b81e82a90cf7732988533b5978d6036ddd3d6fded1b3e88f2de50f2768823a84"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000000_top.mp4",
+  "bytes": 700876,
+  "sha256": "a0a053eefc2167e678faf25508c8e152c0c0edb22f79a042add57eb684cad54c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000001_front.mp4",
+  "bytes": 301255,
+  "sha256": "2681bb81533a0bd6e7f09201d53e45d70f40235e35b04e1076dc10f59d7a09fa"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000001_top.mp4",
+  "bytes": 657134,
+  "sha256": "82bd868b896e042526e752292776090449108d60f8bf031ea9eee125fa9b2721"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000004_front.mp4",
+  "bytes": 247750,
+  "sha256": "01977d761bf531bd50f46e47372e7c8312e97d56b47b85a5a2364a28108ffaee"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000004_top.mp4",
+  "bytes": 576378,
+  "sha256": "76e14fdf0ccbca216856af78627d88254aa628c469828191a48947dad33579ff"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000006_front.mp4",
+  "bytes": 78588,
+  "sha256": "900a912c953196836943249fa751d3437ab6dac51d6d173a0912c9a7ad911491"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000006_top.mp4",
+  "bytes": 199005,
+  "sha256": "513087dafde1863cebeaff6ba53e475c9c12b7d605c43060cf0b0ba5b1483a1d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000010_front.mp4",
+  "bytes": 270306,
+  "sha256": "73fb15f6ad0bffa17cf04d5053be22fc3cae5a2603c9c0909de2d9c24bb834b1"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000010_top.mp4",
+  "bytes": 644878,
+  "sha256": "10eb8fc44da85a080de21b66281a39299f9942eb357587825374c7ab29045de6"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000012_front.mp4",
+  "bytes": 265983,
+  "sha256": "358e56f2c4f86993fbb70c643462d5b153fd21c11b95fe13af56dc02538143e0"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000012_top.mp4",
+  "bytes": 607055,
+  "sha256": "384932ad8b5c6f305e5387ff20efc2f5e84fb3d7efb5ec16cdcc596c175b38d9"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h05m_29-jun-2026_ep000000_front.mp4",
+  "bytes": 81004,
+  "sha256": "47a92f0a83565e7cd1d2532b6258cfce413a4b4a8e5a99b7475302caa096dace"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h05m_29-jun-2026_ep000000_top.mp4",
+  "bytes": 193961,
+  "sha256": "16033b45dac7950bc2089d66483356ef9afee08f714e7c624dd846ce881877ca"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h05m_29-jun-2026_ep000003_front.mp4",
+  "bytes": 244605,
+  "sha256": "a3878d6a7345499607d3bed385bd4651e4e75625966bfdd73a7f2650be728838"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h05m_29-jun-2026_ep000003_top.mp4",
+  "bytes": 591666,
+  "sha256": "84e09a0d2ff187f273edf1772a9285288ac1f630460000e5baa394f3e434a53f"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h05m_29-jun-2026_ep000005_front.mp4",
+  "bytes": 146775,
+  "sha256": "e1ea299da96e021b8dd8110bc1779907650231e62b984a2d2c4861bb8034afaf"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h05m_29-jun-2026_ep000005_top.mp4",
+  "bytes": 362734,
+  "sha256": "dcc4bfcde698e29edfcb3b37981739e49cd292b16b0661f7ec5a82efec52d21d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h05m_29-jun-2026_ep000012_front.mp4",
+  "bytes": 91620,
+  "sha256": "b489a322926d366de084f275c8e74809a6f7a1c372cacdbd63499b5ad75ef054"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h05m_29-jun-2026_ep000012_top.mp4",
+  "bytes": 210376,
+  "sha256": "a21a8ab6a0c30dd1df87210be2210933a060e6e47347df4c53b766a5edfbd9af"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000001_front.mp4",
+  "bytes": 101957,
+  "sha256": "79531238df6bac25f2db80edd62acbe863013f0e70a5de640afca1f78f2f132c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000001_top.mp4",
+  "bytes": 227649,
+  "sha256": "a22347961136ca4191ed8512dcaad5d2157d29f5e76ba2ea9d97627bcc6ed2af"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000003_front.mp4",
+  "bytes": 101790,
+  "sha256": "9390e09a33a2c25db531623977caff2abf9a793d384e7ab2bb56bc006654c0ad"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000003_top.mp4",
+  "bytes": 234779,
+  "sha256": "b55dd0518bf790b675d306659e0fda51c054a1295f2eeba63b6d6f66e932b4d4"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000005_front.mp4",
+  "bytes": 286002,
+  "sha256": "16075d176c6d21ab3c3b95821cb060781b78137963f469a6e542bd212511b781"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000005_top.mp4",
+  "bytes": 663282,
+  "sha256": "8e011fb00a6b72a56e1d88e27b84c297c14a3c0de4e3bd6bb618d78138edfd33"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000006_front.mp4",
+  "bytes": 90305,
+  "sha256": "2093a7a47702945bb1675ee94ae9270091c5191cd6179a94e9ea4ee519f16765"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000006_top.mp4",
+  "bytes": 228275,
+  "sha256": "b8f55d738c2e2e420fdae2cdcfd2811a3ea55aca78a16fe4888ef46f29d6490e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000007_front.mp4",
+  "bytes": 149544,
+  "sha256": "9d04d3e9adb91c3f9a0119626f2d3d08c93951685c2ed62fd9d62bf2533c7419"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000007_top.mp4",
+  "bytes": 347023,
+  "sha256": "a0c8d278236c835500452d3243c3161f09a4e779560cb641d8420c52942359c4"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000009_front.mp4",
+  "bytes": 299757,
+  "sha256": "51676b18ddc44df3cc5e181f86737ec47682b29b76f2d3b00a1950538cd6c3ae"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000009_top.mp4",
+  "bytes": 667554,
+  "sha256": "4748d0721b57e1fa4581ac2b7fffbe17eb643f792daefdc68e7caf9821613f2d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000002_front.mp4",
+  "bytes": 105757,
+  "sha256": "4c744a2fd3068b82ff1f10e36eae0f7c5cb1f2c56c3babc212c3ab10024c12c0"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000002_top.mp4",
+  "bytes": 235066,
+  "sha256": "973d1e9bee18fcdfffb8a428fe8f3c1bb0713c8822c087bbccbb0f04b7c7926e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000003_front.mp4",
+  "bytes": 217609,
+  "sha256": "201ed6196f23508c0faea9084626ca1d77a0d076b4a108d87490963854317e6f"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000003_top.mp4",
+  "bytes": 476529,
+  "sha256": "3fb523afdbbd0094104363e1a3c7c088b6f68db98e8d00f873efecd58db4ec58"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000005_front.mp4",
+  "bytes": 184185,
+  "sha256": "67bdbff71c0f35f929dda30acd68a5aea677625624ab84e83f0b4dbc7827a573"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000005_top.mp4",
+  "bytes": 413977,
+  "sha256": "8430adee2f6cd0e346ee03b7d4572e605ffa695ec528d647b236c7d3628a9bda"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000007_front.mp4",
+  "bytes": 212325,
+  "sha256": "35a300641e505540cdd89ff59d8c7138960c935d1b37be6bf7f0189e72819b23"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000007_top.mp4",
+  "bytes": 446324,
+  "sha256": "02ac343ab42676f7ad2a7a49cbc9d7660525551616a90ebc3f4365f797923675"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000014_front.mp4",
+  "bytes": 189073,
+  "sha256": "e9536b0cd02aaca2a01faba4fa91ec4ad78e830bb00c90c961e2599452c0c0f1"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000014_top.mp4",
+  "bytes": 388564,
+  "sha256": "0a00558124f55414248abdcdfbaa07cd588f1d616eaa1fa85a307ea87f0768ff"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000015_front.mp4",
+  "bytes": 89067,
+  "sha256": "f5320c33aefcea380987310e1f8f33cee6709a9a7010c215122ec02023eded64"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000015_top.mp4",
+  "bytes": 198545,
+  "sha256": "729c2a6d57ffb3bf1b454a8af95eb2d75cefd485744a441fa4907e3e70b525e5"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000020_front.mp4",
+  "bytes": 149553,
+  "sha256": "0fb19e2762c2749b9d9845a125e673a299e2d690645da9e4f0669d90606651da"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000020_top.mp4",
+  "bytes": 367196,
+  "sha256": "2e7dde571e3e33d47218f973836e02b47306a1531c42c1076eedcb10eccd0ef2"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000024_front.mp4",
+  "bytes": 286563,
+  "sha256": "3b9a81749fc3d37b6a95ee1a7d827119f0839e2fe70974d83ac465e23f2c3948"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000024_top.mp4",
+  "bytes": 743290,
+  "sha256": "a61cdcd861a0056873ea7c57bece0d020c0c447b33f26f0519424d7d078fb29b"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000026_front.mp4",
+  "bytes": 250230,
+  "sha256": "176af3de3e855083b90924a9e3dfa34727dfc427691e8206416d0512b07104cd"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000026_top.mp4",
+  "bytes": 620723,
+  "sha256": "f6f94bacbbc78024f9e4ad7a83d8b590c6a1921381a184073b751bb73ca8d66d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000027_front.mp4",
+  "bytes": 76975,
+  "sha256": "46395668dd61ddfc2d66da43c18b7f2a373527e23b2d2cc581ef9aed5b9bbf37"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026_ep000027_top.mp4",
+  "bytes": 183529,
+  "sha256": "ec8443a65d1c32ff657936b29446738fc26870af94b0b0a5757c933dd9324f15"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000002_front.mp4",
+  "bytes": 289258,
+  "sha256": "4e7bf3a624cc81e3921b8871140da818c15df86fbe8bf7840a38f2387b7db177"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000002_top.mp4",
+  "bytes": 370481,
+  "sha256": "4722e81d0ecb573a1c5c205751845e397b183bfef29a4863a3f0dc5fc7a69d0e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000009_front.mp4",
+  "bytes": 190749,
+  "sha256": "4703c11f820de474231fe76a3811dc6e84ad211db62c6d24e5db837af998bbef"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000009_top.mp4",
+  "bytes": 260855,
+  "sha256": "d192aec86163a562be05fde7bdcef6cc221b3c259e845261582f8720536b0653"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000010_front.mp4",
+  "bytes": 331962,
+  "sha256": "2812bd2fb80f4b13dfe8b7f1daf9f107db0a0e6bd5ca7b8b43b10481c0bf15f3"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000010_top.mp4",
+  "bytes": 420209,
+  "sha256": "9a68e726ebd2e878afdff9cf017db93b57cdddf588b3d6829a83ca1c1d32e1c5"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000011_front.mp4",
+  "bytes": 169880,
+  "sha256": "796b5aaaa993922feed81cd27c8f538ffa2a4a5aa8d7e7522f9bd0fc2a7c9651"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000011_top.mp4",
+  "bytes": 219410,
+  "sha256": "b2158e926eea671805d2c75226f798b1ba824196600c5048299450e1614bda11"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000012_front.mp4",
+  "bytes": 184911,
+  "sha256": "34ebc866bdcc10294dd9764417221fa2d9cb3d1efd92a590b623f146f69ba6ce"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000012_top.mp4",
+  "bytes": 246195,
+  "sha256": "1017fb122746bb124d49049bbf614ee75270fc1cf01e20e30dae03bbafd0d30f"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000013_front.mp4",
+  "bytes": 219560,
+  "sha256": "cb7fbc35ac535fe6203b2cdd6548a99a10a4bf38104ce7f19814722fc88420db"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000013_top.mp4",
+  "bytes": 241736,
+  "sha256": "37889cb82392f2d64956107227ff9050bd377b00da40f9c9338e91d99936ce4d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000000_front.mp4",
+  "bytes": 327054,
+  "sha256": "d6781db778c48a0d6f39217c19c63965822c52b287617de38c1424ac03ae20f0"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000000_top.mp4",
+  "bytes": 440860,
+  "sha256": "0939953f35ea5fd144e9f28b20d1ca4477722e72db95f06a5945b9b5c3d60237"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000003_front.mp4",
+  "bytes": 173470,
+  "sha256": "fb4378e9d636c5ca00f265a387282ffa81b7bca8d545ffb8e586d5499ec0cb15"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000003_top.mp4",
+  "bytes": 221091,
+  "sha256": "9ccf6fcb84305b5aa15ac984fef9409c3a0d8984dc24017ac244db65eedd2a47"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000007_front.mp4",
+  "bytes": 278801,
+  "sha256": "0779249e89776cdcdd2f12b3b94a9a542f976a307ee8b71d67de4fdb791bf2a8"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000007_top.mp4",
+  "bytes": 406602,
+  "sha256": "8f0501b38f63774b695b08c163098b1a6c155869a8159389959eb43555a60d52"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000014_front.mp4",
+  "bytes": 380383,
+  "sha256": "d0e65bd06b95dcb12d0a5f2cc1ca76074a3d87215a172d8c26d3804ac3de48bf"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000014_top.mp4",
+  "bytes": 344677,
+  "sha256": "f7e9747fd729780cacf76bafebdbceaeb1f6ebe16185de12e2c3f3cad1ed86e5"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000001_front.mp4",
+  "bytes": 233654,
+  "sha256": "6f70502e5538491b542eb7cd94408b53fbdcfdda0f9c3e9532fae126c7139dd6"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000001_top.mp4",
+  "bytes": 270705,
+  "sha256": "ec451a279a20875289fbdd12096cd4c44b57cf3931a99ebf8f5a5c32bfb9b87f"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000002_front.mp4",
+  "bytes": 345893,
+  "sha256": "d7b979a7884dd06592346b63fcfef904648f98d55bb9b4779cd88d931a1e570e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000002_top.mp4",
+  "bytes": 445630,
+  "sha256": "8cafeda09927f3b6d2cceef7d139d319550cbbac97e1f198b37a132f44f03075"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000003_front.mp4",
+  "bytes": 173867,
+  "sha256": "736a91415663033fda7c0a2447b96ed0ac19b2ba6a401e8ba3f27801a8cce71e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000003_top.mp4",
+  "bytes": 221450,
+  "sha256": "60cecfc5d8b91827e3792c2e1ab05bbbcc0dd721375041cb756303e1a4badfde"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000004_front.mp4",
+  "bytes": 242022,
+  "sha256": "70e915518df90e58b8c4c84b161fd4f821b771df7dc93f23bddd2485d786e2f6"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000004_top.mp4",
+  "bytes": 300121,
+  "sha256": "14a68f5042cf3ecc5de549cb6e183e7fcd80bd04c374fa1b0ae6d316e5b48219"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000007_front.mp4",
+  "bytes": 199420,
+  "sha256": "4aa2fdc0d5fe1b3f4597d506fabe695368eb3a2440ba46484f235e0d6f989d28"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000007_top.mp4",
+  "bytes": 256141,
+  "sha256": "c3c60f25c24479908feb027fabc746b5142eb34306c1171099f297401a0b3405"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000009_front.mp4",
+  "bytes": 260659,
+  "sha256": "66660d27c227a979aafaf5b0b2b8cdfbedbb8278927547805400046d90169f22"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000009_top.mp4",
+  "bytes": 313569,
+  "sha256": "3248ce55e40a399696c165a3d693f793fb535b409c3afb9c28596b78ca0a3886"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000012_front.mp4",
+  "bytes": 179771,
+  "sha256": "55cad01100f126e9582525fcf0bbe93a74ce4bc7438c4202b668e97e87de7dac"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000012_top.mp4",
+  "bytes": 239092,
+  "sha256": "0e0f3ae30de75990429987704783e28862ee65ffd4a1de129a72e395f099ef81"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000002_front.mp4",
+  "bytes": 332094,
+  "sha256": "25a4bcc901fc382e524a72458dc5e87279c777c1097c770266bb2800f3d89cd5"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000002_top.mp4",
+  "bytes": 431015,
+  "sha256": "b0ca79287c1c7b8a523f88d9a90179a1afc9fff7706d29c3e2d1888efdad4cf3"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000007_front.mp4",
+  "bytes": 185819,
+  "sha256": "da16c0eb8604abae2426ce5ad16980492e957055b74c5ce5fae3a8dd66594647"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000007_top.mp4",
+  "bytes": 252092,
+  "sha256": "1e7b25b25c838a146c2a41e2070fefada1551c0679b10487e6af3cd96b169d5c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000008_front.mp4",
+  "bytes": 355004,
+  "sha256": "f52f27d042ccbab77ea5d98708dba37c58b48690d27ac8d366db70c747108e8d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000008_top.mp4",
+  "bytes": 391169,
+  "sha256": "d707e2d7e9401a38f262a18725726354f4a39240821583d7876018b2b0265e85"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000004_front.mp4",
+  "bytes": 148619,
+  "sha256": "3b5955e79d510816b8decd9ef9b3094d46c3ab074b340293584acf216ed26eae"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000004_top.mp4",
+  "bytes": 215428,
+  "sha256": "a6f5a5c06e05ba7cc422f5127ce502c31375e1280d1605906cc6269a17aa1478"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000009_front.mp4",
+  "bytes": 231451,
+  "sha256": "af96fc1de7e7f461cc99790033377b7e608d2cfc7cce236636d5508a6d5ace27"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000009_top.mp4",
+  "bytes": 281237,
+  "sha256": "408929fbcdc6c17023539c2169f8b4b117671e3038b87933b659f966005b4c58"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000016_front.mp4",
+  "bytes": 291062,
+  "sha256": "a94c9e352902fe148bf6d2ad12be421d86e2406a8b00e3394eca3d5289fda1eb"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000016_top.mp4",
+  "bytes": 348075,
+  "sha256": "f395417e1cd88acf10fe7e62ed8ec05744c887a907290a6c32185688db0cbe51"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000018_front.mp4",
+  "bytes": 162635,
+  "sha256": "771be6d80cc7ce6ebe7454fd4b0f134b1322fe6617b23573ba58e71e1e829377"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000018_top.mp4",
+  "bytes": 222153,
+  "sha256": "4d66d2591f63421309fdf283fc84aed99edbc1a636d746325458d5c33e23a790"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000020_front.mp4",
+  "bytes": 277677,
+  "sha256": "46adfd9980f4817f1f9b48d18b4380dcaf9afaed3b1dffa3146a5057bffb9018"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000020_top.mp4",
+  "bytes": 367004,
+  "sha256": "951a822cd80a0d9e13df088fdebaf46356d42644cd6b813141aa22de3f08b9f1"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000021_front.mp4",
+  "bytes": 178959,
+  "sha256": "76f951b4c5f062447696b6cb3e58429d27c9683da51d2abca77e4e4a6d46af22"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000021_top.mp4",
+  "bytes": 246845,
+  "sha256": "b2313383974c2cfc28478297e2c53478c721853991c91e1203bc5b97d35583a3"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000023_front.mp4",
+  "bytes": 183845,
+  "sha256": "e12c91eb90cab16a47402f1a35bf7ea060e8134794690c581cbbb01b71febfdf"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000023_top.mp4",
+  "bytes": 242614,
+  "sha256": "eb9dbb4dc5450ae89b815276b093ff3ca106bae02de381784cf97e898d985de5"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000027_front.mp4",
+  "bytes": 226900,
+  "sha256": "cc4dc6f9ba7084d751eea91b62ac7c1981d2cf818fc976163cc7ae894ecdb704"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000027_top.mp4",
+  "bytes": 283326,
+  "sha256": "4001114404a7c641229cb1be127ec74cfd38f62fb0a7b1eeb51713bedf5f650e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000028_front.mp4",
+  "bytes": 352392,
+  "sha256": "61b746d930232682fbb6800d68ce25de3530ce637363ac4b174c0cfe490b2031"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000028_top.mp4",
+  "bytes": 468926,
+  "sha256": "0705967b03a794aecef3a7108fc35738560f910959f8ede14f132cecbefb12fb"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000029_front.mp4",
+  "bytes": 244063,
+  "sha256": "0009d92b1dbc1faca86c81e4c105cd653864d0441c29c33b35837e7eeffd6147"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000029_top.mp4",
+  "bytes": 305484,
+  "sha256": "e8b72308d0720b749563403a57ceb57bd53b7350febc0beac4f6c72efac316d7"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000008_front.mp4",
+  "bytes": 243641,
+  "sha256": "d1d5b00964ad25f48d0b2472c40ce2aaad6ec43431efb327a44279d0c56a22ee"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000008_top.mp4",
+  "bytes": 281867,
+  "sha256": "88ab1202cada68cf67c3b249ff23a4ecad8f6df3835bfd1172e7a53b1eba34db"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000014_front.mp4",
+  "bytes": 304014,
+  "sha256": "6f9249a1ebe625bd039a18d8a874e2260856fc931fdd45b8dc7685020d0f9c92"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000014_top.mp4",
+  "bytes": 404000,
+  "sha256": "6a7ec57ac2388027d204587fb2ebd0877042b7ae86cf2685cad12aa2b6729d8d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000019_front.mp4",
+  "bytes": 226929,
+  "sha256": "7cb58cb77efc0eea4b8483fd95beb6bd3a300a6d29c3184f1bf4fa98c873840e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000019_top.mp4",
+  "bytes": 254578,
+  "sha256": "33987ed744738c7c3af69fc4b83c5e95dcca8f127a3db4bbf444d7f2f26ed0c8"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000020_front.mp4",
+  "bytes": 151441,
+  "sha256": "ab14476a33c3fec51de4084429cba24818dfa1e4fdeb72c1f7559138ba307550"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000020_top.mp4",
+  "bytes": 203556,
+  "sha256": "05ea375f4ab090ff8d2ab2e6e02f6915e809db74a489d220444a6f55fb6718df"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000029_front.mp4",
+  "bytes": 236999,
+  "sha256": "dff00dfa19977ad07a28a75f2f4cf9185f4922d0a1cf27aa9253371cf58b697e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000029_top.mp4",
+  "bytes": 266711,
+  "sha256": "3c995aae76cab585996403e39dce821561c3f1f1f2ced6e3095d1f70210cef3a"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000003_front.mp4",
+  "bytes": 152755,
+  "sha256": "08048c04f13998a2d90478adc83ba943e4112e074aaa1cb2c127967fcbdc4b2c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000003_top.mp4",
+  "bytes": 204742,
+  "sha256": "bbecc9a0f62524a4ba5bc4185d3e892f644626434f773a41f5fc32a97634fa4c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000004_front.mp4",
+  "bytes": 239962,
+  "sha256": "c1bfee3bc7ddd6a5ce8b9ec9fbe705ce378029e1d8ff562a5f5ca6eff074f339"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000004_top.mp4",
+  "bytes": 257140,
+  "sha256": "11bb3d42db678342d918869ed9e2aaefaa3d9c358ede935acf942d9cc12ab5df"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000008_front.mp4",
+  "bytes": 159050,
+  "sha256": "f2f53855d332f618ba0e0ad5cf04afb99cf0aa3612017963c60546b9a6eee9b0"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000008_top.mp4",
+  "bytes": 223152,
+  "sha256": "2c92b5d494010485f3b76f4e2cdee1ee98fe5950b6d2988d7631a96379955e02"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000021_front.mp4",
+  "bytes": 144332,
+  "sha256": "0b36e11efc4e1924cb7700be9e9f503c91ad2c52d8e4571bf02676c0556fd208"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000021_top.mp4",
+  "bytes": 195160,
+  "sha256": "3885038424dc49d4b941937a8b52b5a5cce70146633cc424e4bd30509ea8f4a7"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000025_front.mp4",
+  "bytes": 155572,
+  "sha256": "d5a71a3aa4c32e35d19396b60f9864c5edd05a0689d04c159634c7465cb34fbb"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000025_top.mp4",
+  "bytes": 219924,
+  "sha256": "81e085804432335b0cb22142c7d5d5385a1e7f51c6a99484d91c50a99ff1eb54"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h24m_30-jun-2026_ep000000_front.mp4",
+  "bytes": 294101,
+  "sha256": "a5690142fc971e173dea1f0b71e7ef60264740f1c50b192738efeaa66ccb7303"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h24m_30-jun-2026_ep000000_top.mp4",
+  "bytes": 350764,
+  "sha256": "c17c6e65c6e9bc0d9ceb808051ec9bee447dbba4209e66f25a0213154362e65c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h24m_30-jun-2026_ep000007_front.mp4",
+  "bytes": 254886,
+  "sha256": "e2e6006cc1d1b2ec2d44c0e7980b14b322815aad9a1c459c0001d1cd61e410ff"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h24m_30-jun-2026_ep000007_top.mp4",
+  "bytes": 319483,
+  "sha256": "63152ca6e7dc917c837e4fcb85b11ac923118c7aad8c0daa566db2edbcd7dd82"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h24m_30-jun-2026_ep000011_front.mp4",
+  "bytes": 313806,
+  "sha256": "e740cadbba2fb19b85912e4737f6457c8c93f6a9e31b32a2a0962f4e38fa8e3a"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h24m_30-jun-2026_ep000011_top.mp4",
+  "bytes": 438292,
+  "sha256": "10bd0e2259fa23ed0ab1017b076950dcb280e25a52e6e3bae4081fe258179fed"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000000_front.mp4",
+  "bytes": 151355,
+  "sha256": "e56bb9cb076ea1f9064001632c8c9f887f13df492cf53657815a5dd16994a1b3"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000000_top.mp4",
+  "bytes": 204560,
+  "sha256": "e84edb6f560390bedcbf515e0be1dca9461dce01ef43faa899d4d8a1e1a5dad4"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000001_front.mp4",
+  "bytes": 161058,
+  "sha256": "8e3da50737f3a74e5c34feb3ed8938d6af85f21bbef17bfb77f382317ca529b8"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000001_top.mp4",
+  "bytes": 197414,
+  "sha256": "10d3245ea5ab0555c0313f8b18e5dacfa1f6f2d0a0855f0e43e8bb087fb4686e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000004_front.mp4",
+  "bytes": 375180,
+  "sha256": "4c05e571130df4a6f4464788217e218813547291204a7c39aa44db168110c467"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000004_top.mp4",
+  "bytes": 495107,
+  "sha256": "96f3671db5d5b49a263256b65a3edeaba539934e5226bf55d7ae5356faaec92f"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000005_front.mp4",
+  "bytes": 362795,
+  "sha256": "ec02e85a7ff52ceda3b5b50159aa3c739cb62c990afb2894a4377cb078fbad44"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000005_top.mp4",
+  "bytes": 493323,
+  "sha256": "36028ebf8987b2aab9dcf9b3d5175f345b0547c835237a73bd6b78c1743ee93d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000007_front.mp4",
+  "bytes": 400822,
+  "sha256": "2dbabc67d6a21935f5403f8db609c9b645216534bff0b14f0ab130d256379764"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000007_top.mp4",
+  "bytes": 516201,
+  "sha256": "d00fae2b9670e33b626a21c3f9c03254e5dd955f62d9829893a09225f352ca45"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000009_front.mp4",
+  "bytes": 358193,
+  "sha256": "a4e1797f509bf4410939f7db468bf2419263b4f474c7c01e868dc4cf86e08942"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000009_top.mp4",
+  "bytes": 458607,
+  "sha256": "057880f4fae5de4a370b69841d08621a43c040f50e6568ed3b8715420393fa5d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000012_front.mp4",
+  "bytes": 442825,
+  "sha256": "4c8732487e4630bd20c93c524076a328847f93c980034b1a3eb31c1632847164"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000012_top.mp4",
+  "bytes": 527513,
+  "sha256": "893c6d4b2810a75a85f928ab7be88481cdc4a11d493e3a8fe8c807dbbf9fc62b"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000000_front.mp4",
+  "bytes": 166610,
+  "sha256": "3c4ee583578cc5dc3a1ecd7090b425e1bf0c2f9c9ca6b5c8e31901fa06d69eef"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000000_top.mp4",
+  "bytes": 195569,
+  "sha256": "ee31133fa492595f9eafa50f252f12d782c472f5ff7eabc787e4138ab40f635d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000003_front.mp4",
+  "bytes": 237865,
+  "sha256": "8fde0ad1ea352ab93240c2db5e02964ea43a3f0510ece484617f653d0543cd91"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000003_top.mp4",
+  "bytes": 279580,
+  "sha256": "349e49d4ed58374637fd4c022cd4b05fb2d33761bb280741ba637ea4ade5019a"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000004_front.mp4",
+  "bytes": 353605,
+  "sha256": "3e2c524cae5e113cac83661dabeb2f2439057e49e89137e8bda035efad98052e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000004_top.mp4",
+  "bytes": 396235,
+  "sha256": "4354354a6ebc639e5f9ff1de039789a55cbd0b9f15c92e5e23e0822424e20d2c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000010_front.mp4",
+  "bytes": 397499,
+  "sha256": "99f89fd04a9c70124e3926dcb531088834ade8b4f18b2f94a35cbd5a3fd7c02d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000010_top.mp4",
+  "bytes": 465378,
+  "sha256": "e9c758f6710212c74aac6271e57717b6c90b2e21a7784e9517a724cb91ce2947"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000013_front.mp4",
+  "bytes": 383528,
+  "sha256": "9745d0c9946f102164672ff79ce798ab6773caab85047ad51282a79f6e42f73a"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000013_top.mp4",
+  "bytes": 468380,
+  "sha256": "b58dcb071b488ebf9c06fef1114bc89b8fcc59a9fe68e4845dd97db432c5e524"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000004_front.mp4",
+  "bytes": 342096,
+  "sha256": "0a502febd2ecd68af378f9fad489aba4bff4057fea5765175bb9f7b3ad5900aa"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000004_top.mp4",
+  "bytes": 427838,
+  "sha256": "473db3dc101fab2c6719fda16a6c751bd34c81e2139cb88364c23f9e398efb45"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000007_front.mp4",
+  "bytes": 391362,
+  "sha256": "af7d1a1181e38083557f4a4e2fd811c7198a2d2abdc3af7b086d5331e4896a29"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000007_top.mp4",
+  "bytes": 537357,
+  "sha256": "2d898dab32d79a5670e27ff4671133d055640abedeb4630ccb8a266af55a1bac"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000008_front.mp4",
+  "bytes": 223279,
+  "sha256": "398e323f04cb9339fceea923013d7876d1f7871af1b4f60b69f7d97471e264ab"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000008_top.mp4",
+  "bytes": 307069,
+  "sha256": "170821f0031f76f1869dd2cd6c7466646b46b9a9976956c8a9fa53c17639e73e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000009_front.mp4",
+  "bytes": 400402,
+  "sha256": "b2aa43fb58dc1a3897aef6cf54b6173ba45b71a750c7db0215dd6b9472a81dad"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000009_top.mp4",
+  "bytes": 491663,
+  "sha256": "8503a8beac31b6327c92f11c3e4b19d78767fdb3046671bf9e4c7101e9dfd8f0"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000010_front.mp4",
+  "bytes": 381484,
+  "sha256": "9be71eb69ccde5496ff2b4be8e40e8e498e8fef6ab8736c7cde98030d577df8d"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000010_top.mp4",
+  "bytes": 485462,
+  "sha256": "7605e3f6773d8f9fc5949373e70e2f3a7a5471f138b4d327eaf518dedc24efda"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000001_front.mp4",
+  "bytes": 431921,
+  "sha256": "fd3215ae2f12515f6ab9eccf0030014499cc7937935fe8cfb938ff0b8aba03ab"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000001_top.mp4",
+  "bytes": 617005,
+  "sha256": "dd7b1cb9dae1f020aca88c04e6e25f5bda24a0967a36d73354c9383c9e4d457c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000002_front.mp4",
+  "bytes": 174661,
+  "sha256": "263374f3a80374ae4c31c29345edf6c33b01a7eeb032336095f94427f33b39e9"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000002_top.mp4",
+  "bytes": 233863,
+  "sha256": "d2e91eb352158e2ff7aebe9c618ee667d1d833de351c86c7dcd24a1c3a169bd7"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000004_front.mp4",
+  "bytes": 286826,
+  "sha256": "03032a7d899c09fb5acec3e8a4c87d1da3e668fdfb0206267e86f59112e6cec6"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000004_top.mp4",
+  "bytes": 415616,
+  "sha256": "ff339e528651c9ccfff7351614a897ba78adc70da2e969758cfffd3852fb7342"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000005_front.mp4",
+  "bytes": 426455,
+  "sha256": "aa271d5b3e9e73b24cce1a9d47bc00be1779ffa8a2b3241e35052d59675c65dd"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000005_top.mp4",
+  "bytes": 589061,
+  "sha256": "845b44a83034aa31f3959efb0f09e6bb136000c7617fc078461e95240777fc55"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000011_front.mp4",
+  "bytes": 455405,
+  "sha256": "6011b18706711899be156ae15f96de409a639aea90ee59bab8a96583dd571c45"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000011_top.mp4",
+  "bytes": 602830,
+  "sha256": "3f0fc325204202191c437648f84da5f7410ea07361e2c442e6d14bf7a3257494"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000012_front.mp4",
+  "bytes": 194446,
+  "sha256": "9237be1dd051f6171617646e97f1767ae739981d165d21cfe60023a3fdb57e2e"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000012_top.mp4",
+  "bytes": 260033,
+  "sha256": "fae8efcd67818c8b192fb63bcc16b77e7e6ba60fe6e1761e4eea64a6efc6b2d1"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000018_front.mp4",
+  "bytes": 486610,
+  "sha256": "a4ec9050fdc5c3fde51223ac5b51f7bcb5768252566adac9e7df47fd19b3039c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000018_top.mp4",
+  "bytes": 684154,
+  "sha256": "a9bdc00cbbfdb157b0d0642c15b31091f4d0d4adb23e3a94e5e03f74b58080e6"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000019_front.mp4",
+  "bytes": 211223,
+  "sha256": "644c885233b74872b6604878fd7008cee8f3d56c7f9854b9fd253d91db6cdcb3"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000019_top.mp4",
+  "bytes": 282298,
+  "sha256": "a3a7db57290a0cbd67aaac709db186a1d9c7bfb70c1f9f9703d0fd873431fd41"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026_ep000000_front.mp4",
+  "bytes": 150781,
+  "sha256": "12b0385a988494300b62bb6fa9239176e623f756a45ac46d3a9926b2c4d0f21a"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026_ep000000_top.mp4",
+  "bytes": 212617,
+  "sha256": "d97bf3e07e9119fe61eb7fd4b5fc24c325b78dfb07b1479b63e0f397d758747c"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026_ep000001_front.mp4",
+  "bytes": 430099,
+  "sha256": "6d5be4cd9fedc98ee78d7521c1c681573b65c4ade90af01e8d1db49ecb1277dd"
+ },
+ {
+  "kind": "robo",
+  "repository": "armnet/armnetbench_v01_robometer",
+  "revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+  "path": "videos/ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026_ep000001_top.mp4",
+  "bytes": 593525,
+  "sha256": "2735511b8d6c217d4870b93848a9c7d54616a0b0a290a657bb275948ef927f90"
+ }
+]

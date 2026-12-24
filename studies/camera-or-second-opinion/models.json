@@ -1,0 +1,130 @@
+[
+ {
+  "kind": "256",
+  "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "path": "chat_template.json",
+  "bytes": 516,
+  "sha256": "12462caec000542ca1bb73cd0ba25aaf320d90335fc46731fa6a8355ea34bd26"
+ },
+ {
+  "kind": "256",
+  "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "path": "config.json",
+  "bytes": 7353,
+  "sha256": "b70fb4bfde88df9eeebc9d8ff523733b8bf70d6c9b06c610325960e06ae9db52"
+ },
+ {
+  "kind": "256",
+  "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "path": "onnx/decoder_model_merged_int8.onnx",
+  "bytes": 137221530,
+  "sha256": "306fad6cec3b5b7613600b74abf1e410fa50000fbc81292c0d083bd8d85b5fe2"
+ },
+ {
+  "kind": "256",
+  "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "path": "onnx/embed_tokens_int8.onnx",
+  "bytes": 28385824,
+  "sha256": "4b919b829fe2bf225e42431230c56891116f0149e5170e36c99bcc0cfae0d2ef"
+ },
+ {
+  "kind": "256",
+  "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "path": "onnx/vision_encoder_int8.onnx",
+  "bytes": 94247927,
+  "sha256": "d534ab668d3563e6d1d809bbbf1ff18308ded48651178614dbcc4a1de13d16f7"
+ },
+ {
+  "kind": "256",
+  "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "path": "preprocessor_config.json",
+  "bytes": 486,
+  "sha256": "6cb6e36d6fcb88ca1502c4a26750715dc3e7dedddc9a8f17b27d8d167d1457e7"
+ },
+ {
+  "kind": "256",
+  "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "path": "processor_config.json",
+  "bytes": 68,
+  "sha256": "e7bff42da73ae9eec9042ef20e066e11f1ee20f025358ff79131e3c0fb549b46"
+ },
+ {
+  "kind": "256",
+  "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "path": "tokenizer.json",
+  "bytes": 3548256,
+  "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a"
+ },
+ {
+  "kind": "500",
+  "repository": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "path": "chat_template.json",
+  "bytes": 516,
+  "sha256": "12462caec000542ca1bb73cd0ba25aaf320d90335fc46731fa6a8355ea34bd26"
+ },
+ {
+  "kind": "500",
+  "repository": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "path": "config.json",
+  "bytes": 7339,
+  "sha256": "daacbbca6af3c34e50466c72aed2df4553a08084f6a0551d4ae420a241cb66c6"
+ },
+ {
+  "kind": "500",
+  "repository": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "path": "onnx/decoder_model_merged_int8.onnx",
+  "bytes": 365038968,
+  "sha256": "36f53411b56c21868b0cf3d1fa0c1a7395ab88bcd1f7ae677bf91c54ab09cca0"
+ },
+ {
+  "kind": "500",
+  "repository": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "path": "onnx/embed_tokens_int8.onnx",
+  "bytes": 47309344,
+  "sha256": "f5f14887bf9b756d9fff2e412d474f0b5403e91f33b23460c9411f0ca54d945b"
+ },
+ {
+  "kind": "500",
+  "repository": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "path": "onnx/vision_encoder_int8.onnx",
+  "bytes": 98966519,
+  "sha256": "50b814aa048a996bf5d5128a16c19046371a9a1aae24b930672f550af6c43646"
+ },
+ {
+  "kind": "500",
+  "repository": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "path": "preprocessor_config.json",
+  "bytes": 486,
+  "sha256": "6cb6e36d6fcb88ca1502c4a26750715dc3e7dedddc9a8f17b27d8d167d1457e7"
+ },
+ {
+  "kind": "500",
+  "repository": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "path": "processor_config.json",
+  "bytes": 68,
+  "sha256": "e7bff42da73ae9eec9042ef20e066e11f1ee20f025358ff79131e3c0fb549b46"
+ },
+ {
+  "kind": "500",
+  "repository": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "path": "tokenizer.json",
+  "bytes": 3548256,
+  "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a"
+ }
+]

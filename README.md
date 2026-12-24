@@ -4,7 +4,9 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
-## Recent study
+## Recent studies
+
+**[Is a second camera better than a second opinion?](studies/camera-or-second-opinion/)** · December 24, 2026. On 56 additional ArmnetBench recordings, the front camera classifier got 50 right, a two-camera classifier got 47, and requiring a second AI to agree got 40. The AI caught the only wrong approval but rejected 11 more successful attempts. Count both errors before using a second check to discard recordings. The sample had too few wrong approvals to meet our advance rule.
 
 **[Can a judge predict robot success without watching the robot?](studies/robot-judge-audit/)** · December 24, 2026. Using only recording length, a simple model matched **463 of 495 (93.5%)** human-scored ArmnetBench outcomes on two SO-101 tasks, compared with **253 of 495 (51.1%)** for a task-majority baseline. Each policy family was held out in turn. The dataset authors document end-trimming of some episodes; natural completion times and timeouts may also contribute. When evaluating a robot success judge, include a duration-only baseline and compare fixed-time observation windows. On a matched 84-attempt sample, it matched 78 labels, versus 68 for a two-camera endpoint classifier. That classifier produced a positive signal at some point in 39 of 42 terminal failures; three consecutive positives did not reduce that count. Endpoint failure is not independently timed false-stop evidence. These are independent reanalyses of public recordings, not measurements of a published reward model or policy performance. [Methods and reproducible code](studies/robot-judge-audit/).
 

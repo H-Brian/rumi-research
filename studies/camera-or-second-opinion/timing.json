@@ -1,0 +1,84 @@
+{
+  "256": {
+    "neutral_front": {
+      "median_s": 3.02346655,
+      "total_s": 184.837278,
+      "positive_only_total_s": 74.74714309999999,
+      "median_cpu_s": 5.534326849999999,
+      "total_cpu_s": 330.0041153,
+      "positive_only_total_cpu_s": 134.66698630000002
+    },
+    "skeptic_front": {
+      "median_s": 3.02090815,
+      "total_s": 182.7171556,
+      "positive_only_total_s": 73.7535001,
+      "median_cpu_s": 5.50633895,
+      "total_cpu_s": 327.56592179999996,
+      "positive_only_total_cpu_s": 133.5611185
+    },
+    "neutral_top": {
+      "median_s": 3.0317731500000002,
+      "total_s": 172.3463482,
+      "positive_only_total_s": 71.8852514,
+      "median_cpu_s": 5.464888949999999,
+      "total_cpu_s": 308.1773049,
+      "positive_only_total_cpu_s": 129.1207138
+    },
+    "skeptic_top": {
+      "median_s": 3.00476575,
+      "total_s": 173.8103474,
+      "positive_only_total_s": 73.26433730000001,
+      "median_cpu_s": 5.45501265,
+      "total_cpu_s": 310.2283437,
+      "positive_only_total_cpu_s": 130.9789863
+    }
+  },
+  "500": {
+    "neutral_front": {
+      "median_s": 2.8870766999999997,
+      "total_s": 169.0894267,
+      "positive_only_total_s": 63.8248636,
+      "median_cpu_s": 5.3666245,
+      "total_cpu_s": 305.7901604,
+      "positive_only_total_cpu_s": 116.99867470000001
+    },
+    "skeptic_front": {
+      "median_s": 2.9105969,
+      "total_s": 166.4115852,
+      "positive_only_total_s": 61.966447099999996,
+      "median_cpu_s": 5.319929999999999,
+      "total_cpu_s": 303.1879196,
+      "positive_only_total_cpu_s": 114.9454901
+    },
+    "neutral_top": {
+      "median_s": 2.64899515,
+      "total_s": 162.4639434,
+      "positive_only_total_s": 66.1002674,
+      "median_cpu_s": 4.8263379,
+      "total_cpu_s": 293.9026042,
+      "positive_only_total_cpu_s": 119.8581469
+    },
+    "skeptic_top": {
+      "median_s": 2.7101831499999998,
+      "total_s": 162.8427982,
+      "positive_only_total_s": 67.7954546,
+      "median_cpu_s": 4.9260896,
+      "total_cpu_s": 294.00888599999996,
+      "positive_only_total_cpu_s": 122.0753147
+    }
+  },
+  "logistic": {
+    "front": {
+      "fit_cpu_seconds": 0.29220159600000173,
+      "median_call_cpu_seconds": 4.023405e-05
+    },
+    "top": {
+      "fit_cpu_seconds": 0.7938016399999981,
+      "median_call_cpu_seconds": 9.444915e-05
+    },
+    "pair": {
+      "fit_cpu_seconds": 1.1702545140000034,
+      "median_call_cpu_seconds": 9.471505000000001e-05
+    }
+  }
+}

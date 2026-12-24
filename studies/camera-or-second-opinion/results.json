@@ -1,0 +1,4520 @@
+{
+ "256": {
+  "fresh": {
+   "all": {
+    "front": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 50,
+     "wrong_approvals": 1,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 24
+    },
+    "two_cameras": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 47,
+     "wrong_approvals": 2,
+     "misses": 7,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 23
+    },
+    "overhead_only": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 45,
+     "wrong_approvals": 5,
+     "misses": 6,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 8,
+     "approvals": 27
+    },
+    "both_must_pass": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 46,
+     "wrong_approvals": 1,
+     "misses": 9,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 20
+    },
+    "front_060": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 44,
+     "wrong_approvals": 1,
+     "misses": 11,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 6,
+     "approvals": 18
+    },
+    "reader_neutral_front": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 32,
+     "wrong_approvals": 12,
+     "misses": 12,
+     "fixed_vs_front": 5,
+     "broke_vs_front": 23,
+     "approvals": 28
+    },
+    "neutral_front": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 40,
+     "wrong_approvals": 0,
+     "misses": 16,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 11,
+     "approvals": 12
+    },
+    "reader_skeptic_front": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 36,
+     "wrong_approvals": 5,
+     "misses": 15,
+     "fixed_vs_front": 5,
+     "broke_vs_front": 19,
+     "approvals": 18
+    },
+    "skeptic_front": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 37,
+     "wrong_approvals": 0,
+     "misses": 19,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 14,
+     "approvals": 9
+    },
+    "reader_neutral_top": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 33,
+     "wrong_approvals": 10,
+     "misses": 13,
+     "fixed_vs_front": 4,
+     "broke_vs_front": 21,
+     "approvals": 25
+    },
+    "neutral_top": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 40,
+     "wrong_approvals": 0,
+     "misses": 16,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 11,
+     "approvals": 12
+    },
+    "reader_skeptic_top": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 23,
+     "wrong_approvals": 12,
+     "misses": 21,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 27,
+     "approvals": 19
+    },
+    "skeptic_top": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 34,
+     "wrong_approvals": 1,
+     "misses": 21,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 16,
+     "approvals": 8
+    }
+   },
+   "eye_drops_to_basket": {
+    "front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 24,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 12
+    },
+    "two_cameras": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 23,
+     "wrong_approvals": 2,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 13
+    },
+    "overhead_only": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 23,
+     "wrong_approvals": 3,
+     "misses": 2,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 4,
+     "approvals": 15
+    },
+    "both_must_pass": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 22,
+     "wrong_approvals": 1,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 10
+    },
+    "front_060": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 20,
+     "wrong_approvals": 1,
+     "misses": 7,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 8
+    },
+    "reader_neutral_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 16,
+     "wrong_approvals": 6,
+     "misses": 6,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 11,
+     "approvals": 14
+    },
+    "neutral_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 20,
+     "wrong_approvals": 0,
+     "misses": 8,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 5,
+     "approvals": 6
+    },
+    "reader_skeptic_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 17,
+     "wrong_approvals": 2,
+     "misses": 9,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 10,
+     "approvals": 7
+    },
+    "skeptic_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 17,
+     "wrong_approvals": 0,
+     "misses": 11,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 8,
+     "approvals": 3
+    },
+    "reader_neutral_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 14,
+     "wrong_approvals": 7,
+     "misses": 7,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 13,
+     "approvals": 14
+    },
+    "neutral_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 19,
+     "wrong_approvals": 0,
+     "misses": 9,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 6,
+     "approvals": 5
+    },
+    "reader_skeptic_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 12,
+     "wrong_approvals": 4,
+     "misses": 12,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 12,
+     "approvals": 6
+    },
+    "skeptic_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 15,
+     "wrong_approvals": 1,
+     "misses": 12,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 9,
+     "approvals": 3
+    }
+   },
+   "ring_insert": {
+    "front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 26,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 12
+    },
+    "two_cameras": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 24,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 10
+    },
+    "overhead_only": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 22,
+     "wrong_approvals": 2,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 12
+    },
+    "both_must_pass": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 24,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 10
+    },
+    "front_060": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 24,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 10
+    },
+    "reader_neutral_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 16,
+     "wrong_approvals": 6,
+     "misses": 6,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 12,
+     "approvals": 14
+    },
+    "neutral_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 20,
+     "wrong_approvals": 0,
+     "misses": 8,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 6,
+     "approvals": 6
+    },
+    "reader_skeptic_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 19,
+     "wrong_approvals": 3,
+     "misses": 6,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 9,
+     "approvals": 11
+    },
+    "skeptic_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 20,
+     "wrong_approvals": 0,
+     "misses": 8,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 6,
+     "approvals": 6
+    },
+    "reader_neutral_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 19,
+     "wrong_approvals": 3,
+     "misses": 6,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 8,
+     "approvals": 11
+    },
+    "neutral_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 21,
+     "wrong_approvals": 0,
+     "misses": 7,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 5,
+     "approvals": 7
+    },
+    "reader_skeptic_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 11,
+     "wrong_approvals": 8,
+     "misses": 9,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 15,
+     "approvals": 13
+    },
+    "skeptic_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 19,
+     "wrong_approvals": 0,
+     "misses": 9,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 7,
+     "approvals": 5
+    }
+   },
+   "act": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 3
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 3
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 3
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 1,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 3
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 3,
+     "wrong_approvals": 3,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 5,
+     "approvals": 5
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 3,
+     "wrong_approvals": 1,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 5,
+     "approvals": 1
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 0
+    }
+   },
+   "diffusion": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 3
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 2,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 5
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 3
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 0
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 0
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 2,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 4
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    }
+   },
+   "grootn1.7": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 2
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 2
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 2
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 2,
+     "misses": 2,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 4,
+     "approvals": 4
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 0
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 2,
+     "wrong_approvals": 3,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 4
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    }
+   },
+   "molmoact2": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 2
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 1
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 1,
+     "misses": 2,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 3,
+     "approvals": 3
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 0
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 0
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 2,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 4
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 1,
+     "approvals": 2
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 1,
+     "approvals": 4
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 2
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 3,
+     "wrong_approvals": 2,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 3
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    }
+   },
+   "pi0": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 4
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 2,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 5
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 2
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 2
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 0
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 1,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 3
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 2
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 2
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 1
+    }
+   },
+   "pi0.5": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 5
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 5
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 5
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 5
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 5
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 2,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 4
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 2
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 1,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 3
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 2
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 2
+    }
+   },
+   "smolvla": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 2,
+     "wrong_approvals": 3,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 6,
+     "approvals": 4
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 5
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 2,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 4
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 3,
+     "wrong_approvals": 2,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 5,
+     "approvals": 3
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 1
+    }
+   },
+   "paired": {
+    "two_cameras vs neutral_front": {
+     "first_only": 11,
+     "second_only": 4,
+     "both_right": 36,
+     "both_wrong": 5
+    },
+    "two_cameras vs skeptic_front": {
+     "first_only": 14,
+     "second_only": 4,
+     "both_right": 33,
+     "both_wrong": 5
+    },
+    "neutral_top vs neutral_front": {
+     "first_only": 7,
+     "second_only": 7,
+     "both_right": 33,
+     "both_wrong": 9
+    },
+    "skeptic_top vs skeptic_front": {
+     "first_only": 4,
+     "second_only": 7,
+     "both_right": 30,
+     "both_wrong": 15
+    },
+    "skeptic_front vs neutral_front": {
+     "first_only": 5,
+     "second_only": 8,
+     "both_right": 32,
+     "both_wrong": 11
+    },
+    "skeptic_top vs neutral_top": {
+     "first_only": 1,
+     "second_only": 7,
+     "both_right": 33,
+     "both_wrong": 15
+    },
+    "two_cameras vs overhead_only": {
+     "first_only": 4,
+     "second_only": 2,
+     "both_right": 43,
+     "both_wrong": 7
+    }
+   },
+   "floor": true,
+   "advance": [],
+   "camera_preference": false
+  },
+  "reference": {
+   "all": {
+    "front": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 69,
+     "wrong_approvals": 11,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 49
+    },
+    "two_cameras": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 68,
+     "wrong_approvals": 8,
+     "misses": 8,
+     "fixed_vs_front": 6,
+     "broke_vs_front": 7,
+     "approvals": 42
+    },
+    "overhead_only": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 67,
+     "wrong_approvals": 7,
+     "misses": 10,
+     "fixed_vs_front": 8,
+     "broke_vs_front": 10,
+     "approvals": 39
+    },
+    "both_must_pass": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 63,
+     "wrong_approvals": 7,
+     "misses": 14,
+     "fixed_vs_front": 4,
+     "broke_vs_front": 10,
+     "approvals": 35
+    },
+    "front_060": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 62,
+     "wrong_approvals": 9,
+     "misses": 13,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 9,
+     "approvals": 38
+    },
+    "reader_neutral_front": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 37,
+     "wrong_approvals": 26,
+     "misses": 21,
+     "fixed_vs_front": 8,
+     "broke_vs_front": 40,
+     "approvals": 47
+    },
+    "neutral_front": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 54,
+     "wrong_approvals": 6,
+     "misses": 24,
+     "fixed_vs_front": 5,
+     "broke_vs_front": 20,
+     "approvals": 24
+    },
+    "reader_skeptic_front": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 45,
+     "wrong_approvals": 9,
+     "misses": 30,
+     "fixed_vs_front": 9,
+     "broke_vs_front": 33,
+     "approvals": 21
+    },
+    "skeptic_front": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 52,
+     "wrong_approvals": 2,
+     "misses": 30,
+     "fixed_vs_front": 9,
+     "broke_vs_front": 26,
+     "approvals": 14
+    },
+    "reader_neutral_top": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 43,
+     "wrong_approvals": 18,
+     "misses": 23,
+     "fixed_vs_front": 8,
+     "broke_vs_front": 34,
+     "approvals": 37
+    },
+    "neutral_top": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 56,
+     "wrong_approvals": 4,
+     "misses": 24,
+     "fixed_vs_front": 7,
+     "broke_vs_front": 20,
+     "approvals": 22
+    },
+    "reader_skeptic_top": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 43,
+     "wrong_approvals": 13,
+     "misses": 28,
+     "fixed_vs_front": 10,
+     "broke_vs_front": 36,
+     "approvals": 27
+    },
+    "skeptic_top": {
+     "n": 84,
+     "failures": 42,
+     "successes": 42,
+     "correct": 51,
+     "wrong_approvals": 3,
+     "misses": 30,
+     "fixed_vs_front": 8,
+     "broke_vs_front": 26,
+     "approvals": 15
+    }
+   },
+   "eye_drops_to_basket": {
+    "front": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 31,
+     "wrong_approvals": 7,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 24
+    },
+    "two_cameras": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 33,
+     "wrong_approvals": 4,
+     "misses": 5,
+     "fixed_vs_front": 6,
+     "broke_vs_front": 4,
+     "approvals": 20
+    },
+    "overhead_only": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 33,
+     "wrong_approvals": 4,
+     "misses": 5,
+     "fixed_vs_front": 7,
+     "broke_vs_front": 5,
+     "approvals": 20
+    },
+    "both_must_pass": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 29,
+     "wrong_approvals": 4,
+     "misses": 9,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 5,
+     "approvals": 16
+    },
+    "front_060": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 29,
+     "wrong_approvals": 5,
+     "misses": 8,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 4,
+     "approvals": 18
+    },
+    "reader_neutral_front": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 20,
+     "wrong_approvals": 10,
+     "misses": 12,
+     "fixed_vs_front": 7,
+     "broke_vs_front": 18,
+     "approvals": 19
+    },
+    "neutral_front": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 24,
+     "wrong_approvals": 3,
+     "misses": 15,
+     "fixed_vs_front": 4,
+     "broke_vs_front": 11,
+     "approvals": 9
+    },
+    "reader_skeptic_front": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 20,
+     "wrong_approvals": 3,
+     "misses": 19,
+     "fixed_vs_front": 6,
+     "broke_vs_front": 17,
+     "approvals": 5
+    },
+    "skeptic_front": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 22,
+     "wrong_approvals": 1,
+     "misses": 19,
+     "fixed_vs_front": 6,
+     "broke_vs_front": 15,
+     "approvals": 3
+    },
+    "reader_neutral_top": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 22,
+     "wrong_approvals": 7,
+     "misses": 13,
+     "fixed_vs_front": 8,
+     "broke_vs_front": 17,
+     "approvals": 15
+    },
+    "neutral_top": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 28,
+     "wrong_approvals": 0,
+     "misses": 14,
+     "fixed_vs_front": 7,
+     "broke_vs_front": 10,
+     "approvals": 7
+    },
+    "reader_skeptic_top": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 21,
+     "wrong_approvals": 5,
+     "misses": 16,
+     "fixed_vs_front": 7,
+     "broke_vs_front": 17,
+     "approvals": 10
+    },
+    "skeptic_top": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 22,
+     "wrong_approvals": 2,
+     "misses": 18,
+     "fixed_vs_front": 5,
+     "broke_vs_front": 14,
+     "approvals": 5
+    }
+   },
+   "ring_insert": {
+    "front": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 38,
+     "wrong_approvals": 4,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 25
+    },
+    "two_cameras": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 35,
+     "wrong_approvals": 4,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 22
+    },
+    "overhead_only": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 34,
+     "wrong_approvals": 3,
+     "misses": 5,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 5,
+     "approvals": 19
+    },
+    "both_must_pass": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 34,
+     "wrong_approvals": 3,
+     "misses": 5,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 5,
+     "approvals": 19
+    },
+    "front_060": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 33,
+     "wrong_approvals": 4,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 5,
+     "approvals": 20
+    },
+    "reader_neutral_front": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 17,
+     "wrong_approvals": 16,
+     "misses": 9,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 22,
+     "approvals": 28
+    },
+    "neutral_front": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 30,
+     "wrong_approvals": 3,
+     "misses": 9,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 9,
+     "approvals": 15
+    },
+    "reader_skeptic_front": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 25,
+     "wrong_approvals": 6,
+     "misses": 11,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 16,
+     "approvals": 16
+    },
+    "skeptic_front": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 30,
+     "wrong_approvals": 1,
+     "misses": 11,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 11,
+     "approvals": 11
+    },
+    "reader_neutral_top": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 21,
+     "wrong_approvals": 11,
+     "misses": 10,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 17,
+     "approvals": 22
+    },
+    "neutral_top": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 28,
+     "wrong_approvals": 4,
+     "misses": 10,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 10,
+     "approvals": 15
+    },
+    "reader_skeptic_top": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 22,
+     "wrong_approvals": 8,
+     "misses": 12,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 19,
+     "approvals": 17
+    },
+    "skeptic_top": {
+     "n": 42,
+     "failures": 21,
+     "successes": 21,
+     "correct": 29,
+     "wrong_approvals": 1,
+     "misses": 12,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 12,
+     "approvals": 10
+    }
+   },
+   "act": {
+    "front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 11,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 7
+    },
+    "two_cameras": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 11,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 1,
+     "approvals": 5
+    },
+    "overhead_only": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "front_060": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 11,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 1,
+     "approvals": 5
+    },
+    "reader_neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 4,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 5,
+     "approvals": 9
+    },
+    "neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 11,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 1,
+     "approvals": 5
+    },
+    "reader_skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 4,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 5,
+     "approvals": 3
+    },
+    "skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 2
+    },
+    "reader_neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 9,
+     "wrong_approvals": 1,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 5
+    },
+    "neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "reader_skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 5,
+     "wrong_approvals": 3,
+     "misses": 4,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 7,
+     "approvals": 5
+    },
+    "skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 2
+    }
+   },
+   "diffusion": {
+    "front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 2,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 8
+    },
+    "two_cameras": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 11,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 1,
+     "approvals": 5
+    },
+    "overhead_only": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "front_060": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 11,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 0,
+     "approvals": 7
+    },
+    "reader_neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 4,
+     "wrong_approvals": 4,
+     "misses": 4,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 8,
+     "approvals": 6
+    },
+    "neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 4,
+     "approvals": 2
+    },
+    "reader_skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 5,
+     "wrong_approvals": 3,
+     "misses": 4,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 6,
+     "approvals": 5
+    },
+    "skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 4,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 3
+    },
+    "reader_neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 5,
+     "wrong_approvals": 2,
+     "misses": 5,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 7,
+     "approvals": 3
+    },
+    "neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 5,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 5,
+     "approvals": 1
+    },
+    "reader_skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 5,
+     "wrong_approvals": 2,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 5,
+     "approvals": 3
+    },
+    "skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 5,
+     "wrong_approvals": 2,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 5,
+     "approvals": 3
+    }
+   },
+   "grootn1.7": {
+    "front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 12,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 6
+    },
+    "two_cameras": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "overhead_only": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "front_060": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 9,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 3
+    },
+    "reader_neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 4,
+     "wrong_approvals": 3,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 8,
+     "approvals": 4
+    },
+    "neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 5,
+     "approvals": 1
+    },
+    "reader_skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 2,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 6,
+     "approvals": 4
+    },
+    "skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 2
+    },
+    "reader_neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 3,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 6,
+     "approvals": 6
+    },
+    "neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 9,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 3
+    },
+    "reader_skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 2,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 6,
+     "approvals": 4
+    },
+    "skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 2
+    }
+   },
+   "molmoact2": {
+    "front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 9,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "two_cameras": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 9,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 2,
+     "approvals": 3
+    },
+    "overhead_only": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 1
+    },
+    "front_060": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 1
+    },
+    "reader_neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 4,
+     "wrong_approvals": 4,
+     "misses": 4,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 7,
+     "approvals": 6
+    },
+    "neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 6,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 0
+    },
+    "reader_skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 1
+    },
+    "skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 1
+    },
+    "reader_neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 4,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 8
+    },
+    "neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 9,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "reader_skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 3,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 6
+    },
+    "skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 2
+    }
+   },
+   "pi0": {
+    "front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 2,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 8
+    },
+    "two_cameras": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 2,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 8
+    },
+    "overhead_only": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 2,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 8
+    },
+    "both_must_pass": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 2,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 8
+    },
+    "front_060": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 9,
+     "wrong_approvals": 2,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 7
+    },
+    "reader_neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 3,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 5,
+     "approvals": 6
+    },
+    "neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 4
+    },
+    "reader_skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 5,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 6,
+     "approvals": 2
+    },
+    "skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 5,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 5,
+     "approvals": 1
+    },
+    "reader_neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 3,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 5,
+     "approvals": 6
+    },
+    "neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 4
+    },
+    "reader_skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 6,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 6,
+     "approvals": 0
+    },
+    "skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 6,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 6,
+     "approvals": 0
+    }
+   },
+   "pi0.5": {
+    "front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 4,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 10
+    },
+    "two_cameras": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 4,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 9
+    },
+    "overhead_only": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 3,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 7
+    },
+    "both_must_pass": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 3,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 7
+    },
+    "front_060": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 4,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 8
+    },
+    "reader_neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 4,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 9
+    },
+    "neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 3,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 1,
+     "approvals": 8
+    },
+    "reader_skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 5,
+     "fixed_vs_front": 4,
+     "broke_vs_front": 5,
+     "approvals": 1
+    },
+    "skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 5,
+     "fixed_vs_front": 4,
+     "broke_vs_front": 5,
+     "approvals": 1
+    },
+    "reader_neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 3,
+     "misses": 2,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 3,
+     "approvals": 7
+    },
+    "neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 2,
+     "misses": 2,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 2,
+     "approvals": 6
+    },
+    "reader_skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 2,
+     "misses": 2,
+     "fixed_vs_front": 4,
+     "broke_vs_front": 4,
+     "approvals": 6
+    },
+    "skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 4,
+     "broke_vs_front": 2,
+     "approvals": 4
+    }
+   },
+   "smolvla": {
+    "front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 9,
+     "wrong_approvals": 2,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 7
+    },
+    "two_cameras": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 2,
+     "misses": 0,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 0,
+     "approvals": 8
+    },
+    "overhead_only": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 10,
+     "wrong_approvals": 2,
+     "misses": 0,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 0,
+     "approvals": 8
+    },
+    "both_must_pass": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 9,
+     "wrong_approvals": 2,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 7
+    },
+    "front_060": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 9,
+     "wrong_approvals": 2,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 7
+    },
+    "reader_neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 5,
+     "wrong_approvals": 4,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 5,
+     "approvals": 7
+    },
+    "neutral_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 2,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 4
+    },
+    "reader_skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 2,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 5
+    },
+    "skeptic_front": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 8,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "reader_neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 4,
+     "wrong_approvals": 2,
+     "misses": 6,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 6,
+     "approvals": 2
+    },
+    "neutral_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 5,
+     "wrong_approvals": 1,
+     "misses": 6,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 5,
+     "approvals": 1
+    },
+    "reader_skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 4,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 4,
+     "approvals": 3
+    },
+    "skeptic_top": {
+     "n": 12,
+     "failures": 6,
+     "successes": 6,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 5,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 2
+    }
+   },
+   "paired": {
+    "two_cameras vs neutral_front": {
+     "first_only": 19,
+     "second_only": 5,
+     "both_right": 49,
+     "both_wrong": 11
+    },
+    "two_cameras vs skeptic_front": {
+     "first_only": 24,
+     "second_only": 8,
+     "both_right": 44,
+     "both_wrong": 8
+    },
+    "neutral_top vs neutral_front": {
+     "first_only": 11,
+     "second_only": 9,
+     "both_right": 45,
+     "both_wrong": 19
+    },
+    "skeptic_top vs skeptic_front": {
+     "first_only": 8,
+     "second_only": 9,
+     "both_right": 43,
+     "both_wrong": 24
+    },
+    "skeptic_front vs neutral_front": {
+     "first_only": 10,
+     "second_only": 12,
+     "both_right": 42,
+     "both_wrong": 20
+    },
+    "skeptic_top vs neutral_top": {
+     "first_only": 10,
+     "second_only": 15,
+     "both_right": 41,
+     "both_wrong": 18
+    },
+    "two_cameras vs overhead_only": {
+     "first_only": 3,
+     "second_only": 2,
+     "both_right": 65,
+     "both_wrong": 14
+    }
+   }
+  },
+  "gray": {
+   "ring_insert": {
+    "neutral": 0.5591545104980469,
+    "skeptic": -0.3186302185058594
+   },
+   "eye_drops_to_basket": {
+    "neutral": -1.398066520690918,
+    "skeptic": -2.6181793212890625
+   }
+  }
+ },
+ "500": {
+  "fresh": {
+   "all": {
+    "front": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 50,
+     "wrong_approvals": 1,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 24
+    },
+    "two_cameras": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 47,
+     "wrong_approvals": 2,
+     "misses": 7,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 23
+    },
+    "overhead_only": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 45,
+     "wrong_approvals": 5,
+     "misses": 6,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 8,
+     "approvals": 27
+    },
+    "both_must_pass": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 46,
+     "wrong_approvals": 1,
+     "misses": 9,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 20
+    },
+    "front_060": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 44,
+     "wrong_approvals": 1,
+     "misses": 11,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 6,
+     "approvals": 18
+    },
+    "reader_neutral_front": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 28,
+     "wrong_approvals": 12,
+     "misses": 16,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 24,
+     "approvals": 24
+    },
+    "neutral_front": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 37,
+     "wrong_approvals": 1,
+     "misses": 18,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 13,
+     "approvals": 11
+    },
+    "reader_skeptic_front": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 26,
+     "wrong_approvals": 3,
+     "misses": 27,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 25,
+     "approvals": 4
+    },
+    "skeptic_front": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 29,
+     "wrong_approvals": 0,
+     "misses": 27,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 22,
+     "approvals": 1
+    },
+    "reader_neutral_top": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 33,
+     "wrong_approvals": 6,
+     "misses": 17,
+     "fixed_vs_front": 4,
+     "broke_vs_front": 21,
+     "approvals": 17
+    },
+    "neutral_top": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 36,
+     "wrong_approvals": 0,
+     "misses": 20,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 15,
+     "approvals": 8
+    },
+    "reader_skeptic_top": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 33,
+     "wrong_approvals": 2,
+     "misses": 21,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 19,
+     "approvals": 9
+    },
+    "skeptic_top": {
+     "n": 56,
+     "failures": 28,
+     "successes": 28,
+     "correct": 34,
+     "wrong_approvals": 0,
+     "misses": 22,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 17,
+     "approvals": 6
+    }
+   },
+   "eye_drops_to_basket": {
+    "front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 24,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 12
+    },
+    "two_cameras": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 23,
+     "wrong_approvals": 2,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 13
+    },
+    "overhead_only": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 23,
+     "wrong_approvals": 3,
+     "misses": 2,
+     "fixed_vs_front": 3,
+     "broke_vs_front": 4,
+     "approvals": 15
+    },
+    "both_must_pass": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 22,
+     "wrong_approvals": 1,
+     "misses": 5,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 10
+    },
+    "front_060": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 20,
+     "wrong_approvals": 1,
+     "misses": 7,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 8
+    },
+    "reader_neutral_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 12,
+     "wrong_approvals": 4,
+     "misses": 12,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 12,
+     "approvals": 6
+    },
+    "neutral_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 15,
+     "wrong_approvals": 1,
+     "misses": 12,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 9,
+     "approvals": 3
+    },
+    "reader_skeptic_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 15,
+     "wrong_approvals": 0,
+     "misses": 13,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 10,
+     "approvals": 1
+    },
+    "skeptic_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 15,
+     "wrong_approvals": 0,
+     "misses": 13,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 10,
+     "approvals": 1
+    },
+    "reader_neutral_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 15,
+     "wrong_approvals": 1,
+     "misses": 12,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 11,
+     "approvals": 3
+    },
+    "neutral_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 15,
+     "wrong_approvals": 0,
+     "misses": 13,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 10,
+     "approvals": 1
+    },
+    "reader_skeptic_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 16,
+     "wrong_approvals": 0,
+     "misses": 12,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 9,
+     "approvals": 2
+    },
+    "skeptic_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 16,
+     "wrong_approvals": 0,
+     "misses": 12,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 9,
+     "approvals": 2
+    }
+   },
+   "ring_insert": {
+    "front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 26,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 12
+    },
+    "two_cameras": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 24,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 10
+    },
+    "overhead_only": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 22,
+     "wrong_approvals": 2,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 12
+    },
+    "both_must_pass": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 24,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 10
+    },
+    "front_060": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 24,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 10
+    },
+    "reader_neutral_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 16,
+     "wrong_approvals": 8,
+     "misses": 4,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 12,
+     "approvals": 18
+    },
+    "neutral_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 22,
+     "wrong_approvals": 0,
+     "misses": 6,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 8
+    },
+    "reader_skeptic_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 11,
+     "wrong_approvals": 3,
+     "misses": 14,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 15,
+     "approvals": 3
+    },
+    "skeptic_front": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 14,
+     "wrong_approvals": 0,
+     "misses": 14,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 12,
+     "approvals": 0
+    },
+    "reader_neutral_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 18,
+     "wrong_approvals": 5,
+     "misses": 5,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 10,
+     "approvals": 14
+    },
+    "neutral_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 21,
+     "wrong_approvals": 0,
+     "misses": 7,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 5,
+     "approvals": 7
+    },
+    "reader_skeptic_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 17,
+     "wrong_approvals": 2,
+     "misses": 9,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 10,
+     "approvals": 7
+    },
+    "skeptic_top": {
+     "n": 28,
+     "failures": 14,
+     "successes": 14,
+     "correct": 18,
+     "wrong_approvals": 0,
+     "misses": 10,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 8,
+     "approvals": 4
+    }
+   },
+   "act": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 3
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 3
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 3
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 2,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 4
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 0
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 0
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 2
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    }
+   },
+   "diffusion": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 3
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 2,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 4
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 0
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 0
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 2
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 0
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 0
+    }
+   },
+   "grootn1.7": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 2
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 2
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 2
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 2
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 0
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 2,
+     "wrong_approvals": 2,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 2
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 0
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 1
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 0
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 3,
+     "wrong_approvals": 1,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 0
+    }
+   },
+   "molmoact2": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 2
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 1
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 1,
+     "misses": 2,
+     "fixed_vs_front": 2,
+     "broke_vs_front": 3,
+     "approvals": 3
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 0
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 0
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 1,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 3,
+     "wrong_approvals": 1,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 0
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 2
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 1
+    }
+   },
+   "pi0": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 4
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 3
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 2
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 0
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 0
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 2,
+     "wrong_approvals": 3,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 6,
+     "approvals": 4
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 0
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 1
+    }
+   },
+   "pi0.5": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 5
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 5
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 5
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 5
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 1,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 5
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 2,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 4
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 1,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 3
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 0
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 4,
+     "approvals": 0
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 1,
+     "broke_vs_front": 2,
+     "approvals": 2
+    }
+   },
+   "smolvla": {
+    "front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "two_cameras": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "overhead_only": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "both_must_pass": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 8,
+     "wrong_approvals": 0,
+     "misses": 0,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 0,
+     "approvals": 4
+    },
+    "front_060": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 0,
+     "misses": 2,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 2
+    },
+    "reader_neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 2,
+     "wrong_approvals": 3,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 6,
+     "approvals": 4
+    },
+    "neutral_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "reader_skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "skeptic_front": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 5,
+     "wrong_approvals": 0,
+     "misses": 3,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 3,
+     "approvals": 1
+    },
+    "reader_neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 6,
+     "wrong_approvals": 1,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 2,
+     "approvals": 4
+    },
+    "neutral_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 7,
+     "wrong_approvals": 0,
+     "misses": 1,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 1,
+     "approvals": 3
+    },
+    "reader_skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 3,
+     "wrong_approvals": 1,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 5,
+     "approvals": 1
+    },
+    "skeptic_top": {
+     "n": 8,
+     "failures": 4,
+     "successes": 4,
+     "correct": 4,
+     "wrong_approvals": 0,
+     "misses": 4,
+     "fixed_vs_front": 0,
+     "broke_vs_front": 4,
+     "approvals": 0
+    }
+   },
+   "paired": {
+    "two_cameras vs neutral_front": {
+     "first_only": 12,
+     "second_only": 2,
+     "both_right": 35,
+     "both_wrong": 7
+    },
+    "two_cameras vs skeptic_front": {
+     "first_only": 20,
+     "second_only": 2,
+     "both_right": 27,
+     "both_wrong": 7
+    },
+    "neutral_top vs neutral_front": {
+     "first_only": 5,
+     "second_only": 6,
+     "both_right": 31,
+     "both_wrong": 14
+    },
+    "skeptic_top vs skeptic_front": {
+     "first_only": 6,
+     "second_only": 1,
+     "both_right": 28,
+     "both_wrong": 21
+    },
+    "skeptic_front vs neutral_front": {
+     "first_only": 2,
+     "second_only": 10,
+     "both_right": 27,
+     "both_wrong": 17
+    },
+    "skeptic_top vs neutral_top": {
+     "first_only": 4,
+     "second_only": 6,
+     "both_right": 30,
+     "both_wrong": 16
+    },
+    "two_cameras vs overhead_only": {
+     "first_only": 4,
+     "second_only": 2,
+     "both_right": 43,
+     "both_wrong": 7
+    }
+   },
+   "floor": true,
+   "advance": [],
+   "camera_preference": false
+  },
+  "gray": {
+   "ring_insert": {
+    "neutral": -0.4456596374511719,
+    "skeptic": -1.4054107666015625
+   },
+   "eye_drops_to_basket": {
+    "neutral": -0.8580722808837891,
+    "skeptic": -2.632822036743164
+   }
+  }
+ }
+}
