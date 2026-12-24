@@ -4,6 +4,12 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## [Research Briefs](briefs/)
+
+[Can AI teach a robot how its own body works?](briefs/robot-calibration.md) brings together three SO-101 studies on why a simulator can predict a movement well with the wrong settings.
+
+[Browse all eight briefs](briefs/) for plain-English comparisons of AI judgments, video timing, training examples and simulator scores. Each links to the original evidence and explains what a builder can check.
+
 ## Recent studies
 
 **[Should a robot choose its second calibration move?](studies/choosing-calibration-moves/)** · December 24, 2026. On 12 additional SO-101 recordings, a learned planner chose the same two movements as a fixed plan in 34 of 36 cases. Of the two changes, one helped and one hurt.
