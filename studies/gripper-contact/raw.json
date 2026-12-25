@@ -1,0 +1,332 @@
+{
+  "totals": {
+    "nonzero": 4549,
+    "missing": 0,
+    "unique": 708,
+    "greedy_in_order": 4549,
+    "within_100ms": 4549,
+    "raw_reversals": 0
+  },
+  "checks": [
+    {
+      "episode": 0,
+      "pad": 0,
+      "nonzero": 183,
+      "missing": 0,
+      "unique": 13,
+      "greedy_in_order": 183,
+      "within_100ms": 183,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 0,
+      "pad": 1,
+      "nonzero": 192,
+      "missing": 0,
+      "unique": 26,
+      "greedy_in_order": 192,
+      "within_100ms": 192,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 23,
+      "pad": 0,
+      "nonzero": 99,
+      "missing": 0,
+      "unique": 15,
+      "greedy_in_order": 99,
+      "within_100ms": 99,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 23,
+      "pad": 1,
+      "nonzero": 100,
+      "missing": 0,
+      "unique": 15,
+      "greedy_in_order": 100,
+      "within_100ms": 100,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 47,
+      "pad": 0,
+      "nonzero": 107,
+      "missing": 0,
+      "unique": 15,
+      "greedy_in_order": 107,
+      "within_100ms": 107,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 47,
+      "pad": 1,
+      "nonzero": 107,
+      "missing": 0,
+      "unique": 19,
+      "greedy_in_order": 107,
+      "within_100ms": 107,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 70,
+      "pad": 0,
+      "nonzero": 64,
+      "missing": 0,
+      "unique": 4,
+      "greedy_in_order": 64,
+      "within_100ms": 64,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 70,
+      "pad": 1,
+      "nonzero": 64,
+      "missing": 0,
+      "unique": 27,
+      "greedy_in_order": 64,
+      "within_100ms": 64,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 71,
+      "pad": 0,
+      "nonzero": 145,
+      "missing": 0,
+      "unique": 11,
+      "greedy_in_order": 145,
+      "within_100ms": 145,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 71,
+      "pad": 1,
+      "nonzero": 186,
+      "missing": 0,
+      "unique": 52,
+      "greedy_in_order": 186,
+      "within_100ms": 186,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 78,
+      "pad": 0,
+      "nonzero": 181,
+      "missing": 0,
+      "unique": 11,
+      "greedy_in_order": 181,
+      "within_100ms": 181,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 78,
+      "pad": 1,
+      "nonzero": 280,
+      "missing": 0,
+      "unique": 57,
+      "greedy_in_order": 280,
+      "within_100ms": 280,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 85,
+      "pad": 0,
+      "nonzero": 97,
+      "missing": 0,
+      "unique": 0,
+      "greedy_in_order": 97,
+      "within_100ms": 97,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 85,
+      "pad": 1,
+      "nonzero": 186,
+      "missing": 0,
+      "unique": 9,
+      "greedy_in_order": 186,
+      "within_100ms": 186,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 92,
+      "pad": 0,
+      "nonzero": 113,
+      "missing": 0,
+      "unique": 1,
+      "greedy_in_order": 113,
+      "within_100ms": 113,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 92,
+      "pad": 1,
+      "nonzero": 218,
+      "missing": 0,
+      "unique": 15,
+      "greedy_in_order": 218,
+      "within_100ms": 218,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 93,
+      "pad": 0,
+      "nonzero": 235,
+      "missing": 0,
+      "unique": 37,
+      "greedy_in_order": 235,
+      "within_100ms": 235,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 93,
+      "pad": 1,
+      "nonzero": 149,
+      "missing": 0,
+      "unique": 82,
+      "greedy_in_order": 149,
+      "within_100ms": 149,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 99,
+      "pad": 0,
+      "nonzero": 179,
+      "missing": 0,
+      "unique": 31,
+      "greedy_in_order": 179,
+      "within_100ms": 179,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 99,
+      "pad": 1,
+      "nonzero": 185,
+      "missing": 0,
+      "unique": 32,
+      "greedy_in_order": 185,
+      "within_100ms": 185,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 106,
+      "pad": 0,
+      "nonzero": 108,
+      "missing": 0,
+      "unique": 15,
+      "greedy_in_order": 108,
+      "within_100ms": 108,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 106,
+      "pad": 1,
+      "nonzero": 132,
+      "missing": 0,
+      "unique": 60,
+      "greedy_in_order": 132,
+      "within_100ms": 132,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 112,
+      "pad": 0,
+      "nonzero": 116,
+      "missing": 0,
+      "unique": 11,
+      "greedy_in_order": 116,
+      "within_100ms": 116,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 112,
+      "pad": 1,
+      "nonzero": 102,
+      "missing": 0,
+      "unique": 12,
+      "greedy_in_order": 102,
+      "within_100ms": 102,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 113,
+      "pad": 0,
+      "nonzero": 72,
+      "missing": 0,
+      "unique": 11,
+      "greedy_in_order": 72,
+      "within_100ms": 72,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 113,
+      "pad": 1,
+      "nonzero": 90,
+      "missing": 0,
+      "unique": 26,
+      "greedy_in_order": 90,
+      "within_100ms": 90,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 129,
+      "pad": 0,
+      "nonzero": 95,
+      "missing": 0,
+      "unique": 7,
+      "greedy_in_order": 95,
+      "within_100ms": 95,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 129,
+      "pad": 1,
+      "nonzero": 89,
+      "missing": 0,
+      "unique": 11,
+      "greedy_in_order": 89,
+      "within_100ms": 89,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 146,
+      "pad": 0,
+      "nonzero": 126,
+      "missing": 0,
+      "unique": 4,
+      "greedy_in_order": 126,
+      "within_100ms": 126,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 146,
+      "pad": 1,
+      "nonzero": 157,
+      "missing": 0,
+      "unique": 46,
+      "greedy_in_order": 157,
+      "within_100ms": 157,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 162,
+      "pad": 0,
+      "nonzero": 85,
+      "missing": 0,
+      "unique": 9,
+      "greedy_in_order": 85,
+      "within_100ms": 85,
+      "raw_reversals": 0
+    },
+    {
+      "episode": 162,
+      "pad": 1,
+      "nonzero": 307,
+      "missing": 0,
+      "unique": 24,
+      "greedy_in_order": 307,
+      "within_100ms": 307,
+      "raw_reversals": 0
+    }
+  ]
+}

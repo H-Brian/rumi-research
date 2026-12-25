@@ -12,6 +12,10 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 ## Recent studies
 
+**[Why does the arm keep reaching after you change the instruction?](briefs/instruction-changes.md)** · December 25, 2026. In 16 paired LeRobot tests, a correction just before a batch was accepted left zero old commands. Just after acceptance, 4 to 28 old commands still came out. The scripted policy answered every fresh request correctly.
+
+**[Can a robot tell it’s holding something just by how far its fingers close?](briefs/gripper-contact.md)** · December 25, 2026. Across 162 SO-101 recordings, gripper position beat two more complex ways of estimating fingertip contact. It still flagged 1,657 of 6,633 negative cup frames and missed many contact and release times.
+
 **[Which picture did the robot learn from?](briefs/camera-frame-identity.md)** · December 25, 2026. Two ways of exporting one NERO demonstration passed verification but selected different wrist pictures for the same commands. Preserving both pictures barely changed prediction error in a small offline test.
 
 **[Why did a 102-second robot recording last only 46 seconds?](briefs/reassemble-audio.md)** · December 24, 2026. A LeRobot conversion wrote compressed MP3 bytes as sound samples. We found the pattern at the start of all 447 REASSEMBLE WAVs in that release and tested a [converter fix](studies/reassemble-audio/) on 15 complete files.

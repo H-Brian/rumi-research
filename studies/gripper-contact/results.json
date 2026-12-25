@@ -1,0 +1,720 @@
+{
+  "folds": {
+    "foam": {
+      "episodes": 70,
+      "frames": 21433,
+      "reviewed": 20,
+      "thresholds": {
+        "actual": -25.612472534179688,
+        "request": -25.08116912841797,
+        "gap": 0.30515003204345703
+      },
+      "results": {
+        "no_load": {
+          "tp": 0,
+          "tn": 15819,
+          "fp": 0,
+          "fn": 5614,
+          "ba": 0.5,
+          "fpr": 0.0,
+          "miss": 1.0,
+          "closed_unloaded": 13,
+          "closed_fp": 0
+        },
+        "actual": {
+          "tp": 5355,
+          "tn": 14402,
+          "fp": 1417,
+          "fn": 259,
+          "ba": 0.932145,
+          "fpr": 0.089576,
+          "miss": 0.046135,
+          "closed_unloaded": 13,
+          "closed_fp": 11
+        },
+        "request": {
+          "tp": 5388,
+          "tn": 14483,
+          "fp": 1336,
+          "fn": 226,
+          "ba": 0.937644,
+          "fpr": 0.084455,
+          "miss": 0.040257,
+          "closed_unloaded": 13,
+          "closed_fp": 13
+        },
+        "gap": {
+          "tp": 5057,
+          "tn": 14539,
+          "fp": 1280,
+          "fn": 557,
+          "ba": 0.909934,
+          "fpr": 0.080915,
+          "miss": 0.099216,
+          "closed_unloaded": 13,
+          "closed_fp": 13
+        },
+        "motion_tree": {
+          "tp": 4842,
+          "tn": 14435,
+          "fp": 1384,
+          "fn": 772,
+          "ba": 0.887498,
+          "fpr": 0.08749,
+          "miss": 0.137513,
+          "closed_unloaded": 13,
+          "closed_fp": 8
+        },
+        "combined_tree": {
+          "tp": 5081,
+          "tn": 14904,
+          "fp": 915,
+          "fn": 533,
+          "ba": 0.923608,
+          "fpr": 0.057842,
+          "miss": 0.094941,
+          "closed_unloaded": 13,
+          "closed_fp": 8
+        }
+      },
+      "high_cut": 4.2,
+      "high": {
+        "tp": 2889,
+        "tn": 932,
+        "fp": 572,
+        "fn": 1221,
+        "ba": 0.6613,
+        "fpr": 0.380319,
+        "miss": 0.29708
+      }
+    },
+    "rubber": {
+      "episodes": 72,
+      "frames": 24511,
+      "reviewed": 22,
+      "thresholds": {
+        "actual": -25.401460647583008,
+        "request": -25.08116912841797,
+        "gap": 0.3885688781738281
+      },
+      "results": {
+        "no_load": {
+          "tp": 0,
+          "tn": 18145,
+          "fp": 0,
+          "fn": 6366,
+          "ba": 0.5,
+          "fpr": 0.0,
+          "miss": 1.0,
+          "closed_unloaded": 79,
+          "closed_fp": 0
+        },
+        "actual": {
+          "tp": 6000,
+          "tn": 16791,
+          "fp": 1354,
+          "fn": 366,
+          "ba": 0.933943,
+          "fpr": 0.074621,
+          "miss": 0.057493,
+          "closed_unloaded": 79,
+          "closed_fp": 71
+        },
+        "request": {
+          "tp": 5928,
+          "tn": 16720,
+          "fp": 1425,
+          "fn": 438,
+          "ba": 0.926331,
+          "fpr": 0.078534,
+          "miss": 0.068803,
+          "closed_unloaded": 79,
+          "closed_fp": 79
+        },
+        "gap": {
+          "tp": 4945,
+          "tn": 15992,
+          "fp": 2153,
+          "fn": 1421,
+          "ba": 0.829064,
+          "fpr": 0.118655,
+          "miss": 0.223217,
+          "closed_unloaded": 79,
+          "closed_fp": 79
+        },
+        "motion_tree": {
+          "tp": 5633,
+          "tn": 16863,
+          "fp": 1282,
+          "fn": 733,
+          "ba": 0.907102,
+          "fpr": 0.070653,
+          "miss": 0.115143,
+          "closed_unloaded": 79,
+          "closed_fp": 77
+        },
+        "combined_tree": {
+          "tp": 5170,
+          "tn": 17166,
+          "fp": 979,
+          "fn": 1196,
+          "ba": 0.879086,
+          "fpr": 0.053954,
+          "miss": 0.187873,
+          "closed_unloaded": 79,
+          "closed_fp": 78
+        }
+      },
+      "high_cut": 11.2,
+      "high": {
+        "tp": 0,
+        "tn": 6365,
+        "fp": 1,
+        "fn": 0,
+        "ba": null,
+        "fpr": 0.000157,
+        "miss": null
+      }
+    },
+    "cup": {
+      "episodes": 20,
+      "frames": 8394,
+      "reviewed": 20,
+      "thresholds": {
+        "actual": -25.909427642822266,
+        "request": -26.984127044677734,
+        "gap": 0.30515003204345703
+      },
+      "results": {
+        "no_load": {
+          "tp": 0,
+          "tn": 6633,
+          "fp": 0,
+          "fn": 1761,
+          "ba": 0.5,
+          "fpr": 0.0,
+          "miss": 1.0,
+          "closed_unloaded": 31,
+          "closed_fp": 0
+        },
+        "actual": {
+          "tp": 1730,
+          "tn": 4976,
+          "fp": 1657,
+          "fn": 31,
+          "ba": 0.866292,
+          "fpr": 0.249812,
+          "miss": 0.017604,
+          "closed_unloaded": 31,
+          "closed_fp": 31
+        },
+        "request": {
+          "tp": 1745,
+          "tn": 4767,
+          "fp": 1866,
+          "fn": 16,
+          "ba": 0.854797,
+          "fpr": 0.281321,
+          "miss": 0.009086,
+          "closed_unloaded": 31,
+          "closed_fp": 31
+        },
+        "gap": {
+          "tp": 1659,
+          "tn": 5044,
+          "fp": 1589,
+          "fn": 102,
+          "ba": 0.851259,
+          "fpr": 0.23956,
+          "miss": 0.057922,
+          "closed_unloaded": 31,
+          "closed_fp": 31
+        },
+        "motion_tree": {
+          "tp": 1414,
+          "tn": 4776,
+          "fp": 1857,
+          "fn": 347,
+          "ba": 0.761495,
+          "fpr": 0.279964,
+          "miss": 0.197047,
+          "closed_unloaded": 31,
+          "closed_fp": 31
+        },
+        "combined_tree": {
+          "tp": 1734,
+          "tn": 5069,
+          "fp": 1564,
+          "fn": 27,
+          "ba": 0.874439,
+          "fpr": 0.235791,
+          "miss": 0.015332,
+          "closed_unloaded": 31,
+          "closed_fp": 31
+        }
+      },
+      "high_cut": 5.8,
+      "high": {
+        "tp": 525,
+        "tn": 458,
+        "fp": 27,
+        "fn": 751,
+        "ba": 0.677886,
+        "fpr": 0.05567,
+        "miss": 0.588558
+      }
+    }
+  },
+  "macro_ba": {
+    "no_load": 0.5,
+    "actual": 0.910793,
+    "request": 0.906257,
+    "gap": 0.863419,
+    "motion_tree": 0.852032,
+    "combined_tree": 0.892378
+  },
+  "pooled": {
+    "all": {
+      "no_load": {
+        "tp": 0,
+        "tn": 40597,
+        "fp": 0,
+        "fn": 13741,
+        "ba": 0.5,
+        "fpr": 0.0,
+        "miss": 1.0,
+        "closed_unloaded": 123,
+        "closed_fp": 0,
+        "on": {
+          "matched": 0,
+          "missed": 299,
+          "extra": 0,
+          "median_frames": null,
+          "median_abs_frames": null
+        },
+        "off": {
+          "matched": 0,
+          "missed": 299,
+          "extra": 0,
+          "median_frames": null,
+          "median_abs_frames": null
+        }
+      },
+      "actual": {
+        "tp": 13085,
+        "tn": 36169,
+        "fp": 4428,
+        "fn": 656,
+        "ba": 0.921594,
+        "fpr": 0.109072,
+        "miss": 0.04774,
+        "closed_unloaded": 123,
+        "closed_fp": 113,
+        "on": {
+          "matched": 146,
+          "missed": 153,
+          "extra": 38,
+          "median_frames": -1.0,
+          "median_abs_frames": 2.0
+        },
+        "off": {
+          "matched": 133,
+          "missed": 166,
+          "extra": 59,
+          "median_frames": 1.0,
+          "median_abs_frames": 2.0
+        }
+      },
+      "request": {
+        "tp": 13061,
+        "tn": 35970,
+        "fp": 4627,
+        "fn": 680,
+        "ba": 0.91827,
+        "fpr": 0.113974,
+        "miss": 0.049487,
+        "closed_unloaded": 123,
+        "closed_fp": 123,
+        "on": {
+          "matched": 128,
+          "missed": 171,
+          "extra": 59,
+          "median_frames": -3.0,
+          "median_abs_frames": 4.0
+        },
+        "off": {
+          "matched": 134,
+          "missed": 165,
+          "extra": 60,
+          "median_frames": -1.0,
+          "median_abs_frames": 2.0
+        }
+      },
+      "gap": {
+        "tp": 11661,
+        "tn": 35575,
+        "fp": 5022,
+        "fn": 2080,
+        "ba": 0.862462,
+        "fpr": 0.123704,
+        "miss": 0.151372,
+        "closed_unloaded": 123,
+        "closed_fp": 123,
+        "on": {
+          "matched": 30,
+          "missed": 269,
+          "extra": 234,
+          "median_frames": -4.5,
+          "median_abs_frames": 5.0
+        },
+        "off": {
+          "matched": 91,
+          "missed": 208,
+          "extra": 171,
+          "median_frames": -4.0,
+          "median_abs_frames": 4.0
+        }
+      },
+      "motion_tree": {
+        "tp": 11889,
+        "tn": 36074,
+        "fp": 4523,
+        "fn": 1852,
+        "ba": 0.876904,
+        "fpr": 0.111412,
+        "miss": 0.134779,
+        "closed_unloaded": 123,
+        "closed_fp": 116,
+        "on": {
+          "matched": 149,
+          "missed": 150,
+          "extra": 105,
+          "median_frames": -1.0,
+          "median_abs_frames": 3.0
+        },
+        "off": {
+          "matched": 135,
+          "missed": 164,
+          "extra": 128,
+          "median_frames": 1.0,
+          "median_abs_frames": 3.0
+        }
+      },
+      "combined_tree": {
+        "tp": 11985,
+        "tn": 37139,
+        "fp": 3458,
+        "fn": 1756,
+        "ba": 0.893514,
+        "fpr": 0.085179,
+        "miss": 0.127793,
+        "closed_unloaded": 123,
+        "closed_fp": 117,
+        "on": {
+          "matched": 144,
+          "missed": 155,
+          "extra": 153,
+          "median_frames": -1.0,
+          "median_abs_frames": 3.0
+        },
+        "off": {
+          "matched": 131,
+          "missed": 168,
+          "extra": 167,
+          "median_frames": 1.0,
+          "median_abs_frames": 3.0
+        }
+      }
+    },
+    "reviewed": {
+      "no_load": {
+        "tp": 0,
+        "tn": 18983,
+        "fp": 0,
+        "fn": 5699,
+        "ba": 0.5,
+        "fpr": 0.0,
+        "miss": 1.0,
+        "closed_unloaded": 45,
+        "closed_fp": 0,
+        "on": {
+          "matched": 0,
+          "missed": 158,
+          "extra": 0,
+          "median_frames": null,
+          "median_abs_frames": null
+        },
+        "off": {
+          "matched": 0,
+          "missed": 158,
+          "extra": 0,
+          "median_frames": null,
+          "median_abs_frames": null
+        }
+      },
+      "actual": {
+        "tp": 5262,
+        "tn": 15207,
+        "fp": 3776,
+        "fn": 437,
+        "ba": 0.862203,
+        "fpr": 0.198915,
+        "miss": 0.07668,
+        "closed_unloaded": 45,
+        "closed_fp": 45,
+        "on": {
+          "matched": 52,
+          "missed": 106,
+          "extra": 33,
+          "median_frames": -1.0,
+          "median_abs_frames": 2.0
+        },
+        "off": {
+          "matched": 44,
+          "missed": 114,
+          "extra": 47,
+          "median_frames": 0.0,
+          "median_abs_frames": 1.0
+        }
+      },
+      "request": {
+        "tp": 5248,
+        "tn": 15069,
+        "fp": 3914,
+        "fn": 451,
+        "ba": 0.857339,
+        "fpr": 0.206184,
+        "miss": 0.079137,
+        "closed_unloaded": 45,
+        "closed_fp": 45,
+        "on": {
+          "matched": 48,
+          "missed": 110,
+          "extra": 39,
+          "median_frames": -3.0,
+          "median_abs_frames": 4.0
+        },
+        "off": {
+          "matched": 42,
+          "missed": 116,
+          "extra": 51,
+          "median_frames": -1.0,
+          "median_abs_frames": 2.0
+        }
+      },
+      "gap": {
+        "tp": 4385,
+        "tn": 15193,
+        "fp": 3790,
+        "fn": 1314,
+        "ba": 0.78489,
+        "fpr": 0.199652,
+        "miss": 0.230567,
+        "closed_unloaded": 45,
+        "closed_fp": 45,
+        "on": {
+          "matched": 6,
+          "missed": 152,
+          "extra": 158,
+          "median_frames": -1.5,
+          "median_abs_frames": 3.0
+        },
+        "off": {
+          "matched": 35,
+          "missed": 123,
+          "extra": 126,
+          "median_frames": -4.0,
+          "median_abs_frames": 4.0
+        }
+      },
+      "motion_tree": {
+        "tp": 4762,
+        "tn": 15167,
+        "fp": 3816,
+        "fn": 937,
+        "ba": 0.817282,
+        "fpr": 0.201022,
+        "miss": 0.164415,
+        "closed_unloaded": 45,
+        "closed_fp": 45,
+        "on": {
+          "matched": 55,
+          "missed": 103,
+          "extra": 78,
+          "median_frames": -2.0,
+          "median_abs_frames": 3.0
+        },
+        "off": {
+          "matched": 47,
+          "missed": 111,
+          "extra": 93,
+          "median_frames": 1.0,
+          "median_abs_frames": 2.0
+        }
+      },
+      "combined_tree": {
+        "tp": 4300,
+        "tn": 16165,
+        "fp": 2818,
+        "fn": 1399,
+        "ba": 0.803035,
+        "fpr": 0.148449,
+        "miss": 0.245482,
+        "closed_unloaded": 45,
+        "closed_fp": 45,
+        "on": {
+          "matched": 55,
+          "missed": 103,
+          "extra": 129,
+          "median_frames": -2.0,
+          "median_abs_frames": 3.0
+        },
+        "off": {
+          "matched": 46,
+          "missed": 112,
+          "extra": 138,
+          "median_frames": 1.0,
+          "median_abs_frames": 2.0
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "0.5": {
+      "no_load": {
+        "tp": 0,
+        "tn": 40443,
+        "fp": 0,
+        "fn": 13895,
+        "ba": 0.5,
+        "fpr": 0.0,
+        "miss": 1.0,
+        "closed_unloaded": 108,
+        "closed_fp": 0
+      },
+      "actual": {
+        "tp": 13211,
+        "tn": 36141,
+        "fp": 4302,
+        "fn": 684,
+        "ba": 0.922201,
+        "fpr": 0.106372,
+        "miss": 0.049226,
+        "closed_unloaded": 108,
+        "closed_fp": 98
+      },
+      "request": {
+        "tp": 13186,
+        "tn": 35941,
+        "fp": 4502,
+        "fn": 709,
+        "ba": 0.918829,
+        "fpr": 0.111317,
+        "miss": 0.051026,
+        "closed_unloaded": 108,
+        "closed_fp": 108
+      },
+      "gap": {
+        "tp": 11766,
+        "tn": 35526,
+        "fp": 4917,
+        "fn": 2129,
+        "ba": 0.8626,
+        "fpr": 0.121579,
+        "miss": 0.153221,
+        "closed_unloaded": 108,
+        "closed_fp": 108
+      },
+      "motion_tree": {
+        "tp": 11990,
+        "tn": 36021,
+        "fp": 4422,
+        "fn": 1905,
+        "ba": 0.876781,
+        "fpr": 0.109339,
+        "miss": 0.1371,
+        "closed_unloaded": 108,
+        "closed_fp": 102
+      },
+      "combined_tree": {
+        "tp": 12111,
+        "tn": 37111,
+        "fp": 3332,
+        "fn": 1784,
+        "ba": 0.89461,
+        "fpr": 0.082388,
+        "miss": 0.128392,
+        "closed_unloaded": 108,
+        "closed_fp": 103
+      }
+    },
+    "2.0": {
+      "no_load": {
+        "tp": 0,
+        "tn": 42072,
+        "fp": 0,
+        "fn": 12266,
+        "ba": 0.5,
+        "fpr": 0.0,
+        "miss": 1.0,
+        "closed_unloaded": 277,
+        "closed_fp": 0
+      },
+      "actual": {
+        "tp": 11944,
+        "tn": 36503,
+        "fp": 5569,
+        "fn": 322,
+        "ba": 0.92069,
+        "fpr": 0.132368,
+        "miss": 0.026251,
+        "closed_unloaded": 277,
+        "closed_fp": 267
+      },
+      "request": {
+        "tp": 11925,
+        "tn": 36309,
+        "fp": 5763,
+        "fn": 341,
+        "ba": 0.91761,
+        "fpr": 0.136979,
+        "miss": 0.0278,
+        "closed_unloaded": 277,
+        "closed_fp": 277
+      },
+      "gap": {
+        "tp": 10766,
+        "tn": 36155,
+        "fp": 5917,
+        "fn": 1500,
+        "ba": 0.868535,
+        "fpr": 0.14064,
+        "miss": 0.122289,
+        "closed_unloaded": 277,
+        "closed_fp": 277
+      },
+      "motion_tree": {
+        "tp": 11005,
+        "tn": 36665,
+        "fp": 5407,
+        "fn": 1261,
+        "ba": 0.884339,
+        "fpr": 0.128518,
+        "miss": 0.102805,
+        "closed_unloaded": 277,
+        "closed_fp": 267
+      },
+      "combined_tree": {
+        "tp": 10978,
+        "tn": 37607,
+        "fp": 4465,
+        "fn": 1288,
+        "ba": 0.894433,
+        "fpr": 0.106128,
+        "miss": 0.105006,
+        "closed_unloaded": 277,
+        "closed_fp": 268
+      }
+    }
+  }
+}

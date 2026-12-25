@@ -1,0 +1,391 @@
+{
+  "pairs": [
+    {
+      "mode": "guided",
+      "size": 12,
+      "refill": 4,
+      "new_delay": 0,
+      "before": {
+        "old": 0,
+        "first_new_tick": 0,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 8,
+        "first_new_tick": 8,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 8
+      }
+    },
+    {
+      "mode": "guided",
+      "size": 12,
+      "refill": 4,
+      "new_delay": 2,
+      "before": {
+        "old": 0,
+        "first_new_tick": 2,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 10,
+        "first_new_tick": 10,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 10
+      }
+    },
+    {
+      "mode": "guided",
+      "size": 12,
+      "refill": 8,
+      "new_delay": 0,
+      "before": {
+        "old": 0,
+        "first_new_tick": 0,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 4,
+        "first_new_tick": 4,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 4
+      }
+    },
+    {
+      "mode": "guided",
+      "size": 12,
+      "refill": 8,
+      "new_delay": 2,
+      "before": {
+        "old": 0,
+        "first_new_tick": 2,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 6,
+        "first_new_tick": 6,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 6
+      }
+    },
+    {
+      "mode": "guided",
+      "size": 20,
+      "refill": 4,
+      "new_delay": 0,
+      "before": {
+        "old": 0,
+        "first_new_tick": 0,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 16,
+        "first_new_tick": 16,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 16
+      }
+    },
+    {
+      "mode": "guided",
+      "size": 20,
+      "refill": 4,
+      "new_delay": 2,
+      "before": {
+        "old": 0,
+        "first_new_tick": 2,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 18,
+        "first_new_tick": 18,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 18
+      }
+    },
+    {
+      "mode": "guided",
+      "size": 20,
+      "refill": 8,
+      "new_delay": 0,
+      "before": {
+        "old": 0,
+        "first_new_tick": 0,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 12,
+        "first_new_tick": 12,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 12
+      }
+    },
+    {
+      "mode": "guided",
+      "size": 20,
+      "refill": 8,
+      "new_delay": 2,
+      "before": {
+        "old": 0,
+        "first_new_tick": 2,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 14,
+        "first_new_tick": 14,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 14
+      }
+    },
+    {
+      "mode": "append",
+      "size": 12,
+      "refill": 4,
+      "new_delay": 0,
+      "before": {
+        "old": 0,
+        "first_new_tick": 0,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 16,
+        "first_new_tick": 16,
+        "first_correct": true,
+        "from_first_prediction": 4,
+        "from_second_prediction": 12
+      }
+    },
+    {
+      "mode": "append",
+      "size": 12,
+      "refill": 4,
+      "new_delay": 2,
+      "before": {
+        "old": 0,
+        "first_new_tick": 2,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 16,
+        "first_new_tick": 16,
+        "first_correct": true,
+        "from_first_prediction": 4,
+        "from_second_prediction": 12
+      }
+    },
+    {
+      "mode": "append",
+      "size": 12,
+      "refill": 8,
+      "new_delay": 0,
+      "before": {
+        "old": 0,
+        "first_new_tick": 0,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 20,
+        "first_new_tick": 20,
+        "first_correct": true,
+        "from_first_prediction": 8,
+        "from_second_prediction": 12
+      }
+    },
+    {
+      "mode": "append",
+      "size": 12,
+      "refill": 8,
+      "new_delay": 2,
+      "before": {
+        "old": 0,
+        "first_new_tick": 2,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 20,
+        "first_new_tick": 20,
+        "first_correct": true,
+        "from_first_prediction": 8,
+        "from_second_prediction": 12
+      }
+    },
+    {
+      "mode": "append",
+      "size": 20,
+      "refill": 4,
+      "new_delay": 0,
+      "before": {
+        "old": 0,
+        "first_new_tick": 0,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 24,
+        "first_new_tick": 24,
+        "first_correct": true,
+        "from_first_prediction": 4,
+        "from_second_prediction": 20
+      }
+    },
+    {
+      "mode": "append",
+      "size": 20,
+      "refill": 4,
+      "new_delay": 2,
+      "before": {
+        "old": 0,
+        "first_new_tick": 2,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 24,
+        "first_new_tick": 24,
+        "first_correct": true,
+        "from_first_prediction": 4,
+        "from_second_prediction": 20
+      }
+    },
+    {
+      "mode": "append",
+      "size": 20,
+      "refill": 8,
+      "new_delay": 0,
+      "before": {
+        "old": 0,
+        "first_new_tick": 0,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 28,
+        "first_new_tick": 28,
+        "first_correct": true,
+        "from_first_prediction": 8,
+        "from_second_prediction": 20
+      }
+    },
+    {
+      "mode": "append",
+      "size": 20,
+      "refill": 8,
+      "new_delay": 2,
+      "before": {
+        "old": 0,
+        "first_new_tick": 2,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      },
+      "after": {
+        "old": 28,
+        "first_new_tick": 28,
+        "first_correct": true,
+        "from_first_prediction": 8,
+        "from_second_prediction": 20
+      }
+    }
+  ],
+  "controls": {
+    "guided": {
+      "no_change": {
+        "unchanged_ticks": 5,
+        "hold": false
+      },
+      "reverse": {
+        "old": 10,
+        "first_new_tick": 10,
+        "first_correct": true,
+        "from_first_prediction": 0,
+        "from_second_prediction": 10
+      },
+      "wrong": {
+        "old": 0,
+        "first_new_tick": 2,
+        "first_correct": false,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      }
+    },
+    "append": {
+      "no_change": {
+        "unchanged_ticks": 5,
+        "hold": false
+      },
+      "reverse": {
+        "old": 16,
+        "first_new_tick": 16,
+        "first_correct": true,
+        "from_first_prediction": 4,
+        "from_second_prediction": 12
+      },
+      "wrong": {
+        "old": 0,
+        "first_new_tick": 2,
+        "first_correct": false,
+        "from_first_prediction": 0,
+        "from_second_prediction": 0
+      }
+    },
+    "sync_old": {
+      "during": 1,
+      "between": 0
+    }
+  },
+  "repeat_identical": true,
+  "replay": {
+    "12": {
+      "guided_before": 8,
+      "guided_after": 0,
+      "guided_matched_wait": 2,
+      "append_before": 8,
+      "append_after": 0,
+      "append_matched_wait": 0,
+      "immediate": true
+    },
+    "24": {
+      "guided_before": 8,
+      "guided_after": 3,
+      "guided_matched_wait": 8,
+      "append_before": 8,
+      "append_after": 0,
+      "append_matched_wait": 2,
+      "immediate": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "both": 88,
+  "closed_episodes": 35,
+  "closed_far_fp": 38,
+  "closed_far_frames": 39,
+  "closed_fp": 113,
+  "closed_frames": 123,
+  "complete_intervals": 299,
+  "far_fp": 3335,
+  "far_fp_episodes": 51,
+  "far_frames": 38016,
+  "longest_eligible": 156,
+  "off": 115,
+  "on": 117,
+  "one_row_intervals": 49
+}

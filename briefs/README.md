@@ -4,6 +4,18 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [Why does the arm keep reaching after you change the instruction?](instruction-changes.md)
+
+A robot can get the new instruction right and still send commands for the old one. In a controlled software test, timing alone changed how many old commands got through.
+
+*LeRobot software test and simulated motion*
+
+## [Can a robot tell it’s holding something just by how far its fingers close?](gripper-contact.md)
+
+A closed gripper is a useful clue. In 20 recordings of a robot handling a cup, the fingers looked closed on about a quarter of the frames where the sensors fell short of our two-finger pressure threshold.
+
+*Public SO-101 recordings and offline models*
+
 ## [Which picture did the robot learn from?](camera-frame-identity.md)
 
 Two exports passed their checks but paired different wrist pictures with the same commands. We traced the difference through training and tested whether it changed the model’s predictions.
