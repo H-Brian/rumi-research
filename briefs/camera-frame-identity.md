@@ -2,7 +2,7 @@
 
 *Rumi Robotics · December 25, 2026 · Published recordings and offline models*
 
-A robot’s wrist camera takes one picture just before the fingers close and another as they close. If a training example pairs the wrong picture with the command, a robot could learn to close too early. That is the risk we wanted to test. We did not measure a failed grasp.
+Imagine a robot’s wrist camera taking one picture just before the fingers close and another as they close. If a training example pairs the wrong picture with the command, a robot could learn to close too early. That is the risk we wanted to test. We did not measure a failed grasp.
 
 In [Onol’s NERO cup recordings](https://huggingface.co/datasets/Onol/nero-raw-cup-policy), the publisher had already flagged a repeated timestamp in demonstration 007 and supplied a clock correction. We followed two different pictures with that timestamp through the publisher’s two ways of building a training dataset.
 
@@ -27,6 +27,10 @@ We trained a small model to predict commands 200 milliseconds ahead using a wris
 Across **8,705 predictions**, preserving both pictures changed average prediction error by less than **0.001%** against either original path. A model using joint positions alone did slightly better. A second method chose the most similar training picture and copied its later command. It chose demonstration 007 on 326 occasions, but never chose an affected row. All 8,705 command choices stayed the same.
 
 This was one known case in one batch. We have no evidence here of a change in physical pickup success or of the effect on a larger model.
+
+## Did it happen elsewhere?
+
+We checked [13 additional recordings from eight collections](../studies/camera-frame-identity/follow-up/). Across 20,942 images, no camera reused a timestamp within a recording. We could also run both readers on five of those recordings. They agreed on all 10,731 picture requests before video compression. The same test caught the two disputed rows in demonstration 007. We chose small files, so we cannot say how common the problem is.
 
 ## What a builder can check
 

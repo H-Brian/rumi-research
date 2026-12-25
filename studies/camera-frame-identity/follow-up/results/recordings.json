@@ -1,0 +1,223 @@
+[
+  {
+    "source_index": 0,
+    "repo": "Onol/nero-raw-cup",
+    "counts": {
+      "streams": 3,
+      "images": 1338,
+      "usable_headers": 1338,
+      "pairs": 1335,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 1,
+    "repo": "Onol/nero-raw-pipet",
+    "counts": {
+      "streams": 3,
+      "images": 1432,
+      "usable_headers": 1432,
+      "pairs": 1429,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 2,
+    "repo": "Onol/nero-raw-pipetting",
+    "counts": {
+      "streams": 3,
+      "images": 2945,
+      "usable_headers": 2945,
+      "pairs": 2942,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 3,
+    "repo": "Onol/nero-raw-plate",
+    "counts": {
+      "streams": 3,
+      "images": 2709,
+      "usable_headers": 2709,
+      "pairs": 2706,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 4,
+    "repo": "Onol/nero-raw-tong",
+    "counts": {
+      "streams": 3,
+      "images": 2223,
+      "usable_headers": 2223,
+      "pairs": 2220,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 5,
+    "repo": "BitRobot/2026-humanoid-ikea-assembly-challenge",
+    "counts": {
+      "streams": 3,
+      "images": 510,
+      "usable_headers": 510,
+      "pairs": 507,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 6,
+    "repo": "BitRobot/2026-humanoid-ikea-assembly-challenge",
+    "counts": {
+      "streams": 3,
+      "images": 1560,
+      "usable_headers": 1560,
+      "pairs": 1557,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 7,
+    "repo": "danielkha/VLA_pick_and_place",
+    "counts": {
+      "streams": 3,
+      "images": 792,
+      "usable_headers": 792,
+      "pairs": 789,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 8,
+    "repo": "danielkha/VLA_pick_and_place",
+    "counts": {
+      "streams": 3,
+      "images": 799,
+      "usable_headers": 799,
+      "pairs": 796,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 9,
+    "repo": "danielkha/VLA_pick_and_place",
+    "counts": {
+      "streams": 3,
+      "images": 818,
+      "usable_headers": 818,
+      "pairs": 815,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 10,
+    "repo": "cdcaffee/galaxea-r1-lite-stack-cup-2",
+    "counts": {
+      "streams": 4,
+      "images": 1851,
+      "usable_headers": 1851,
+      "pairs": 1847,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 11,
+    "repo": "cdcaffee/galaxea-r1-lite-stack-cup-2",
+    "counts": {
+      "streams": 4,
+      "images": 1972,
+      "usable_headers": 1972,
+      "pairs": 1968,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  },
+  {
+    "source_index": 12,
+    "repo": "cdcaffee/galaxea-r1-lite-stack-cup-2",
+    "counts": {
+      "streams": 4,
+      "images": 1993,
+      "usable_headers": 1993,
+      "pairs": 1989,
+      "same_log_groups": 0,
+      "same_header_groups": 0,
+      "images_in_header_groups": 0,
+      "adjacent_ties": 0,
+      "reversed_headers": 0,
+      "adjacent_same_payload": 0,
+      "ties_with_different_pictures": 0
+    }
+  }
+]

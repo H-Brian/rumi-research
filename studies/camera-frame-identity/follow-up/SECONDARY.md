@@ -1,0 +1,3 @@
+# Source selection control
+
+Added after observing zero image timestamp ties in the fixed 13-recording screen. Run the archived NERO Cup Policy aligner on the five new NERO recordings, once per recording. Compare the actual RGB arrays sent to PNG storage against pixels yielded by the streaming reader on every eligible training row. Intercept the PNG save to keep just pixel fingerprints. Use the original 30 Hz nearest settings and discard no eligible rows in segments of 30 or more. Do not adjust tolerances if alignment fails. Require the known episode to be detected as a positive control. This extra analysis tests image selection only. It is not a second full dataset conversion or a test of those recordings' own release software.

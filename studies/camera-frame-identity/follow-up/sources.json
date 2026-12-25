@@ -1,0 +1,1205 @@
+{
+  "files": [
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_014/bag/bag_0.mcap",
+      "size": 110637632,
+      "sha256": "71dfb6fadde46404b2bfcd9c18683c2bfc4bdc1ab24dc823c5f3eeb56c9d675a"
+    },
+    {
+      "repo": "Onol/nero-raw-pipet",
+      "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+      "path": "archives/20261009T024801Z-9caaa519ae/raw/episode_006/bag/bag_0.mcap",
+      "size": 248509889,
+      "sha256": "8f03665597e3d470d146f52c39ec47d770068bb4e838b988d40485ee873a5ea8"
+    },
+    {
+      "repo": "Onol/nero-raw-pipetting",
+      "revision": "3614feb9eaa64bdf404b26844c1a1418a5749ce6",
+      "path": "archives/20261015T113534Z-66377eb203/raw/episode_003/bag/bag_0.mcap",
+      "size": 501377309,
+      "sha256": "a5069a0d2fe4f0794ac83c55bb0f63740cd3f42ce875afd557edb30a8253d9f9"
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_004/bag/bag_0.mcap",
+      "size": 298726491,
+      "sha256": "94021f962661380333c142936a499c61b95dc9dc822b6284774100472f1eb702"
+    },
+    {
+      "repo": "Onol/nero-raw-tong",
+      "revision": "403601797c2311396bb7c2ee8755a1057e99f225",
+      "path": "archives/20261021T070457Z-84986d3435/raw/episode_001/bag/bag_0.mcap",
+      "size": 247237630,
+      "sha256": "8bd1f0c2b6bf56a1c13edcf2556300486fbee15d488cbf2440f309289e303953"
+    },
+    {
+      "repo": "BitRobot/2026-humanoid-ikea-assembly-challenge",
+      "revision": "5278c4d81d7d675b99dddc2ecfcb8d30af64fbca",
+      "path": "episode_2026-05-08_10-45-40/episode_0001/episode_0001.mcap",
+      "size": 40655624,
+      "sha256": "4bfd80d0d71f65b3c713c9752f6c9105c870c057e8e0a5fc2d73f8aa1761f677"
+    },
+    {
+      "repo": "BitRobot/2026-humanoid-ikea-assembly-challenge",
+      "revision": "5278c4d81d7d675b99dddc2ecfcb8d30af64fbca",
+      "path": "episode_2026-05-08_15-04-52/episode_0001/episode_0001.mcap",
+      "size": 113916122,
+      "sha256": "eb357696de7fd58b9d3139350e263b606a2179d8e0f752d237e9768ed7cfeb71"
+    },
+    {
+      "repo": "danielkha/VLA_pick_and_place",
+      "revision": "972d74545c0d636177c8c39fda5ee59fafc193b3",
+      "path": "grasp_bottle/garmi_demo_132/garmi_demo_132_0.mcap",
+      "size": 225610145,
+      "sha256": "3fcf6e6976e0ca8dcc8339911fbf3e010b1cc6bde2b6e6f2c17e8b4a5f332a7f"
+    },
+    {
+      "repo": "danielkha/VLA_pick_and_place",
+      "revision": "972d74545c0d636177c8c39fda5ee59fafc193b3",
+      "path": "grasp_bottle/garmi_demo_151/garmi_demo_151_0.mcap",
+      "size": 231135254,
+      "sha256": "eaad12e7209b4c0556867ef56607b595a22397db2208d383eb4c568b1638281a"
+    },
+    {
+      "repo": "danielkha/VLA_pick_and_place",
+      "revision": "972d74545c0d636177c8c39fda5ee59fafc193b3",
+      "path": "grasp_bottle/garmi_demo_214/garmi_demo_214_0.mcap",
+      "size": 236012372,
+      "sha256": "f44307ef0887c581108616df2c2dff0a2d731e7de44f0328be7f1b8eab2efefe"
+    },
+    {
+      "repo": "cdcaffee/galaxea-r1-lite-stack-cup-2",
+      "revision": "8fd1de9d7a6c052e7d7242db0323d102bf19c499",
+      "path": "raw/20261103/R2026B63T0A9900010_20261103184840890_RAW/R2026B63T0A9900010_20261103184840890_RAW.mcap",
+      "size": 447438581,
+      "sha256": "46eed9b6a1b9342af6fbed0589a2568853df77d2b636d33c47e3ebaf53dd925b"
+    },
+    {
+      "repo": "cdcaffee/galaxea-r1-lite-stack-cup-2",
+      "revision": "8fd1de9d7a6c052e7d7242db0323d102bf19c499",
+      "path": "raw/20261103/R2026B63T0A9900010_20261103184723650_RAW/R2026B63T0A9900010_20261103184723650_RAW.mcap",
+      "size": 487500614,
+      "sha256": "e5fc71740f886aa20ae145d893447121261ac4838ca393c72d3594cbffb93a79"
+    },
+    {
+      "repo": "cdcaffee/galaxea-r1-lite-stack-cup-2",
+      "revision": "8fd1de9d7a6c052e7d7242db0323d102bf19c499",
+      "path": "raw/20261103/R2026B63T0A9900010_20261103183708185_RAW/R2026B63T0A9900010_20261103183708185_RAW.mcap",
+      "size": 491257540,
+      "sha256": "7740cfeebc94cf6b959a7a0d89458d8e9df7cc82915cb989cba47ddf3dc76041"
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_004/metadata.json",
+      "sha256": "39690c403fb8ff55c27216d80fa23fa68d0595b92acff127134f64328eca8e3f",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_004/bag/bag_0.mcap",
+        "size": 917981921,
+        "sha256": "cd7874d4d84e019c6b5125a74a995924d5608bbba339db7ed5fec63644ac4b6c"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_005/metadata.json",
+      "sha256": "14c41779b3dea9767083828d33e1d03604f4531ddcb8ddc50d30361a23723706",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_005/bag/bag_0.mcap",
+        "size": 948702364,
+        "sha256": "ce874e756231a2dcae2f2d62d0c441dbc6dc848e56aa052bf337146ccd3708f4"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_006/metadata.json",
+      "sha256": "da6b515b3c70cc6f6df1676b9b53366707347ca1dc8de08628e4e67bca4fd081",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_006/bag/bag_0.mcap",
+        "size": 1115512159,
+        "sha256": "6b2d8f4fc287bc0e483290a6cb95a06d7fb5b05e51b36e8777b28571f3cdb87e"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_007/metadata.json",
+      "sha256": "2b8560530bd3a578a0085b70e6acba670d2601822c0f7f4ad64a982460f6cb8b",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_007/bag/bag_0.mcap",
+        "size": 993233594,
+        "sha256": "0bdaca96f70a48200d22533a6b27e3c3a1dda1adb3c0dc4d8509a24642dd097a"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_008/metadata.json",
+      "sha256": "87df5417084384ca1cdb9b6e2115f2d5abe5fb4d7cf7267b6ba26be90f20a7ba",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_008/bag/bag_0.mcap",
+        "size": 808779046,
+        "sha256": "0660bcb90846cffe18069edf0816084a6ab6948afa1e672578bba499f40c7ee8"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_009/metadata.json",
+      "sha256": "5b8211abf8419bcd36f5289d9403ab4c4e2575f65ddd5d84b4b7696652346ecd",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_009/bag/bag_0.mcap",
+        "size": 924603977,
+        "sha256": "e2f11d0dd757c792432e725fc221982bf3141ec02a1d06633165daaad8612e56"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_010/metadata.json",
+      "sha256": "7b7a76602238b3f9e6a79b11c45928ad9b87ae9b12b8114a28dfeaf1174e05db",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_010/bag/bag_0.mcap",
+        "size": 983595071,
+        "sha256": "08244c629aae0bd0911787283043fc6d45bcedaaaf6e2bdb7d3cbe94338b7a70"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_011/metadata.json",
+      "sha256": "ad39263ca6fd494365994d91fb45577617eb3a490aa3fb6c188142d6e9f35039",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_011/bag/bag_0.mcap",
+        "size": 877222062,
+        "sha256": "fa22cfaa3a068d94907a657a44c5547e713a58470dbf2bc80333cd824f2d533f"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_012/metadata.json",
+      "sha256": "f88b78344454ba389ce7856b7d5a7bdce2074a63c9a63e67a6ba800582316821",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_012/bag/bag_0.mcap",
+        "size": 881263518,
+        "sha256": "02edd253a94bb5ae6efbd5e1a921a95580befe0848ea1e2e691f6c01f0302c40"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_013/metadata.json",
+      "sha256": "b75f766125351fc6f4dd55608e63e8506d6917a269f3d72f93d133d22c6cca42",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_013/bag/bag_0.mcap",
+        "size": 912869910,
+        "sha256": "82ec89e2fc98cd0bdcd573ebecbb492a26e88250b000a530230f01d823eaeb5f"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_014/metadata.json",
+      "sha256": "2dd0877be3ec2e6ca4edbd4b1c1aa5aa18ff06aedced0976919cccd26da92dcf",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_014/bag/bag_0.mcap",
+        "size": 776689765,
+        "sha256": "7287cf73cead30982fd785031cbe0b072701a151e6a933ae180df9478ad84c63"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_015/metadata.json",
+      "sha256": "590c9755b3299d696870bab1aa9369a22d259acb992db886cdb3a1c8db14cbde",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_015/bag/bag_0.mcap",
+        "size": 832261229,
+        "sha256": "0193aa7b9c645a360d7658411f4065a135545be236c9ab892d71894ac5903190"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_017/metadata.json",
+      "sha256": "7faa1fcf3b59dedafd863267860ffc842433d008ac041f88355aab8b86b0db2a",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_017/bag/bag_0.mcap",
+        "size": 835783033,
+        "sha256": "415d47e11d12f0837f894d813084d38fbbfa809296289513d8b1ae5de6ca72aa"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_018/metadata.json",
+      "sha256": "86b5f9053787b8a9e16ec4c50436f224c67a54bf6e59f8892c7d757273e5ca97",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_018/bag/bag_0.mcap",
+        "size": 839467848,
+        "sha256": "9b98c2fb628aa953d433e410cad69c6324631a2260e7cc58f9b0ddc435a17e96"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_019/metadata.json",
+      "sha256": "d7a2d5325b27ab5b91b0b3a8e7e67a3ebe7469b593a6581c8cf91c8e7c954e42",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_019/bag/bag_0.mcap",
+        "size": 852641039,
+        "sha256": "39777858f38508a71d85a9cb47a389db5ff102d6bd601dcd3fcdf3395b135fd1"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_020/metadata.json",
+      "sha256": "80cec5aa18f0e09347b57129228092b316101bf44cef580d5038c64473047caa",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_020/bag/bag_0.mcap",
+        "size": 852822913,
+        "sha256": "b0b89c922ba08bb8a5970ea3cacfcaa38a5336414e59f19ead43b2bb8b57ae64"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_021/metadata.json",
+      "sha256": "191fe57b85d078dd8c772981e220a2320207be6e3e3f6a94aaf7380f5531fbd7",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_021/bag/bag_0.mcap",
+        "size": 877000765,
+        "sha256": "cd2b2f15cd58bf952a786260146eea14b3a5a27a38aca79ffd8142e38b88ccd8"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_023/metadata.json",
+      "sha256": "0a885647383fa949043feb732bca3aefe40cdbeed769cb01d276c7596f752a1e",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_023/bag/bag_0.mcap",
+        "size": 891032808,
+        "sha256": "9deca5d6050d2015a3fca7387531a036aaa4643a6f4d532cac892802a33b96bd"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_024/metadata.json",
+      "sha256": "3a925a0c6c085152233696b5ed4166e0d47e911b469adecdf52b3832de75fc14",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_024/bag/bag_0.mcap",
+        "size": 878369501,
+        "sha256": "2e119063d17481905fcfcdadbd1b7346a832ad63c0b06f070362a48081b4b122"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_025/metadata.json",
+      "sha256": "8e8b903dcecc8f0358aaa0f1e0c2e9c2422999b22d529d703bf404b5b793d954",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_025/bag/bag_0.mcap",
+        "size": 892477924,
+        "sha256": "8e373724726affc8f578495cbf53c23792dc9363b28b4e25a125df6fbecf2910"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_026/metadata.json",
+      "sha256": "7768e04f5fcd63708bc6ee36b913d996de285f3ae4e7ec4913d275766960b294",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_026/bag/bag_0.mcap",
+        "size": 943183459,
+        "sha256": "90b3573d7454c16a84e668f07c23c9d6dc913e865f7f9003a4c0a9f2ced11821"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_027/metadata.json",
+      "sha256": "8d74f81f7303aa8cb8eb3fe40f97f8b53713875960472e7a49596169fa1ff470",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_027/bag/bag_0.mcap",
+        "size": 839836667,
+        "sha256": "c9a2678626a9fe7af13b8e309b9850afbb14fa4c927f89a2e6c8dbb6ca0684a4"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_028/metadata.json",
+      "sha256": "1e0f1b1bc4275a627ee175c5bed921ecadfd5a99ea3d94a99ddbf98d361ccab0",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_028/bag/bag_0.mcap",
+        "size": 1035634991,
+        "sha256": "cda91a37e584488d929145e2335ea4249c7604ffa0052f23bf5c249af5ed4a12"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_029/metadata.json",
+      "sha256": "6fed2a73c91af7a087e20f7f4d18a88fcfd3424bb8daf22a5dccda6b18c1a17b",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_029/bag/bag_0.mcap",
+        "size": 883119741,
+        "sha256": "487e229eed538c1295dc7f2e93cdb061ab27a5cc0c6b6adc21d1481f15c0bf00"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_030/metadata.json",
+      "sha256": "70959f6ceb83841a88265076ef016517869f0448c20ca7c11c32a978821c724b",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_030/bag/bag_0.mcap",
+        "size": 931658835,
+        "sha256": "fa7d9f5482ac046b3334457670b0bef1d7718a99741821c8187ac04cf4514b2f"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_031/metadata.json",
+      "sha256": "a40c32bb522fd05584d96f222856dbdefaa59960cedeaf1af6767e1a040e06e8",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_031/bag/bag_0.mcap",
+        "size": 868534861,
+        "sha256": "54ca265ef14af5e2ec8e6cfa809bc0b385b8e474bd33f43e70615eadf91ff378"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_032/metadata.json",
+      "sha256": "78af0181a567a72143ed4438a3249d539840286a411770ca7009f472fa14ad80",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_032/bag/bag_0.mcap",
+        "size": 779126007,
+        "sha256": "a0a08c716052b7525426650b8f6183c598934e15253125e06897a6fa59438e3a"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_033/metadata.json",
+      "sha256": "ccbe2c99e5060dcb1004b3c302066d6d980d456ec48d13c26078991ebebfabd6",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_033/bag/bag_0.mcap",
+        "size": 808178261,
+        "sha256": "0d3193acca3d113f5999918de97f26e607f474b36b7d6c19d490e3e0b70c4537"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_034/metadata.json",
+      "sha256": "2de5f4d6d2d8db93531c9160d396fa19661fb7de34206f6db90132a35a371df4",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_034/bag/bag_0.mcap",
+        "size": 789468582,
+        "sha256": "131dbd2ef7bfcc1408e55a7507767febd955fe103dd41338221319554e4b9441"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_036/metadata.json",
+      "sha256": "cb8e03b78f9e7feefa6fe9ee850b61279b6c978a819a250c9757915cdaf7cd2f",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T083102Z-fbc4aa119d/raw/episode_036/bag/bag_0.mcap",
+        "size": 867933069,
+        "sha256": "a898365402fd6a2a957bc7d02415a4529dda67316313aefcd964032771a2221c"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_004/metadata.json",
+      "sha256": "9b5044011e99aefd79ece6b7f89c7ea49016c245783485a62901488900a0fe96",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_004/bag/bag_0.mcap",
+        "size": 131245844,
+        "sha256": "3e70023c2c5bdc2d645fdbbf1b1a090a6b3329320de66299b640b53095916383"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_005/metadata.json",
+      "sha256": "7112075098fec17c5aa7bc1f633a2551b65c2960da84b058b2c506f5974ea100",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_005/bag/bag_0.mcap",
+        "size": 133771060,
+        "sha256": "f45cef088bcffa544c159b2baca222a7aae6c0677dd42ddfbb909c4247ca3d36"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_006/metadata.json",
+      "sha256": "59c7f9deaa7b1726f5f60b0038b47bd69d7823fc35890723402781b7e6b6b6f3",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_006/bag/bag_0.mcap",
+        "size": 158483180,
+        "sha256": "8c891c8317499d15e278a29d86063f276274c4459349d8e22f82790005370bab"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_007/metadata.json",
+      "sha256": "abd81c037a63f8e421117ead897313a7aa6e3885eea09428dcae6bb1265abeb1",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_007/bag/bag_0.mcap",
+        "size": 141112696,
+        "sha256": "8d5f31668ef9d4c42c2257dc2a8d91e8d47df4a54011065bb6569609e447b934"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_008/metadata.json",
+      "sha256": "7230c87a68c9061f8715322d69ac29a9af2e0e3644c9ed65e12a3a523afd4518",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_008/bag/bag_0.mcap",
+        "size": 113764621,
+        "sha256": "189effa4dbf9815998c03f26126ecbe340a749b2db9c945a3924239ced81c34c"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_009/metadata.json",
+      "sha256": "7a16c4df4b9719ee5452d0be4157c75d049ec815a1313a3b1e560d34ea0ec7a5",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_009/bag/bag_0.mcap",
+        "size": 131776207,
+        "sha256": "e0b84786aedcab9a7d2c0a1debb9743a3015dc5d09414ae53e4b7cf4b58879a4"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_010/metadata.json",
+      "sha256": "c5a062bdd6b1673370591a1eaf2db214a17b5df060b634dc953df8ef2f0e923a",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_010/bag/bag_0.mcap",
+        "size": 140290291,
+        "sha256": "fcb1fdbe8e267fecd2ac3e2a2a26787b783ed0f4e80e751aee8218f4c828166c"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_011/metadata.json",
+      "sha256": "eec591474ceb32ebfc47a4c1d8d873568e3cacdb2cfa670c95c491f7833a1885",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_011/bag/bag_0.mcap",
+        "size": 124980537,
+        "sha256": "a1cc1304205df8d2359606ac3d1612e7f56a8b578985aa66d01c0da7285e1493"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_012/metadata.json",
+      "sha256": "4441b70b4b94df2f856d51448113df755d1eee1c80cd51a75fb815c5acb2a443",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_012/bag/bag_0.mcap",
+        "size": 124959789,
+        "sha256": "176a0ef8dcbe51162aefeb4ad763fb03e5b41543afa242f41d9c82efd09b944a"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_013/metadata.json",
+      "sha256": "5d5d5b5091b377edbbf3170191286531cc3d128d5f0be0f5319ddc9486cbe9af",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_013/bag/bag_0.mcap",
+        "size": 130251266,
+        "sha256": "3fc56eaf7a8fc2c9a766f7dc22ee63c2fc7472bb20b275f4d6000995a7bc2de2"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_014/metadata.json",
+      "sha256": "6abfd79b5c38f1e97abca7a397b04329f0edc86d963de15f01f3a2734c1ae126",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_014/bag/bag_0.mcap",
+        "size": 110637632,
+        "sha256": "71dfb6fadde46404b2bfcd9c18683c2bfc4bdc1ab24dc823c5f3eeb56c9d675a"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_015/metadata.json",
+      "sha256": "e344e354cdb845039e57efc8924d01946cb99945975c2ebb901f26b9bffdf1cd",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_015/bag/bag_0.mcap",
+        "size": 118749518,
+        "sha256": "1f9cc61a35db4751ee37572af2b4263d2acf527609fe10bcd02a72e70f9a5da5"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_017/metadata.json",
+      "sha256": "d92f46db1f294f1bfea7362eef535c28c7b774b59b6d3e600281d65916a27917",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_017/bag/bag_0.mcap",
+        "size": 118458645,
+        "sha256": "94c6c10119ea3ac15828d9d922270a5b08fe4b1615de3197be4c3a6c39c66e0f"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_018/metadata.json",
+      "sha256": "995bfa2ab7a4d48b64ec3c0d40737e34ed7890fd4d6816e681e46a900a23e857",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_018/bag/bag_0.mcap",
+        "size": 120341223,
+        "sha256": "037d850c6355a9b3ec754b8ddc407c0a6641182829bbd35e0c13ace52e23567a"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_019/metadata.json",
+      "sha256": "e4d13cbde24315410b1c7cd98d6a87f3d0aeda6fe999b6c19c64782bdf41e8af",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_019/bag/bag_0.mcap",
+        "size": 122950741,
+        "sha256": "05ff1a9c618ec5907e46640b0878955234b3b5e4d8648bc2b4009ff0f34a7fdf"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_020/metadata.json",
+      "sha256": "dfa5dedd280c7b72936dba2be9b68fc409d9b754b4551ab46c3d56a01eec7e12",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_020/bag/bag_0.mcap",
+        "size": 121191356,
+        "sha256": "0ec9f0f4d87ff68fa2f1340966ee3af8bf0ba6b770a15465c3a98fc70664d52e"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_021/metadata.json",
+      "sha256": "4e860267474b72cb9c9de3fcfaf8c21d047cb230659ed1ade752c3d4d073d81b",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_021/bag/bag_0.mcap",
+        "size": 125531750,
+        "sha256": "2e70e655d10deebcc9c20ce2610384509e905ab6b35d9f41e1adc422e71573b6"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_023/metadata.json",
+      "sha256": "af06f7eb62a1ad9031cdd65b42f415b129233da19c2774ca264665dd497d2a46",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_023/bag/bag_0.mcap",
+        "size": 127365248,
+        "sha256": "24feee6a9e137ed36747c9de546e7b819392b0218ab6c85cc647ac5408277d93"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_024/metadata.json",
+      "sha256": "fe9d6b6346fb234ec2e6a98e195038bba0b3bb8dc80a95ff5362d3ed5943ebf7",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_024/bag/bag_0.mcap",
+        "size": 126399388,
+        "sha256": "7fef30e3cc3b42146bcebc7ec979fc1d461af4e0a047825ff9a62813067d5427"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_025/metadata.json",
+      "sha256": "1fc34a29ae9ec349eca641624e47625ea1389c918a1b6d685599f1f3066c3eb8",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_025/bag/bag_0.mcap",
+        "size": 127693381,
+        "sha256": "055f62ceda68e37d48933ef224875fb2fe2d7d469963d95fa3f919920a2381ce"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_026/metadata.json",
+      "sha256": "6c86a91f9c6e94ca3b4110de6a6caa709653c960ac3590f9980bff4b8de2a1d9",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_026/bag/bag_0.mcap",
+        "size": 134139942,
+        "sha256": "9ead0f9aabdb9d191da1eba2610168a751c6041c03ec96702591b4257f8b68e1"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_027/metadata.json",
+      "sha256": "bcb241345ce3bcc708a52905850a7ccce5cae08ac2cfb5dbcc446173e25b89f0",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_027/bag/bag_0.mcap",
+        "size": 119757279,
+        "sha256": "5d53e61679dd7d5afe791e9f46a59036d58a0675e7ecfb9300708ba03561e8e1"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_028/metadata.json",
+      "sha256": "6b68e5ee55bcddb46e4084ef001ca7ddfacbd757258b9fbc3aae679c4f342e75",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_028/bag/bag_0.mcap",
+        "size": 148250259,
+        "sha256": "3d6dadfe8c7368368c89949d5308b54c2d4832b99381a94731035b75cf3e3a7b"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_029/metadata.json",
+      "sha256": "974ef41536ca654f12eb87bfcd61de9f03177f78525bfbb42c67dda7f38324bc",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_029/bag/bag_0.mcap",
+        "size": 125657481,
+        "sha256": "b4458495ec2101aa2711de377fb403e4084b0a4bbf7b24de16efa6eb440a1e3b"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_030/metadata.json",
+      "sha256": "cd5b5e7a7f2005dea1e05284ecc1b386b70c6f1c8463d21fa55372f33cc728b3",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_030/bag/bag_0.mcap",
+        "size": 133533281,
+        "sha256": "e034c61fd6cd4cee4f89aa91f61db2a8f3644d8825db8be4434639d995a4feb9"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_031/metadata.json",
+      "sha256": "8a47a4e7a382189c9d35d35448be140d6987300d067419424767205c49bcf95a",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_031/bag/bag_0.mcap",
+        "size": 124030528,
+        "sha256": "d984e95d56cc78fc68ca13dbfb01211523ea79755fb8ab59967c2714baa7c277"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_032/metadata.json",
+      "sha256": "7297d0e66e2ac83950daa35758beabdc87ea7a2971476ff73f67e96f6a3e7710",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_032/bag/bag_0.mcap",
+        "size": 111606726,
+        "sha256": "3aed8aba594f75383642712c92ad9e99317e6eb6f584174b7873629cacf07b46"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_033/metadata.json",
+      "sha256": "a182140fca3d455ebe48f0a6976b4d9e4e68b74c506c8b427d596f36ecc760f4",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_033/bag/bag_0.mcap",
+        "size": 115358066,
+        "sha256": "f51b064c04f4fa36e400ca5d104fa797651baf678b3edbc2ccb683b6dc50e7d5"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_034/metadata.json",
+      "sha256": "ff654fd25cdb0fc0c0c01f9459225d2166bac9e71ad9a4999cfa28376ef0ac91",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_034/bag/bag_0.mcap",
+        "size": 112315189,
+        "sha256": "de035f6fa7a84272b124bafb988bcc039ce5787f32bbb15fd844582d278c5bb6"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_036/metadata.json",
+      "sha256": "a236fd73fb4fc9e2c752af38e6014913d2be8c78e43dfdbd4b4cd7826e15ced8",
+      "recording": {
+        "repo": "Onol/nero-raw-cup",
+        "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+        "path": "archives/20261006T095016Z-a67f6ef2cf/raw/episode_036/bag/bag_0.mcap",
+        "size": 124625644,
+        "sha256": "4ba041f8c3768be5cf926505e6e70aaf7306ddb29de848d6e17a902acc813d09"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-pipet",
+      "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+      "path": "archives/20261008T100448Z-e4793200b5/raw/episode_001/metadata.json",
+      "sha256": "5ecaf0fece4223e6970d9ff7a80e0ca65a307aaf4734230b3858e1d5de842bf5",
+      "recording": {
+        "repo": "Onol/nero-raw-pipet",
+        "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+        "path": "archives/20261008T100448Z-e4793200b5/raw/episode_001/bag/bag_0.mcap",
+        "size": 674866306,
+        "sha256": "7a1b62f30fed1c6525e484836eaf0f020561617f40b6e96d8da434c905fe6fd6"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-pipet",
+      "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+      "path": "archives/20261008T100448Z-e4793200b5/raw/episode_002/metadata.json",
+      "sha256": "a25c147ea88f0cdbb1728e6d0b9c902aa4ee39b4a1aa7109212214bc073c4581",
+      "recording": {
+        "repo": "Onol/nero-raw-pipet",
+        "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+        "path": "archives/20261008T100448Z-e4793200b5/raw/episode_002/bag/bag_0.mcap",
+        "size": 522458650,
+        "sha256": "23a62f2a1a0713773b2457fa53b8033b1d22339403efddcbc5ce0a78fe9a56ce"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-pipet",
+      "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+      "path": "archives/20261009T024801Z-9caaa519ae/raw/episode_006/metadata.json",
+      "sha256": "197cb7557582e9dd4e69c196c23a5c48da2610c736f08ef72ca7076e2212bd13",
+      "recording": {
+        "repo": "Onol/nero-raw-pipet",
+        "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+        "path": "archives/20261009T024801Z-9caaa519ae/raw/episode_006/bag/bag_0.mcap",
+        "size": 248509889,
+        "sha256": "8f03665597e3d470d146f52c39ec47d770068bb4e838b988d40485ee873a5ea8"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-pipet",
+      "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+      "path": "archives/20261009T024801Z-9caaa519ae/raw/episode_009/metadata.json",
+      "sha256": "2ea054014934359626616125aaf3e2c6003a2f3b0434a70c7bfbde8dbbc07b31",
+      "recording": {
+        "repo": "Onol/nero-raw-pipet",
+        "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+        "path": "archives/20261009T024801Z-9caaa519ae/raw/episode_009/bag/bag_0.mcap",
+        "size": 525979797,
+        "sha256": "f7a52a68f365a50894c946edb51933331072c6c5cbc8425865a059c63a61bf43"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-pipet",
+      "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+      "path": "archives/20261009T024801Z-9caaa519ae/raw/episode_010/metadata.json",
+      "sha256": "9b52336c4b3c7b800e030c9868d41210de33cc48ca975351c584d9549f82f119",
+      "recording": {
+        "repo": "Onol/nero-raw-pipet",
+        "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+        "path": "archives/20261009T024801Z-9caaa519ae/raw/episode_010/bag/bag_0.mcap",
+        "size": 564904633,
+        "sha256": "920b1f898df625c7a73e487a732a990638f7b83e2285cb648cea0ceb528032ba"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-pipet",
+      "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+      "path": "archives/20261009T024801Z-9caaa519ae/raw/episode_011/metadata.json",
+      "sha256": "5610d77dc5822396cd9cfd18b7a12ed0c70113216b498142bae4729f2e78f919",
+      "recording": {
+        "repo": "Onol/nero-raw-pipet",
+        "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+        "path": "archives/20261009T024801Z-9caaa519ae/raw/episode_011/bag/bag_0.mcap",
+        "size": 602352046,
+        "sha256": "e6b9c0c0b26d75176bb325dcdc9128145cbe0baf051b6898faccea89de2208ca"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-pipetting",
+      "revision": "3614feb9eaa64bdf404b26844c1a1418a5749ce6",
+      "path": "archives/20261015T100809Z-40a2f9894f/raw/episode_002/metadata.json",
+      "sha256": "31672e916b54e7222d51369d0c9ac31655b94dd3297fbc66a7f31dd2c225a80d",
+      "recording": {
+        "repo": "Onol/nero-raw-pipetting",
+        "revision": "3614feb9eaa64bdf404b26844c1a1418a5749ce6",
+        "path": "archives/20261015T100809Z-40a2f9894f/raw/episode_002/bag/bag_0.mcap",
+        "size": 676967378,
+        "sha256": "eaeb4e41cc4f571a83683da9365c679a53b9afa25979cc660227facec988adaa"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-pipetting",
+      "revision": "3614feb9eaa64bdf404b26844c1a1418a5749ce6",
+      "path": "archives/20261015T113534Z-66377eb203/raw/episode_003/metadata.json",
+      "sha256": "5758af4f27bf86b4a8cc554d76b5352e7f6bac99cdf36f4ece6d6e0f60705137",
+      "recording": {
+        "repo": "Onol/nero-raw-pipetting",
+        "revision": "3614feb9eaa64bdf404b26844c1a1418a5749ce6",
+        "path": "archives/20261015T113534Z-66377eb203/raw/episode_003/bag/bag_0.mcap",
+        "size": 501377309,
+        "sha256": "a5069a0d2fe4f0794ac83c55bb0f63740cd3f42ce875afd557edb30a8253d9f9"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_002/metadata.json",
+      "sha256": "449c564ff24d3a208229f827051d52f8f5a7ed80bd115d3caecff45c32fa3b2f",
+      "recording": {
+        "repo": "Onol/nero-raw-plate",
+        "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+        "path": "archives/20261020T104506Z-7f3b402730/raw/episode_002/bag/bag_0.mcap",
+        "size": 343433471,
+        "sha256": "c88b32f4b036f6eb11061eb37bc8f6b98e6697f46a32e73b13e49cc53a8c18e4"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_003/metadata.json",
+      "sha256": "dff08e9bcf79a4706253dd1fdd7eccc6523b5ab497bb2be2d0e524dcd77ee51d",
+      "recording": {
+        "repo": "Onol/nero-raw-plate",
+        "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+        "path": "archives/20261020T104506Z-7f3b402730/raw/episode_003/bag/bag_0.mcap",
+        "size": 339339983,
+        "sha256": "dd256c49d7d941d330ca31b165c92f837cb2ac177da24dca25cdc8bb50472613"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_004/metadata.json",
+      "sha256": "76cf78d3d80703a3926dacc138ef991ae2d7617526dfe6e5ae2aa5b30970781d",
+      "recording": {
+        "repo": "Onol/nero-raw-plate",
+        "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+        "path": "archives/20261020T104506Z-7f3b402730/raw/episode_004/bag/bag_0.mcap",
+        "size": 298726491,
+        "sha256": "94021f962661380333c142936a499c61b95dc9dc822b6284774100472f1eb702"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_006/metadata.json",
+      "sha256": "b8167b71d2b58cec307480da82dd7db1e64a326b2955250327351d6ea97b03d8",
+      "recording": {
+        "repo": "Onol/nero-raw-plate",
+        "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+        "path": "archives/20261020T104506Z-7f3b402730/raw/episode_006/bag/bag_0.mcap",
+        "size": 331193370,
+        "sha256": "8a24d0ff6b8845127b88ba7e5cb6b30b9d93e00680ec64238e6b85e24d9ccbff"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_007/metadata.json",
+      "sha256": "f4349d3721432a9c1061f13e716972e7008f7524152e0991bc61c2e4231859ac",
+      "recording": {
+        "repo": "Onol/nero-raw-plate",
+        "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+        "path": "archives/20261020T104506Z-7f3b402730/raw/episode_007/bag/bag_0.mcap",
+        "size": 344287866,
+        "sha256": "382bb67b208d2560d2a387470d4651111541a34018533fc1a47b7b4fa544831a"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_008/metadata.json",
+      "sha256": "a90d12300731973c5e1a05a72b24e62e5dceb49cb731572337d81e5288febb9c",
+      "recording": {
+        "repo": "Onol/nero-raw-plate",
+        "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+        "path": "archives/20261020T104506Z-7f3b402730/raw/episode_008/bag/bag_0.mcap",
+        "size": 406686887,
+        "sha256": "6ae8b71531f669ec1250b0edaaa9a8ebbdd01c1039e563ec6c92c8bf00e9bf28"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_009/metadata.json",
+      "sha256": "f2be65769fee2e41d200aecc478f7c3ff3954e83cc3bed70d335b9528722f310",
+      "recording": {
+        "repo": "Onol/nero-raw-plate",
+        "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+        "path": "archives/20261020T104506Z-7f3b402730/raw/episode_009/bag/bag_0.mcap",
+        "size": 344769922,
+        "sha256": "258e4b03d20390979db43ffb1c8306b7625b365f711d77c97a9bf484e52eedf6"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_010/metadata.json",
+      "sha256": "eab5756225c56e592d8ee8842636adfb916b5485ef42efea70ce3753fd3baf95",
+      "recording": {
+        "repo": "Onol/nero-raw-plate",
+        "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+        "path": "archives/20261020T104506Z-7f3b402730/raw/episode_010/bag/bag_0.mcap",
+        "size": 328775149,
+        "sha256": "72791501d6d60ef272fcc9ecaedd514bd954cc602e8a7eed9fae184c0a24dfd7"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_011/metadata.json",
+      "sha256": "261135f965cbe2ee166b2186b8d5cbffc56e9310dfbcc8ff8852f41aa8cbcbee",
+      "recording": {
+        "repo": "Onol/nero-raw-plate",
+        "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+        "path": "archives/20261020T104506Z-7f3b402730/raw/episode_011/bag/bag_0.mcap",
+        "size": 307652670,
+        "sha256": "fbd1d5eea0ad2b5d5090ecba5926cb00ab0522dc17ef9f88dc64168bf68b5362"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/raw/episode_012/metadata.json",
+      "sha256": "c838f725221623fa935817153deeca47532ae8129b9132909c6e13f6646d1db0",
+      "recording": {
+        "repo": "Onol/nero-raw-plate",
+        "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+        "path": "archives/20261020T104506Z-7f3b402730/raw/episode_012/bag/bag_0.mcap",
+        "size": 318887349,
+        "sha256": "6d34a55a29d9c838d96a033fe68b6f1202a3d6504f49991c63255fc3fdabece0"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-tong",
+      "revision": "403601797c2311396bb7c2ee8755a1057e99f225",
+      "path": "archives/20261021T070457Z-84986d3435/raw/episode_001/metadata.json",
+      "sha256": "5b28d4800f20e34c67ff0c82b22226a323fb768e2bfc867e2263bf4cf7f23c7b",
+      "recording": {
+        "repo": "Onol/nero-raw-tong",
+        "revision": "403601797c2311396bb7c2ee8755a1057e99f225",
+        "path": "archives/20261021T070457Z-84986d3435/raw/episode_001/bag/bag_0.mcap",
+        "size": 247237630,
+        "sha256": "8bd1f0c2b6bf56a1c13edcf2556300486fbee15d488cbf2440f309289e303953"
+      }
+    },
+    {
+      "repo": "Onol/nero-raw-tong",
+      "revision": "403601797c2311396bb7c2ee8755a1057e99f225",
+      "path": "archives/20261021T070457Z-84986d3435/raw/episode_002/metadata.json",
+      "sha256": "dcd5ccde0fd84e3afa531601a7caed0b3a6d0c4386d8a875ce78df6d064fb6f9",
+      "recording": {
+        "repo": "Onol/nero-raw-tong",
+        "revision": "403601797c2311396bb7c2ee8755a1057e99f225",
+        "path": "archives/20261021T070457Z-84986d3435/raw/episode_002/bag/bag_0.mcap",
+        "size": 335613153,
+        "sha256": "cddf8862e85210fc55271b4d3ac8bdb7ed9a77603e4381eb69194b9efcafa000"
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T083102Z-fbc4aa119d/nero_archive_manifest.json",
+      "sha256": "89f2ebd65aef541a6c7dcd7a5c510c771f0e5887b5bf401e17eb230bc40b200e"
+    },
+    {
+      "repo": "Onol/nero-raw-cup",
+      "revision": "33a8c2071dc75200cea22cddbb758ef115f2da34",
+      "path": "archives/20261006T095016Z-a67f6ef2cf/nero_archive_manifest.json",
+      "sha256": "a99cbfcbcea330b07adfe191ce6857f3cf3963a161b6f7b6aaf3dd9253a94fb6"
+    },
+    {
+      "repo": "Onol/nero-raw-pipet",
+      "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+      "path": "archives/20261008T100448Z-e4793200b5/nero_archive_manifest.json",
+      "sha256": "70d44fed237fe4ccc7899478d77f119f74e3d946f223071b34aa77bd4c12796d"
+    },
+    {
+      "repo": "Onol/nero-raw-pipet",
+      "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+      "path": "archives/20261008T234705Z-3d7c9b0179/nero_archive_manifest.json",
+      "sha256": "2c9562e318cb3b50adf5d13c879433f51b7e53edb653842adcc82886dc2c45ff"
+    },
+    {
+      "repo": "Onol/nero-raw-pipet",
+      "revision": "6826ec62c06a49e03c3ff9374780387b3234f8ac",
+      "path": "archives/20261009T024801Z-9caaa519ae/nero_archive_manifest.json",
+      "sha256": "92492e17f79c876bf431109dc6c243f6d45087aa0a633af41451d24b1084ddf2"
+    },
+    {
+      "repo": "Onol/nero-raw-pipetting",
+      "revision": "3614feb9eaa64bdf404b26844c1a1418a5749ce6",
+      "path": "archives/20261015T085513Z-d3db5eff33/nero_archive_manifest.json",
+      "sha256": "9f864fa3d3c6a7a7cc0ac9331172d5790b94960359ec40c49eac87bd6c02094e"
+    },
+    {
+      "repo": "Onol/nero-raw-pipetting",
+      "revision": "3614feb9eaa64bdf404b26844c1a1418a5749ce6",
+      "path": "archives/20261015T100809Z-40a2f9894f/nero_archive_manifest.json",
+      "sha256": "4f55c972cc5cd16b7c2192aacb12c6bff8e53ee74d9821de1e3d2ddccae53ce5"
+    },
+    {
+      "repo": "Onol/nero-raw-pipetting",
+      "revision": "3614feb9eaa64bdf404b26844c1a1418a5749ce6",
+      "path": "archives/20261015T113534Z-66377eb203/nero_archive_manifest.json",
+      "sha256": "4ee01095e8beea40e78da9bf75c5a3fcbef13a678806cf8ad02aef3764955676"
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261019T062006Z-fb72664a3c/nero_archive_manifest.json",
+      "sha256": "dbac04856469592518e0f57fe3172bb8b6ca66ee54521197446b715a865f9a91"
+    },
+    {
+      "repo": "Onol/nero-raw-plate",
+      "revision": "1d94305891772e1f6b3d654f9f9495ed9b0a7f7c",
+      "path": "archives/20261020T104506Z-7f3b402730/nero_archive_manifest.json",
+      "sha256": "f2897a5b4da9c2a3706ca5a5b8b021eca13315217cb72421966fb632938445e2"
+    },
+    {
+      "repo": "Onol/nero-raw-tong",
+      "revision": "403601797c2311396bb7c2ee8755a1057e99f225",
+      "path": "archives/20261021T070457Z-84986d3435/nero_archive_manifest.json",
+      "sha256": "a25bcfb44cbb5fea7c006f0efafbc0ae6085f546606e68b757689798ed8a4410"
+    }
+  ]
+}

@@ -42,4 +42,8 @@ Each recording counts equally. The extra decimal places show how little the scor
 
 In the additional image-only check the closest training picture came from episode 007 on 326 occasions. No affected row was chosen. All 8,705 commands matched across versions. The folds overlap and only one source recording changed. No physical trials were run.
 
+## Does it happen elsewhere?
+
+In a [follow-up on 13 more recordings](follow-up/) across eight collections we found no repeated image times within any of 42 camera streams. On five compatible recordings the two readers agreed on all 10,731 image requests before compression. The same comparison caught both original disagreements. We selected small files, so this does not estimate frequency.
+
 **Decision.** Add a test for agreement on original picture identity when changing export paths. Do not discard frames based on equal times or claim a training improvement from this example.

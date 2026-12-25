@@ -1,0 +1,42 @@
+{
+  "known_case": {
+    "streams": 3,
+    "images": 1479,
+    "usable_headers": 1479,
+    "pairs": 1476,
+    "same_log_groups": 0,
+    "same_header_groups": 1,
+    "images_in_header_groups": 2,
+    "adjacent_ties": 1,
+    "reversed_headers": 0,
+    "adjacent_same_payload": 0,
+    "ties_with_different_pictures": 1
+  },
+  "metadata": {
+    "Onol/nero-raw-cup": {
+      "eligible_files": 60,
+      "distinct_start_times": 30,
+      "duplicate_camera_warnings": 0
+    },
+    "Onol/nero-raw-pipet": {
+      "eligible_files": 6,
+      "distinct_start_times": 6,
+      "duplicate_camera_warnings": 0
+    },
+    "Onol/nero-raw-pipetting": {
+      "eligible_files": 2,
+      "distinct_start_times": 2,
+      "duplicate_camera_warnings": 0
+    },
+    "Onol/nero-raw-plate": {
+      "eligible_files": 10,
+      "distinct_start_times": 10,
+      "duplicate_camera_warnings": 0
+    },
+    "Onol/nero-raw-tong": {
+      "eligible_files": 2,
+      "distinct_start_times": 2,
+      "duplicate_camera_warnings": 0
+    }
+  }
+}

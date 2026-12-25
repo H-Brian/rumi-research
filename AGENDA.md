@@ -49,7 +49,7 @@ Assess [GAM (Ground Any Moment)](https://arxiv.org/abs/2612.09057) alongside the
 
 **Can we establish which picture, command and recording belong together before training or accepting an agent's claim of success?** This is a narrow, practical direction for the lab, connecting our recording checks and robot-agent verification. It does not replace models, training or physical safety systems.
 
-[Which picture reached training?](studies/camera-frame-identity/) Two NERO export paths passed verification and disagreed on the original wrist picture at two training rows. The offline prediction test missed its improvement threshold. Compare source positions across paths before encoding. Require another independent export disagreement before proposing a general warning.
+[Which picture reached training?](studies/camera-frame-identity/) Two NERO export paths passed verification and disagreed on the original wrist picture at two training rows. The offline prediction test missed its improvement threshold. The [follow-up](studies/camera-frame-identity/follow-up/) found no repeated image times in 13 more recordings and no reader disagreements in the five compatible ones. Keep the source comparison as a regression test. Reopen for a second independent case where full exports pair different pictures with the same commands.
 
 [REASSEMBLE audio](studies/reassemble-audio/) adds a check for files that open successfully but carry the wrong signal. The converter wrote compressed bytes as sound samples. We reproduced the export on 15 complete files, then checked the decoded waveforms against a second decoder. Test the detector on unrelated valid audio before considering a Nightbench warning. Verify timing separately before using sound to locate contact.
 
