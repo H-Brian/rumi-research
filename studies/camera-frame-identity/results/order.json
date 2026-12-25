@@ -1,0 +1,27 @@
+{
+  "unique_headers": 498,
+  "ordinal_agreement": 498,
+  "nearest_receipt_agreement": 498,
+  "receipt_nearest_on_tie": [
+    428,
+    429
+  ],
+  "tie_positions": [
+    428,
+    429
+  ],
+  "same_order_gaps_ms": [
+    1.611555,
+    6.514387
+  ],
+  "swapped_gaps_ms": [
+    31.444323,
+    23.318381
+  ],
+  "camera_counters_consecutive": true,
+  "correction_keys_reproduced": 71,
+  "jump": 429,
+  "hardware_step_ms": 33.344,
+  "fitted_time_step_ms": 33.350049,
+  "raw_log_step_ms": 24.929936
+}

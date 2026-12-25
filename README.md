@@ -8,9 +8,11 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 [Can AI teach a robot how its own body works?](briefs/robot-calibration.md) brings together three SO-101 studies on why a simulator can predict a movement well with the wrong settings.
 
-[Browse all nine briefs](briefs/) for plain-English explanations of recording errors, AI judgments, video timing, training examples and simulator scores. Each links to the original evidence and explains what a builder can check.
+[Browse all research briefs](briefs/) for plain-English explanations of recording errors, AI judgments, video timing, training examples and simulator scores. Each links to the original evidence and explains what a builder can check.
 
 ## Recent studies
+
+**[Which picture did the robot learn from?](briefs/camera-frame-identity.md)** · December 25, 2026. Two ways of exporting one NERO demonstration passed verification but selected different wrist pictures for the same commands. Preserving both pictures barely changed prediction error in a small offline test.
 
 **[Why did a 102-second robot recording last only 46 seconds?](briefs/reassemble-audio.md)** · December 24, 2026. A LeRobot conversion wrote compressed MP3 bytes as sound samples. We found the pattern at the start of all 447 REASSEMBLE WAVs in that release and tested a [converter fix](studies/reassemble-audio/) on 15 complete files.
 

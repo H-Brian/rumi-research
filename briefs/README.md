@@ -4,6 +4,12 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [Which picture did the robot learn from?](camera-frame-identity.md)
+
+Two exports passed their checks but paired different wrist pictures with the same commands. We traced the difference through training and tested whether it changed the model’s predictions.
+
+*Published NERO recordings and offline models*
+
 ## [Why did a 102-second robot recording last only 46 seconds?](reassemble-audio.md)
 
 The wrist microphone file opened normally. A converter had treated each byte of an MP3 as a sound sample. We could recover the recording by decoding the MP3 first.

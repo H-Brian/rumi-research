@@ -1,0 +1,5 @@
+# Additional imitation check
+
+Added after the streaming and occurrence-aware video comparison, before evaluating learned predictions. The ridge probe can change all predictions by arbitrarily small amounts. Would a different model actually choose a different demonstration to imitate?
+
+For each of the same 19 held-out recordings, use its current 16 × 12 wrist features and find the closest training picture by unweighted squared pixel distance. No state, clock or cross-episode cropping enters the search. Break exact ties by training episode number, then time. Copy the 54 recorded target commands from 200 ms after that training picture. Count changes to the chosen neighbor and to the command vector, and report the same equal-episode MAE. Count selections from changed training rows, including those that win without changing identity. Run on decoded video and on the pre-encoding inputs. This is a descriptive, deliberately simple image retrieval control. It cannot change the primary decision.
