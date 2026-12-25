@@ -1,0 +1,422 @@
+{
+  "random": {
+    "pooled": {
+      "pairs": 192,
+      "before": {
+        "reach_24": 183,
+        "reach_32": 192,
+        "reach_48": 192,
+        "off_task_range": [
+          0,
+          0
+        ],
+        "helpful": 192,
+        "helpful_and_first_away": 192,
+        "of_those_toward_from_rest": 192
+      },
+      "after": {
+        "reach_24": 0,
+        "reach_32": 166,
+        "reach_48": 192,
+        "off_task_range": [
+          8,
+          8
+        ],
+        "helpful": 192,
+        "helpful_and_first_away": 6,
+        "of_those_toward_from_rest": 6
+      },
+      "same": {
+        "reach_24": 192,
+        "reach_32": 192,
+        "reach_48": 192,
+        "off_task_range": [
+          0,
+          0
+        ]
+      },
+      "helpful_both": 192,
+      "paired_32": {
+        "only_before": 26,
+        "only_after": 0,
+        "both": 166,
+        "neither": 0,
+        "only_before_when_both_helpful": 26
+      },
+      "paired_48": {
+        "only_before": 0,
+        "only_after": 0,
+        "both": 192,
+        "neither": 0,
+        "only_before_when_both_helpful": 0
+      }
+    },
+    "by_seed": {
+      "17": {
+        "pairs": 64,
+        "before": {
+          "reach_24": 60,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 64,
+          "of_those_toward_from_rest": 64
+        },
+        "after": {
+          "reach_24": 0,
+          "reach_32": 54,
+          "reach_48": 64,
+          "off_task_range": [
+            8,
+            8
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 2,
+          "of_those_toward_from_rest": 2
+        },
+        "same": {
+          "reach_24": 64,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ]
+        },
+        "helpful_both": 64,
+        "paired_32": {
+          "only_before": 10,
+          "only_after": 0,
+          "both": 54,
+          "neither": 0,
+          "only_before_when_both_helpful": 10
+        },
+        "paired_48": {
+          "only_before": 0,
+          "only_after": 0,
+          "both": 64,
+          "neither": 0,
+          "only_before_when_both_helpful": 0
+        }
+      },
+      "29": {
+        "pairs": 64,
+        "before": {
+          "reach_24": 63,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 64,
+          "of_those_toward_from_rest": 64
+        },
+        "after": {
+          "reach_24": 0,
+          "reach_32": 59,
+          "reach_48": 64,
+          "off_task_range": [
+            8,
+            8
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 2,
+          "of_those_toward_from_rest": 2
+        },
+        "same": {
+          "reach_24": 64,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ]
+        },
+        "helpful_both": 64,
+        "paired_32": {
+          "only_before": 5,
+          "only_after": 0,
+          "both": 59,
+          "neither": 0,
+          "only_before_when_both_helpful": 5
+        },
+        "paired_48": {
+          "only_before": 0,
+          "only_after": 0,
+          "both": 64,
+          "neither": 0,
+          "only_before_when_both_helpful": 0
+        }
+      },
+      "43": {
+        "pairs": 64,
+        "before": {
+          "reach_24": 60,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 64,
+          "of_those_toward_from_rest": 64
+        },
+        "after": {
+          "reach_24": 0,
+          "reach_32": 53,
+          "reach_48": 64,
+          "off_task_range": [
+            8,
+            8
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 2,
+          "of_those_toward_from_rest": 2
+        },
+        "same": {
+          "reach_24": 64,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ]
+        },
+        "helpful_both": 64,
+        "paired_32": {
+          "only_before": 11,
+          "only_after": 0,
+          "both": 53,
+          "neither": 0,
+          "only_before_when_both_helpful": 11
+        },
+        "paired_48": {
+          "only_before": 0,
+          "only_after": 0,
+          "both": 64,
+          "neither": 0,
+          "only_before_when_both_helpful": 0
+        }
+      }
+    }
+  },
+  "closer": {
+    "pooled": {
+      "pairs": 192,
+      "before": {
+        "reach_24": 184,
+        "reach_32": 192,
+        "reach_48": 192,
+        "off_task_range": [
+          0,
+          0
+        ],
+        "helpful": 192,
+        "helpful_and_first_away": 192,
+        "of_those_toward_from_rest": 192
+      },
+      "after": {
+        "reach_24": 0,
+        "reach_32": 174,
+        "reach_48": 192,
+        "off_task_range": [
+          8,
+          8
+        ],
+        "helpful": 192,
+        "helpful_and_first_away": 3,
+        "of_those_toward_from_rest": 3
+      },
+      "same": {
+        "reach_24": 192,
+        "reach_32": 192,
+        "reach_48": 192,
+        "off_task_range": [
+          0,
+          0
+        ]
+      },
+      "helpful_both": 192,
+      "paired_32": {
+        "only_before": 18,
+        "only_after": 0,
+        "both": 174,
+        "neither": 0,
+        "only_before_when_both_helpful": 18
+      },
+      "paired_48": {
+        "only_before": 0,
+        "only_after": 0,
+        "both": 192,
+        "neither": 0,
+        "only_before_when_both_helpful": 0
+      }
+    },
+    "by_seed": {
+      "17": {
+        "pairs": 64,
+        "before": {
+          "reach_24": 62,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 64,
+          "of_those_toward_from_rest": 64
+        },
+        "after": {
+          "reach_24": 0,
+          "reach_32": 57,
+          "reach_48": 64,
+          "off_task_range": [
+            8,
+            8
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 1,
+          "of_those_toward_from_rest": 1
+        },
+        "same": {
+          "reach_24": 64,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ]
+        },
+        "helpful_both": 64,
+        "paired_32": {
+          "only_before": 7,
+          "only_after": 0,
+          "both": 57,
+          "neither": 0,
+          "only_before_when_both_helpful": 7
+        },
+        "paired_48": {
+          "only_before": 0,
+          "only_after": 0,
+          "both": 64,
+          "neither": 0,
+          "only_before_when_both_helpful": 0
+        }
+      },
+      "29": {
+        "pairs": 64,
+        "before": {
+          "reach_24": 60,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 64,
+          "of_those_toward_from_rest": 64
+        },
+        "after": {
+          "reach_24": 0,
+          "reach_32": 57,
+          "reach_48": 64,
+          "off_task_range": [
+            8,
+            8
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 1,
+          "of_those_toward_from_rest": 1
+        },
+        "same": {
+          "reach_24": 64,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ]
+        },
+        "helpful_both": 64,
+        "paired_32": {
+          "only_before": 7,
+          "only_after": 0,
+          "both": 57,
+          "neither": 0,
+          "only_before_when_both_helpful": 7
+        },
+        "paired_48": {
+          "only_before": 0,
+          "only_after": 0,
+          "both": 64,
+          "neither": 0,
+          "only_before_when_both_helpful": 0
+        }
+      },
+      "43": {
+        "pairs": 64,
+        "before": {
+          "reach_24": 62,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 64,
+          "of_those_toward_from_rest": 64
+        },
+        "after": {
+          "reach_24": 0,
+          "reach_32": 60,
+          "reach_48": 64,
+          "off_task_range": [
+            8,
+            8
+          ],
+          "helpful": 64,
+          "helpful_and_first_away": 1,
+          "of_those_toward_from_rest": 1
+        },
+        "same": {
+          "reach_24": 64,
+          "reach_32": 64,
+          "reach_48": 64,
+          "off_task_range": [
+            0,
+            0
+          ]
+        },
+        "helpful_both": 64,
+        "paired_32": {
+          "only_before": 4,
+          "only_after": 0,
+          "both": 60,
+          "neither": 0,
+          "only_before_when_both_helpful": 4
+        },
+        "paired_48": {
+          "only_before": 0,
+          "only_after": 0,
+          "both": 64,
+          "neither": 0,
+          "only_before_when_both_helpful": 0
+        }
+      }
+    }
+  },
+  "advance": {
+    "timing": false,
+    "training_coverage": false
+  }
+}

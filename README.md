@@ -12,6 +12,8 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 ## Recent studies
 
+**[Did the robot ignore you, or was it still slowing down?](briefs/learned-redirection.md)** · December 25, 2026. In 192 simulated reaches the fingertip initially moved away from the new target even with zero old commands. Starting from rest reversed that movement in every replay. Eight old commands delayed some reaches, but the gap fell short of our advance rule.
+
 **[Why does the arm keep reaching after you change the instruction?](briefs/instruction-changes.md)** · December 25, 2026. In 16 paired LeRobot tests, a correction just before a batch was accepted left zero old commands. Just after acceptance, 4 to 28 old commands still came out. The scripted policy answered every fresh request correctly.
 
 **[Can a robot tell it’s holding something just by how far its fingers close?](briefs/gripper-contact.md)** · December 25, 2026. Across 162 SO-101 recordings, gripper position beat two more complex ways of estimating fingertip contact. It still flagged 1,657 of 6,633 negative cup frames and missed many contact and release times.

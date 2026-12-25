@@ -4,6 +4,12 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [Did the robot ignore you, or was it still slowing down?](learned-redirection.md)
+
+We asked a moving robot arm to switch targets. In all 192 immediate switches, the fingertip moved farther from the new target for the first 20 milliseconds. The software had already switched every command.
+
+*Learned controller in simulation*
+
 ## [Why does the arm keep reaching after you change the instruction?](instruction-changes.md)
 
 A robot can get the new instruction right and still send commands for the old one. In a controlled software test, timing alone changed how many old commands got through.
