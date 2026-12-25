@@ -18,6 +18,8 @@
 
 **December 25 cross-engine follow-up:** [Paired Bullet placement](studies/cross-simulator-placement/) matches all 100 native outcome labels. Frozen two-marker camera returns 6/30 correct, 0/70 wrong final approvals versus 16/30 and 0/70 in MuJoCo. Rendering the Bullet trajectories in the original renderer without stepping recovers 14/30, 0/70. Prioritize real camera calibration and independent support sensing; no automatic-stop or real-grasp claim.
 
+**December 25 calibration follow-up:** [Seven-reference fixture](studies/fixture-calibration/) improves matched camera-center error but Bullet correct final approvals move 6→12/30 archived and 6→4/12 fresh, with zero wrong final approvals for two-marker clearance. Exact camera pose still misses the two fresh lost cases. Do not promote the larger board; next isolate object pose with multi-face/larger tag and independent physical position/support, then contact-rich manipulation without a weld proxy.
+
 Before each sprint, check this list and the [reuse audit](https://github.com/H-Brian/nightbench/blob/main/experiments/bin_checks/AUDIT.md). Reuse public tasks and existing tools. Defer generic simulator rankings, new simulation infrastructure and broad reward leaderboards. Expand only if paired evidence changes a decision beyond a simple control. If errors disappear at realistic tolerances, document that result before pursuing a bug. The longer-term proposals below remain a backlog. The following track runs alongside the core work.
 
 ## Changing instructions and physical contact

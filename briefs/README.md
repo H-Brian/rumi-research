@@ -4,6 +4,12 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [Can extra reference markers make a robot’s camera judge more reliable?](fixture-calibration.md)
+
+Seven reference markers improve camera-position estimates, but the Bullet placement judge confirms six more archived successes and two fewer fresh successes. Exact camera pose does not restore those two missed approvals. No physical trial.
+
+*Paired 100 archived and 40 fresh Bullet trajectories, two renderers*
+
 ## [Does the low-cost marker check work in another simulator?](cross-simulator-placement.md)
 
 All 100 paired outcomes matched, but camera approvals fell from 16 to six successes; re-rendering the exact Bullet state in MuJoCo restored 14. Zero incorrect final approvals with two markers in either simulator; no safe-stop claim.

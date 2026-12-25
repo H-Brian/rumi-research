@@ -1,0 +1,226 @@
+[
+  {
+    "path": "fresh-F0-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "ea26fcc287c8008aa6d3f64f08c074060c235c5aeeb6f5d178bff2770d5bc787",
+    "bytes": 222147,
+    "split": "fresh",
+    "renderer": "bullet"
+  },
+  {
+    "path": "fresh-F0-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "ca1c51f3e5002e011553a635100c4368788ae0f18ecb390852d51b16222d1f93",
+    "bytes": 125430,
+    "split": "fresh",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "fresh-F1-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "926f8e0f1cbcbb335fe401ccd0125552ffa11bfc094b520b054bda932c3a4287",
+    "bytes": 242682,
+    "split": "fresh",
+    "renderer": "bullet"
+  },
+  {
+    "path": "fresh-F1-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "cecb43316e175e4dc8fac5ea1a85d61820175a5d64fafdbce9b44c819e0b6943",
+    "bytes": 133102,
+    "split": "fresh",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "fresh-F2-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "e1da6e73760f4a267038a7cd886a4f10e0f40e488b8418a6ec6a26920015f3a6",
+    "bytes": 229529,
+    "split": "fresh",
+    "renderer": "bullet"
+  },
+  {
+    "path": "fresh-F2-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "ae0f0319f6e5b4254d4f8473373fafa13686f98922d8dddc2d0160b040f3fd4e",
+    "bytes": 131416,
+    "split": "fresh",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "fresh-F3-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "ae0aee26c01579a7dbd06977a5d73a27fae8ea1f7fab1965d9d250b4e46f5f53",
+    "bytes": 246680,
+    "split": "fresh",
+    "renderer": "bullet"
+  },
+  {
+    "path": "fresh-F3-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "1510c1c596cbabb1536e1cbefcf5387ee673598e55b1e758c6d93280893db338",
+    "bytes": 129353,
+    "split": "fresh",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "archived-G0-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "2a0d4d94a2f5c766a9e50b69bfbbf87b2bffd17ce5b75bd15b6d8dc4c1a11599",
+    "bytes": 53938,
+    "split": "archived",
+    "renderer": "bullet"
+  },
+  {
+    "path": "archived-G0-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "7b32c332c2d56914328ab569bfcbd2f6db915dbc1b06956c79e09b404f733fad",
+    "bytes": 65459,
+    "split": "archived",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "archived-G1-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "32d5523f0091a1b1f937693d84bea0855a243e12755b40fab7ace5d7644ac8d1",
+    "bytes": 58097,
+    "split": "archived",
+    "renderer": "bullet"
+  },
+  {
+    "path": "archived-G1-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "f8f3bf3f35d3a6f0f0244a35548f64026dceb2c44426dd28229a19ba2c5f0d59",
+    "bytes": 65961,
+    "split": "archived",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "archived-G2-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "9c5d9983ea971cee8baff5406086ab22b6193021f4d7936e4b42fae2e5ff3427",
+    "bytes": 60203,
+    "split": "archived",
+    "renderer": "bullet"
+  },
+  {
+    "path": "archived-G2-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "a26c8b4101358dec3e1f6f67471a0c26633a31916dab7bc60a8f4f82a6aa7754",
+    "bytes": 65160,
+    "split": "archived",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "archived-G3-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "b8c0cabe6d56cb3c9a6cf33ae926ecd7178b8a8e81d1010a75db32fe41e3b835",
+    "bytes": 55005,
+    "split": "archived",
+    "renderer": "bullet"
+  },
+  {
+    "path": "archived-G3-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "928e6a743c4f60344fd9a4b7fef14c0e5422260886e47ca0fbc9d6f0526ba92d",
+    "bytes": 65660,
+    "split": "archived",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "archived-G4-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "3487c60e304b2d8f1de4726d45d044dd83195037c0ee82571e7e771357c3c8f1",
+    "bytes": 60604,
+    "split": "archived",
+    "renderer": "bullet"
+  },
+  {
+    "path": "archived-G4-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "1d592881c9e865e561740db56bc888b384f3558f6cacbd491b6846e4da35ed36",
+    "bytes": 63235,
+    "split": "archived",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "archived-G5-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "205ad7ae1829af8c6a68e2eeb40c4c4e48904f108411f9778ca135b9d4ba4a38",
+    "bytes": 62923,
+    "split": "archived",
+    "renderer": "bullet"
+  },
+  {
+    "path": "archived-G5-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "cbfe98eb0740ac1c2b4cc75a0eb99c9c45409bb3009320d3b8d1a98161a29e74",
+    "bytes": 66421,
+    "split": "archived",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "archived-G6-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "a1c78d9477037971bacc6db07d110d0e034a8e66e3c8efaf9be3f3cfbe4b9668",
+    "bytes": 62704,
+    "split": "archived",
+    "renderer": "bullet"
+  },
+  {
+    "path": "archived-G6-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "d24c747c12802f919a6e6ed251217c5b76f195ecff7072d3b2166105b9098bbd",
+    "bytes": 72746,
+    "split": "archived",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "archived-G7-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "dfd754d5b7d94bd3ec57566f6c95370a1520764e713ca186c8cf990f9ba43a9a",
+    "bytes": 61669,
+    "split": "archived",
+    "renderer": "bullet"
+  },
+  {
+    "path": "archived-G7-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "baecf3b53e9ad504a9b444fd99b75f0fd79caca0bde7be787959433639f6fca5",
+    "bytes": 71746,
+    "split": "archived",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "archived-G8-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "7d669cb8098f2e2e6a0cf3670383ddd13c3518c6427f977436d1acea890278e5",
+    "bytes": 62862,
+    "split": "archived",
+    "renderer": "bullet"
+  },
+  {
+    "path": "archived-G8-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "15a7dd7c2bda9ce40ba043ebb10fb3ba5f49686a8be741db371a4a0c12feef0a",
+    "bytes": 74310,
+    "split": "archived",
+    "renderer": "mujoco"
+  },
+  {
+    "path": "archived-G9-bullet.jsonl.gz",
+    "count": 10,
+    "sha256": "177fe5567d694ce2421882f29a53caf2b3ed867a6e915b2afac181230ed05196",
+    "bytes": 63980,
+    "split": "archived",
+    "renderer": "bullet"
+  },
+  {
+    "path": "archived-G9-mujoco.jsonl.gz",
+    "count": 10,
+    "sha256": "7fc45196db04b9747e824dceff693e29cd3435f3e612cd88cdb26b1fa5b5c7fa",
+    "bytes": 71882,
+    "split": "archived",
+    "renderer": "mujoco"
+  }
+]

@@ -12,6 +12,8 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 ## Recent studies
 
+**[Can extra reference markers make a robot’s camera judge more reliable?](briefs/fixture-calibration.md)** · December 25, 2026. Seven anchors improve camera position but correct Bullet approvals change 6→12/30 on archived paths, 6→4/12 on fresh paths; zero incorrect final clearance approvals for both boards, provisional errors remain. Exact-camera oracle still misses both fresh lost cases. [Methods and evidence](studies/fixture-calibration/).
+
 **[Does the low-cost marker check work in another simulator?](briefs/cross-simulator-placement.md)** · December 25, 2026. Paired 100 Bullet and MuJoCo attempts agree on every native final outcome. Frozen two-marker camera confirms 6/30 successes vs 16/30 in MuJoCo, with zero final false approvals in both. Same Bullet poses rendered in MuJoCo recover 14/30 correct approvals. No physical validation or automatic stopping. [Methods and evidence](studies/cross-simulator-placement/).
 
 **[Can a cheap marker show when the gripper really lets go?](briefs/marker-placement-check.md)** · December 25, 2026. Two scripted MuJoCo held sets of 100 each. Camera registration recovered 18/30 successes but approved 10 stuck grasps. In fresh scenes a second marker measured visible withdrawal: same 16/30 correct final approvals, 8→0 of 70 incorrect final approvals vs object marker or extra wait. Seven later revocations; no physical trial. [Methods and evidence](studies/marker-placement-check/).

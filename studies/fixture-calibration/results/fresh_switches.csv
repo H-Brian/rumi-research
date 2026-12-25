@@ -1,0 +1,17 @@
+split,renderer,scorer,control,episode,truth,old_final,new_final
+fresh,bullet,online_dwell,original,F0-stuck_grasp,False,True,False
+fresh,bullet,online_dwell,original,F2-normal,True,True,False
+fresh,bullet,online_dwell,original,F2-recovery,True,True,False
+fresh,bullet,online_dwell,same_image_three,F0-stuck_grasp,False,True,False
+fresh,bullet,online_dwell,same_image_three,F2-normal,True,True,False
+fresh,bullet,online_dwell,same_image_three,F2-recovery,True,True,False
+fresh,bullet,visual_clearance_dwell,original,F2-normal,True,True,False
+fresh,bullet,visual_clearance_dwell,original,F2-recovery,True,True,False
+fresh,bullet,visual_clearance_dwell,same_image_three,F2-normal,True,True,False
+fresh,bullet,visual_clearance_dwell,same_image_three,F2-recovery,True,True,False
+fresh,bullet,wait_05_then_dwell,original,F0-stuck_grasp,False,True,False
+fresh,bullet,wait_05_then_dwell,original,F2-normal,True,True,False
+fresh,bullet,wait_05_then_dwell,original,F2-recovery,True,True,False
+fresh,bullet,wait_05_then_dwell,same_image_three,F0-stuck_grasp,False,True,False
+fresh,bullet,wait_05_then_dwell,same_image_three,F2-normal,True,True,False
+fresh,bullet,wait_05_then_dwell,same_image_three,F2-recovery,True,True,False

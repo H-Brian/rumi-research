@@ -1,0 +1,21 @@
+{
+  "bullet": {
+    "paired_reason_counts": {
+      "ok|reprojection": 241,
+      "reprojection|reprojection": 338,
+      "ok|ok": 2460,
+      "reprojection|ok": 1
+    },
+    "lost_by_config_reason": {
+      "F0|reprojection": 223,
+      "F1|reprojection": 18
+    }
+  },
+  "mujoco": {
+    "paired_reason_counts": {
+      "ok|ok": 3032,
+      "reprojection|ok": 8
+    },
+    "lost_by_config_reason": {}
+  }
+}
