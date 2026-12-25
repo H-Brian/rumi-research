@@ -12,6 +12,8 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 ## Recent studies
 
+**[How can 87 successes hide 16 changed outcomes?](briefs/benchmark-deadlines.md)** · December 25, 2026. In the Fetch Slide simulation, smaller physics steps changed 16 of 128 outcomes while the score stayed at 87. On 128 new starts, 25 outcomes changed and the score rose from 79 to 102. Five other tasks stayed below our threshold.
+
 **[Did the robot ignore you, or was it still slowing down?](briefs/learned-redirection.md)** · December 25, 2026. In MuJoCo and Drake the fingertip moved farther from the new target in 192 of 192 immediate switches. Changing the calculation in both simulators pushed 17 delayed reaches over the deadline by 20 milliseconds.
 
 **[Why does the arm keep reaching after you change the instruction?](briefs/instruction-changes.md)** · December 25, 2026. In 16 paired LeRobot tests, a correction just before a batch was accepted left zero old commands. Just after acceptance, 4 to 28 old commands still came out. The scripted policy answered every fresh request correctly.

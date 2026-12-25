@@ -1,0 +1,12 @@
+{
+  "push": [
+    "kuds/fetch-push-dense-tqc",
+    "8b07abad51b22476c62061cf4ed9cc68b0d8e8e9",
+    "194a218e66daf5379b9e1f151c895bf251a95aa83cc8b4dfbb7f6278dbefea40"
+  ],
+  "slide": [
+    "kuds/fetch-slide-dense-tqc",
+    "ff1a079e38f2ba11846d4740f40afd5c5ab8bb91",
+    "1911d8d28d5f242f124f7955453a09eec35e9ab961c8386312b3186abaa7f22c"
+  ]
+}

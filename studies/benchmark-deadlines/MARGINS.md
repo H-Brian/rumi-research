@@ -1,0 +1,3 @@
+# Secondary distance check
+
+Defined after seeing the first Fetch Slide aggregate and before reading the confirmation outcomes. The primary threshold and decisions remain fixed. Use exported endpoint distances at step 50. Split paired Fetch changes into cases where either endpoint was within 1 mm of the 50 mm boundary and cases where both were farther. Also count changes where both were at least 10 mm from it. Report the median absolute change in distance among flipped cases. Separately show the count if starts already inside are removed. This is descriptive. It cannot qualify a task for confirmation or make one setting the truth.

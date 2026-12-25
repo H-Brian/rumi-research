@@ -4,6 +4,12 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [How can 87 successes hide 16 changed outcomes?](benchmark-deadlines.md)
+
+A simulated robot finished with the puck on target in 87 of 128 tries. We asked the simulator to calculate motion more often. The robot still scored 87, but eight wins and eight misses traded places.
+
+*Fetch and Meta-World simulations*
+
 ## [Did the robot ignore you, or was it still slowing down?](learned-redirection.md)
 
 We asked a moving robot arm to switch targets. In all 192 immediate switches, the fingertip moved farther from the new target for the first 20 milliseconds. The software had already switched every command.

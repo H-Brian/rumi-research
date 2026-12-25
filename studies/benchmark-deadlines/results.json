@@ -1,0 +1,1053 @@
+{
+  "push": {
+    "screen": {
+      "n": 128,
+      "scoring": "endpoint",
+      "end": 50,
+      "scale": {
+        "1": {
+          "success_by_cutoff": {
+            "25": 126,
+            "45": 127,
+            "49": 127,
+            "50": 127,
+            "51": 127,
+            "55": 127
+          },
+          "scoring_time_flips": {
+            "25": {
+              "lost": 1,
+              "gained": 0,
+              "flips": 1,
+              "net_pp": -0.781
+            },
+            "45": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "49": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "51": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "55": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 127,
+          "final": 127,
+          "last_five_all": 127,
+          "return_50_mean": -1.91566,
+          "starting_inside": 13,
+          "within_one_mm_of_boundary": 0
+        },
+        "2": {
+          "success_by_cutoff": {
+            "25": 125,
+            "45": 126,
+            "49": 126,
+            "50": 126,
+            "51": 126,
+            "55": 126
+          },
+          "scoring_time_flips": {
+            "25": {
+              "lost": 1,
+              "gained": 0,
+              "flips": 1,
+              "net_pp": -0.781
+            },
+            "45": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "49": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "51": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "55": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 128,
+          "final": 126,
+          "last_five_all": 126,
+          "return_50_mean": -2.01077,
+          "starting_inside": 13,
+          "within_one_mm_of_boundary": 0
+        },
+        "4": {
+          "success_by_cutoff": {
+            "25": 127,
+            "45": 128,
+            "49": 128,
+            "50": 128,
+            "51": 128,
+            "55": 128
+          },
+          "scoring_time_flips": {
+            "25": {
+              "lost": 1,
+              "gained": 0,
+              "flips": 1,
+              "net_pp": -0.781
+            },
+            "45": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "49": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "51": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "55": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 128,
+          "final": 128,
+          "last_five_all": 128,
+          "return_50_mean": -1.80146,
+          "starting_inside": 13,
+          "within_one_mm_of_boundary": 0
+        }
+      },
+      "physics": {
+        "1_to_2": {
+          "lost": 2,
+          "gained": 1,
+          "flips": 3,
+          "net_pp": -0.781
+        },
+        "1_to_4": {
+          "lost": 0,
+          "gained": 1,
+          "flips": 1,
+          "net_pp": 0.781
+        },
+        "2_to_4": {
+          "lost": 0,
+          "gained": 2,
+          "flips": 2,
+          "net_pp": 1.562
+        }
+      },
+      "triggers": {
+        "physics": false,
+        "one_earlier": false,
+        "ten_percent_earlier": false,
+        "one_later": false
+      }
+    },
+    "confirmed": []
+  },
+  "slide": {
+    "screen": {
+      "n": 128,
+      "scoring": "endpoint",
+      "end": 50,
+      "scale": {
+        "1": {
+          "success_by_cutoff": {
+            "25": 86,
+            "45": 88,
+            "49": 87,
+            "50": 87,
+            "51": 86,
+            "55": 83
+          },
+          "scoring_time_flips": {
+            "25": {
+              "lost": 12,
+              "gained": 11,
+              "flips": 23,
+              "net_pp": -0.781
+            },
+            "45": {
+              "lost": 0,
+              "gained": 1,
+              "flips": 1,
+              "net_pp": 0.781
+            },
+            "49": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "51": {
+              "lost": 1,
+              "gained": 0,
+              "flips": 1,
+              "net_pp": -0.781
+            },
+            "55": {
+              "lost": 4,
+              "gained": 0,
+              "flips": 4,
+              "net_pp": -3.125
+            }
+          },
+          "ever": 102,
+          "final": 87,
+          "last_five_all": 87,
+          "return_50_mean": -6.37358,
+          "starting_inside": 1,
+          "within_one_mm_of_boundary": 1
+        },
+        "2": {
+          "success_by_cutoff": {
+            "25": 93,
+            "45": 90,
+            "49": 88,
+            "50": 88,
+            "51": 88,
+            "55": 87
+          },
+          "scoring_time_flips": {
+            "25": {
+              "lost": 10,
+              "gained": 15,
+              "flips": 25,
+              "net_pp": 3.906
+            },
+            "45": {
+              "lost": 0,
+              "gained": 2,
+              "flips": 2,
+              "net_pp": 1.562
+            },
+            "49": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "51": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "55": {
+              "lost": 1,
+              "gained": 0,
+              "flips": 1,
+              "net_pp": -0.781
+            }
+          },
+          "ever": 108,
+          "final": 88,
+          "last_five_all": 88,
+          "return_50_mean": -6.08311,
+          "starting_inside": 1,
+          "within_one_mm_of_boundary": 1
+        },
+        "4": {
+          "success_by_cutoff": {
+            "25": 88,
+            "45": 89,
+            "49": 87,
+            "50": 87,
+            "51": 87,
+            "55": 85
+          },
+          "scoring_time_flips": {
+            "25": {
+              "lost": 8,
+              "gained": 9,
+              "flips": 17,
+              "net_pp": 0.781
+            },
+            "45": {
+              "lost": 0,
+              "gained": 2,
+              "flips": 2,
+              "net_pp": 1.562
+            },
+            "49": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "51": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "55": {
+              "lost": 2,
+              "gained": 0,
+              "flips": 2,
+              "net_pp": -1.562
+            }
+          },
+          "ever": 106,
+          "final": 87,
+          "last_five_all": 87,
+          "return_50_mean": -7.00346,
+          "starting_inside": 1,
+          "within_one_mm_of_boundary": 1
+        }
+      },
+      "physics": {
+        "1_to_2": {
+          "lost": 12,
+          "gained": 13,
+          "flips": 25,
+          "net_pp": 0.781
+        },
+        "1_to_4": {
+          "lost": 8,
+          "gained": 8,
+          "flips": 16,
+          "net_pp": 0.0
+        },
+        "2_to_4": {
+          "lost": 11,
+          "gained": 10,
+          "flips": 21,
+          "net_pp": -0.781
+        }
+      },
+      "triggers": {
+        "physics": true,
+        "one_earlier": false,
+        "ten_percent_earlier": false,
+        "one_later": false
+      }
+    },
+    "confirmed": [
+      "physics"
+    ],
+    "confirm": {
+      "n": 128,
+      "scoring": "endpoint",
+      "end": 50,
+      "scale": {
+        "1": {
+          "success_by_cutoff": {
+            "25": 92,
+            "45": 83,
+            "49": 81,
+            "50": 79,
+            "51": 79,
+            "55": 77
+          },
+          "scoring_time_flips": {
+            "25": {
+              "lost": 6,
+              "gained": 19,
+              "flips": 25,
+              "net_pp": 10.156
+            },
+            "45": {
+              "lost": 1,
+              "gained": 5,
+              "flips": 6,
+              "net_pp": 3.125
+            },
+            "49": {
+              "lost": 0,
+              "gained": 2,
+              "flips": 2,
+              "net_pp": 1.562
+            },
+            "51": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "55": {
+              "lost": 2,
+              "gained": 0,
+              "flips": 2,
+              "net_pp": -1.562
+            }
+          },
+          "ever": 105,
+          "final": 79,
+          "last_five_all": 78,
+          "return_50_mean": -6.43939,
+          "starting_inside": 1,
+          "within_one_mm_of_boundary": 3
+        },
+        "2": {
+          "success_by_cutoff": {
+            "25": 92,
+            "45": 93,
+            "49": 94,
+            "50": 95,
+            "51": 95,
+            "55": 95
+          },
+          "scoring_time_flips": {
+            "25": {
+              "lost": 15,
+              "gained": 12,
+              "flips": 27,
+              "net_pp": -2.344
+            },
+            "45": {
+              "lost": 2,
+              "gained": 0,
+              "flips": 2,
+              "net_pp": -1.562
+            },
+            "49": {
+              "lost": 1,
+              "gained": 0,
+              "flips": 1,
+              "net_pp": -0.781
+            },
+            "51": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "55": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 111,
+          "final": 95,
+          "last_five_all": 93,
+          "return_50_mean": -5.97483,
+          "starting_inside": 1,
+          "within_one_mm_of_boundary": 2
+        },
+        "4": {
+          "success_by_cutoff": {
+            "25": 89,
+            "45": 102,
+            "49": 102,
+            "50": 102,
+            "51": 101,
+            "55": 98
+          },
+          "scoring_time_flips": {
+            "25": {
+              "lost": 21,
+              "gained": 8,
+              "flips": 29,
+              "net_pp": -10.156
+            },
+            "45": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "49": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "51": {
+              "lost": 1,
+              "gained": 0,
+              "flips": 1,
+              "net_pp": -0.781
+            },
+            "55": {
+              "lost": 4,
+              "gained": 0,
+              "flips": 4,
+              "net_pp": -3.125
+            }
+          },
+          "ever": 110,
+          "final": 102,
+          "last_five_all": 102,
+          "return_50_mean": -6.43864,
+          "starting_inside": 1,
+          "within_one_mm_of_boundary": 3
+        }
+      },
+      "physics": {
+        "1_to_2": {
+          "lost": 3,
+          "gained": 19,
+          "flips": 22,
+          "net_pp": 12.5
+        },
+        "1_to_4": {
+          "lost": 1,
+          "gained": 24,
+          "flips": 25,
+          "net_pp": 17.969
+        },
+        "2_to_4": {
+          "lost": 8,
+          "gained": 15,
+          "flips": 23,
+          "net_pp": 5.469
+        }
+      },
+      "triggers": {
+        "physics": true,
+        "one_earlier": false,
+        "ten_percent_earlier": false,
+        "one_later": false
+      }
+    }
+  },
+  "reach-v3": {
+    "screen": {
+      "n": 50,
+      "scoring": "any",
+      "end": 500,
+      "scale": {
+        "1": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 50,
+          "last_five_all": 50
+        },
+        "2": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 50,
+          "last_five_all": 50
+        },
+        "4": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 50,
+          "last_five_all": 50
+        }
+      },
+      "physics": {
+        "1_to_2": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        },
+        "1_to_4": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        },
+        "2_to_4": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        }
+      },
+      "triggers": {
+        "physics": false,
+        "one_earlier": false,
+        "ten_percent_earlier": false
+      }
+    },
+    "confirmed": []
+  },
+  "push-v3": {
+    "screen": {
+      "n": 50,
+      "scoring": "any",
+      "end": 500,
+      "scale": {
+        "1": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 20,
+          "last_five_all": 20
+        },
+        "2": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 27,
+          "last_five_all": 27
+        },
+        "4": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 24,
+          "last_five_all": 24
+        }
+      },
+      "physics": {
+        "1_to_2": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        },
+        "1_to_4": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        },
+        "2_to_4": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        }
+      },
+      "triggers": {
+        "physics": false,
+        "one_earlier": false,
+        "ten_percent_earlier": false
+      }
+    },
+    "confirmed": []
+  },
+  "pick-place-v3": {
+    "screen": {
+      "n": 50,
+      "scoring": "any",
+      "end": 500,
+      "scale": {
+        "1": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 50,
+          "last_five_all": 50
+        },
+        "2": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 50,
+          "last_five_all": 50
+        },
+        "4": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 50,
+          "last_five_all": 50
+        }
+      },
+      "physics": {
+        "1_to_2": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        },
+        "1_to_4": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        },
+        "2_to_4": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        }
+      },
+      "triggers": {
+        "physics": false,
+        "one_earlier": false,
+        "ten_percent_earlier": false
+      }
+    },
+    "confirmed": []
+  },
+  "drawer-open-v3": {
+    "screen": {
+      "n": 50,
+      "scoring": "any",
+      "end": 500,
+      "scale": {
+        "1": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 50,
+          "last_five_all": 50
+        },
+        "2": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 50,
+          "last_five_all": 50
+        },
+        "4": {
+          "success_by_cutoff": {
+            "250": 50,
+            "450": 50,
+            "499": 50,
+            "500": 50
+          },
+          "scoring_time_flips": {
+            "250": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "450": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            },
+            "499": {
+              "lost": 0,
+              "gained": 0,
+              "flips": 0,
+              "net_pp": 0.0
+            }
+          },
+          "ever": 50,
+          "final": 50,
+          "last_five_all": 50
+        }
+      },
+      "physics": {
+        "1_to_2": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        },
+        "1_to_4": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        },
+        "2_to_4": {
+          "lost": 0,
+          "gained": 0,
+          "flips": 0,
+          "net_pp": 0.0
+        }
+      },
+      "triggers": {
+        "physics": false,
+        "one_earlier": false,
+        "ten_percent_earlier": false
+      }
+    },
+    "confirmed": []
+  }
+}
