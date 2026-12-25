@@ -1,0 +1,19 @@
+# Start here: reproduce a practical robot-learning result
+Rumi Robotics is independent, software-first research for affordable robots. [Nightbench](https://github.com/H-Brian/nightbench) is our dataset inspection toolkit. The studies here are separate, exploratory research, not promised toolkit features.
+
+## Pick a decision
+| Decision | Practical starting point | Evidence and limitation |
+|---|---|---|
+| Can I trust the pictures in my demonstrations? | [Nightbench Inspect demo](https://github.com/H-Brian/nightbench#run-nightbench-inspect) and [camera-read reproduction](https://github.com/H-Brian/nightbench/tree/main/experiments/camera_reads/) | Synthetic demo and public recording reads; not proof of task success. |
+| Did the robot really release the object? | [Completion audit](studies/completion-audit/) and [marker placement check](studies/marker-placement-check/) | Engineered simulation; independent simulator state, not physical validation. |
+| Does a new camera calibration generalize? | [Fixture calibration](studies/fixture-calibration/) | Archived and fresh paired simulation paths; improvement did not generalize consistently. |
+| Does the simulator change the verdict? | [Benchmark time steps](studies/benchmark-deadlines/) and [passive insertion](studies/passive-insertion/) | Paired CPU simulator experiments; no claim of which engine best matches a physical robot. |
+| Can a simple visual cue verify a button press? | [Coffee indicator](studies/coffee-vision-indicator/) | Published physical SO-101 recordings with publisher labels; not our own hardware test. |
+
+## Reproduce in one evening
+- **Browser, no downloads:** [interactive evidence](https://rumirobotics.com/research/interactive/) and [dataset diagnostic](https://rumirobotics.com/diagnose/). Inspect a result; do not interpret a clear report as proof a policy worked.
+- **CPU, small installation:** [passive insertion](studies/passive-insertion/) — rerun the scorer on archived trajectory CSVs without installing physics engines, or run all three. It reports per-start outcomes, sanity controls and time-step changes.
+- **Existing LeRobot dataset:** [Nightbench Inspect](https://github.com/H-Brian/nightbench/blob/main/INSPECT.md) — run the synthetic demo first, then sample your own recordings. Do not remove flagged data before inspecting it.
+- **Research method:** preserve the baseline, exact revision, inputs, thresholds and per-attempt outcomes. Hold out fresh starts. Record misses and negative results.
+
+Evidence labels: controlled simulation, published physical recordings (other teams' data), independent rerun tied to a specific artifact, or hypothesis. Repeatability on the same machine is not independent replication. No own physical robot trials have been claimed. [Curated highlights](https://rumirobotics.com/research/highlights/) · [Primer](https://rumirobotics.com/primer/) · [Research agenda](AGENDA.md)

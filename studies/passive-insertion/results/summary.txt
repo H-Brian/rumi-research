@@ -1,0 +1,16 @@
+controls passed
+('Bullet', 240) 32 [0, 5, 11, 16]
+('Bullet', 480) 21 [0, 1, 5, 15]
+('Jolt', 240) 20 [0, 1, 7, 12]
+('Jolt', 480) 20 [0, 1, 6, 13]
+('MuJoCo', 240) 38 [0, 9, 13, 16]
+('MuJoCo', 480) 37 [0, 8, 13, 16]
+240 Bullet MuJoCo disagree 6
+240 Bullet Jolt disagree 12
+240 MuJoCo Jolt disagree 18
+480 Bullet MuJoCo disagree 16
+480 Bullet Jolt disagree 3
+480 MuJoCo Jolt disagree 17
+Bullet step flips 11
+MuJoCo step flips 3
+Jolt step flips 2

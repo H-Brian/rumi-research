@@ -4,6 +4,8 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+- [Can a cube fit through the same hole in three simulators?](passive-insertion.md) — matched passive contact tests across three engines and two time steps.
+
 ## [Can extra reference markers make a robot’s camera judge more reliable?](fixture-calibration.md)
 
 Seven reference markers improve camera-position estimates, but the Bullet placement judge confirms six more archived successes and two fewer fresh successes. Exact camera pose does not restore those two missed approvals. No physical trial.

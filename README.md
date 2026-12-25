@@ -4,6 +4,10 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## [Start here: reproduce a practical finding](START_HERE.md)
+
+Choose an experiment by the decision you need to make, explore paired results on the [interactive evidence page](https://rumirobotics.com/research/interactive/), or read [five practical findings](https://rumirobotics.com/research/highlights/). CPU-only options and limitations are listed in the guide.
+
 ## [Research Briefs](briefs/)
 
 [Can AI teach a robot how its own body works?](briefs/robot-calibration.md) brings together three SO-101 studies on why a simulator can predict a movement well with the wrong settings.
@@ -11,6 +15,8 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 [Browse all research briefs](briefs/) for plain-English explanations of recording errors, AI judgments, video timing, training examples and simulator scores. Each links to the original evidence and explains what a builder can check.
 
 ## Recent studies
+
+**[Can a cube fit through the same hole in three simulators?](briefs/passive-insertion.md)** · December 25, 2026. A passive contact-only test of 64 starts at two physics rates across Bullet, MuJoCo and Godot/Jolt: 384 trials, all six control pairs passed. At 240 Hz 32/38/20 passes, at 480 Hz 21/37/20; Jolt changed two individual verdicts despite unchanged totals. A same-machine rerun matched every sampled trajectory. No robot policy or physical validation. [Methods and evidence](studies/passive-insertion/).
 
 **[Can extra reference markers make a robot’s camera judge more reliable?](briefs/fixture-calibration.md)** · December 25, 2026. Seven anchors improve camera position but correct Bullet approvals change 6→12/30 on archived paths, 6→4/12 on fresh paths; zero incorrect final clearance approvals for both boards, provisional errors remain. Exact-camera oracle still misses both fresh lost cases. [Methods and evidence](studies/fixture-calibration/).
 
