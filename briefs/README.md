@@ -4,6 +4,12 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [Does the low-cost marker check work in another simulator?](cross-simulator-placement.md)
+
+All 100 paired outcomes matched, but camera approvals fell from 16 to six successes; re-rendering the exact Bullet state in MuJoCo restored 14. Zero incorrect final approvals with two markers in either simulator; no safe-stop claim.
+
+*Paired Bullet and MuJoCo scripted simulations, renderer-only control*
+
 ## [Can a cheap marker show when the gripper really lets go?](marker-placement-check.md)
 
 In two scripted simulation checks, a marker found the object but could not prove release. A second marker measuring visible gripper retreat kept the same correct final approvals while avoiding eight wrong ones; later disturbances still revoked seven provisional approvals. No physical trials.

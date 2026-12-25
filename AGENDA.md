@@ -16,6 +16,8 @@
 3. **Measure premature stops separately.** Compare first trigger, six consecutive samples at 60 Hz or an equivalent time window, and final score. Report false stops on failures, triggers before verified completion, missed completions and delay. Keep automatic stops disabled during collection. Use matched physical SO-101 examples as available.
 4. **Keep checking data provenance.** Continue recording continuity, leakage, camera alignment and export checks when they affect a training or evaluation decision. Maintain Inspect and contribute small upstream fixes.
 
+**December 25 cross-engine follow-up:** [Paired Bullet placement](studies/cross-simulator-placement/) matches all 100 native outcome labels. Frozen two-marker camera returns 6/30 correct, 0/70 wrong final approvals versus 16/30 and 0/70 in MuJoCo. Rendering the Bullet trajectories in the original renderer without stepping recovers 14/30, 0/70. Prioritize real camera calibration and independent support sensing; no automatic-stop or real-grasp claim.
+
 Before each sprint, check this list and the [reuse audit](https://github.com/H-Brian/nightbench/blob/main/experiments/bin_checks/AUDIT.md). Reuse public tasks and existing tools. Defer generic simulator rankings, new simulation infrastructure and broad reward leaderboards. Expand only if paired evidence changes a decision beyond a simple control. If errors disappear at realistic tolerances, document that result before pursuing a bug. The longer-term proposals below remain a backlog. The following track runs alongside the core work.
 
 ## Changing instructions and physical contact

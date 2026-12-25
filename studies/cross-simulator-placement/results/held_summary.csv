@@ -1,0 +1,10 @@
+engine,method,n,truth_yes,truth_no,final_true,final_false,ever_false,revoked_false,object_pose_frames,gripper_pose_frames
+Bullet,online_dwell,100,30,70,6,4,7,3,6532,6571
+Bullet,wait_05_then_dwell,100,30,70,6,4,4,0,6532,6571
+Bullet,visual_clearance_dwell,100,30,70,6,0,3,3,6532,6571
+MuJoCo,online_dwell,100,30,70,16,8,16,8,6778,6847
+MuJoCo,wait_05_then_dwell,100,30,70,16,8,8,0,6778,6847
+MuJoCo,visual_clearance_dwell,100,30,70,16,0,7,7,6778,6847
+Bullet_MuJoCo_RGB,online_dwell,100,30,70,14,8,13,5,6743,6847
+Bullet_MuJoCo_RGB,wait_05_then_dwell,100,30,70,14,8,8,0,6743,6847
+Bullet_MuJoCo_RGB,visual_clearance_dwell,100,30,70,14,0,5,5,6743,6847

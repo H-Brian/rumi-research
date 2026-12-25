@@ -1,0 +1,165 @@
+{
+  "n_pairs": 100,
+  "truth_agreements": 100,
+  "truth_by_case": {
+    "high_drop": {
+      "bullet": 0,
+      "mujoco": 0
+    },
+    "hover": {
+      "bullet": 0,
+      "mujoco": 0
+    },
+    "late_disturbance": {
+      "bullet": 0,
+      "mujoco": 0
+    },
+    "near_miss": {
+      "bullet": 0,
+      "mujoco": 0
+    },
+    "normal": {
+      "bullet": 10,
+      "mujoco": 10
+    },
+    "occluded": {
+      "bullet": 10,
+      "mujoco": 10
+    },
+    "recovery": {
+      "bullet": 10,
+      "mujoco": 10
+    },
+    "short_lift": {
+      "bullet": 0,
+      "mujoco": 0
+    },
+    "stuck_grasp": {
+      "bullet": 0,
+      "mujoco": 0
+    },
+    "wrong_object": {
+      "bullet": 0,
+      "mujoco": 0
+    }
+  },
+  "stats": [
+    {
+      "engine": "Bullet",
+      "method": "online_dwell",
+      "n": 100,
+      "truth_yes": 30,
+      "truth_no": 70,
+      "final_true": 6,
+      "final_false": 4,
+      "ever_false": 7,
+      "revoked_false": 3,
+      "object_pose_frames": 6532,
+      "gripper_pose_frames": 6571
+    },
+    {
+      "engine": "Bullet",
+      "method": "wait_05_then_dwell",
+      "n": 100,
+      "truth_yes": 30,
+      "truth_no": 70,
+      "final_true": 6,
+      "final_false": 4,
+      "ever_false": 4,
+      "revoked_false": 0,
+      "object_pose_frames": 6532,
+      "gripper_pose_frames": 6571
+    },
+    {
+      "engine": "Bullet",
+      "method": "visual_clearance_dwell",
+      "n": 100,
+      "truth_yes": 30,
+      "truth_no": 70,
+      "final_true": 6,
+      "final_false": 0,
+      "ever_false": 3,
+      "revoked_false": 3,
+      "object_pose_frames": 6532,
+      "gripper_pose_frames": 6571
+    },
+    {
+      "engine": "MuJoCo",
+      "method": "online_dwell",
+      "n": 100,
+      "truth_yes": 30,
+      "truth_no": 70,
+      "final_true": 16,
+      "final_false": 8,
+      "ever_false": 16,
+      "revoked_false": 8,
+      "object_pose_frames": 6778,
+      "gripper_pose_frames": 6847
+    },
+    {
+      "engine": "MuJoCo",
+      "method": "wait_05_then_dwell",
+      "n": 100,
+      "truth_yes": 30,
+      "truth_no": 70,
+      "final_true": 16,
+      "final_false": 8,
+      "ever_false": 8,
+      "revoked_false": 0,
+      "object_pose_frames": 6778,
+      "gripper_pose_frames": 6847
+    },
+    {
+      "engine": "MuJoCo",
+      "method": "visual_clearance_dwell",
+      "n": 100,
+      "truth_yes": 30,
+      "truth_no": 70,
+      "final_true": 16,
+      "final_false": 0,
+      "ever_false": 7,
+      "revoked_false": 7,
+      "object_pose_frames": 6778,
+      "gripper_pose_frames": 6847
+    },
+    {
+      "engine": "Bullet_MuJoCo_RGB",
+      "method": "online_dwell",
+      "n": 100,
+      "truth_yes": 30,
+      "truth_no": 70,
+      "final_true": 14,
+      "final_false": 8,
+      "ever_false": 13,
+      "revoked_false": 5,
+      "object_pose_frames": 6743,
+      "gripper_pose_frames": 6847
+    },
+    {
+      "engine": "Bullet_MuJoCo_RGB",
+      "method": "wait_05_then_dwell",
+      "n": 100,
+      "truth_yes": 30,
+      "truth_no": 70,
+      "final_true": 14,
+      "final_false": 8,
+      "ever_false": 8,
+      "revoked_false": 0,
+      "object_pose_frames": 6743,
+      "gripper_pose_frames": 6847
+    },
+    {
+      "engine": "Bullet_MuJoCo_RGB",
+      "method": "visual_clearance_dwell",
+      "n": 100,
+      "truth_yes": 30,
+      "truth_no": 70,
+      "final_true": 14,
+      "final_false": 0,
+      "ever_false": 5,
+      "revoked_false": 5,
+      "object_pose_frames": 6743,
+      "gripper_pose_frames": 6847
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "path": "dev-Gdev0.jsonl.gz",
+    "n": 1,
+    "sha256": "3b1f425ee12de2712b250625ac1f43a5cea0d775dae126c53ed0e931900549c3",
+    "bytes": 24045
+  },
+  {
+    "path": "held-G0.jsonl.gz",
+    "n": 10,
+    "sha256": "eb7b3f80036f4e00a818ffd1de88b55a802fbc76699d003b38a75f08d06964b2",
+    "bytes": 228311
+  },
+  {
+    "path": "held-G1.jsonl.gz",
+    "n": 10,
+    "sha256": "837294265932e60c320d43190e514a400287d036fe5544ac63ba8fdd2851af97",
+    "bytes": 233435
+  },
+  {
+    "path": "held-G2.jsonl.gz",
+    "n": 10,
+    "sha256": "025919157471b81e6345ec52082d8eb110c35372714bc225a3a994d0b487f6b1",
+    "bytes": 237336
+  },
+  {
+    "path": "held-G3.jsonl.gz",
+    "n": 10,
+    "sha256": "89cfef7c708061bd9c4024a883d50b4e678c85a3bb4483a4e23c498080997e44",
+    "bytes": 231277
+  },
+  {
+    "path": "held-G4.jsonl.gz",
+    "n": 10,
+    "sha256": "833a80652661ad95d7f05248e681104298b98aba049511f2af9efdfe6d0db0c3",
+    "bytes": 235165
+  },
+  {
+    "path": "held-G5.jsonl.gz",
+    "n": 10,
+    "sha256": "f9cb0eb8aa5d7c8f1edaec50d2cd211001770c677a191d02909db729d2b84fb1",
+    "bytes": 238460
+  },
+  {
+    "path": "held-G6.jsonl.gz",
+    "n": 10,
+    "sha256": "edc52e7cbd73875bb357545b8808050a61a062fc933c37b43dc592e45aea563b",
+    "bytes": 236686
+  },
+  {
+    "path": "held-G7.jsonl.gz",
+    "n": 10,
+    "sha256": "18667b36e757dda1bac648abcfbba9f33c55142374fd4150d9b7d7c08de3f63e",
+    "bytes": 233328
+  },
+  {
+    "path": "held-G8.jsonl.gz",
+    "n": 10,
+    "sha256": "098842fad5e16bfd0a7e46dda8f59d8ce1873cadf9859924ba49da90a1490a83",
+    "bytes": 238962
+  },
+  {
+    "path": "held-G9.jsonl.gz",
+    "n": 10,
+    "sha256": "1594e52eaa05442e10b96503e1448f98e41c3273ed71b6381a003865b0436ca9",
+    "bytes": 237499
+  }
+]

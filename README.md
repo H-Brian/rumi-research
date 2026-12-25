@@ -12,6 +12,8 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 ## Recent studies
 
+**[Does the low-cost marker check work in another simulator?](briefs/cross-simulator-placement.md)** · December 25, 2026. Paired 100 Bullet and MuJoCo attempts agree on every native final outcome. Frozen two-marker camera confirms 6/30 successes vs 16/30 in MuJoCo, with zero final false approvals in both. Same Bullet poses rendered in MuJoCo recover 14/30 correct approvals. No physical validation or automatic stopping. [Methods and evidence](studies/cross-simulator-placement/).
+
 **[Can a cheap marker show when the gripper really lets go?](briefs/marker-placement-check.md)** · December 25, 2026. Two scripted MuJoCo held sets of 100 each. Camera registration recovered 18/30 successes but approved 10 stuck grasps. In fresh scenes a second marker measured visible withdrawal: same 16/30 correct final approvals, 8→0 of 70 incorrect final approvals vs object marker or extra wait. Seven later revocations; no physical trial. [Methods and evidence](studies/marker-placement-check/).
 
 **[Can a change in the room fool a robot’s success detector?](briefs/visual-state-robustness.md)** · December 25, 2026. Across 18 synthetic perturbations of 28 held button attempts, a red lighting step made the original cue approve all 16 no-transition clips; registered local contrast approved none, but missed 11 of 12 transitions at +8° camera roll. In a separate SoTac case-control slice, stable-grasp tags appeared in all five successes and five non-successes. No independent physical outcome or real-camera validation. [Methods and evidence](studies/visual-state-robustness/).
