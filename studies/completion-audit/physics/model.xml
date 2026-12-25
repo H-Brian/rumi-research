@@ -1,0 +1,38 @@
+<mujoco model="nightbench_two_jaw_placement">
+  <compiler angle="radian"/>
+  <option timestep="0.004166666666666667" gravity="0 0 -9.81" iterations="50" integrator="implicitfast"/>
+  <default>
+    <joint damping="3" armature=".01"/>
+    <geom friction="1 .01 .001" solref=".008 1" solimp=".9 .95 .001" condim="4"/>
+  </default>
+  <worldbody>
+    <light pos="0 0 1.5" dir="0 0 -1"/>
+    <geom name="floor" type="plane" size="1 1 .05" rgba=".6 .6 .6 1"/>
+    <geom name="platform" type="box" pos=".23 .16 .02" size=".055 .055 .02" rgba=".1 .5 .25 1"/>
+    <body name="hand">
+      <joint name="x" type="slide" axis="1 0 0" range="-.6 .6"/>
+      <joint name="y" type="slide" axis="0 1 0" range="-.6 .6"/>
+      <joint name="z" type="slide" axis="0 0 1" range=".045 .5"/>
+      <geom name="palm" type="box" size=".055 .026 .012" mass=".15" contype="0" conaffinity="0" rgba=".1 .2 .5 1"/>
+      <body name="left" pos="-.047 0 -.04">
+        <joint name="left_slide" type="slide" axis="1 0 0" range="0 .04" damping=".5"/>
+        <geom name="left_finger" type="box" size=".006 .018 .018" mass=".04" rgba=".2 .4 .8 1"/>
+      </body>
+      <body name="right" pos=".047 0 -.04">
+        <joint name="right_slide" type="slide" axis="-1 0 0" range="0 .04" damping=".5"/>
+        <geom name="right_finger" type="box" size=".006 .018 .018" mass=".04" rgba=".2 .4 .8 1"/>
+      </body>
+    </body>
+    <body name="cube" pos="-.23 -.16 .020">
+      <freejoint name="cube_joint"/>
+      <geom name="cube_geom" type="box" size=".020 .020 .020" mass=".035" rgba=".90 .35 .12 1"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="x_control" joint="x" kp="450" kv="20" forcerange="-100 100"/>
+    <position name="y_control" joint="y" kp="450" kv="20" forcerange="-100 100"/>
+    <position name="z_control" joint="z" kp="650" kv="25" forcerange="-100 100"/>
+    <position name="left_control" joint="left_slide" kp="700" kv="4" forcerange="-12 12" ctrlrange="0 .038"/>
+    <position name="right_control" joint="right_slide" kp="700" kv="4" forcerange="-12 12" ctrlrange="0 .038"/>
+  </actuator>
+</mujoco>

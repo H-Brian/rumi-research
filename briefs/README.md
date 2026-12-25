@@ -4,6 +4,12 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [Did the robot finish, or did it just open its gripper?](completion-audit.md)
+
+A gripper can reopen while leaving the task incomplete. In 160 simulated attempts, checking pose and release reduced wrong approvals; the remaining false approvals needed a revocable status. Separate virtual recordings show how a final picture can miss the intended object or release quality.
+
+*MuJoCo simulation and published ManiSkill and Exylos recordings*
+
 ## [How can 87 successes hide 16 changed outcomes?](benchmark-deadlines.md)
 
 A simulated robot finished with the puck on target in 87 of 128 tries. We asked the simulator to calculate motion more often. The robot still scored 87, but eight wins and eight misses traded places.

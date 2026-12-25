@@ -1,0 +1,287 @@
+{
+  "reopened_by_reason": {
+    "none": {
+      "reopened": 30
+    },
+    "operator_abort": {
+      "reopened": 10,
+      "not_reopened": 4
+    },
+    "slip_drop": {
+      "reopened": 6
+    }
+  },
+  "successful_place_timing": [
+    {
+      "id": "episode_000000",
+      "open": 240,
+      "annotated_place": 232,
+      "earlier_seconds": -0.26666666666666666
+    },
+    {
+      "id": "episode_000001",
+      "open": 244,
+      "annotated_place": 236,
+      "earlier_seconds": -0.26666666666666666
+    },
+    {
+      "id": "episode_000002",
+      "open": 322,
+      "annotated_place": 313,
+      "earlier_seconds": -0.3
+    },
+    {
+      "id": "episode_000003",
+      "open": 308,
+      "annotated_place": 299,
+      "earlier_seconds": -0.3
+    },
+    {
+      "id": "episode_000004",
+      "open": 211,
+      "annotated_place": 203,
+      "earlier_seconds": -0.26666666666666666
+    },
+    {
+      "id": "episode_000005",
+      "open": 372,
+      "annotated_place": 363,
+      "earlier_seconds": -0.3
+    },
+    {
+      "id": "episode_000006",
+      "open": 385,
+      "annotated_place": 377,
+      "earlier_seconds": -0.26666666666666666
+    },
+    {
+      "id": "episode_000007",
+      "open": 430,
+      "annotated_place": 422,
+      "earlier_seconds": -0.26666666666666666
+    },
+    {
+      "id": "episode_000008",
+      "open": 282,
+      "annotated_place": 274,
+      "earlier_seconds": -0.26666666666666666
+    },
+    {
+      "id": "episode_000009",
+      "open": 507,
+      "annotated_place": 498,
+      "earlier_seconds": -0.3
+    },
+    {
+      "id": "episode_000010",
+      "open": 152,
+      "annotated_place": 335,
+      "earlier_seconds": 6.1
+    },
+    {
+      "id": "episode_000011",
+      "open": 215,
+      "annotated_place": 466,
+      "earlier_seconds": 8.366666666666667
+    },
+    {
+      "id": "episode_000012",
+      "open": 135,
+      "annotated_place": 426,
+      "earlier_seconds": 9.7
+    },
+    {
+      "id": "episode_000013",
+      "open": 132,
+      "annotated_place": 368,
+      "earlier_seconds": 7.866666666666666
+    },
+    {
+      "id": "episode_000014",
+      "open": 345,
+      "annotated_place": 337,
+      "earlier_seconds": -0.26666666666666666
+    },
+    {
+      "id": "episode_000015",
+      "open": 193,
+      "annotated_place": 411,
+      "earlier_seconds": 7.266666666666667
+    },
+    {
+      "id": "episode_000016",
+      "open": 182,
+      "annotated_place": 365,
+      "earlier_seconds": 6.1
+    },
+    {
+      "id": "episode_000017",
+      "open": 191,
+      "annotated_place": 413,
+      "earlier_seconds": 7.4
+    },
+    {
+      "id": "episode_000018",
+      "open": 218,
+      "annotated_place": 389,
+      "earlier_seconds": 5.7
+    },
+    {
+      "id": "episode_000019",
+      "open": 159,
+      "annotated_place": 326,
+      "earlier_seconds": 5.566666666666666
+    },
+    {
+      "id": "episode_000020",
+      "open": 140,
+      "annotated_place": 300,
+      "earlier_seconds": 5.333333333333333
+    },
+    {
+      "id": "episode_000021",
+      "open": 124,
+      "annotated_place": 310,
+      "earlier_seconds": 6.2
+    },
+    {
+      "id": "episode_000022",
+      "open": 432,
+      "annotated_place": 424,
+      "earlier_seconds": -0.26666666666666666
+    },
+    {
+      "id": "episode_000023",
+      "open": 196,
+      "annotated_place": 457,
+      "earlier_seconds": 8.7
+    },
+    {
+      "id": "episode_000024",
+      "open": 448,
+      "annotated_place": 437,
+      "earlier_seconds": -0.36666666666666664
+    },
+    {
+      "id": "episode_000026",
+      "open": 272,
+      "annotated_place": 530,
+      "earlier_seconds": 8.6
+    },
+    {
+      "id": "episode_000027",
+      "open": 239,
+      "annotated_place": 230,
+      "earlier_seconds": -0.3
+    },
+    {
+      "id": "episode_000028",
+      "open": 290,
+      "annotated_place": 281,
+      "earlier_seconds": -0.3
+    },
+    {
+      "id": "episode_000044",
+      "open": 227,
+      "annotated_place": 218,
+      "earlier_seconds": -0.3
+    },
+    {
+      "id": "episode_000045",
+      "open": 202,
+      "annotated_place": 486,
+      "earlier_seconds": 9.466666666666667
+    }
+  ],
+  "label_disagreements": [
+    {
+      "id": "episode_000025",
+      "success": false,
+      "end_success": true,
+      "reason": "slip_drop",
+      "publisher_place_phases": [
+        {
+          "range": [
+            334,
+            335
+          ],
+          "quality": "drop_from_height",
+          "alignment": "correct"
+        }
+      ]
+    },
+    {
+      "id": "episode_000042",
+      "success": false,
+      "end_success": true,
+      "reason": "slip_drop",
+      "publisher_place_phases": [
+        {
+          "range": [
+            270,
+            271
+          ],
+          "quality": "drop_from_height",
+          "alignment": "correct"
+        }
+      ]
+    },
+    {
+      "id": "episode_000043",
+      "success": false,
+      "end_success": true,
+      "reason": "slip_drop",
+      "publisher_place_phases": [
+        {
+          "range": [
+            304,
+            305
+          ],
+          "quality": "drop_from_height",
+          "alignment": "correct"
+        }
+      ]
+    }
+  ],
+  "visual_cross_tab": {
+    "False": {
+      "no": 5,
+      "yes": 3
+    },
+    "True": {
+      "yes": 4
+    }
+  },
+  "input_meta_hashes": {
+    "README.md": "58b2123b57e9313870e5721bcf8bb317f45b08e4fb945ef8dcd45bc027bb1619",
+    "annotations.json": "78de33b8e8e95a6ff5d7bd593b69078881148b861d27f3ec03bcc1e796dc267b",
+    "info.json": "eb0b3ab951f8a140dfcc1967105fbc79a435a6fdabbcf2e7b7868820268a3406",
+    "episodes.jsonl": "d4b7bfa3365d979cf72f23e332a0edc7ccaf433ef7d6fbc754301d0be223288a"
+  },
+  "video_hashes": {
+    "B01_front.mp4": "26d22030d608358669e6b59747800248f3ed824680c0fe0424ddf9f46bb5e4e4",
+    "B01_top.mp4": "756d830a5685a165d7806de4ad313ba73e09d969e5f36e8d87fa63c7146f948d",
+    "B02_front.mp4": "ae33538975421cfcca40642ab57b0e0c3a60f4094477ec56c2d0cfa2d16edbea",
+    "B02_top.mp4": "37f60d6544f2a7967131f036876804230cbb7fd7fd4cbaada7ef539af2778fac",
+    "B03_front.mp4": "ac7db3ab07d31b90493257ace741701b6505df466bcf6364ac3830d533dba4ae",
+    "B03_top.mp4": "dd40860d26b931fc1f4556b294726983376546c99e09bbd5c5204f06a3bc8e2b",
+    "B04_front.mp4": "30ec34f2a2adbe6a87650eb9cfcbe69b34b2a1d870a8966660b0910618865696",
+    "B04_top.mp4": "d398d213e93dbe65de16b4e20194a35d459e1fff2c33151d5bdb48b506f96b12",
+    "B05_front.mp4": "1c3a096364f91d51d1bf8f4957b559d713fc7844db616f7cb49b35a8162dbe10",
+    "B05_top.mp4": "8a86d363646973f8c95d54111ffcf22d9bac877650c234d4c5b75cc75d8b10bf",
+    "B06_front.mp4": "c4c6919d5189578e64a930f8e63207d750fa71f86f10d1b776e8d08a41fc6881",
+    "B06_top.mp4": "9478908c6eb74d5805961d74263c73c998f1cf7fda6213d4c22bc6e30239407e",
+    "B07_front.mp4": "56c642c31c23fcbb0a312d5736a704992d7c1b0d10a867394361e13fd1f60dd8",
+    "B07_top.mp4": "3ddd34d848afe189f59763417d2de37365ba24dbc36563c4a8efa752af674a7b",
+    "B08_front.mp4": "06a888077078b52f503ad40015149be09e890cbc685aa5040227815a73514a69",
+    "B08_top.mp4": "e40533b2de2d7bad65b65ef2c468eeb359afb2994e7596f2f0135ea36d376ebe",
+    "B09_front.mp4": "6bcbb5c5662f89e7badd8f63d16fae3492fbef8db2b73a94743223b738975e50",
+    "B09_top.mp4": "14a1e3580524c86f899f7cd3a6f6715d4c13b7ad9a67c411cf93175fbbe6f73a",
+    "B10_front.mp4": "085a6a988993d88b772dc1f14db59cdc7fb3d80863391ca1b7a63b9d08791a66",
+    "B10_top.mp4": "4156c3247fb5a86281e05649395d247659ccb423665af53c0b26aeed9d81600d",
+    "B11_front.mp4": "18cf8bc02eff0ee2fe54b3219aa75b8366a51ea448dd0114a27724bb71582e85",
+    "B11_top.mp4": "a388b2dd82cb55a4d02246210b527a80bab0eaf5a2f36de2ab9198531494ba7e",
+    "B12_front.mp4": "48c70ab78707cdddc65e5b1e321cf5e8f4b12f21acf98a8d2af4301d30b12d08",
+    "B12_top.mp4": "2eb47b595fe268411add4122dcfe64de2e5934b8bf09a157917de15a44cfa92e"
+  }
+}

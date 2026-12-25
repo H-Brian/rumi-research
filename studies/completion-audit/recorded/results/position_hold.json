@@ -1,0 +1,203 @@
+{
+  "lift_joint": {
+    "label1": {
+      "fail": 907,
+      "unknown": 86
+    },
+    "label5": {
+      "fail": 657,
+      "unknown": 234,
+      "no_trigger": 102
+    },
+    "geom1": {
+      "fail": 881,
+      "unknown": 61,
+      "no_trigger": 50,
+      "pass": 1
+    },
+    "geom5": {
+      "fail": 466,
+      "no_trigger": 268,
+      "unknown": 259
+    },
+    "stable5": {
+      "no_trigger": 992,
+      "pass": 1
+    }
+  },
+  "lift_ee": {
+    "label1": {
+      "fail": 990,
+      "pass": 10,
+      "unknown": 15
+    },
+    "label5": {
+      "fail": 604,
+      "pass": 311,
+      "no_trigger": 30,
+      "unknown": 70
+    },
+    "geom1": {
+      "fail": 940,
+      "no_trigger": 39,
+      "pass": 30,
+      "unknown": 6
+    },
+    "geom5": {
+      "no_trigger": 164,
+      "pass": 365,
+      "unknown": 82,
+      "fail": 404
+    },
+    "stable5": {
+      "no_trigger": 957,
+      "unknown": 30,
+      "fail": 19,
+      "pass": 9
+    }
+  },
+  "cube_joint": {
+    "label1": {
+      "fail": 905,
+      "pass": 84,
+      "unknown": 8
+    },
+    "label5": {
+      "pass": 665,
+      "fail": 318,
+      "no_trigger": 6,
+      "unknown": 8
+    },
+    "geom1": {
+      "fail": 908,
+      "pass": 83,
+      "unknown": 6
+    },
+    "geom5": {
+      "pass": 633,
+      "fail": 350,
+      "unknown": 9,
+      "no_trigger": 5
+    },
+    "stable5": {
+      "no_trigger": 958,
+      "fail": 6,
+      "unknown": 2,
+      "pass": 31
+    }
+  },
+  "cube_ee_pose": {
+    "label1": {
+      "fail": 557,
+      "pass": 451,
+      "unknown": 5
+    },
+    "label5": {
+      "pass": 999,
+      "no_trigger": 5,
+      "unknown": 7,
+      "fail": 2
+    },
+    "geom1": {
+      "fail": 1006,
+      "unknown": 5,
+      "pass": 2
+    },
+    "geom5": {
+      "fail": 233,
+      "pass": 772,
+      "no_trigger": 4,
+      "unknown": 4
+    },
+    "stable5": {
+      "pass": 383,
+      "no_trigger": 628,
+      "fail": 1,
+      "unknown": 1
+    }
+  },
+  "cube_ee_pos": {
+    "label1": {
+      "fail": 1004,
+      "pass": 17,
+      "unknown": 1
+    },
+    "label5": {
+      "pass": 816,
+      "fail": 203,
+      "unknown": 2,
+      "no_trigger": 1
+    },
+    "geom1": {
+      "fail": 1020,
+      "pass": 1,
+      "unknown": 1
+    },
+    "geom5": {
+      "pass": 632,
+      "fail": 387,
+      "unknown": 2,
+      "no_trigger": 1
+    },
+    "stable5": {
+      "pass": 359,
+      "no_trigger": 651,
+      "unknown": 3,
+      "fail": 9
+    }
+  },
+  "cube_mp": {
+    "label1": {
+      "unknown": 671,
+      "fail": 312,
+      "pass": 17
+    },
+    "label5": {
+      "unknown": 410,
+      "no_trigger": 588,
+      "pass": 2
+    },
+    "geom1": {
+      "fail": 716,
+      "unknown": 282,
+      "pass": 2
+    },
+    "geom5": {
+      "unknown": 792,
+      "pass": 107,
+      "fail": 61,
+      "no_trigger": 40
+    },
+    "stable5": {
+      "no_trigger": 774,
+      "unknown": 214,
+      "pass": 11,
+      "fail": 1
+    }
+  },
+  "cube_teleop": {
+    "label1": {
+      "fail": 9,
+      "pass": 1
+    },
+    "label5": {
+      "pass": 4,
+      "fail": 1,
+      "unknown": 5
+    },
+    "geom1": {
+      "fail": 9,
+      "pass": 1
+    },
+    "geom5": {
+      "pass": 4,
+      "fail": 5,
+      "unknown": 1
+    },
+    "stable5": {
+      "no_trigger": 6,
+      "unknown": 2,
+      "pass": 2
+    }
+  }
+}

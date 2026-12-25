@@ -1,0 +1,292 @@
+{
+  "simulator": "3.3.7",
+  "episodes": 160,
+  "seconds": 18.883,
+  "rules": {
+    "command_open": {
+      "pass_approve": 57,
+      "fail_approve": 83,
+      "fail_abstain": 20
+    },
+    "measured_open": {
+      "pass_approve": 57,
+      "fail_approve": 83,
+      "fail_abstain": 20
+    },
+    "wait8": {
+      "pass_approve": 57,
+      "fail_approve": 83,
+      "fail_abstain": 20
+    },
+    "pose_only": {
+      "pass_approve": 52,
+      "fail_abstain": 64,
+      "fail_approve": 39,
+      "pass_abstain": 5
+    },
+    "release_pose5": {
+      "pass_approve": 52,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 5
+    },
+    "release_stable5": {
+      "pass_approve": 52,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 5
+    },
+    "contact5": {
+      "pass_approve": 52,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 5
+    }
+  },
+  "scenarios": {
+    "nominal": {
+      "actual": {
+        "pass": 20
+      },
+      "rules": {
+        "command_open": {
+          "pass_approve": 20
+        },
+        "measured_open": {
+          "pass_approve": 20
+        },
+        "wait8": {
+          "pass_approve": 20
+        },
+        "pose_only": {
+          "pass_approve": 20
+        },
+        "release_pose5": {
+          "pass_approve": 20
+        },
+        "release_stable5": {
+          "pass_approve": 20
+        },
+        "contact5": {
+          "pass_approve": 20
+        }
+      }
+    },
+    "missed_grasp": {
+      "actual": {
+        "fail": 20
+      },
+      "rules": {
+        "command_open": {
+          "fail_approve": 20
+        },
+        "measured_open": {
+          "fail_approve": 20
+        },
+        "wait8": {
+          "fail_approve": 20
+        },
+        "pose_only": {
+          "fail_abstain": 20
+        },
+        "release_pose5": {
+          "fail_abstain": 20
+        },
+        "release_stable5": {
+          "fail_abstain": 20
+        },
+        "contact5": {
+          "fail_abstain": 20
+        }
+      }
+    },
+    "early_release": {
+      "actual": {
+        "fail": 20
+      },
+      "rules": {
+        "command_open": {
+          "fail_approve": 20
+        },
+        "measured_open": {
+          "fail_approve": 20
+        },
+        "wait8": {
+          "fail_approve": 20
+        },
+        "pose_only": {
+          "fail_abstain": 20
+        },
+        "release_pose5": {
+          "fail_abstain": 20
+        },
+        "release_stable5": {
+          "fail_abstain": 20
+        },
+        "contact5": {
+          "fail_abstain": 20
+        }
+      }
+    },
+    "edge_release": {
+      "actual": {
+        "fail": 20
+      },
+      "rules": {
+        "command_open": {
+          "fail_approve": 20
+        },
+        "measured_open": {
+          "fail_approve": 20
+        },
+        "wait8": {
+          "fail_approve": 20
+        },
+        "pose_only": {
+          "fail_abstain": 20
+        },
+        "release_pose5": {
+          "fail_abstain": 20
+        },
+        "release_stable5": {
+          "fail_abstain": 20
+        },
+        "contact5": {
+          "fail_abstain": 20
+        }
+      }
+    },
+    "no_release": {
+      "actual": {
+        "fail": 20
+      },
+      "rules": {
+        "command_open": {
+          "fail_abstain": 20
+        },
+        "measured_open": {
+          "fail_abstain": 20
+        },
+        "wait8": {
+          "fail_abstain": 20
+        },
+        "pose_only": {
+          "fail_approve": 20
+        },
+        "release_pose5": {
+          "fail_abstain": 20
+        },
+        "release_stable5": {
+          "fail_abstain": 20
+        },
+        "contact5": {
+          "fail_abstain": 20
+        }
+      }
+    },
+    "delayed_disturbance": {
+      "actual": {
+        "fail": 19,
+        "pass": 1
+      },
+      "rules": {
+        "command_open": {
+          "fail_approve": 19,
+          "pass_approve": 1
+        },
+        "measured_open": {
+          "fail_approve": 19,
+          "pass_approve": 1
+        },
+        "wait8": {
+          "fail_approve": 19,
+          "pass_approve": 1
+        },
+        "pose_only": {
+          "fail_approve": 19,
+          "pass_approve": 1
+        },
+        "release_pose5": {
+          "fail_approve": 19,
+          "pass_approve": 1
+        },
+        "release_stable5": {
+          "fail_approve": 19,
+          "pass_approve": 1
+        },
+        "contact5": {
+          "fail_approve": 19,
+          "pass_approve": 1
+        }
+      }
+    },
+    "high_release": {
+      "actual": {
+        "pass": 20
+      },
+      "rules": {
+        "command_open": {
+          "pass_approve": 20
+        },
+        "measured_open": {
+          "pass_approve": 20
+        },
+        "wait8": {
+          "pass_approve": 20
+        },
+        "pose_only": {
+          "pass_approve": 20
+        },
+        "release_pose5": {
+          "pass_approve": 20
+        },
+        "release_stable5": {
+          "pass_approve": 20
+        },
+        "contact5": {
+          "pass_approve": 20
+        }
+      }
+    },
+    "boundary_release": {
+      "actual": {
+        "pass": 16,
+        "fail": 4
+      },
+      "rules": {
+        "command_open": {
+          "pass_approve": 16,
+          "fail_approve": 4
+        },
+        "measured_open": {
+          "pass_approve": 16,
+          "fail_approve": 4
+        },
+        "wait8": {
+          "pass_approve": 16,
+          "fail_approve": 4
+        },
+        "pose_only": {
+          "pass_abstain": 5,
+          "fail_abstain": 4,
+          "pass_approve": 11
+        },
+        "release_pose5": {
+          "pass_abstain": 5,
+          "fail_abstain": 4,
+          "pass_approve": 11
+        },
+        "release_stable5": {
+          "pass_abstain": 5,
+          "fail_abstain": 4,
+          "pass_approve": 11
+        },
+        "contact5": {
+          "pass_abstain": 5,
+          "fail_abstain": 4,
+          "pass_approve": 11
+        }
+      }
+    }
+  }
+}

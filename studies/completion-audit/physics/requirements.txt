@@ -1,0 +1,4 @@
+mujoco==3.3.7
+numpy==2.5.5
+pyarrow==25.0.1
+Pillow>=10

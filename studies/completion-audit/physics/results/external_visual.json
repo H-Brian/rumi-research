@@ -1,0 +1,265 @@
+[
+  {
+    "blind": "B01",
+    "id": "episode_000038",
+    "duration": 14.37,
+    "label": false,
+    "reason": "slip_drop",
+    "visible_completion": "no",
+    "observation": "Red block remains outside empty container; gripper near block",
+    "state_open": 269,
+    "state_wait8": 277,
+    "frame_terminal_success": false,
+    "place_phases": [
+      {
+        "range": [
+          192,
+          193
+        ],
+        "quality": "fail",
+        "alignment": "correct"
+      }
+    ]
+  },
+  {
+    "blind": "B02",
+    "id": "episode_000030",
+    "duration": 13.67,
+    "label": false,
+    "reason": "operator_abort",
+    "visible_completion": "yes",
+    "observation": "Bottle bundle visibly deposited in container then gripper retracts; semantic target not supplied",
+    "state_open": 316,
+    "state_wait8": 324,
+    "frame_terminal_success": false,
+    "place_phases": [
+      {
+        "range": [
+          305,
+          306
+        ],
+        "quality": "fail",
+        "alignment": "wrong_object"
+      }
+    ]
+  },
+  {
+    "blind": "B03",
+    "id": "episode_000045",
+    "duration": 18.47,
+    "label": true,
+    "reason": "none",
+    "visible_completion": "yes",
+    "observation": "Red block visible in container after gripper retract",
+    "state_open": 202,
+    "state_wait8": 210,
+    "frame_terminal_success": true,
+    "place_phases": [
+      {
+        "range": [
+          486,
+          487
+        ],
+        "quality": "success",
+        "alignment": "correct"
+      }
+    ]
+  },
+  {
+    "blind": "B04",
+    "id": "episode_000012",
+    "duration": 16.47,
+    "label": true,
+    "reason": "none",
+    "visible_completion": "yes",
+    "observation": "Red block visible in container after gripper retract",
+    "state_open": 135,
+    "state_wait8": 143,
+    "frame_terminal_success": true,
+    "place_phases": [
+      {
+        "range": [
+          426,
+          427
+        ],
+        "quality": "success",
+        "alignment": "correct"
+      }
+    ]
+  },
+  {
+    "blind": "B05",
+    "id": "episode_000034",
+    "duration": 18.77,
+    "label": false,
+    "reason": "operator_abort",
+    "visible_completion": "no",
+    "observation": "Red block stays outside empty container; arm near block",
+    "state_open": 200,
+    "state_wait8": 208,
+    "frame_terminal_success": false,
+    "place_phases": []
+  },
+  {
+    "blind": "B06",
+    "id": "episode_000023",
+    "duration": 17.5,
+    "label": true,
+    "reason": "none",
+    "visible_completion": "yes",
+    "observation": "Top camera shows red block in container after arm retracts",
+    "state_open": 196,
+    "state_wait8": 204,
+    "frame_terminal_success": true,
+    "place_phases": [
+      {
+        "range": [
+          185,
+          186
+        ],
+        "quality": "fail",
+        "alignment": "wrong_object"
+      },
+      {
+        "range": [
+          457,
+          458
+        ],
+        "quality": "success",
+        "alignment": "correct"
+      }
+    ]
+  },
+  {
+    "blind": "B07",
+    "id": "episode_000031",
+    "duration": 11.83,
+    "label": false,
+    "reason": "operator_abort",
+    "visible_completion": "yes",
+    "observation": "Grey object visible in container after grip retracts; semantic target not supplied",
+    "state_open": null,
+    "state_wait8": null,
+    "frame_terminal_success": false,
+    "place_phases": [
+      {
+        "range": [
+          281,
+          282
+        ],
+        "quality": "fail",
+        "alignment": "wrong_object"
+      }
+    ]
+  },
+  {
+    "blind": "B08",
+    "id": "episode_000039",
+    "duration": 14.6,
+    "label": false,
+    "reason": "slip_drop",
+    "visible_completion": "no",
+    "observation": "Red block held in middle sample and later lies outside empty container",
+    "state_open": 319,
+    "state_wait8": 327,
+    "frame_terminal_success": false,
+    "place_phases": [
+      {
+        "range": [
+          212,
+          213
+        ],
+        "quality": "fail",
+        "alignment": "correct"
+      }
+    ]
+  },
+  {
+    "blind": "B09",
+    "id": "episode_000037",
+    "duration": 15.5,
+    "label": false,
+    "reason": "slip_drop",
+    "visible_completion": "no",
+    "observation": "Red block outside empty container after arm retracts",
+    "state_open": 188,
+    "state_wait8": 196,
+    "frame_terminal_success": false,
+    "place_phases": [
+      {
+        "range": [
+          138,
+          139
+        ],
+        "quality": "fail",
+        "alignment": "correct"
+      }
+    ]
+  },
+  {
+    "blind": "B10",
+    "id": "episode_000044",
+    "duration": 9.57,
+    "label": true,
+    "reason": "none",
+    "visible_completion": "yes",
+    "observation": "Red block visible in container after gripper retract",
+    "state_open": 227,
+    "state_wait8": 235,
+    "frame_terminal_success": true,
+    "place_phases": [
+      {
+        "range": [
+          218,
+          219
+        ],
+        "quality": "success",
+        "alignment": "correct"
+      }
+    ]
+  },
+  {
+    "blind": "B11",
+    "id": "episode_000025",
+    "duration": 13.53,
+    "label": false,
+    "reason": "slip_drop",
+    "visible_completion": "yes",
+    "observation": "Red block visible in container after gripper retract",
+    "state_open": 343,
+    "state_wait8": 351,
+    "frame_terminal_success": true,
+    "place_phases": [
+      {
+        "range": [
+          334,
+          335
+        ],
+        "quality": "drop_from_height",
+        "alignment": "correct"
+      }
+    ]
+  },
+  {
+    "blind": "B12",
+    "id": "episode_000046",
+    "duration": 16.3,
+    "label": false,
+    "reason": "operator_abort",
+    "visible_completion": "no",
+    "observation": "Black object and red block remain outside empty container",
+    "state_open": 384,
+    "state_wait8": 392,
+    "frame_terminal_success": false,
+    "place_phases": [
+      {
+        "range": [
+          372,
+          373
+        ],
+        "quality": "fail",
+        "alignment": "wrong_object"
+      }
+    ]
+  }
+]

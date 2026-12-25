@@ -1,0 +1,3 @@
+Sampled frames from Exylos, Exylos Pick-and-Place Sample: A Multi-View, VR-Captured Manipulation Dataset (2026). Dataset card declares Apache 2.0.
+Source pinned revision: https://huggingface.co/datasets/ExylosAi/pick_and_place_sample/tree/c28315b295edc0cc2a61bf1b39b72eed4a88a849
+The optionally generated contact sheets contain five fixed-time frames per camera (front and top), resized and arranged with opaque IDs and time labels. No video has been altered to change the underlying scene. See key.json for exact episode mapping and results/external_summary.json for source hashes.

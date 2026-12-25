@@ -1,0 +1,1615 @@
+{
+  "revision": "d674485bbffdd533914e52d272fdda34c0515608",
+  "seed": 20261225,
+  "sources": [
+    {
+      "task": "PegInsertionSide-v1",
+      "mode": "motionplanning/trajectory",
+      "archive": "PegInsertionSide-v1/motionplanning/trajectory",
+      "shapes": [
+        [
+          70,
+          31,
+          8
+        ]
+      ],
+      "state_names_examples": [
+        [
+          "actors/box_with_hole",
+          "actors/peg",
+          "actors/table-workspace",
+          "articulations/panda_wristcam"
+        ]
+      ],
+      "n_state_name_variants": 1,
+      "meta_total": 1000,
+      "n": 1000,
+      "distinct_seeds": 688,
+      "same_seed_pairs": 312,
+      "action_exact_pairs": {
+        "tp": 312,
+        "fp": 0,
+        "fn": 0,
+        "pred": 312
+      },
+      "frames": 149055,
+      "scene_full": {
+        "0": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-12": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-07": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-06": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0
+        },
+        "0.0001": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "scene_robot": {
+        "0": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-12": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-07": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-06": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0
+        },
+        "0.0001": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "full": {
+        "excluded": 0,
+        "all_natural_pairs": {
+          "nightbench": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0,
+            "pred": 312
+          },
+          "doctor_identity": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0,
+            "pred": 312
+          },
+          "retake_round_state": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0,
+            "pred": 312
+          }
+        },
+        "splits": {
+          "random": {
+            "nightbench": {
+              "tp": 97,
+              "fp": 0,
+              "fn": 0,
+              "tn": 103,
+              "positives": 97,
+              "negatives": 103,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 97,
+              "fp": 0,
+              "fn": 0,
+              "tn": 103,
+              "positives": 97,
+              "negatives": 103,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 97,
+              "fp": 0,
+              "fn": 0,
+              "tn": 103,
+              "positives": 97,
+              "negatives": 103,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 97,
+              "fp": 0,
+              "fn": 0,
+              "tn": 103,
+              "positives": 97,
+              "negatives": 103,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": [],
+              "near_count": 0,
+              "exact_count": 97,
+              "soft_count": 2,
+              "threshold": 0.0037198171214075453
+            }
+          },
+          "grouped_plus_plants": {
+            "nightbench": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 211,
+              "positives": 40,
+              "negatives": 211,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 211,
+              "positives": 40,
+              "negatives": 211,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 211,
+              "positives": 40,
+              "negatives": 211,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 211,
+              "positives": 40,
+              "negatives": 211,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": [],
+              "near_count": 20,
+              "exact_count": 20,
+              "soft_count": 0,
+              "threshold": 0.0037110679752903144
+            }
+          }
+        }
+      },
+      "robot": {
+        "excluded": 0,
+        "all_natural_pairs": {
+          "nightbench": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0,
+            "pred": 312
+          },
+          "doctor_identity": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0,
+            "pred": 312
+          },
+          "retake_round_state": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0,
+            "pred": 312
+          }
+        },
+        "splits": {
+          "random": {
+            "nightbench": {
+              "tp": 97,
+              "fp": 0,
+              "fn": 0,
+              "tn": 103,
+              "positives": 97,
+              "negatives": 103,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 97,
+              "fp": 0,
+              "fn": 0,
+              "tn": 103,
+              "positives": 97,
+              "negatives": 103,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 97,
+              "fp": 0,
+              "fn": 0,
+              "tn": 103,
+              "positives": 97,
+              "negatives": 103,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            }
+          },
+          "grouped_plus_plants": {
+            "nightbench": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 211,
+              "positives": 40,
+              "negatives": 211,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 211,
+              "positives": 40,
+              "negatives": 211,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 211,
+              "positives": 40,
+              "negatives": 211,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 211,
+              "positives": 40,
+              "negatives": 211,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": [],
+              "near_count": 20,
+              "exact_count": 20,
+              "soft_count": 1,
+              "threshold": 0.0029544862688499363
+            }
+          }
+        }
+      },
+      "seconds": 14.52
+    },
+    {
+      "task": "PegInsertionSide-v1",
+      "mode": "rl/trajectory",
+      "archive": "PegInsertionSide-v1/rl/trajectory",
+      "shapes": [
+        [
+          70,
+          31,
+          8
+        ]
+      ],
+      "state_names_examples": [
+        [
+          "actors/box_with_hole_0",
+          "actors/peg_0",
+          "actors/table-workspace",
+          "articulations/panda_wristcam"
+        ]
+      ],
+      "n_state_name_variants": 1,
+      "meta_total": 1000,
+      "n": 1000,
+      "distinct_seeds": 1000,
+      "same_seed_pairs": 0,
+      "action_exact_pairs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "pred": 0
+      },
+      "frames": 50000,
+      "scene_full": {
+        "0": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-12": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-07": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-06": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "0.0001": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "scene_robot": {
+        "0": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-12": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-07": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-06": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "0.0001": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "full": {
+        "excluded": 0,
+        "all_natural_pairs": {
+          "nightbench": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "doctor_identity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "retake_round_state": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          }
+        },
+        "splits": {
+          "random": {
+            "nightbench": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": [],
+              "near_count": 0,
+              "exact_count": 0,
+              "soft_count": 3,
+              "threshold": 0.004987416967113554
+            }
+          },
+          "grouped_plus_plants": {
+            "nightbench": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": [],
+              "near_count": 20,
+              "exact_count": 20,
+              "soft_count": 3,
+              "threshold": 0.004970748340446681
+            }
+          }
+        }
+      },
+      "robot": {
+        "excluded": 0,
+        "all_natural_pairs": {
+          "nightbench": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "doctor_identity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "retake_round_state": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          }
+        },
+        "splits": {
+          "random": {
+            "nightbench": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            }
+          },
+          "grouped_plus_plants": {
+            "nightbench": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": [],
+              "near_count": 20,
+              "exact_count": 20,
+              "soft_count": 4,
+              "threshold": 0.004657180944890074
+            }
+          }
+        }
+      },
+      "seconds": 6.52
+    },
+    {
+      "task": "PickCube-v1",
+      "mode": "motionplanning/trajectory",
+      "archive": "PickCube-v1/motionplanning/trajectory",
+      "shapes": [
+        [
+          70,
+          31,
+          8
+        ]
+      ],
+      "state_names_examples": [
+        [
+          "actors/cube",
+          "actors/goal_site",
+          "actors/table-workspace",
+          "articulations/panda"
+        ]
+      ],
+      "n_state_name_variants": 1,
+      "meta_total": 1000,
+      "n": 1000,
+      "distinct_seeds": 1000,
+      "same_seed_pairs": 0,
+      "action_exact_pairs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "pred": 0
+      },
+      "frames": 77976,
+      "scene_full": {
+        "0": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-12": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-07": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-06": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "0.0001": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "scene_robot": {
+        "0": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-12": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-07": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-06": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "0.0001": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "full": {
+        "excluded": 0,
+        "all_natural_pairs": {
+          "nightbench": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "doctor_identity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "retake_round_state": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          }
+        },
+        "splits": {
+          "random": {
+            "nightbench": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": [],
+              "near_count": 0,
+              "exact_count": 0,
+              "soft_count": 1,
+              "threshold": 0.003762609023293593
+            }
+          },
+          "grouped_plus_plants": {
+            "nightbench": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": [],
+              "near_count": 20,
+              "exact_count": 20,
+              "soft_count": 2,
+              "threshold": 0.0037750180529361878
+            }
+          }
+        }
+      },
+      "robot": {
+        "excluded": 0,
+        "all_natural_pairs": {
+          "nightbench": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "doctor_identity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "retake_round_state": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          }
+        },
+        "splits": {
+          "random": {
+            "nightbench": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 0,
+              "negatives": 200,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            }
+          },
+          "grouped_plus_plants": {
+            "nightbench": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 200,
+              "positives": 40,
+              "negatives": 200,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": [],
+              "near_count": 20,
+              "exact_count": 20,
+              "soft_count": 4,
+              "threshold": 0.0030169451596259744
+            }
+          }
+        }
+      },
+      "seconds": 8.14
+    },
+    {
+      "task": "PickCube-v1",
+      "mode": "rl/trajectory.none.pd_joint_delta_pos.physx_cuda",
+      "archive": "PickCube-v1/rl/trajectory.none.pd_joint_delta_pos.physx_cuda",
+      "shapes": [
+        [
+          70,
+          31,
+          8
+        ]
+      ],
+      "state_names_examples": [
+        [
+          "actors/cube",
+          "actors/goal_site",
+          "actors/table-workspace",
+          "articulations/panda"
+        ]
+      ],
+      "n_state_name_variants": 1,
+      "meta_total": 997,
+      "n": 997,
+      "distinct_seeds": 997,
+      "same_seed_pairs": 0,
+      "action_exact_pairs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "pred": 0
+      },
+      "frames": 49539,
+      "scene_full": {
+        "0": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-12": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-07": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-06": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "0.0001": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "scene_robot": {
+        "0": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-12": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-07": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-06": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "0.0001": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "full": {
+        "excluded": 0,
+        "all_natural_pairs": {
+          "nightbench": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "doctor_identity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "retake_round_state": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          }
+        },
+        "splits": {
+          "random": {
+            "nightbench": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": [],
+              "near_count": 0,
+              "exact_count": 0,
+              "soft_count": 3,
+              "threshold": 0.0038179598016992206
+            }
+          },
+          "grouped_plus_plants": {
+            "nightbench": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": [],
+              "near_count": 20,
+              "exact_count": 20,
+              "soft_count": 0,
+              "threshold": 0.003797101823038973
+            }
+          }
+        }
+      },
+      "robot": {
+        "excluded": 0,
+        "all_natural_pairs": {
+          "nightbench": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "doctor_identity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "retake_round_state": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          }
+        },
+        "splits": {
+          "random": {
+            "nightbench": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            }
+          },
+          "grouped_plus_plants": {
+            "nightbench": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": [],
+              "near_count": 20,
+              "exact_count": 20,
+              "soft_count": 1,
+              "threshold": 0.0031424074322073483
+            }
+          }
+        }
+      },
+      "seconds": 6.67
+    },
+    {
+      "task": "LiftPegUpright-v1",
+      "mode": "rl/trajectory.none.pd_joint_delta_pos.physx_cuda",
+      "archive": "LiftPegUpright-v1/rl/trajectory.none.pd_joint_delta_pos.physx_cuda",
+      "shapes": [
+        [
+          57,
+          31,
+          8
+        ]
+      ],
+      "state_names_examples": [
+        [
+          "actors/peg",
+          "actors/table-workspace",
+          "articulations/panda"
+        ]
+      ],
+      "n_state_name_variants": 1,
+      "meta_total": 993,
+      "n": 993,
+      "distinct_seeds": 993,
+      "same_seed_pairs": 0,
+      "action_exact_pairs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "pred": 0
+      },
+      "frames": 40671,
+      "scene_full": {
+        "0": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-12": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-07": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-06": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "0.0001": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "scene_robot": {
+        "0": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-12": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-07": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "1e-06": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "0.0001": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "full": {
+        "excluded": 0,
+        "all_natural_pairs": {
+          "nightbench": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "doctor_identity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "retake_round_state": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          }
+        },
+        "splits": {
+          "random": {
+            "nightbench": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": [],
+              "near_count": 0,
+              "exact_count": 0,
+              "soft_count": 2,
+              "threshold": 0.002017184980844753
+            }
+          },
+          "grouped_plus_plants": {
+            "nightbench": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": [],
+              "near_count": 20,
+              "exact_count": 20,
+              "soft_count": 0,
+              "threshold": 0.0020239435367326642
+            }
+          }
+        }
+      },
+      "robot": {
+        "excluded": 0,
+        "all_natural_pairs": {
+          "nightbench": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "doctor_identity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          },
+          "retake_round_state": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "pred": 0
+          }
+        },
+        "splits": {
+          "random": {
+            "nightbench": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 0,
+              "negatives": 199,
+              "exact_plants": 0,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            }
+          },
+          "grouped_plus_plants": {
+            "nightbench": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "doctor_identity": {
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 0,
+              "natural_fp_examples": []
+            },
+            "retake_round_state": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": []
+            },
+            "calibra": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 0,
+              "tn": 199,
+              "positives": 40,
+              "negatives": 199,
+              "exact_plants": 20,
+              "ulp_plants": 20,
+              "natural_fp_examples": [],
+              "near_count": 20,
+              "exact_count": 20,
+              "soft_count": 2,
+              "threshold": 0.0017701351974867797
+            }
+          }
+        }
+      },
+      "seconds": 6.31
+    }
+  ]
+}

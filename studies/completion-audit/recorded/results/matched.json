@@ -1,0 +1,48 @@
+{
+  "lift_joint": {
+    "matched_label5_vs_geom5_geometry": {
+      "fail_fail": 312,
+      "fail_pass": 39,
+      "pass_pass": 99,
+      "pass_fail": 6
+    }
+  },
+  "lift_ee": {
+    "matched_label5_vs_geom5_geometry": {
+      "fail_pass": 73,
+      "pass_pass": 582,
+      "fail_fail": 101,
+      "pass_fail": 12
+    }
+  },
+  "cube_joint": {
+    "matched_label5_vs_geom5_geometry": {
+      "pass_pass": 973,
+      "fail_fail": 10
+    }
+  },
+  "cube_ee_pose": {
+    "matched_label5_vs_geom5_geometry": {
+      "pass_pass": 1001
+    }
+  },
+  "cube_ee_pos": {
+    "matched_label5_vs_geom5_geometry": {
+      "pass_pass": 1019
+    }
+  },
+  "cube_mp": {
+    "matched_label5_vs_geom5_geometry": {
+      "pass_pass": 2
+    }
+  },
+  "cube_teleop": {
+    "matched_label5_vs_geom5_geometry": {
+      "pass_pass": 4,
+      "fail_fail": 1
+    }
+  },
+  "overlap_lift_seeds": 987,
+  "total_episodes": 7738,
+  "total_frames": 465892
+}

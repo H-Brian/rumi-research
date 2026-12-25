@@ -1,0 +1,1314 @@
+{
+  "revision": "c28315b295edc0cc2a61bf1b39b72eed4a88a849",
+  "frames": 21412,
+  "episodes": 50,
+  "counts": {
+    "action_open": {
+      "pass_approve": 30,
+      "fail_approve": 16,
+      "fail_abstain": 4
+    },
+    "state_open": {
+      "pass_approve": 30,
+      "fail_approve": 16,
+      "fail_abstain": 4
+    },
+    "state_wait8": {
+      "pass_approve": 30,
+      "fail_approve": 16,
+      "fail_abstain": 4
+    },
+    "annotation_vs_terminal": {
+      "agree": 47
+    }
+  },
+  "records": [
+    {
+      "id": "episode_000000",
+      "success": true,
+      "reason": "none",
+      "frames": 301,
+      "action_open": 239,
+      "state_open": 240,
+      "state_wait8": 248,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            232,
+            233
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 300,
+      "shift_rows": 300
+    },
+    {
+      "id": "episode_000001",
+      "success": true,
+      "reason": "none",
+      "frames": 305,
+      "action_open": 243,
+      "state_open": 244,
+      "state_wait8": 252,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            236,
+            237
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 304,
+      "shift_rows": 304
+    },
+    {
+      "id": "episode_000002",
+      "success": true,
+      "reason": "none",
+      "frames": 383,
+      "action_open": 321,
+      "state_open": 322,
+      "state_wait8": 330,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            313,
+            314
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 382,
+      "shift_rows": 382
+    },
+    {
+      "id": "episode_000003",
+      "success": true,
+      "reason": "none",
+      "frames": 368,
+      "action_open": 307,
+      "state_open": 308,
+      "state_wait8": 316,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            299,
+            300
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 367,
+      "shift_rows": 367
+    },
+    {
+      "id": "episode_000004",
+      "success": true,
+      "reason": "none",
+      "frames": 271,
+      "action_open": 210,
+      "state_open": 211,
+      "state_wait8": 219,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            203,
+            204
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 270,
+      "shift_rows": 270
+    },
+    {
+      "id": "episode_000005",
+      "success": true,
+      "reason": "none",
+      "frames": 433,
+      "action_open": 371,
+      "state_open": 372,
+      "state_wait8": 380,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            363,
+            364
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 432,
+      "shift_rows": 432
+    },
+    {
+      "id": "episode_000006",
+      "success": true,
+      "reason": "none",
+      "frames": 445,
+      "action_open": 384,
+      "state_open": 385,
+      "state_wait8": 393,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            377,
+            378
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 444,
+      "shift_rows": 444
+    },
+    {
+      "id": "episode_000007",
+      "success": true,
+      "reason": "none",
+      "frames": 491,
+      "action_open": 429,
+      "state_open": 430,
+      "state_wait8": 438,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            422,
+            423
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 490,
+      "shift_rows": 490
+    },
+    {
+      "id": "episode_000008",
+      "success": true,
+      "reason": "none",
+      "frames": 342,
+      "action_open": 281,
+      "state_open": 282,
+      "state_wait8": 290,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            274,
+            275
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 341,
+      "shift_rows": 341
+    },
+    {
+      "id": "episode_000009",
+      "success": true,
+      "reason": "none",
+      "frames": 567,
+      "action_open": 506,
+      "state_open": 507,
+      "state_wait8": 515,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            498,
+            499
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 566,
+      "shift_rows": 566
+    },
+    {
+      "id": "episode_000010",
+      "success": true,
+      "reason": "none",
+      "frames": 403,
+      "action_open": 151,
+      "state_open": 152,
+      "state_wait8": 160,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            335,
+            336
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 402,
+      "shift_rows": 402
+    },
+    {
+      "id": "episode_000011",
+      "success": true,
+      "reason": "none",
+      "frames": 535,
+      "action_open": 214,
+      "state_open": 215,
+      "state_wait8": 223,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            207,
+            208
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        },
+        {
+          "range": [
+            466,
+            467
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 534,
+      "shift_rows": 534
+    },
+    {
+      "id": "episode_000012",
+      "success": true,
+      "reason": "none",
+      "frames": 495,
+      "action_open": 134,
+      "state_open": 135,
+      "state_wait8": 143,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            426,
+            427
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 494,
+      "shift_rows": 494
+    },
+    {
+      "id": "episode_000013",
+      "success": true,
+      "reason": "none",
+      "frames": 438,
+      "action_open": 131,
+      "state_open": 132,
+      "state_wait8": 140,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            368,
+            369
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 437,
+      "shift_rows": 437
+    },
+    {
+      "id": "episode_000014",
+      "success": true,
+      "reason": "none",
+      "frames": 406,
+      "action_open": 344,
+      "state_open": 345,
+      "state_wait8": 353,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            337,
+            338
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 405,
+      "shift_rows": 405
+    },
+    {
+      "id": "episode_000015",
+      "success": true,
+      "reason": "none",
+      "frames": 481,
+      "action_open": 192,
+      "state_open": 193,
+      "state_wait8": 201,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            145,
+            146
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        },
+        {
+          "range": [
+            411,
+            412
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 480,
+      "shift_rows": 480
+    },
+    {
+      "id": "episode_000016",
+      "success": true,
+      "reason": "none",
+      "frames": 434,
+      "action_open": 181,
+      "state_open": 182,
+      "state_wait8": 190,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            121,
+            122
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        },
+        {
+          "range": [
+            365,
+            366
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 433,
+      "shift_rows": 433
+    },
+    {
+      "id": "episode_000017",
+      "success": true,
+      "reason": "none",
+      "frames": 481,
+      "action_open": 190,
+      "state_open": 191,
+      "state_wait8": 199,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            132,
+            133
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        },
+        {
+          "range": [
+            413,
+            414
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 480,
+      "shift_rows": 480
+    },
+    {
+      "id": "episode_000018",
+      "success": true,
+      "reason": "none",
+      "frames": 455,
+      "action_open": 217,
+      "state_open": 218,
+      "state_wait8": 226,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            181,
+            182
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        },
+        {
+          "range": [
+            389,
+            394
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 454,
+      "shift_rows": 454
+    },
+    {
+      "id": "episode_000019",
+      "success": true,
+      "reason": "none",
+      "frames": 395,
+      "action_open": 158,
+      "state_open": 159,
+      "state_wait8": 167,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            125,
+            126
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        },
+        {
+          "range": [
+            326,
+            327
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 394,
+      "shift_rows": 394
+    },
+    {
+      "id": "episode_000020",
+      "success": true,
+      "reason": "none",
+      "frames": 370,
+      "action_open": 139,
+      "state_open": 140,
+      "state_wait8": 148,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            106,
+            107
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        },
+        {
+          "range": [
+            300,
+            301
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 369,
+      "shift_rows": 369
+    },
+    {
+      "id": "episode_000021",
+      "success": true,
+      "reason": "none",
+      "frames": 379,
+      "action_open": 123,
+      "state_open": 124,
+      "state_wait8": 132,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            86,
+            87
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        },
+        {
+          "range": [
+            310,
+            311
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 378,
+      "shift_rows": 378
+    },
+    {
+      "id": "episode_000022",
+      "success": true,
+      "reason": "none",
+      "frames": 493,
+      "action_open": 431,
+      "state_open": 432,
+      "state_wait8": 440,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            187,
+            188
+          ],
+          "quality": "fail",
+          "alignment": "wrong_object"
+        },
+        {
+          "range": [
+            424,
+            425
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 492,
+      "shift_rows": 492
+    },
+    {
+      "id": "episode_000023",
+      "success": true,
+      "reason": "none",
+      "frames": 526,
+      "action_open": 195,
+      "state_open": 196,
+      "state_wait8": 204,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            185,
+            186
+          ],
+          "quality": "fail",
+          "alignment": "wrong_object"
+        },
+        {
+          "range": [
+            457,
+            458
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 525,
+      "shift_rows": 525
+    },
+    {
+      "id": "episode_000024",
+      "success": true,
+      "reason": "none",
+      "frames": 503,
+      "action_open": 447,
+      "state_open": 448,
+      "state_wait8": 456,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            216,
+            217
+          ],
+          "quality": "fail",
+          "alignment": "wrong_object"
+        },
+        {
+          "range": [
+            437,
+            441
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 502,
+      "shift_rows": 502
+    },
+    {
+      "id": "episode_000025",
+      "success": false,
+      "reason": "slip_drop",
+      "frames": 407,
+      "action_open": 342,
+      "state_open": 343,
+      "state_wait8": 351,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            334,
+            335
+          ],
+          "quality": "drop_from_height",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 406,
+      "shift_rows": 406
+    },
+    {
+      "id": "episode_000026",
+      "success": true,
+      "reason": "none",
+      "frames": 599,
+      "action_open": 271,
+      "state_open": 272,
+      "state_wait8": 280,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            263,
+            264
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        },
+        {
+          "range": [
+            530,
+            531
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 598,
+      "shift_rows": 598
+    },
+    {
+      "id": "episode_000027",
+      "success": true,
+      "reason": "none",
+      "frames": 299,
+      "action_open": 238,
+      "state_open": 239,
+      "state_wait8": 247,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            230,
+            231
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 298,
+      "shift_rows": 298
+    },
+    {
+      "id": "episode_000028",
+      "success": true,
+      "reason": "none",
+      "frames": 353,
+      "action_open": 289,
+      "state_open": 290,
+      "state_wait8": 298,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            281,
+            282
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 352,
+      "shift_rows": 352
+    },
+    {
+      "id": "episode_000029",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 368,
+      "action_open": 286,
+      "state_open": 287,
+      "state_wait8": 295,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            276,
+            277
+          ],
+          "quality": "fail",
+          "alignment": "wrong_object"
+        }
+      ],
+      "action_shift_identical_rows": 367,
+      "shift_rows": 367
+    },
+    {
+      "id": "episode_000030",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 411,
+      "action_open": 315,
+      "state_open": 316,
+      "state_wait8": 324,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            305,
+            306
+          ],
+          "quality": "fail",
+          "alignment": "wrong_object"
+        }
+      ],
+      "action_shift_identical_rows": 410,
+      "shift_rows": 410
+    },
+    {
+      "id": "episode_000031",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 356,
+      "action_open": null,
+      "state_open": null,
+      "state_wait8": null,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            281,
+            282
+          ],
+          "quality": "fail",
+          "alignment": "wrong_object"
+        }
+      ],
+      "action_shift_identical_rows": 355,
+      "shift_rows": 355
+    },
+    {
+      "id": "episode_000032",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 333,
+      "action_open": 261,
+      "state_open": 262,
+      "state_wait8": 270,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            251,
+            252
+          ],
+          "quality": "drop_from_height",
+          "alignment": "wrong_object"
+        }
+      ],
+      "action_shift_identical_rows": 332,
+      "shift_rows": 332
+    },
+    {
+      "id": "episode_000033",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 375,
+      "action_open": 122,
+      "state_open": 123,
+      "state_wait8": 131,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [],
+      "action_shift_identical_rows": 374,
+      "shift_rows": 374
+    },
+    {
+      "id": "episode_000034",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 564,
+      "action_open": 199,
+      "state_open": 200,
+      "state_wait8": 208,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [],
+      "action_shift_identical_rows": 563,
+      "shift_rows": 563
+    },
+    {
+      "id": "episode_000035",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 472,
+      "action_open": 146,
+      "state_open": 147,
+      "state_wait8": 155,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [],
+      "action_shift_identical_rows": 471,
+      "shift_rows": 471
+    },
+    {
+      "id": "episode_000036",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 446,
+      "action_open": 218,
+      "state_open": 219,
+      "state_wait8": 227,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [],
+      "action_shift_identical_rows": 445,
+      "shift_rows": 445
+    },
+    {
+      "id": "episode_000037",
+      "success": false,
+      "reason": "slip_drop",
+      "frames": 466,
+      "action_open": 187,
+      "state_open": 188,
+      "state_wait8": 196,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            138,
+            139
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 465,
+      "shift_rows": 465
+    },
+    {
+      "id": "episode_000038",
+      "success": false,
+      "reason": "slip_drop",
+      "frames": 432,
+      "action_open": 268,
+      "state_open": 269,
+      "state_wait8": 277,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            192,
+            193
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 431,
+      "shift_rows": 431
+    },
+    {
+      "id": "episode_000039",
+      "success": false,
+      "reason": "slip_drop",
+      "frames": 439,
+      "action_open": 318,
+      "state_open": 319,
+      "state_wait8": 327,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            212,
+            213
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 438,
+      "shift_rows": 438
+    },
+    {
+      "id": "episode_000040",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 344,
+      "action_open": null,
+      "state_open": null,
+      "state_wait8": null,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [],
+      "action_shift_identical_rows": 343,
+      "shift_rows": 343
+    },
+    {
+      "id": "episode_000041",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 432,
+      "action_open": null,
+      "state_open": null,
+      "state_wait8": null,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [],
+      "action_shift_identical_rows": 431,
+      "shift_rows": 431
+    },
+    {
+      "id": "episode_000042",
+      "success": false,
+      "reason": "slip_drop",
+      "frames": 344,
+      "action_open": 277,
+      "state_open": 278,
+      "state_wait8": 286,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            270,
+            271
+          ],
+          "quality": "drop_from_height",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 343,
+      "shift_rows": 343
+    },
+    {
+      "id": "episode_000043",
+      "success": false,
+      "reason": "slip_drop",
+      "frames": 379,
+      "action_open": 311,
+      "state_open": 312,
+      "state_wait8": 320,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            304,
+            305
+          ],
+          "quality": "drop_from_height",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 378,
+      "shift_rows": 378
+    },
+    {
+      "id": "episode_000044",
+      "success": true,
+      "reason": "none",
+      "frames": 288,
+      "action_open": 226,
+      "state_open": 227,
+      "state_wait8": 235,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            218,
+            219
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 287,
+      "shift_rows": 287
+    },
+    {
+      "id": "episode_000045",
+      "success": true,
+      "reason": "none",
+      "frames": 555,
+      "action_open": 201,
+      "state_open": 202,
+      "state_wait8": 210,
+      "end_success": true,
+      "any_success": true,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            486,
+            487
+          ],
+          "quality": "success",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 554,
+      "shift_rows": 554
+    },
+    {
+      "id": "episode_000046",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 490,
+      "action_open": 383,
+      "state_open": 384,
+      "state_wait8": 392,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            372,
+            373
+          ],
+          "quality": "fail",
+          "alignment": "wrong_object"
+        }
+      ],
+      "action_shift_identical_rows": 489,
+      "shift_rows": 489
+    },
+    {
+      "id": "episode_000047",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 533,
+      "action_open": 316,
+      "state_open": 317,
+      "state_wait8": 325,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            307,
+            308
+          ],
+          "quality": "fail",
+          "alignment": "wrong_object"
+        }
+      ],
+      "action_shift_identical_rows": 532,
+      "shift_rows": 532
+    },
+    {
+      "id": "episode_000048",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 558,
+      "action_open": null,
+      "state_open": null,
+      "state_wait8": null,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [],
+      "action_shift_identical_rows": 557,
+      "shift_rows": 557
+    },
+    {
+      "id": "episode_000049",
+      "success": false,
+      "reason": "operator_abort",
+      "frames": 469,
+      "action_open": 283,
+      "state_open": 284,
+      "state_wait8": 292,
+      "end_success": false,
+      "any_success": false,
+      "done_count": 1,
+      "publisher_place_phases": [
+        {
+          "range": [
+            198,
+            199
+          ],
+          "quality": "fail",
+          "alignment": "correct"
+        }
+      ],
+      "action_shift_identical_rows": 468,
+      "shift_rows": 468
+    }
+  ],
+  "manifest": {
+    "data/chunk-000/episode_000000.parquet": "e78c3717a0297f514ebdf5c54942588624508b35c9e6ab48fc2085ec9cac8add",
+    "data/chunk-000/episode_000001.parquet": "fad4e5b62c4773bc005657dfce86b5aa06c5774ca0092833d7e21b4455f54b97",
+    "data/chunk-000/episode_000002.parquet": "4fd34325adc7e7e823d72afcf8869c80d0d97b5fd3176f50ffd9161d2a4be1ac",
+    "data/chunk-000/episode_000003.parquet": "a7cbf8aec4b047cb5bb90e43d2caf959c18d4dad0547d7a1f3217dd608a02ee3",
+    "data/chunk-000/episode_000004.parquet": "6d448c840f6fb14fe2b413cb279838facf5d2c26607f665bb171f71372915bb6",
+    "data/chunk-000/episode_000005.parquet": "d600b194c953b5c4deed5bbd1dd7bb807ef20929ff729dc90777d6f739429256",
+    "data/chunk-000/episode_000006.parquet": "88a2e5281a20cfee4cf554baab094c5cf4fda7666bd29e6c36d85ebf76ae975b",
+    "data/chunk-000/episode_000007.parquet": "c31fe06b1570018ad2f01033ef7c17412d265178ed1046cb92dc5139d2c8939f",
+    "data/chunk-000/episode_000008.parquet": "d82dfabaf5b515022d6156ce9df8723d4d89dd4fb417646e3f408f581bfeeac2",
+    "data/chunk-000/episode_000009.parquet": "31b4121894e60b303b57fd1e6e37c2104c63281e6720dbc7086ba824d3151dc2",
+    "data/chunk-000/episode_000010.parquet": "d174c11b42a130ea0c44093ad30f42fdd47f08be19051a8adbee1ac9eeb2693b",
+    "data/chunk-000/episode_000011.parquet": "dd67d8b69bd75255c476b71a8c7cba8f52061b37f9a05bc2806da8e5ddd4355a",
+    "data/chunk-000/episode_000012.parquet": "755e4b5ebf58257c278774c147ddf00a317e58185f3b7df229627e08e17e2a87",
+    "data/chunk-000/episode_000013.parquet": "581c2c93b5aba9cf278acd7d3aaa6214aaeede47d5492a7952a0800af188b22c",
+    "data/chunk-000/episode_000014.parquet": "9aa9f8ccf7336f14c9a0508897e3dca844849d17efa52f538dbaa13a1e663c74",
+    "data/chunk-000/episode_000015.parquet": "67799700fc13ab632347eef31e9b75f1ec796cf9e984101c4bd76212178d8855",
+    "data/chunk-000/episode_000016.parquet": "d6a0f510657b9e24a7d60bd79b9f9a76f88875e8b9d1c4b956561530d8ff5661",
+    "data/chunk-000/episode_000017.parquet": "e2b9c2ef87cbfb75a3ef72f817e2f7cbbdd1c6cff893371325567342cfa6a69d",
+    "data/chunk-000/episode_000018.parquet": "c360d28bd5036967c5ee12613083b6c232b5d929bb9a763abfb031249b9564fc",
+    "data/chunk-000/episode_000019.parquet": "22b92c4af8a64f6be21bccec271f62767dc2157b0a0828d992850ecacb3f4ac1",
+    "data/chunk-000/episode_000020.parquet": "063fadc86ea24cc54f0facd715a5ad00fa7097a1ffe355707d27bf32e14ea7e5",
+    "data/chunk-000/episode_000021.parquet": "bd50ac5e1b09005370567ce412858b945cc29a4b728c123757744a7eb11a7165",
+    "data/chunk-000/episode_000022.parquet": "acfc9664960f7823e109881e44df8a6ec5b88d8dd6fd6d03528166e42fc89a57",
+    "data/chunk-000/episode_000023.parquet": "7d79da7f25e0a89035a8c2fe13848f31d15dfe21a8f60fcdbd1276fb8314750d",
+    "data/chunk-000/episode_000024.parquet": "2fd30c33c50fdd966a22b638f3406989c7b6d1d648d4932f6799374108f32e55",
+    "data/chunk-000/episode_000025.parquet": "97a838e7fd62be62bc617b5b9528945eeaed6102ffabbe834e5deda7ae704b4f",
+    "data/chunk-000/episode_000026.parquet": "abab9ef483e24a81d997e56feaa8240e9b61d016b557d63a0c8d1c871b1a099b",
+    "data/chunk-000/episode_000027.parquet": "2898c78122fd10c473c15d3cd708f2c08a36f7b69137239d206ffd13ac9c3963",
+    "data/chunk-000/episode_000028.parquet": "6e00c584656a527e0766cf9e513b5a8f4ea3831cf1018a3a7f2175e34810b53e",
+    "data/chunk-000/episode_000029.parquet": "3102059a6cdf7fb6d2d5307009a576f2afbf5cc2b5702c1d4cf9ab7a8f27f56c",
+    "data/chunk-000/episode_000030.parquet": "86a7065c1bd808b0984bd6646a6877826a92e286978f71d8ce784003c09db18b",
+    "data/chunk-000/episode_000031.parquet": "2a95c2a720d6c9f6dde1ef22da6cc9aa6d0ea52899080941af1308aee9461af9",
+    "data/chunk-000/episode_000032.parquet": "8d07c47104dbd4e79089952171d2ce6317724e68f49345260f3002250170794f",
+    "data/chunk-000/episode_000033.parquet": "f03a631c72142873a45ceea0dd4d602a71f204aa1d03cb4ed815401583840164",
+    "data/chunk-000/episode_000034.parquet": "6882d31e5200f3de6c395307538b8b7317be27c75ee6fbf8a563a9dc08943140",
+    "data/chunk-000/episode_000035.parquet": "7b0733feb16ef1df5bfcd8673e3d896a1d4aff93653512a1d8795b43b95ab65e",
+    "data/chunk-000/episode_000036.parquet": "1a0a0ea77a048b11fd5f5b17e44c2e8642e272da710692164860f5bd15a545f6",
+    "data/chunk-000/episode_000037.parquet": "9c3a338d4531476aa540788e43feabc56105d5a128d98042c5b5ac42fd263a08",
+    "data/chunk-000/episode_000038.parquet": "9b899cc154d04e4b809adfdc7e2bd5d6c6fe196c9eca7b62085f00a083c40af2",
+    "data/chunk-000/episode_000039.parquet": "9bd9f9528e87129a8da31b462fcd10b29d426aa64f2af4528fbecf12d07cde5c",
+    "data/chunk-000/episode_000040.parquet": "720a0a6ac387e13e91731a0623b1cd3e4f3f2215003a6518a765506befc25335",
+    "data/chunk-000/episode_000041.parquet": "61d9acabdec1cf2f7d8c679b6093ae9ed94f998d584f33c2748626370fc5f7ca",
+    "data/chunk-000/episode_000042.parquet": "455563c606214210381d38095b20450217ef61ef447ba3fde603075fd781e04b",
+    "data/chunk-000/episode_000043.parquet": "8d294a44b946d7cb23068d262ba575674c4af46b36b59b72d35d023ac516d523",
+    "data/chunk-000/episode_000044.parquet": "646fda6a53e7f1a581c5ee025d5d1e5238f88cea9183ebbeee47c940e8dc02b5",
+    "data/chunk-000/episode_000045.parquet": "bfbfe452ce4f11c9e3bffb9e3ce321bb0016e2f9011f1a664bcd91c0f49b119b",
+    "data/chunk-000/episode_000046.parquet": "61b7f15a2b6a68e9891d8782726cbe2c6ae44d3dfa925d0082c5f725935e24fb",
+    "data/chunk-000/episode_000047.parquet": "8e25d326100b9c07c2554a6eb467dbcd106686bd236bee1fc0e00bfdfb2a147f",
+    "data/chunk-000/episode_000048.parquet": "5151f89537343bdebaadfb48335e5c46600636845892026896a6c49f6e08782c",
+    "data/chunk-000/episode_000049.parquet": "2b7fb9bd412f83fa5526f26f9665ca74b48b99f3e7b6340f2904e9d5b6ad88c4"
+  },
+  "action_shift_exact_rows": 21362,
+  "shift_rows": 21362
+}

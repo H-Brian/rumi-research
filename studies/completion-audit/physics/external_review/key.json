@@ -1,0 +1,86 @@
+[
+  {
+    "blind": "B01",
+    "id": "episode_000038",
+    "duration": 14.37,
+    "label": false,
+    "reason": "slip_drop"
+  },
+  {
+    "blind": "B02",
+    "id": "episode_000030",
+    "duration": 13.67,
+    "label": false,
+    "reason": "operator_abort"
+  },
+  {
+    "blind": "B03",
+    "id": "episode_000045",
+    "duration": 18.47,
+    "label": true,
+    "reason": "none"
+  },
+  {
+    "blind": "B04",
+    "id": "episode_000012",
+    "duration": 16.47,
+    "label": true,
+    "reason": "none"
+  },
+  {
+    "blind": "B05",
+    "id": "episode_000034",
+    "duration": 18.77,
+    "label": false,
+    "reason": "operator_abort"
+  },
+  {
+    "blind": "B06",
+    "id": "episode_000023",
+    "duration": 17.5,
+    "label": true,
+    "reason": "none"
+  },
+  {
+    "blind": "B07",
+    "id": "episode_000031",
+    "duration": 11.83,
+    "label": false,
+    "reason": "operator_abort"
+  },
+  {
+    "blind": "B08",
+    "id": "episode_000039",
+    "duration": 14.6,
+    "label": false,
+    "reason": "slip_drop"
+  },
+  {
+    "blind": "B09",
+    "id": "episode_000037",
+    "duration": 15.5,
+    "label": false,
+    "reason": "slip_drop"
+  },
+  {
+    "blind": "B10",
+    "id": "episode_000044",
+    "duration": 9.57,
+    "label": true,
+    "reason": "none"
+  },
+  {
+    "blind": "B11",
+    "id": "episode_000025",
+    "duration": 13.53,
+    "label": false,
+    "reason": "slip_drop"
+  },
+  {
+    "blind": "B12",
+    "id": "episode_000046",
+    "duration": 16.3,
+    "label": false,
+    "reason": "operator_abort"
+  }
+]

@@ -1,0 +1,13 @@
+blind,visible_completion,observation
+B01,no,Red block remains outside empty container; gripper near block
+B02,yes,Bottle bundle visibly deposited in container then gripper retracts; semantic target not supplied
+B03,yes,Red block visible in container after gripper retract
+B04,yes,Red block visible in container after gripper retract
+B05,no,Red block stays outside empty container; arm near block
+B06,yes,Top camera shows red block in container after arm retracts
+B07,yes,Grey object visible in container after grip retracts; semantic target not supplied
+B08,no,Red block held in middle sample and later lies outside empty container
+B09,no,Red block outside empty container after arm retracts
+B10,yes,Red block visible in container after gripper retract
+B11,yes,Red block visible in container after gripper retract
+B12,no,Black object and red block remain outside empty container

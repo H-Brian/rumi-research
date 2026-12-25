@@ -1,0 +1,1362 @@
+{
+  "comment": "Post hoc; status at fixed decision cutoff knows planned timing, not future outcomes. Five invalid samples revoke a prior provisional status. Bias shifts only detector input; outcome unchanged.",
+  "counts": {
+    "active_at_cutoff": {
+      "pass_approve": 52,
+      "fail_abstain": 103,
+      "pass_abstain": 5
+    }
+  },
+  "revocations": {
+    "pass": {
+      "not_revoked": 51,
+      "revoked": 1
+    },
+    "fail": {
+      "revoked": 19
+    }
+  },
+  "sensitivity": {
+    "-10mm_x": {
+      "pass_approve": 57,
+      "fail_abstain": 82,
+      "fail_approve": 21
+    },
+    "-10mm_y": {
+      "pass_approve": 50,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 7
+    },
+    "-5mm_x": {
+      "pass_approve": 56,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 1
+    },
+    "-5mm_y": {
+      "pass_approve": 51,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 6
+    },
+    "+0mm_x": {
+      "pass_approve": 52,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 5
+    },
+    "+0mm_y": {
+      "pass_approve": 52,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 5
+    },
+    "+5mm_x": {
+      "pass_approve": 41,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 16
+    },
+    "+5mm_y": {
+      "pass_approve": 51,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 6
+    },
+    "+10mm_x": {
+      "pass_approve": 41,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 16
+    },
+    "+10mm_y": {
+      "pass_approve": 50,
+      "fail_abstain": 84,
+      "fail_approve": 19,
+      "pass_abstain": 7
+    }
+  },
+  "per_episode": [
+    {
+      "seed": 100,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 100,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 100,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 100,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 100,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 100,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 100,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 100,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 101,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 101,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 101,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 101,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 101,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 101,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 101,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 101,
+      "scenario": "boundary_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 102,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 102,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 102,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 102,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 102,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 102,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 102,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 102,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 103,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 103,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 103,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 103,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 103,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 103,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 103,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 103,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 104,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 104,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 104,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 104,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 104,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 104,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 104,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 104,
+      "scenario": "boundary_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 105,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 105,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 105,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 105,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 105,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 105,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 105,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 105,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 106,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 106,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 106,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 106,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 106,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 106,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 106,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 106,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 107,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 107,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 107,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 107,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 107,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 107,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 107,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 107,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 108,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 108,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 108,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 108,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 108,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 108,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 108,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 108,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 109,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 109,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 109,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 109,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 109,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 109,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 109,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 109,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 110,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 110,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 110,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 110,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 110,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 110,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 110,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 110,
+      "scenario": "boundary_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 111,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 111,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 111,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 111,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 111,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 111,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 111,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 111,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 112,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 112,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 112,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 112,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 112,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 112,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 112,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 112,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 113,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 113,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 113,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 113,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 113,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 113,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 113,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 113,
+      "scenario": "boundary_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 114,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 114,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 114,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 114,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 114,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 114,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 114,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 114,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 115,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 115,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 115,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 115,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 115,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 115,
+      "scenario": "delayed_disturbance",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 115,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 115,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 116,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 116,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 116,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 116,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 116,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 116,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 173,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 116,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 116,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 117,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 117,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 117,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 117,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 117,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 117,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 117,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 117,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 118,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 118,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 118,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 118,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 118,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 118,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 118,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 118,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 119,
+      "scenario": "nominal",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 119,
+      "scenario": "missed_grasp",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 119,
+      "scenario": "early_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 119,
+      "scenario": "edge_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 119,
+      "scenario": "no_release",
+      "outcome": "fail",
+      "first_approval": null,
+      "first_revocation": null,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 119,
+      "scenario": "delayed_disturbance",
+      "outcome": "fail",
+      "first_approval": 144,
+      "first_revocation": 172,
+      "active_at_cutoff": false
+    },
+    {
+      "seed": 119,
+      "scenario": "high_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    },
+    {
+      "seed": 119,
+      "scenario": "boundary_release",
+      "outcome": "pass",
+      "first_approval": 144,
+      "first_revocation": null,
+      "active_at_cutoff": true
+    }
+  ]
+}

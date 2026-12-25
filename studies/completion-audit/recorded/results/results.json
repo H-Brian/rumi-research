@@ -1,0 +1,2925 @@
+{
+  "revision": "d674485bbffdd533914e52d272fdda34c0515608",
+  "archive_sha256": {
+    "LiftPegUpright-v1": "f5372f9fdcfa82728b2868613aba7b56d7d27cd26633b00ff06245c144775adf",
+    "PickCube-v1": "b2d4afb30fa309755862b98c342e6ee18918253c93f3bbac16ed6670748f26d8",
+    "PegInsertionSide-v1": "7d61e4319a0395b220574f1e26ea65bd4ad1406387fb3debfbea96a2ddbb6a9c"
+  },
+  "slices": [
+    {
+      "task": "LiftPegUpright-v1",
+      "mode": "rl/trajectory.none.pd_joint_delta_pos.physx_cuda",
+      "key": "lift_joint",
+      "category": "exploratory",
+      "commit": {
+        "commit_id": "baab60ede2e89167c1b7aaed41a9aa8e690a9d1e",
+        "branch": "il-baselines"
+      },
+      "counts": {
+        "episodes": 993,
+        "frames": 40671,
+        "terminal_label_positive": 993,
+        "any_label_positive": 993,
+        "meta_terminal_disagreements": 0,
+        "label_reversed_after_first": 868,
+        "terminal_geometry_positive": 687,
+        "terminal_stable_positive": 7,
+        "terminal_label_geometry_conflict": 306,
+        "positive_frames_geometry_conflict": 3039,
+        "positive_frames": 12520,
+        "source_euler_label_disagreements": 0,
+        "terminal_label_tilt_over_10": 61,
+        "terminal_label_tilt_over_15": 15,
+        "terminal_label_tilt_over_30": 2
+      },
+      "rules": {
+        "label1": {
+          "triggered": 993,
+          "delay_sum_from_label": 0,
+          "delay_n": 993,
+          "trigger_step_sum": 12711
+        },
+        "label1/label/1": {
+          "pass": 967,
+          "unknown": 12,
+          "fail": 14
+        },
+        "label1/label/5": {
+          "pass": 224,
+          "fail": 683,
+          "unknown": 86
+        },
+        "label1/label/10": {
+          "pass": 55,
+          "fail": 833,
+          "unknown": 105
+        },
+        "label1/geometry/1": {
+          "pass": 735,
+          "fail": 246,
+          "unknown": 12
+        },
+        "label1/geometry/5": {
+          "fail": 798,
+          "unknown": 86,
+          "pass": 109
+        },
+        "label1/geometry/10": {
+          "fail": 870,
+          "unknown": 105,
+          "pass": 18
+        },
+        "label1/stable/1": {
+          "fail": 951,
+          "unknown": 12,
+          "pass": 30
+        },
+        "label1/stable/5": {
+          "fail": 907,
+          "unknown": 86
+        },
+        "label1/stable/10": {
+          "fail": 888,
+          "unknown": 105
+        },
+        "label5": {
+          "triggered": 891,
+          "delay_sum_from_label": 12300,
+          "delay_n": 891,
+          "trigger_step_sum": 23751,
+          "no_trigger": 102
+        },
+        "label5/label/1": {
+          "pass": 549,
+          "fail": 295,
+          "no_trigger": 102,
+          "unknown": 47
+        },
+        "label5/label/5": {
+          "pass": 136,
+          "fail": 521,
+          "unknown": 234,
+          "no_trigger": 102
+        },
+        "label5/label/10": {
+          "pass": 55,
+          "fail": 467,
+          "unknown": 369,
+          "no_trigger": 102
+        },
+        "label5/geometry/1": {
+          "fail": 437,
+          "pass": 407,
+          "no_trigger": 102,
+          "unknown": 47
+        },
+        "label5/geometry/5": {
+          "fail": 546,
+          "unknown": 234,
+          "no_trigger": 102,
+          "pass": 111
+        },
+        "label5/geometry/10": {
+          "fail": 494,
+          "unknown": 369,
+          "no_trigger": 102,
+          "pass": 28
+        },
+        "label5/stable/1": {
+          "fail": 838,
+          "no_trigger": 102,
+          "unknown": 47,
+          "pass": 6
+        },
+        "label5/stable/5": {
+          "fail": 657,
+          "unknown": 234,
+          "no_trigger": 102
+        },
+        "label5/stable/10": {
+          "fail": 522,
+          "unknown": 369,
+          "no_trigger": 102
+        },
+        "geom1": {
+          "triggered": 943,
+          "delay_sum_from_label": 2612,
+          "delay_n": 943,
+          "trigger_step_sum": 14703,
+          "no_trigger": 50
+        },
+        "geom1/label/1": {
+          "pass": 923,
+          "fail": 18,
+          "no_trigger": 50,
+          "unknown": 2
+        },
+        "geom1/label/5": {
+          "pass": 212,
+          "fail": 670,
+          "unknown": 61,
+          "no_trigger": 50
+        },
+        "geom1/label/10": {
+          "pass": 63,
+          "fail": 762,
+          "unknown": 118,
+          "no_trigger": 50
+        },
+        "geom1/geometry/1": {
+          "pass": 893,
+          "fail": 48,
+          "no_trigger": 50,
+          "unknown": 2
+        },
+        "geom1/geometry/5": {
+          "fail": 727,
+          "pass": 155,
+          "unknown": 61,
+          "no_trigger": 50
+        },
+        "geom1/geometry/10": {
+          "fail": 789,
+          "unknown": 118,
+          "pass": 36,
+          "no_trigger": 50
+        },
+        "geom1/stable/1": {
+          "fail": 906,
+          "no_trigger": 50,
+          "pass": 35,
+          "unknown": 2
+        },
+        "geom1/stable/5": {
+          "fail": 882,
+          "unknown": 61,
+          "no_trigger": 50
+        },
+        "geom1/stable/10": {
+          "fail": 825,
+          "unknown": 118,
+          "no_trigger": 50
+        },
+        "geom5": {
+          "triggered": 725,
+          "delay_sum_from_label": 13372,
+          "delay_n": 725,
+          "trigger_step_sum": 22772,
+          "no_trigger": 268
+        },
+        "geom5/label/1": {
+          "pass": 566,
+          "no_trigger": 268,
+          "fail": 130,
+          "unknown": 29
+        },
+        "geom5/label/5": {
+          "fail": 352,
+          "no_trigger": 268,
+          "unknown": 259,
+          "pass": 114
+        },
+        "geom5/label/10": {
+          "fail": 280,
+          "no_trigger": 268,
+          "unknown": 399,
+          "pass": 46
+        },
+        "geom5/geometry/1": {
+          "pass": 523,
+          "no_trigger": 268,
+          "fail": 173,
+          "unknown": 29
+        },
+        "geom5/geometry/5": {
+          "fail": 321,
+          "no_trigger": 268,
+          "pass": 145,
+          "unknown": 259
+        },
+        "geom5/geometry/10": {
+          "fail": 286,
+          "no_trigger": 268,
+          "unknown": 399,
+          "pass": 40
+        },
+        "geom5/stable/1": {
+          "fail": 690,
+          "no_trigger": 268,
+          "unknown": 29,
+          "pass": 6
+        },
+        "geom5/stable/5": {
+          "fail": 466,
+          "no_trigger": 268,
+          "unknown": 259
+        },
+        "geom5/stable/10": {
+          "fail": 326,
+          "no_trigger": 268,
+          "unknown": 399
+        },
+        "stable5": {
+          "no_trigger": 992,
+          "triggered": 1,
+          "delay_sum_from_label": 24,
+          "delay_n": 1,
+          "trigger_step_sum": 38
+        },
+        "stable5/label/1": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "stable5/label/5": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "stable5/label/10": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "stable5/geometry/1": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "stable5/geometry/5": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "stable5/geometry/10": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "stable5/stable/1": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "stable5/stable/5": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "stable5/stable/10": {
+          "no_trigger": 992,
+          "fail": 1
+        }
+      },
+      "paired": {
+        "label1/geometry": {
+          "fail_fail": 798,
+          "pass_pass": 109
+        },
+        "label1/stable": {
+          "fail_fail": 907
+        },
+        "label5/geometry": {
+          "fail_fail": 466,
+          "pass_pass": 19,
+          "pass_fail": 80,
+          "fail_pass": 92
+        },
+        "label5/stable": {
+          "fail_fail": 657
+        },
+        "geom1/geometry": {
+          "fail_fail": 701,
+          "fail_pass": 70,
+          "pass_pass": 83,
+          "pass_fail": 26
+        },
+        "geom1/stable": {
+          "fail_fail": 880
+        },
+        "geom5/geometry": {
+          "fail_fail": 240,
+          "fail_pass": 125,
+          "pass_pass": 20,
+          "pass_fail": 81
+        },
+        "geom5/stable": {
+          "fail_fail": 466
+        },
+        "stable5/geometry": {
+          "pass_pass": 1
+        },
+        "stable5/stable": {
+          "fail_pass": 1
+        }
+      },
+      "sensitivity": {
+        "k3_v0.025_tilt0.08": {
+          "no_trigger": 991,
+          "unknown": 1,
+          "pass": 1
+        },
+        "k3_v0.025_tilt0.17453292519943295": {
+          "no_trigger": 991,
+          "unknown": 1,
+          "pass": 1
+        },
+        "k3_v0.05_tilt0.08": {
+          "no_trigger": 991,
+          "unknown": 1,
+          "pass": 1
+        },
+        "k3_v0.05_tilt0.17453292519943295": {
+          "no_trigger": 984,
+          "unknown": 6,
+          "fail": 2,
+          "pass": 1
+        },
+        "k3_v0.1_tilt0.08": {
+          "no_trigger": 976,
+          "fail": 11,
+          "unknown": 5,
+          "pass": 1
+        },
+        "k3_v0.1_tilt0.17453292519943295": {
+          "no_trigger": 956,
+          "fail": 23,
+          "unknown": 13,
+          "pass": 1
+        },
+        "k5_v0.025_tilt0.08": {
+          "no_trigger": 992,
+          "fail": 1
+        },
+        "k5_v0.025_tilt0.17453292519943295": {
+          "no_trigger": 992,
+          "fail": 1
+        },
+        "k5_v0.05_tilt0.08": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "k5_v0.05_tilt0.17453292519943295": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "k5_v0.1_tilt0.08": {
+          "no_trigger": 992,
+          "pass": 1
+        },
+        "k5_v0.1_tilt0.17453292519943295": {
+          "no_trigger": 989,
+          "fail": 3,
+          "pass": 1
+        },
+        "k10_v0.025_tilt0.08": {
+          "no_trigger": 993
+        },
+        "k10_v0.025_tilt0.17453292519943295": {
+          "no_trigger": 993
+        },
+        "k10_v0.05_tilt0.08": {
+          "no_trigger": 992,
+          "fail": 1
+        },
+        "k10_v0.05_tilt0.17453292519943295": {
+          "no_trigger": 992,
+          "fail": 1
+        },
+        "k10_v0.1_tilt0.08": {
+          "no_trigger": 992,
+          "fail": 1
+        },
+        "k10_v0.1_tilt0.17453292519943295": {
+          "no_trigger": 992,
+          "fail": 1
+        }
+      }
+    },
+    {
+      "task": "LiftPegUpright-v1",
+      "mode": "rl/trajectory.none.pd_ee_delta_pose.physx_cuda",
+      "key": "lift_ee",
+      "category": "controller check",
+      "commit": {
+        "commit_id": "baab60ede2e89167c1b7aaed41a9aa8e690a9d1e",
+        "branch": "il-baselines"
+      },
+      "counts": {
+        "episodes": 1015,
+        "frames": 42529,
+        "terminal_label_positive": 1015,
+        "any_label_positive": 1015,
+        "meta_terminal_disagreements": 0,
+        "label_reversed_after_first": 715,
+        "terminal_geometry_positive": 594,
+        "terminal_stable_positive": 135,
+        "terminal_label_geometry_conflict": 421,
+        "positive_frames_geometry_conflict": 7227,
+        "positive_frames": 28864,
+        "source_euler_label_disagreements": 0,
+        "terminal_label_tilt_over_10": 187,
+        "terminal_label_tilt_over_15": 68,
+        "terminal_label_tilt_over_30": 1
+      },
+      "rules": {
+        "label1": {
+          "triggered": 1015,
+          "delay_sum_from_label": 0,
+          "delay_n": 1015,
+          "trigger_step_sum": 10681
+        },
+        "label1/label/1": {
+          "pass": 773,
+          "fail": 236,
+          "unknown": 6
+        },
+        "label1/label/5": {
+          "fail": 616,
+          "pass": 384,
+          "unknown": 15
+        },
+        "label1/label/10": {
+          "fail": 634,
+          "pass": 313,
+          "unknown": 68
+        },
+        "label1/geometry/1": {
+          "fail": 482,
+          "pass": 527,
+          "unknown": 6
+        },
+        "label1/geometry/5": {
+          "fail": 779,
+          "pass": 221,
+          "unknown": 15
+        },
+        "label1/geometry/10": {
+          "fail": 803,
+          "pass": 144,
+          "unknown": 68
+        },
+        "label1/stable/1": {
+          "fail": 986,
+          "pass": 23,
+          "unknown": 6
+        },
+        "label1/stable/5": {
+          "fail": 999,
+          "unknown": 15,
+          "pass": 1
+        },
+        "label1/stable/10": {
+          "fail": 947,
+          "unknown": 68
+        },
+        "label5": {
+          "triggered": 985,
+          "delay_sum_from_label": 6868,
+          "delay_n": 985,
+          "trigger_step_sum": 17083,
+          "no_trigger": 30
+        },
+        "label5/label/1": {
+          "pass": 944,
+          "fail": 37,
+          "no_trigger": 30,
+          "unknown": 4
+        },
+        "label5/label/5": {
+          "pass": 837,
+          "fail": 78,
+          "no_trigger": 30,
+          "unknown": 70
+        },
+        "label5/label/10": {
+          "pass": 684,
+          "unknown": 198,
+          "fail": 103,
+          "no_trigger": 30
+        },
+        "label5/geometry/1": {
+          "fail": 241,
+          "pass": 740,
+          "no_trigger": 30,
+          "unknown": 4
+        },
+        "label5/geometry/5": {
+          "fail": 309,
+          "pass": 606,
+          "no_trigger": 30,
+          "unknown": 70
+        },
+        "label5/geometry/10": {
+          "fail": 308,
+          "pass": 479,
+          "unknown": 198,
+          "no_trigger": 30
+        },
+        "label5/stable/1": {
+          "fail": 779,
+          "pass": 202,
+          "no_trigger": 30,
+          "unknown": 4
+        },
+        "label5/stable/5": {
+          "fail": 913,
+          "no_trigger": 30,
+          "unknown": 70,
+          "pass": 2
+        },
+        "label5/stable/10": {
+          "fail": 787,
+          "unknown": 198,
+          "no_trigger": 30
+        },
+        "geom1": {
+          "triggered": 976,
+          "delay_sum_from_label": 1464,
+          "delay_n": 976,
+          "trigger_step_sum": 11644,
+          "no_trigger": 39
+        },
+        "geom1/label/1": {
+          "pass": 833,
+          "no_trigger": 39,
+          "fail": 141,
+          "unknown": 2
+        },
+        "geom1/label/5": {
+          "pass": 500,
+          "fail": 470,
+          "no_trigger": 39,
+          "unknown": 6
+        },
+        "geom1/label/10": {
+          "pass": 419,
+          "fail": 487,
+          "no_trigger": 39,
+          "unknown": 70
+        },
+        "geom1/geometry/1": {
+          "fail": 221,
+          "pass": 753,
+          "no_trigger": 39,
+          "unknown": 2
+        },
+        "geom1/geometry/5": {
+          "fail": 636,
+          "no_trigger": 39,
+          "pass": 334,
+          "unknown": 6
+        },
+        "geom1/geometry/10": {
+          "fail": 667,
+          "no_trigger": 39,
+          "pass": 239,
+          "unknown": 70
+        },
+        "geom1/stable/1": {
+          "fail": 925,
+          "no_trigger": 39,
+          "pass": 49,
+          "unknown": 2
+        },
+        "geom1/stable/5": {
+          "fail": 968,
+          "no_trigger": 39,
+          "unknown": 6,
+          "pass": 2
+        },
+        "geom1/stable/10": {
+          "fail": 906,
+          "no_trigger": 39,
+          "unknown": 70
+        },
+        "geom5": {
+          "no_trigger": 164,
+          "triggered": 851,
+          "delay_sum_from_label": 7266,
+          "delay_n": 851,
+          "trigger_step_sum": 16086
+        },
+        "geom5/label/1": {
+          "no_trigger": 164,
+          "pass": 832,
+          "fail": 14,
+          "unknown": 5
+        },
+        "geom5/label/5": {
+          "no_trigger": 164,
+          "pass": 724,
+          "unknown": 82,
+          "fail": 45
+        },
+        "geom5/label/10": {
+          "no_trigger": 164,
+          "pass": 588,
+          "unknown": 197,
+          "fail": 66
+        },
+        "geom5/geometry/1": {
+          "no_trigger": 164,
+          "pass": 805,
+          "fail": 41,
+          "unknown": 5
+        },
+        "geom5/geometry/5": {
+          "no_trigger": 164,
+          "pass": 655,
+          "unknown": 82,
+          "fail": 114
+        },
+        "geom5/geometry/10": {
+          "no_trigger": 164,
+          "pass": 524,
+          "unknown": 197,
+          "fail": 130
+        },
+        "geom5/stable/1": {
+          "no_trigger": 164,
+          "fail": 635,
+          "pass": 211,
+          "unknown": 5
+        },
+        "geom5/stable/5": {
+          "no_trigger": 164,
+          "fail": 765,
+          "unknown": 82,
+          "pass": 4
+        },
+        "geom5/stable/10": {
+          "no_trigger": 164,
+          "fail": 654,
+          "unknown": 197
+        },
+        "stable5": {
+          "no_trigger": 957,
+          "triggered": 58,
+          "delay_sum_from_label": 1204,
+          "delay_n": 58,
+          "trigger_step_sum": 1795
+        },
+        "stable5/label/1": {
+          "no_trigger": 957,
+          "pass": 51,
+          "unknown": 6,
+          "fail": 1
+        },
+        "stable5/label/5": {
+          "no_trigger": 957,
+          "unknown": 30,
+          "pass": 23,
+          "fail": 5
+        },
+        "stable5/label/10": {
+          "no_trigger": 957,
+          "unknown": 39,
+          "pass": 12,
+          "fail": 7
+        },
+        "stable5/geometry/1": {
+          "no_trigger": 957,
+          "pass": 47,
+          "unknown": 6,
+          "fail": 5
+        },
+        "stable5/geometry/5": {
+          "no_trigger": 957,
+          "unknown": 30,
+          "fail": 9,
+          "pass": 19
+        },
+        "stable5/geometry/10": {
+          "no_trigger": 957,
+          "unknown": 39,
+          "pass": 11,
+          "fail": 8
+        },
+        "stable5/stable/1": {
+          "no_trigger": 957,
+          "pass": 26,
+          "fail": 26,
+          "unknown": 6
+        },
+        "stable5/stable/5": {
+          "no_trigger": 957,
+          "unknown": 30,
+          "fail": 26,
+          "pass": 2
+        },
+        "stable5/stable/10": {
+          "no_trigger": 957,
+          "unknown": 39,
+          "fail": 19
+        }
+      },
+      "paired": {
+        "label1/geometry": {
+          "fail_fail": 779,
+          "pass_pass": 221
+        },
+        "label1/stable": {
+          "fail_fail": 999,
+          "pass_pass": 1
+        },
+        "label5/geometry": {
+          "fail_fail": 275,
+          "fail_pass": 436,
+          "pass_pass": 170,
+          "pass_fail": 34
+        },
+        "label5/stable": {
+          "fail_fail": 912,
+          "pass_fail": 1,
+          "fail_pass": 2
+        },
+        "geom1/geometry": {
+          "fail_fail": 633,
+          "pass_pass": 220,
+          "fail_pass": 113,
+          "pass_fail": 1
+        },
+        "geom1/stable": {
+          "fail_fail": 965,
+          "pass_pass": 1,
+          "fail_pass": 1
+        },
+        "geom5/geometry": {
+          "fail_pass": 492,
+          "pass_pass": 163,
+          "fail_fail": 75,
+          "pass_fail": 38
+        },
+        "geom5/stable": {
+          "fail_fail": 763,
+          "fail_pass": 4,
+          "pass_fail": 1
+        },
+        "stable5/geometry": {
+          "fail_fail": 4,
+          "pass_pass": 5,
+          "fail_pass": 14,
+          "pass_fail": 5
+        },
+        "stable5/stable": {
+          "fail_fail": 25,
+          "fail_pass": 2,
+          "pass_fail": 1
+        }
+      },
+      "sensitivity": {
+        "k3_v0.025_tilt0.08": {
+          "no_trigger": 960,
+          "fail": 28,
+          "unknown": 24,
+          "pass": 3
+        },
+        "k3_v0.025_tilt0.17453292519943295": {
+          "no_trigger": 940,
+          "fail": 46,
+          "unknown": 26,
+          "pass": 3
+        },
+        "k3_v0.05_tilt0.08": {
+          "no_trigger": 765,
+          "fail": 171,
+          "unknown": 74,
+          "pass": 5
+        },
+        "k3_v0.05_tilt0.17453292519943295": {
+          "no_trigger": 681,
+          "fail": 240,
+          "unknown": 89,
+          "pass": 5
+        },
+        "k3_v0.1_tilt0.08": {
+          "no_trigger": 701,
+          "fail": 218,
+          "unknown": 91,
+          "pass": 5
+        },
+        "k3_v0.1_tilt0.17453292519943295": {
+          "no_trigger": 608,
+          "fail": 294,
+          "unknown": 109,
+          "pass": 4
+        },
+        "k5_v0.025_tilt0.08": {
+          "no_trigger": 1008,
+          "unknown": 5,
+          "fail": 1,
+          "pass": 1
+        },
+        "k5_v0.025_tilt0.17453292519943295": {
+          "no_trigger": 1006,
+          "unknown": 5,
+          "fail": 3,
+          "pass": 1
+        },
+        "k5_v0.05_tilt0.08": {
+          "no_trigger": 957,
+          "unknown": 30,
+          "fail": 26,
+          "pass": 2
+        },
+        "k5_v0.05_tilt0.17453292519943295": {
+          "no_trigger": 926,
+          "fail": 46,
+          "unknown": 41,
+          "pass": 2
+        },
+        "k5_v0.1_tilt0.08": {
+          "no_trigger": 924,
+          "unknown": 47,
+          "fail": 42,
+          "pass": 2
+        },
+        "k5_v0.1_tilt0.17453292519943295": {
+          "no_trigger": 888,
+          "fail": 67,
+          "unknown": 58,
+          "pass": 2
+        },
+        "k10_v0.025_tilt0.08": {
+          "no_trigger": 1014,
+          "unknown": 1
+        },
+        "k10_v0.025_tilt0.17453292519943295": {
+          "no_trigger": 1014,
+          "unknown": 1
+        },
+        "k10_v0.05_tilt0.08": {
+          "no_trigger": 1013,
+          "fail": 1,
+          "unknown": 1
+        },
+        "k10_v0.05_tilt0.17453292519943295": {
+          "no_trigger": 1012,
+          "pass": 1,
+          "unknown": 1,
+          "fail": 1
+        },
+        "k10_v0.1_tilt0.08": {
+          "no_trigger": 1013,
+          "fail": 1,
+          "unknown": 1
+        },
+        "k10_v0.1_tilt0.17453292519943295": {
+          "no_trigger": 1011,
+          "fail": 2,
+          "pass": 1,
+          "unknown": 1
+        }
+      }
+    },
+    {
+      "task": "PickCube-v1",
+      "mode": "rl/trajectory.none.pd_joint_delta_pos.physx_cuda",
+      "key": "cube_joint",
+      "category": "task control",
+      "commit": {
+        "commit_id": "baab60ede2e89167c1b7aaed41a9aa8e690a9d1e",
+        "branch": "il-baselines"
+      },
+      "counts": {
+        "episodes": 997,
+        "frames": 49539,
+        "terminal_label_positive": 997,
+        "any_label_positive": 997,
+        "meta_terminal_disagreements": 0,
+        "label_reversed_after_first": 16,
+        "terminal_geometry_positive": 997,
+        "terminal_stable_positive": 32,
+        "terminal_label_geometry_conflict": 0,
+        "positive_frames_geometry_conflict": 0,
+        "positive_frames": 30707
+      },
+      "rules": {
+        "label1": {
+          "triggered": 997,
+          "delay_sum_from_label": 0,
+          "delay_n": 997,
+          "trigger_step_sum": 18557
+        },
+        "label1/label/1": {
+          "pass": 995,
+          "unknown": 2
+        },
+        "label1/label/5": {
+          "pass": 980,
+          "unknown": 8,
+          "fail": 9
+        },
+        "label1/label/10": {
+          "pass": 967,
+          "unknown": 15,
+          "fail": 15
+        },
+        "label1/geometry/1": {
+          "pass": 995,
+          "unknown": 2
+        },
+        "label1/geometry/5": {
+          "pass": 980,
+          "unknown": 8,
+          "fail": 9
+        },
+        "label1/geometry/10": {
+          "pass": 967,
+          "unknown": 15,
+          "fail": 15
+        },
+        "label1/stable/1": {
+          "fail": 979,
+          "pass": 16,
+          "unknown": 2
+        },
+        "label1/stable/5": {
+          "fail": 973,
+          "unknown": 8,
+          "pass": 16
+        },
+        "label1/stable/10": {
+          "fail": 969,
+          "unknown": 15,
+          "pass": 13
+        },
+        "label5": {
+          "triggered": 991,
+          "delay_sum_from_label": 4070,
+          "delay_n": 991,
+          "trigger_step_sum": 22482,
+          "no_trigger": 6
+        },
+        "label5/label/1": {
+          "pass": 985,
+          "no_trigger": 6,
+          "fail": 4,
+          "unknown": 2
+        },
+        "label5/label/5": {
+          "pass": 973,
+          "no_trigger": 6,
+          "fail": 10,
+          "unknown": 8
+        },
+        "label5/label/10": {
+          "pass": 965,
+          "no_trigger": 6,
+          "fail": 10,
+          "unknown": 16
+        },
+        "label5/geometry/1": {
+          "pass": 985,
+          "no_trigger": 6,
+          "fail": 4,
+          "unknown": 2
+        },
+        "label5/geometry/5": {
+          "pass": 973,
+          "no_trigger": 6,
+          "fail": 10,
+          "unknown": 8
+        },
+        "label5/geometry/10": {
+          "pass": 965,
+          "no_trigger": 6,
+          "fail": 10,
+          "unknown": 16
+        },
+        "label5/stable/1": {
+          "fail": 961,
+          "no_trigger": 6,
+          "pass": 28,
+          "unknown": 2
+        },
+        "label5/stable/5": {
+          "fail": 958,
+          "no_trigger": 6,
+          "unknown": 8,
+          "pass": 25
+        },
+        "label5/stable/10": {
+          "fail": 953,
+          "no_trigger": 6,
+          "unknown": 16,
+          "pass": 22
+        },
+        "geom1": {
+          "triggered": 997,
+          "delay_sum_from_label": -223,
+          "delay_n": 997,
+          "trigger_step_sum": 18334
+        },
+        "geom1/label/1": {
+          "pass": 981,
+          "fail": 15,
+          "unknown": 1
+        },
+        "geom1/label/5": {
+          "pass": 970,
+          "fail": 21,
+          "unknown": 6
+        },
+        "geom1/label/10": {
+          "pass": 954,
+          "unknown": 15,
+          "fail": 28
+        },
+        "geom1/geometry/1": {
+          "pass": 995,
+          "unknown": 1,
+          "fail": 1
+        },
+        "geom1/geometry/5": {
+          "pass": 983,
+          "unknown": 6,
+          "fail": 8
+        },
+        "geom1/geometry/10": {
+          "pass": 965,
+          "unknown": 15,
+          "fail": 17
+        },
+        "geom1/stable/1": {
+          "fail": 976,
+          "pass": 20,
+          "unknown": 1
+        },
+        "geom1/stable/5": {
+          "fail": 972,
+          "unknown": 6,
+          "pass": 19
+        },
+        "geom1/stable/10": {
+          "fail": 968,
+          "unknown": 15,
+          "pass": 14
+        },
+        "geom5": {
+          "triggered": 992,
+          "delay_sum_from_label": 3861,
+          "delay_n": 992,
+          "trigger_step_sum": 22284,
+          "no_trigger": 5
+        },
+        "geom5/label/1": {
+          "pass": 986,
+          "no_trigger": 5,
+          "fail": 5,
+          "unknown": 1
+        },
+        "geom5/label/5": {
+          "pass": 970,
+          "unknown": 9,
+          "no_trigger": 5,
+          "fail": 13
+        },
+        "geom5/label/10": {
+          "pass": 962,
+          "unknown": 17,
+          "no_trigger": 5,
+          "fail": 13
+        },
+        "geom5/geometry/1": {
+          "pass": 989,
+          "no_trigger": 5,
+          "unknown": 1,
+          "fail": 2
+        },
+        "geom5/geometry/5": {
+          "pass": 973,
+          "unknown": 9,
+          "no_trigger": 5,
+          "fail": 10
+        },
+        "geom5/geometry/10": {
+          "pass": 963,
+          "unknown": 17,
+          "no_trigger": 5,
+          "fail": 12
+        },
+        "geom5/stable/1": {
+          "fail": 960,
+          "no_trigger": 5,
+          "pass": 31,
+          "unknown": 1
+        },
+        "geom5/stable/5": {
+          "fail": 959,
+          "unknown": 9,
+          "no_trigger": 5,
+          "pass": 24
+        },
+        "geom5/stable/10": {
+          "fail": 955,
+          "unknown": 17,
+          "no_trigger": 5,
+          "pass": 20
+        },
+        "stable5": {
+          "no_trigger": 958,
+          "triggered": 39,
+          "delay_sum_from_label": 283,
+          "delay_n": 39,
+          "trigger_step_sum": 983
+        },
+        "stable5/label/1": {
+          "no_trigger": 958,
+          "fail": 3,
+          "pass": 36
+        },
+        "stable5/label/5": {
+          "no_trigger": 958,
+          "fail": 3,
+          "unknown": 2,
+          "pass": 34
+        },
+        "stable5/label/10": {
+          "no_trigger": 958,
+          "fail": 3,
+          "unknown": 5,
+          "pass": 31
+        },
+        "stable5/geometry/1": {
+          "no_trigger": 958,
+          "pass": 39
+        },
+        "stable5/geometry/5": {
+          "no_trigger": 958,
+          "pass": 37,
+          "unknown": 2
+        },
+        "stable5/geometry/10": {
+          "no_trigger": 958,
+          "fail": 2,
+          "unknown": 5,
+          "pass": 32
+        },
+        "stable5/stable/1": {
+          "no_trigger": 958,
+          "pass": 39
+        },
+        "stable5/stable/5": {
+          "no_trigger": 958,
+          "fail": 4,
+          "unknown": 2,
+          "pass": 33
+        },
+        "stable5/stable/10": {
+          "no_trigger": 958,
+          "fail": 6,
+          "unknown": 5,
+          "pass": 28
+        }
+      },
+      "paired": {
+        "label1/geometry": {
+          "pass_pass": 980,
+          "fail_fail": 9
+        },
+        "label1/stable": {
+          "fail_fail": 973,
+          "pass_pass": 16
+        },
+        "label5/geometry": {
+          "pass_pass": 969,
+          "pass_fail": 6,
+          "fail_fail": 4,
+          "fail_pass": 4
+        },
+        "label5/stable": {
+          "fail_fail": 957,
+          "pass_pass": 14,
+          "fail_pass": 11,
+          "pass_fail": 1
+        },
+        "geom1/geometry": {
+          "pass_pass": 979,
+          "fail_fail": 7,
+          "fail_pass": 2,
+          "pass_fail": 1
+        },
+        "geom1/stable": {
+          "fail_fail": 970,
+          "fail_pass": 3,
+          "pass_pass": 16
+        },
+        "geom5/geometry": {
+          "pass_pass": 969,
+          "pass_fail": 6,
+          "fail_fail": 4,
+          "fail_pass": 4
+        },
+        "geom5/stable": {
+          "fail_fail": 958,
+          "pass_pass": 14,
+          "fail_pass": 10,
+          "pass_fail": 1
+        },
+        "stable5/geometry": {
+          "pass_pass": 37
+        },
+        "stable5/stable": {
+          "fail_fail": 3,
+          "pass_pass": 14,
+          "fail_pass": 19,
+          "pass_fail": 1
+        }
+      },
+      "sensitivity": {
+        "k3_v0.025_tiltNone": {
+          "no_trigger": 984,
+          "pass": 12,
+          "fail": 1
+        },
+        "k3_v0.05_tiltNone": {
+          "no_trigger": 956,
+          "pass": 38,
+          "fail": 3
+        },
+        "k3_v0.1_tiltNone": {
+          "fail": 283,
+          "no_trigger": 682,
+          "pass": 27,
+          "unknown": 5
+        },
+        "k5_v0.025_tiltNone": {
+          "no_trigger": 985,
+          "fail": 2,
+          "pass": 9,
+          "unknown": 1
+        },
+        "k5_v0.05_tiltNone": {
+          "no_trigger": 958,
+          "fail": 4,
+          "unknown": 2,
+          "pass": 33
+        },
+        "k5_v0.1_tiltNone": {
+          "fail": 271,
+          "no_trigger": 688,
+          "pass": 29,
+          "unknown": 9
+        },
+        "k10_v0.025_tiltNone": {
+          "no_trigger": 988,
+          "fail": 1,
+          "pass": 8
+        },
+        "k10_v0.05_tiltNone": {
+          "no_trigger": 964,
+          "pass": 28,
+          "unknown": 3,
+          "fail": 2
+        },
+        "k10_v0.1_tiltNone": {
+          "fail": 240,
+          "no_trigger": 706,
+          "unknown": 23,
+          "pass": 28
+        }
+      }
+    },
+    {
+      "task": "PickCube-v1",
+      "mode": "rl/trajectory.none.pd_ee_delta_pose.physx_cuda",
+      "key": "cube_ee_pose",
+      "category": "controller/task control",
+      "commit": {
+        "commit_id": "baab60ede2e89167c1b7aaed41a9aa8e690a9d1e",
+        "branch": "il-baselines"
+      },
+      "counts": {
+        "episodes": 1013,
+        "frames": 50360,
+        "terminal_label_positive": 1013,
+        "any_label_positive": 1013,
+        "meta_terminal_disagreements": 0,
+        "label_reversed_after_first": 29,
+        "terminal_geometry_positive": 1013,
+        "terminal_stable_positive": 324,
+        "terminal_label_geometry_conflict": 0,
+        "positive_frames_geometry_conflict": 0,
+        "positive_frames": 36525
+      },
+      "rules": {
+        "label1": {
+          "triggered": 1013,
+          "delay_sum_from_label": 0,
+          "delay_n": 1013,
+          "trigger_step_sum": 13588
+        },
+        "label1/label/1": {
+          "pass": 1008,
+          "fail": 5
+        },
+        "label1/label/5": {
+          "pass": 985,
+          "unknown": 5,
+          "fail": 23
+        },
+        "label1/label/10": {
+          "pass": 977,
+          "unknown": 10,
+          "fail": 26
+        },
+        "label1/geometry/1": {
+          "pass": 1013
+        },
+        "label1/geometry/5": {
+          "pass": 1006,
+          "unknown": 5,
+          "fail": 2
+        },
+        "label1/geometry/10": {
+          "pass": 1001,
+          "unknown": 10,
+          "fail": 2
+        },
+        "label1/stable/1": {
+          "pass": 261,
+          "fail": 752
+        },
+        "label1/stable/5": {
+          "pass": 213,
+          "fail": 795,
+          "unknown": 5
+        },
+        "label1/stable/10": {
+          "pass": 192,
+          "fail": 811,
+          "unknown": 10
+        },
+        "label5": {
+          "triggered": 1008,
+          "delay_sum_from_label": 4269,
+          "delay_n": 1008,
+          "trigger_step_sum": 17798,
+          "no_trigger": 5
+        },
+        "label5/label/1": {
+          "pass": 1005,
+          "no_trigger": 5,
+          "fail": 1,
+          "unknown": 2
+        },
+        "label5/label/5": {
+          "pass": 996,
+          "no_trigger": 5,
+          "unknown": 7,
+          "fail": 5
+        },
+        "label5/label/10": {
+          "pass": 992,
+          "no_trigger": 5,
+          "unknown": 10,
+          "fail": 6
+        },
+        "label5/geometry/1": {
+          "pass": 1006,
+          "no_trigger": 5,
+          "unknown": 2
+        },
+        "label5/geometry/5": {
+          "pass": 1001,
+          "no_trigger": 5,
+          "unknown": 7
+        },
+        "label5/geometry/10": {
+          "pass": 998,
+          "no_trigger": 5,
+          "unknown": 10
+        },
+        "label5/stable/1": {
+          "pass": 355,
+          "fail": 651,
+          "no_trigger": 5,
+          "unknown": 2
+        },
+        "label5/stable/5": {
+          "pass": 327,
+          "fail": 674,
+          "no_trigger": 5,
+          "unknown": 7
+        },
+        "label5/stable/10": {
+          "pass": 315,
+          "fail": 683,
+          "no_trigger": 5,
+          "unknown": 10
+        },
+        "geom1": {
+          "triggered": 1013,
+          "delay_sum_from_label": -3916,
+          "delay_n": 1013,
+          "trigger_step_sum": 9672
+        },
+        "geom1/label/1": {
+          "fail": 921,
+          "pass": 92
+        },
+        "geom1/label/5": {
+          "fail": 928,
+          "pass": 80,
+          "unknown": 5
+        },
+        "geom1/label/10": {
+          "fail": 927,
+          "pass": 78,
+          "unknown": 8
+        },
+        "geom1/geometry/1": {
+          "pass": 1007,
+          "fail": 6
+        },
+        "geom1/geometry/5": {
+          "pass": 996,
+          "fail": 12,
+          "unknown": 5
+        },
+        "geom1/geometry/10": {
+          "pass": 993,
+          "fail": 12,
+          "unknown": 8
+        },
+        "geom1/stable/1": {
+          "fail": 995,
+          "pass": 18
+        },
+        "geom1/stable/5": {
+          "fail": 1006,
+          "pass": 2,
+          "unknown": 5
+        },
+        "geom1/stable/10": {
+          "fail": 1003,
+          "pass": 2,
+          "unknown": 8
+        },
+        "geom5": {
+          "triggered": 1009,
+          "delay_sum_from_label": 199,
+          "delay_n": 1009,
+          "trigger_step_sum": 13740,
+          "no_trigger": 4
+        },
+        "geom5/label/1": {
+          "pass": 835,
+          "fail": 173,
+          "no_trigger": 4,
+          "unknown": 1
+        },
+        "geom5/label/5": {
+          "pass": 821,
+          "fail": 184,
+          "no_trigger": 4,
+          "unknown": 4
+        },
+        "geom5/label/10": {
+          "pass": 819,
+          "fail": 185,
+          "no_trigger": 4,
+          "unknown": 5
+        },
+        "geom5/geometry/1": {
+          "pass": 1007,
+          "no_trigger": 4,
+          "unknown": 1,
+          "fail": 1
+        },
+        "geom5/geometry/5": {
+          "pass": 1004,
+          "no_trigger": 4,
+          "unknown": 4,
+          "fail": 1
+        },
+        "geom5/geometry/10": {
+          "pass": 1003,
+          "no_trigger": 4,
+          "unknown": 5,
+          "fail": 1
+        },
+        "geom5/stable/1": {
+          "pass": 356,
+          "fail": 652,
+          "no_trigger": 4,
+          "unknown": 1
+        },
+        "geom5/stable/5": {
+          "pass": 296,
+          "fail": 709,
+          "no_trigger": 4,
+          "unknown": 4
+        },
+        "geom5/stable/10": {
+          "pass": 273,
+          "fail": 731,
+          "no_trigger": 4,
+          "unknown": 5
+        },
+        "stable5": {
+          "triggered": 385,
+          "delay_sum_from_label": 2048,
+          "delay_n": 385,
+          "trigger_step_sum": 7084,
+          "no_trigger": 628
+        },
+        "stable5/label/1": {
+          "pass": 375,
+          "no_trigger": 628,
+          "fail": 9,
+          "unknown": 1
+        },
+        "stable5/label/5": {
+          "pass": 375,
+          "no_trigger": 628,
+          "fail": 9,
+          "unknown": 1
+        },
+        "stable5/label/10": {
+          "pass": 372,
+          "no_trigger": 628,
+          "fail": 10,
+          "unknown": 3
+        },
+        "stable5/geometry/1": {
+          "pass": 384,
+          "no_trigger": 628,
+          "unknown": 1
+        },
+        "stable5/geometry/5": {
+          "pass": 384,
+          "no_trigger": 628,
+          "unknown": 1
+        },
+        "stable5/geometry/10": {
+          "pass": 382,
+          "no_trigger": 628,
+          "unknown": 3
+        },
+        "stable5/stable/1": {
+          "pass": 373,
+          "no_trigger": 628,
+          "fail": 11,
+          "unknown": 1
+        },
+        "stable5/stable/5": {
+          "pass": 348,
+          "no_trigger": 628,
+          "fail": 36,
+          "unknown": 1
+        },
+        "stable5/stable/10": {
+          "pass": 330,
+          "no_trigger": 628,
+          "fail": 52,
+          "unknown": 3
+        }
+      },
+      "paired": {
+        "label1/geometry": {
+          "pass_pass": 1006,
+          "fail_fail": 2
+        },
+        "label1/stable": {
+          "pass_pass": 213,
+          "fail_fail": 795
+        },
+        "label5/geometry": {
+          "pass_pass": 1001
+        },
+        "label5/stable": {
+          "pass_pass": 194,
+          "fail_fail": 655,
+          "fail_pass": 133,
+          "pass_fail": 19
+        },
+        "geom1/geometry": {
+          "pass_pass": 996,
+          "pass_fail": 10,
+          "fail_fail": 2
+        },
+        "geom1/stable": {
+          "pass_fail": 211,
+          "fail_fail": 795,
+          "pass_pass": 2
+        },
+        "geom5/geometry": {
+          "pass_pass": 1004,
+          "fail_fail": 1
+        },
+        "geom5/stable": {
+          "pass_pass": 200,
+          "fail_fail": 696,
+          "fail_pass": 96,
+          "pass_fail": 13
+        },
+        "stable5/geometry": {
+          "pass_pass": 384
+        },
+        "stable5/stable": {
+          "pass_pass": 198,
+          "fail_pass": 150,
+          "fail_fail": 21,
+          "pass_fail": 15
+        }
+      },
+      "sensitivity": {
+        "k3_v0.025_tiltNone": {
+          "no_trigger": 855,
+          "pass": 152,
+          "fail": 6
+        },
+        "k3_v0.05_tiltNone": {
+          "pass": 357,
+          "no_trigger": 588,
+          "fail": 67,
+          "unknown": 1
+        },
+        "k3_v0.1_tiltNone": {
+          "pass": 327,
+          "fail": 483,
+          "no_trigger": 202,
+          "unknown": 1
+        },
+        "k5_v0.025_tiltNone": {
+          "no_trigger": 885,
+          "pass": 128
+        },
+        "k5_v0.05_tiltNone": {
+          "pass": 348,
+          "no_trigger": 628,
+          "fail": 36,
+          "unknown": 1
+        },
+        "k5_v0.1_tiltNone": {
+          "pass": 339,
+          "fail": 447,
+          "no_trigger": 227
+        },
+        "k10_v0.025_tiltNone": {
+          "no_trigger": 905,
+          "pass": 105,
+          "unknown": 2,
+          "fail": 1
+        },
+        "k10_v0.05_tiltNone": {
+          "pass": 334,
+          "no_trigger": 661,
+          "fail": 16,
+          "unknown": 2
+        },
+        "k10_v0.1_tiltNone": {
+          "pass": 334,
+          "fail": 434,
+          "no_trigger": 245
+        }
+      }
+    },
+    {
+      "task": "PickCube-v1",
+      "mode": "rl/trajectory.none.pd_ee_delta_pos.physx_cuda",
+      "key": "cube_ee_pos",
+      "category": "controller/task control",
+      "commit": {
+        "commit_id": "baab60ede2e89167c1b7aaed41a9aa8e690a9d1e",
+        "branch": "il-baselines"
+      },
+      "counts": {
+        "episodes": 1022,
+        "frames": 51001,
+        "terminal_label_positive": 1022,
+        "any_label_positive": 1022,
+        "meta_terminal_disagreements": 0,
+        "label_reversed_after_first": 0,
+        "terminal_geometry_positive": 1022,
+        "terminal_stable_positive": 351,
+        "terminal_label_geometry_conflict": 0,
+        "positive_frames_geometry_conflict": 0,
+        "positive_frames": 40968
+      },
+      "rules": {
+        "label1": {
+          "triggered": 1022,
+          "delay_sum_from_label": 0,
+          "delay_n": 1022,
+          "trigger_step_sum": 10033
+        },
+        "label1/label/1": {
+          "pass": 1021,
+          "unknown": 1
+        },
+        "label1/label/5": {
+          "pass": 1021,
+          "unknown": 1
+        },
+        "label1/label/10": {
+          "pass": 1019,
+          "unknown": 3
+        },
+        "label1/geometry/1": {
+          "pass": 1021,
+          "unknown": 1
+        },
+        "label1/geometry/5": {
+          "pass": 1021,
+          "unknown": 1
+        },
+        "label1/geometry/10": {
+          "pass": 1019,
+          "unknown": 3
+        },
+        "label1/stable/1": {
+          "fail": 980,
+          "pass": 41,
+          "unknown": 1
+        },
+        "label1/stable/5": {
+          "fail": 994,
+          "pass": 27,
+          "unknown": 1
+        },
+        "label1/stable/10": {
+          "fail": 997,
+          "pass": 22,
+          "unknown": 3
+        },
+        "label5": {
+          "triggered": 1021,
+          "delay_sum_from_label": 4084,
+          "delay_n": 1021,
+          "trigger_step_sum": 14104,
+          "no_trigger": 1
+        },
+        "label5/label/1": {
+          "pass": 1021,
+          "no_trigger": 1
+        },
+        "label5/label/5": {
+          "pass": 1019,
+          "unknown": 2,
+          "no_trigger": 1
+        },
+        "label5/label/10": {
+          "pass": 1017,
+          "unknown": 4,
+          "no_trigger": 1
+        },
+        "label5/geometry/1": {
+          "pass": 1021,
+          "no_trigger": 1
+        },
+        "label5/geometry/5": {
+          "pass": 1019,
+          "unknown": 2,
+          "no_trigger": 1
+        },
+        "label5/geometry/10": {
+          "pass": 1017,
+          "unknown": 4,
+          "no_trigger": 1
+        },
+        "label5/stable/1": {
+          "pass": 261,
+          "fail": 760,
+          "no_trigger": 1
+        },
+        "label5/stable/5": {
+          "pass": 253,
+          "fail": 766,
+          "unknown": 2,
+          "no_trigger": 1
+        },
+        "label5/stable/10": {
+          "pass": 246,
+          "fail": 771,
+          "unknown": 4,
+          "no_trigger": 1
+        },
+        "geom1": {
+          "triggered": 1022,
+          "delay_sum_from_label": -849,
+          "delay_n": 1022,
+          "trigger_step_sum": 9184
+        },
+        "geom1/label/1": {
+          "pass": 978,
+          "fail": 44
+        },
+        "geom1/label/5": {
+          "pass": 978,
+          "fail": 43,
+          "unknown": 1
+        },
+        "geom1/label/10": {
+          "pass": 977,
+          "fail": 43,
+          "unknown": 2
+        },
+        "geom1/geometry/1": {
+          "pass": 1019,
+          "fail": 3
+        },
+        "geom1/geometry/5": {
+          "pass": 1018,
+          "fail": 3,
+          "unknown": 1
+        },
+        "geom1/geometry/10": {
+          "pass": 1017,
+          "fail": 3,
+          "unknown": 2
+        },
+        "geom1/stable/1": {
+          "pass": 39,
+          "fail": 983
+        },
+        "geom1/stable/5": {
+          "fail": 1009,
+          "pass": 12,
+          "unknown": 1
+        },
+        "geom1/stable/10": {
+          "fail": 1012,
+          "pass": 8,
+          "unknown": 2
+        },
+        "geom5": {
+          "triggered": 1021,
+          "delay_sum_from_label": 3302,
+          "delay_n": 1021,
+          "trigger_step_sum": 13322,
+          "no_trigger": 1
+        },
+        "geom5/label/1": {
+          "pass": 1020,
+          "fail": 1,
+          "no_trigger": 1
+        },
+        "geom5/label/5": {
+          "pass": 1018,
+          "fail": 1,
+          "unknown": 2,
+          "no_trigger": 1
+        },
+        "geom5/label/10": {
+          "pass": 1016,
+          "unknown": 4,
+          "fail": 1,
+          "no_trigger": 1
+        },
+        "geom5/geometry/1": {
+          "pass": 1021,
+          "no_trigger": 1
+        },
+        "geom5/geometry/5": {
+          "pass": 1019,
+          "unknown": 2,
+          "no_trigger": 1
+        },
+        "geom5/geometry/10": {
+          "pass": 1017,
+          "unknown": 4,
+          "no_trigger": 1
+        },
+        "geom5/stable/1": {
+          "pass": 242,
+          "fail": 779,
+          "no_trigger": 1
+        },
+        "geom5/stable/5": {
+          "pass": 233,
+          "fail": 786,
+          "unknown": 2,
+          "no_trigger": 1
+        },
+        "geom5/stable/10": {
+          "pass": 228,
+          "fail": 789,
+          "unknown": 4,
+          "no_trigger": 1
+        },
+        "stable5": {
+          "triggered": 371,
+          "delay_sum_from_label": 3605,
+          "delay_n": 371,
+          "trigger_step_sum": 7411,
+          "no_trigger": 651
+        },
+        "stable5/label/1": {
+          "pass": 370,
+          "no_trigger": 651,
+          "fail": 1
+        },
+        "stable5/label/5": {
+          "pass": 367,
+          "no_trigger": 651,
+          "unknown": 3,
+          "fail": 1
+        },
+        "stable5/label/10": {
+          "pass": 357,
+          "no_trigger": 651,
+          "unknown": 13,
+          "fail": 1
+        },
+        "stable5/geometry/1": {
+          "pass": 371,
+          "no_trigger": 651
+        },
+        "stable5/geometry/5": {
+          "pass": 368,
+          "no_trigger": 651,
+          "unknown": 3
+        },
+        "stable5/geometry/10": {
+          "pass": 358,
+          "no_trigger": 651,
+          "unknown": 13
+        },
+        "stable5/stable/1": {
+          "pass": 369,
+          "no_trigger": 651,
+          "fail": 2
+        },
+        "stable5/stable/5": {
+          "pass": 357,
+          "no_trigger": 651,
+          "unknown": 3,
+          "fail": 11
+        },
+        "stable5/stable/10": {
+          "pass": 343,
+          "no_trigger": 651,
+          "unknown": 13,
+          "fail": 15
+        }
+      },
+      "paired": {
+        "label1/geometry": {
+          "pass_pass": 1021
+        },
+        "label1/stable": {
+          "fail_fail": 994,
+          "pass_pass": 27
+        },
+        "label5/geometry": {
+          "pass_pass": 1019
+        },
+        "label5/stable": {
+          "fail_pass": 229,
+          "fail_fail": 763,
+          "pass_pass": 24,
+          "pass_fail": 3
+        },
+        "geom1/geometry": {
+          "pass_pass": 1018,
+          "pass_fail": 3
+        },
+        "geom1/stable": {
+          "fail_fail": 993,
+          "pass_fail": 16,
+          "pass_pass": 11,
+          "fail_pass": 1
+        },
+        "geom5/geometry": {
+          "pass_pass": 1019
+        },
+        "geom5/stable": {
+          "fail_pass": 209,
+          "fail_fail": 783,
+          "pass_pass": 24,
+          "pass_fail": 3
+        },
+        "stable5/geometry": {
+          "pass_pass": 368
+        },
+        "stable5/stable": {
+          "fail_pass": 334,
+          "pass_pass": 23,
+          "pass_fail": 4,
+          "fail_fail": 7
+        }
+      },
+      "sensitivity": {
+        "k3_v0.025_tiltNone": {
+          "pass": 133,
+          "no_trigger": 885,
+          "fail": 4
+        },
+        "k3_v0.05_tiltNone": {
+          "pass": 360,
+          "no_trigger": 634,
+          "fail": 25,
+          "unknown": 3
+        },
+        "k3_v0.1_tiltNone": {
+          "pass": 223,
+          "no_trigger": 212,
+          "fail": 585,
+          "unknown": 2
+        },
+        "k5_v0.025_tiltNone": {
+          "pass": 125,
+          "no_trigger": 896,
+          "unknown": 1
+        },
+        "k5_v0.05_tiltNone": {
+          "pass": 357,
+          "no_trigger": 651,
+          "unknown": 3,
+          "fail": 11
+        },
+        "k5_v0.1_tiltNone": {
+          "pass": 275,
+          "no_trigger": 220,
+          "fail": 526,
+          "unknown": 1
+        },
+        "k10_v0.025_tiltNone": {
+          "pass": 115,
+          "no_trigger": 903,
+          "unknown": 4
+        },
+        "k10_v0.05_tiltNone": {
+          "pass": 343,
+          "no_trigger": 665,
+          "unknown": 10,
+          "fail": 4
+        },
+        "k10_v0.1_tiltNone": {
+          "pass": 316,
+          "no_trigger": 228,
+          "fail": 475,
+          "unknown": 3
+        }
+      }
+    },
+    {
+      "task": "PickCube-v1",
+      "mode": "motionplanning/trajectory",
+      "key": "cube_mp",
+      "category": "planner control",
+      "commit": {
+        "commit_id": "652ad9353c0223507a938f0e8d990dd6f1c771ad",
+        "branch": "main"
+      },
+      "counts": {
+        "episodes": 1000,
+        "frames": 77976,
+        "terminal_label_positive": 1000,
+        "any_label_positive": 1000,
+        "meta_terminal_disagreements": 0,
+        "label_reversed_after_first": 3,
+        "terminal_geometry_positive": 1000,
+        "terminal_stable_positive": 835,
+        "terminal_label_geometry_conflict": 0,
+        "positive_frames_geometry_conflict": 0,
+        "positive_frames": 5046
+      },
+      "rules": {
+        "label1": {
+          "triggered": 1000,
+          "delay_sum_from_label": 0,
+          "delay_n": 1000,
+          "trigger_step_sum": 72900
+        },
+        "label1/label/1": {
+          "pass": 1000
+        },
+        "label1/label/5": {
+          "unknown": 671,
+          "pass": 328,
+          "fail": 1
+        },
+        "label1/label/10": {
+          "unknown": 998,
+          "fail": 2
+        },
+        "label1/geometry/1": {
+          "pass": 1000
+        },
+        "label1/geometry/5": {
+          "unknown": 671,
+          "pass": 329
+        },
+        "label1/geometry/10": {
+          "unknown": 998,
+          "pass": 2
+        },
+        "label1/stable/1": {
+          "fail": 607,
+          "pass": 393
+        },
+        "label1/stable/5": {
+          "unknown": 671,
+          "fail": 226,
+          "pass": 103
+        },
+        "label1/stable/10": {
+          "unknown": 998,
+          "pass": 2
+        },
+        "label5": {
+          "triggered": 412,
+          "delay_sum_from_label": 1652,
+          "delay_n": 412,
+          "trigger_step_sum": 31641,
+          "no_trigger": 588
+        },
+        "label5/label/1": {
+          "unknown": 84,
+          "no_trigger": 588,
+          "pass": 328
+        },
+        "label5/label/5": {
+          "unknown": 410,
+          "no_trigger": 588,
+          "fail": 2
+        },
+        "label5/label/10": {
+          "unknown": 410,
+          "no_trigger": 588,
+          "fail": 2
+        },
+        "label5/geometry/1": {
+          "unknown": 84,
+          "no_trigger": 588,
+          "pass": 328
+        },
+        "label5/geometry/5": {
+          "unknown": 410,
+          "no_trigger": 588,
+          "pass": 2
+        },
+        "label5/geometry/10": {
+          "unknown": 410,
+          "no_trigger": 588,
+          "pass": 2
+        },
+        "label5/stable/1": {
+          "unknown": 84,
+          "no_trigger": 588,
+          "pass": 265,
+          "fail": 63
+        },
+        "label5/stable/5": {
+          "unknown": 410,
+          "no_trigger": 588,
+          "pass": 2
+        },
+        "label5/stable/10": {
+          "unknown": 410,
+          "no_trigger": 588,
+          "pass": 2
+        },
+        "geom1": {
+          "triggered": 1000,
+          "delay_sum_from_label": -2128,
+          "delay_n": 1000,
+          "trigger_step_sum": 70772
+        },
+        "geom1/label/1": {
+          "pass": 305,
+          "fail": 695
+        },
+        "geom1/label/5": {
+          "pass": 97,
+          "unknown": 282,
+          "fail": 621
+        },
+        "geom1/label/10": {
+          "unknown": 908,
+          "fail": 92
+        },
+        "geom1/geometry/1": {
+          "pass": 1000
+        },
+        "geom1/geometry/5": {
+          "pass": 718,
+          "unknown": 282
+        },
+        "geom1/geometry/10": {
+          "unknown": 908,
+          "pass": 92
+        },
+        "geom1/stable/1": {
+          "fail": 908,
+          "pass": 92
+        },
+        "geom1/stable/5": {
+          "fail": 653,
+          "unknown": 282,
+          "pass": 65
+        },
+        "geom1/stable/10": {
+          "unknown": 908,
+          "pass": 5,
+          "fail": 87
+        },
+        "geom5": {
+          "triggered": 960,
+          "delay_sum_from_label": 1724,
+          "delay_n": 960,
+          "trigger_step_sum": 72044,
+          "no_trigger": 40
+        },
+        "geom5/label/1": {
+          "pass": 716,
+          "unknown": 242,
+          "no_trigger": 40,
+          "fail": 2
+        },
+        "geom5/label/5": {
+          "unknown": 792,
+          "pass": 165,
+          "fail": 3,
+          "no_trigger": 40
+        },
+        "geom5/label/10": {
+          "unknown": 958,
+          "fail": 2,
+          "no_trigger": 40
+        },
+        "geom5/geometry/1": {
+          "pass": 718,
+          "unknown": 242,
+          "no_trigger": 40
+        },
+        "geom5/geometry/5": {
+          "unknown": 792,
+          "pass": 168,
+          "no_trigger": 40
+        },
+        "geom5/geometry/10": {
+          "unknown": 958,
+          "pass": 2,
+          "no_trigger": 40
+        },
+        "geom5/stable/1": {
+          "pass": 591,
+          "unknown": 242,
+          "fail": 127,
+          "no_trigger": 40
+        },
+        "geom5/stable/5": {
+          "unknown": 792,
+          "fail": 106,
+          "pass": 62,
+          "no_trigger": 40
+        },
+        "geom5/stable/10": {
+          "unknown": 958,
+          "pass": 2,
+          "no_trigger": 40
+        },
+        "stable5": {
+          "no_trigger": 774,
+          "triggered": 226,
+          "delay_sum_from_label": 893,
+          "delay_n": 226,
+          "trigger_step_sum": 17891
+        },
+        "stable5/label/1": {
+          "no_trigger": 774,
+          "pass": 146,
+          "unknown": 80
+        },
+        "stable5/label/5": {
+          "no_trigger": 774,
+          "unknown": 214,
+          "fail": 2,
+          "pass": 10
+        },
+        "stable5/label/10": {
+          "no_trigger": 774,
+          "unknown": 224,
+          "fail": 2
+        },
+        "stable5/geometry/1": {
+          "no_trigger": 774,
+          "pass": 146,
+          "unknown": 80
+        },
+        "stable5/geometry/5": {
+          "no_trigger": 774,
+          "unknown": 214,
+          "pass": 12
+        },
+        "stable5/geometry/10": {
+          "no_trigger": 774,
+          "unknown": 224,
+          "pass": 2
+        },
+        "stable5/stable/1": {
+          "no_trigger": 774,
+          "pass": 128,
+          "fail": 18,
+          "unknown": 80
+        },
+        "stable5/stable/5": {
+          "no_trigger": 774,
+          "unknown": 214,
+          "pass": 7,
+          "fail": 5
+        },
+        "stable5/stable/10": {
+          "no_trigger": 774,
+          "unknown": 224,
+          "pass": 2
+        }
+      },
+      "paired": {
+        "label1/geometry": {
+          "pass_pass": 329
+        },
+        "label1/stable": {
+          "fail_fail": 226,
+          "pass_pass": 103
+        },
+        "geom1/geometry": {
+          "pass_pass": 329
+        },
+        "geom1/stable": {
+          "fail_fail": 223,
+          "pass_pass": 26,
+          "pass_fail": 77,
+          "fail_pass": 3
+        },
+        "geom5/geometry": {
+          "pass_pass": 167
+        },
+        "geom5/stable": {
+          "pass_fail": 14,
+          "pass_pass": 42,
+          "fail_fail": 91,
+          "fail_pass": 20
+        },
+        "label5/geometry": {
+          "pass_pass": 2
+        },
+        "label5/stable": {
+          "pass_pass": 2
+        },
+        "stable5/geometry": {
+          "pass_pass": 12
+        },
+        "stable5/stable": {
+          "pass_pass": 7,
+          "fail_fail": 1,
+          "pass_fail": 4
+        }
+      },
+      "sensitivity": {
+        "k3_v0.025_tiltNone": {
+          "no_trigger": 924,
+          "unknown": 67,
+          "pass": 3,
+          "fail": 6
+        },
+        "k3_v0.05_tiltNone": {
+          "unknown": 493,
+          "no_trigger": 450,
+          "fail": 21,
+          "pass": 36
+        },
+        "k3_v0.1_tiltNone": {
+          "unknown": 714,
+          "pass": 124,
+          "fail": 129,
+          "no_trigger": 33
+        },
+        "k5_v0.025_tiltNone": {
+          "no_trigger": 998,
+          "pass": 2
+        },
+        "k5_v0.05_tiltNone": {
+          "no_trigger": 774,
+          "unknown": 214,
+          "pass": 7,
+          "fail": 5
+        },
+        "k5_v0.1_tiltNone": {
+          "unknown": 667,
+          "no_trigger": 237,
+          "fail": 47,
+          "pass": 49
+        },
+        "k10_v0.025_tiltNone": {
+          "no_trigger": 998,
+          "pass": 2
+        },
+        "k10_v0.05_tiltNone": {
+          "no_trigger": 993,
+          "pass": 2,
+          "unknown": 5
+        },
+        "k10_v0.1_tiltNone": {
+          "no_trigger": 904,
+          "unknown": 94,
+          "pass": 2
+        }
+      }
+    },
+    {
+      "task": "PickCube-v1",
+      "mode": "teleop/trajectory",
+      "key": "cube_teleop",
+      "category": "teleop control",
+      "commit": {
+        "commit_id": "ecc579b7567c31bb3d7176539d90e86ae49296be",
+        "branch": "new-object-building-api"
+      },
+      "counts": {
+        "episodes": 10,
+        "frames": 1058,
+        "terminal_label_positive": 10,
+        "any_label_positive": 10,
+        "meta_terminal_disagreements": 0,
+        "label_reversed_after_first": 3,
+        "terminal_geometry_positive": 10,
+        "terminal_stable_positive": 4,
+        "terminal_label_geometry_conflict": 0,
+        "positive_frames_geometry_conflict": 0,
+        "positive_frames": 169
+      },
+      "rules": {
+        "label1": {
+          "triggered": 10,
+          "delay_sum_from_label": 0,
+          "delay_n": 10,
+          "trigger_step_sum": 852
+        },
+        "label1/label/1": {
+          "pass": 10
+        },
+        "label1/label/5": {
+          "pass": 9,
+          "fail": 1
+        },
+        "label1/label/10": {
+          "pass": 4,
+          "fail": 2,
+          "unknown": 4
+        },
+        "label1/geometry/1": {
+          "pass": 10
+        },
+        "label1/geometry/5": {
+          "pass": 10
+        },
+        "label1/geometry/10": {
+          "pass": 5,
+          "fail": 1,
+          "unknown": 4
+        },
+        "label1/stable/1": {
+          "fail": 8,
+          "pass": 2
+        },
+        "label1/stable/5": {
+          "fail": 8,
+          "pass": 2
+        },
+        "label1/stable/10": {
+          "fail": 5,
+          "unknown": 4,
+          "pass": 1
+        },
+        "label5": {
+          "triggered": 10,
+          "delay_sum_from_label": 45,
+          "delay_n": 10,
+          "trigger_step_sum": 897
+        },
+        "label5/label/1": {
+          "pass": 10
+        },
+        "label5/label/5": {
+          "pass": 4,
+          "fail": 1,
+          "unknown": 5
+        },
+        "label5/label/10": {
+          "pass": 2,
+          "fail": 2,
+          "unknown": 6
+        },
+        "label5/geometry/1": {
+          "pass": 10
+        },
+        "label5/geometry/5": {
+          "pass": 4,
+          "fail": 1,
+          "unknown": 5
+        },
+        "label5/geometry/10": {
+          "pass": 3,
+          "fail": 1,
+          "unknown": 6
+        },
+        "label5/stable/1": {
+          "fail": 6,
+          "pass": 4
+        },
+        "label5/stable/5": {
+          "fail": 2,
+          "unknown": 5,
+          "pass": 3
+        },
+        "label5/stable/10": {
+          "fail": 2,
+          "unknown": 6,
+          "pass": 2
+        },
+        "geom1": {
+          "triggered": 10,
+          "delay_sum_from_label": -13,
+          "delay_n": 10,
+          "trigger_step_sum": 839
+        },
+        "geom1/label/1": {
+          "fail": 5,
+          "pass": 5
+        },
+        "geom1/label/5": {
+          "fail": 6,
+          "pass": 4
+        },
+        "geom1/label/10": {
+          "fail": 6,
+          "unknown": 1,
+          "pass": 3
+        },
+        "geom1/geometry/1": {
+          "pass": 10
+        },
+        "geom1/geometry/5": {
+          "pass": 10
+        },
+        "geom1/geometry/10": {
+          "pass": 8,
+          "fail": 1,
+          "unknown": 1
+        },
+        "geom1/stable/1": {
+          "fail": 9,
+          "pass": 1
+        },
+        "geom1/stable/5": {
+          "fail": 9,
+          "pass": 1
+        },
+        "geom1/stable/10": {
+          "fail": 8,
+          "unknown": 1,
+          "pass": 1
+        },
+        "geom5": {
+          "triggered": 10,
+          "delay_sum_from_label": 27,
+          "delay_n": 10,
+          "trigger_step_sum": 879
+        },
+        "geom5/label/1": {
+          "pass": 10
+        },
+        "geom5/label/5": {
+          "pass": 8,
+          "fail": 1,
+          "unknown": 1
+        },
+        "geom5/label/10": {
+          "pass": 2,
+          "fail": 2,
+          "unknown": 6
+        },
+        "geom5/geometry/1": {
+          "pass": 10
+        },
+        "geom5/geometry/5": {
+          "pass": 8,
+          "fail": 1,
+          "unknown": 1
+        },
+        "geom5/geometry/10": {
+          "pass": 3,
+          "fail": 1,
+          "unknown": 6
+        },
+        "geom5/stable/1": {
+          "fail": 6,
+          "pass": 4
+        },
+        "geom5/stable/5": {
+          "fail": 5,
+          "unknown": 1,
+          "pass": 4
+        },
+        "geom5/stable/10": {
+          "fail": 2,
+          "unknown": 6,
+          "pass": 2
+        },
+        "stable5": {
+          "no_trigger": 6,
+          "triggered": 4,
+          "delay_sum_from_label": 21,
+          "delay_n": 4,
+          "trigger_step_sum": 319
+        },
+        "stable5/label/1": {
+          "no_trigger": 6,
+          "pass": 4
+        },
+        "stable5/label/5": {
+          "no_trigger": 6,
+          "unknown": 2,
+          "pass": 2
+        },
+        "stable5/label/10": {
+          "no_trigger": 6,
+          "unknown": 2,
+          "pass": 1,
+          "fail": 1
+        },
+        "stable5/geometry/1": {
+          "no_trigger": 6,
+          "pass": 4
+        },
+        "stable5/geometry/5": {
+          "no_trigger": 6,
+          "unknown": 2,
+          "pass": 2
+        },
+        "stable5/geometry/10": {
+          "no_trigger": 6,
+          "unknown": 2,
+          "pass": 2
+        },
+        "stable5/stable/1": {
+          "no_trigger": 6,
+          "pass": 4
+        },
+        "stable5/stable/5": {
+          "no_trigger": 6,
+          "unknown": 2,
+          "pass": 2
+        },
+        "stable5/stable/10": {
+          "no_trigger": 6,
+          "unknown": 2,
+          "pass": 2
+        }
+      },
+      "paired": {
+        "label1/geometry": {
+          "pass_pass": 10
+        },
+        "label1/stable": {
+          "fail_fail": 8,
+          "pass_pass": 2
+        },
+        "label5/geometry": {
+          "pass_pass": 4,
+          "pass_fail": 1
+        },
+        "label5/stable": {
+          "fail_fail": 2,
+          "fail_pass": 2,
+          "pass_pass": 1
+        },
+        "geom1/geometry": {
+          "pass_pass": 10
+        },
+        "geom1/stable": {
+          "fail_fail": 8,
+          "pass_fail": 1,
+          "pass_pass": 1
+        },
+        "geom5/geometry": {
+          "pass_pass": 8,
+          "pass_fail": 1
+        },
+        "geom5/stable": {
+          "fail_fail": 5,
+          "pass_pass": 2,
+          "fail_pass": 2
+        },
+        "stable5/geometry": {
+          "pass_pass": 2
+        },
+        "stable5/stable": {
+          "fail_pass": 1,
+          "pass_pass": 1
+        }
+      },
+      "sensitivity": {
+        "k3_v0.025_tiltNone": {
+          "no_trigger": 6,
+          "unknown": 2,
+          "pass": 2
+        },
+        "k3_v0.05_tiltNone": {
+          "no_trigger": 6,
+          "pass": 4
+        },
+        "k3_v0.1_tiltNone": {
+          "no_trigger": 3,
+          "fail": 3,
+          "pass": 3,
+          "unknown": 1
+        },
+        "k5_v0.025_tiltNone": {
+          "no_trigger": 7,
+          "unknown": 1,
+          "pass": 2
+        },
+        "k5_v0.05_tiltNone": {
+          "no_trigger": 6,
+          "unknown": 2,
+          "pass": 2
+        },
+        "k5_v0.1_tiltNone": {
+          "no_trigger": 3,
+          "unknown": 3,
+          "pass": 4
+        },
+        "k10_v0.025_tiltNone": {
+          "no_trigger": 8,
+          "pass": 2
+        },
+        "k10_v0.05_tiltNone": {
+          "no_trigger": 8,
+          "pass": 2
+        },
+        "k10_v0.1_tiltNone": {
+          "no_trigger": 6,
+          "unknown": 2,
+          "pass": 2
+        }
+      }
+    },
+    {
+      "task": "PegInsertionSide-v1",
+      "mode": "rl/trajectory",
+      "key": "insertion_rl",
+      "category": "label-only control",
+      "commit": {},
+      "counts": {
+        "episodes": 1000,
+        "frames": 50000,
+        "terminal_label_positive": 975,
+        "any_label_positive": 975,
+        "meta_terminal_disagreements": 0,
+        "label_reversed_after_first": 4
+      },
+      "rules": {
+        "label1": {
+          "triggered": 975,
+          "delay_sum_from_label": 0,
+          "delay_n": 975,
+          "trigger_step_sum": 21051,
+          "no_trigger": 25
+        },
+        "label1/label/1": {
+          "pass": 971,
+          "fail": 4,
+          "no_trigger": 25
+        },
+        "label1/label/5": {
+          "pass": 969,
+          "fail": 4,
+          "no_trigger": 25,
+          "unknown": 2
+        },
+        "label1/label/10": {
+          "pass": 965,
+          "fail": 4,
+          "no_trigger": 25,
+          "unknown": 6
+        },
+        "label5": {
+          "triggered": 973,
+          "delay_sum_from_label": 3902,
+          "delay_n": 973,
+          "trigger_step_sum": 24857,
+          "no_trigger": 27
+        },
+        "label5/label/1": {
+          "pass": 973,
+          "no_trigger": 27
+        },
+        "label5/label/5": {
+          "pass": 971,
+          "no_trigger": 27,
+          "unknown": 2
+        },
+        "label5/label/10": {
+          "pass": 959,
+          "no_trigger": 27,
+          "unknown": 14
+        }
+      },
+      "paired": {},
+      "sensitivity": {}
+    },
+    {
+      "task": "PegInsertionSide-v1",
+      "mode": "motionplanning/trajectory",
+      "key": "insertion_mp",
+      "category": "label-only control",
+      "commit": {
+        "commit_id": "9d5e0e01c3b13796dd1c9fc83213b315ce8a1946",
+        "branch": "main"
+      },
+      "counts": {
+        "episodes": 688,
+        "frames": 102758,
+        "terminal_label_positive": 688,
+        "any_label_positive": 688,
+        "meta_terminal_disagreements": 0,
+        "label_reversed_after_first": 0,
+        "repeat_seed_excluded": 312
+      },
+      "rules": {
+        "label1": {
+          "triggered": 688,
+          "delay_sum_from_label": 0,
+          "delay_n": 688,
+          "trigger_step_sum": 95053
+        },
+        "label1/label/1": {
+          "pass": 688
+        },
+        "label1/label/5": {
+          "pass": 686,
+          "unknown": 2
+        },
+        "label1/label/10": {
+          "pass": 346,
+          "unknown": 342
+        },
+        "label5": {
+          "triggered": 687,
+          "delay_sum_from_label": 2748,
+          "delay_n": 687,
+          "trigger_step_sum": 97635,
+          "no_trigger": 1
+        },
+        "label5/label/1": {
+          "pass": 686,
+          "no_trigger": 1,
+          "unknown": 1
+        },
+        "label5/label/5": {
+          "pass": 548,
+          "unknown": 139,
+          "no_trigger": 1
+        },
+        "label5/label/10": {
+          "unknown": 620,
+          "pass": 67,
+          "no_trigger": 1
+        }
+      },
+      "paired": {},
+      "sensitivity": {}
+    }
+  ],
+  "runtime_seconds": 14.667
+}

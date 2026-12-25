@@ -1,0 +1,5922 @@
+[
+  {
+    "seed": 100,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.044473087902124286,
+      "friction": 0.6693282068123951,
+      "yaw": -0.050672821994111134,
+      "source": [
+        -0.22732014695598393,
+        -0.1592275677842569,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2299999999999561,
+      0.16000018769823537,
+      0.05997470337813883
+    ],
+    "min_tail_support_force": 0.436280992319838,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 100,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.044473087902124286,
+      "friction": 0.6693282068123951,
+      "yaw": -0.050672821994111134,
+      "source": [
+        -0.22732014695598393,
+        -0.1592275677842569,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22732014695598393,
+      -0.1592275677842569,
+      0.01998735168906941
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 100,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.044473087902124286,
+      "friction": 0.6693282068123951,
+      "yaw": -0.050672821994111134,
+      "source": [
+        -0.22732014695598393,
+        -0.1592275677842569,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0014321605706583392,
+      0.0004037773146260548,
+      0.01998735168906938
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 100,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.044473087902124286,
+      "friction": 0.6693282068123951,
+      "yaw": -0.050672821994111134,
+      "source": [
+        -0.22732014695598393,
+        -0.1592275677842569,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2755827724174716,
+      0.16232406644096412,
+      0.0599857161415966
+    ],
+    "min_tail_support_force": 0.4362809714541451,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 100,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.044473087902124286,
+      "friction": 0.6693282068123951,
+      "yaw": -0.050672821994111134,
+      "source": [
+        -0.22732014695598393,
+        -0.1592275677842569,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999998594,
+      0.1600094512699089,
+      0.05997470337819501
+    ],
+    "min_tail_support_force": 0.4362809908278507,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 100,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.044473087902124286,
+      "friction": 0.6693282068123951,
+      "yaw": -0.050672821994111134,
+      "source": [
+        -0.22732014695598393,
+        -0.1592275677842569,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26754865157569835,
+      0.16000018769823537,
+      0.05997458626825004
+    ],
+    "min_tail_support_force": 0.4362809904632061,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 100,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.044473087902124286,
+      "friction": 0.6693282068123951,
+      "yaw": -0.050672821994111134,
+      "source": [
+        -0.22732014695598393,
+        -0.1592275677842569,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000007,
+      0.15996447119109375,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.4362809923198381,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 100,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.044473087902124286,
+      "friction": 0.6693282068123951,
+      "yaw": -0.050672821994111134,
+      "source": [
+        -0.22732014695598393,
+        -0.1592275677842569,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2645435472649882,
+      0.1623222393846912,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.4362809923198391,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 101,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.030886571223938564,
+      "friction": 0.9160751833532353,
+      "yaw": 0.06835329887279451,
+      "source": [
+        -0.22645173995511558,
+        -0.1611246317332674,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000834,
+      0.16016029112188693,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.30299726370683655,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 101,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.030886571223938564,
+      "friction": 0.9160751833532353,
+      "yaw": 0.06835329887279451,
+      "source": [
+        -0.22645173995511558,
+        -0.1611246317332674,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22645173995511567,
+      -0.1611246317332675,
+      0.019987351689069417
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 101,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.030886571223938564,
+      "friction": 0.9160751833532353,
+      "yaw": 0.06835329887279451,
+      "source": [
+        -0.22645173995511558,
+        -0.1611246317332674,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0018743421641723903,
+      -0.0003339562507762657,
+      0.019987351689069417
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 101,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.030886571223938564,
+      "friction": 0.9160751833532353,
+      "yaw": 0.06835329887279451,
+      "source": [
+        -0.22645173995511558,
+        -0.1611246317332674,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2777282845092062,
+      0.16311781696294395,
+      0.05998459921396219
+    ],
+    "min_tail_support_force": 0.30299723533518,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 101,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.030886571223938564,
+      "friction": 0.9160751833532353,
+      "yaw": 0.06835329887279451,
+      "source": [
+        -0.22645173995511558,
+        -0.1611246317332674,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000823,
+      0.16016553526148442,
+      0.059976747362013375
+    ],
+    "min_tail_support_force": 0.248112970224722,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 101,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.030886571223938564,
+      "friction": 0.9160751833532353,
+      "yaw": 0.06835329887279451,
+      "source": [
+        -0.22645173995511558,
+        -0.1611246317332674,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2675486515809297,
+      0.16016029112188693,
+      0.05997458626824949
+    ],
+    "min_tail_support_force": 0.302997262417409,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 101,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.030886571223938564,
+      "friction": 0.9160751833532353,
+      "yaw": 0.06835329887279451,
+      "source": [
+        -0.22645173995511558,
+        -0.1611246317332674,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999995,
+      0.16010827170733405,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.3029972637068371,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 101,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.030886571223938564,
+      "friction": 0.9160751833532353,
+      "yaw": 0.06835329887279451,
+      "source": [
+        -0.22645173995511558,
+        -0.1611246317332674,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2699304254660457,
+      0.163116398276189,
+      0.05998710186042691
+    ],
+    "min_tail_support_force": 0.3029972621491034,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 102,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.03869799043092604,
+      "friction": 0.7837671065421333,
+      "yaw": 0.07772082652388312,
+      "source": [
+        -0.23272007083996557,
+        -0.15931245188127818,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999998066,
+      0.15995466696819394,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.3796272861273842,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 102,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.03869799043092604,
+      "friction": 0.7837671065421333,
+      "yaw": 0.07772082652388312,
+      "source": [
+        -0.23272007083996557,
+        -0.15931245188127818,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.23272007083996557,
+      -0.15931245188127818,
+      0.01998735168906942
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 102,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.03869799043092604,
+      "friction": 0.7837671065421333,
+      "yaw": 0.07772082652388312,
+      "source": [
+        -0.23272007083996557,
+        -0.15931245188127818,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      -0.0012796096504778117,
+      0.00035488503142220787,
+      0.01998735168906943
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 102,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.03869799043092604,
+      "friction": 0.7837671065421333,
+      "yaw": 0.07772082652388312,
+      "source": [
+        -0.23272007083996557,
+        -0.15931245188127818,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.274786437809645,
+      0.16308748142898866,
+      0.059986025734024374
+    ],
+    "min_tail_support_force": 0.3796272721731891,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 102,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.03869799043092604,
+      "friction": 0.7837671065421333,
+      "yaw": 0.07772082652388312,
+      "source": [
+        -0.23272007083996557,
+        -0.15931245188127818,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999998935,
+      0.15996306013866887,
+      0.05997474895613575
+    ],
+    "min_tail_support_force": 0.3522786919394655,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 102,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.03869799043092604,
+      "friction": 0.7837671065421333,
+      "yaw": 0.07772082652388312,
+      "source": [
+        -0.23272007083996557,
+        -0.15931245188127818,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26754864714620125,
+      0.15995466696819394,
+      0.05997458626868477
+    ],
+    "min_tail_support_force": 0.3796272845224372,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 102,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.03869799043092604,
+      "friction": 0.7837671065421333,
+      "yaw": 0.07772082652388312,
+      "source": [
+        -0.23272007083996557,
+        -0.15931245188127818,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999998,
+      0.1599199928093254,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.37962728612738417,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 102,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.03869799043092604,
+      "friction": 0.7837671065421333,
+      "yaw": 0.07772082652388312,
+      "source": [
+        -0.23272007083996557,
+        -0.15931245188127818,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2624221465648749,
+      0.163085462080372,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.3796272861273843,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 103,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.042150849767607385,
+      "friction": 1.0370803905170445,
+      "yaw": -0.07631766525736676,
+      "source": [
+        -0.23149853413821642,
+        -0.16220545421899163,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999996615,
+      0.15999560090154655,
+      0.05997176636943937
+    ],
+    "min_tail_support_force": 0.41349983622022807,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 103,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.042150849767607385,
+      "friction": 1.0370803905170445,
+      "yaw": -0.07631766525736676,
+      "source": [
+        -0.23149853413821642,
+        -0.16220545421899163,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.23149853413821642,
+      -0.16220545421899163,
+      0.019985883184719708
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 103,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.042150849767607385,
+      "friction": 1.0370803905170445,
+      "yaw": -0.07631766525736676,
+      "source": [
+        -0.23149853413821642,
+        -0.16220545421899163,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      -0.0006785086380690313,
+      -0.001063211311615605,
+      0.019985883184719704
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 103,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.042150849767607385,
+      "friction": 1.0370803905170445,
+      "yaw": -0.07631766525736676,
+      "source": [
+        -0.23149853413821642,
+        -0.16220545421899163,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2726236275674233,
+      0.15830914383721992,
+      0.05998510121075238
+    ],
+    "min_tail_support_force": 0.4134998275065678,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 103,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.042150849767607385,
+      "friction": 1.0370803905170445,
+      "yaw": -0.07631766525736676,
+      "source": [
+        -0.23149853413821642,
+        -0.16220545421899163,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999998813,
+      0.160002725909751,
+      0.059971766369464545
+    ],
+    "min_tail_support_force": 0.41349983563467085,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 103,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.042150849767607385,
+      "friction": 1.0370803905170445,
+      "yaw": -0.07631766525736676,
+      "source": [
+        -0.23149853413821642,
+        -0.16220545421899163,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.3188575777640456,
+      0.15999560090154655,
+      0.019985883184719704
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 103,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.042150849767607385,
+      "friction": 1.0370803905170445,
+      "yaw": -0.07631766525736676,
+      "source": [
+        -0.23149853413821642,
+        -0.16220545421899163,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999998,
+      0.15995366287586374,
+      0.059971766369439385
+    ],
+    "min_tail_support_force": 0.41349983622022746,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 103,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.042150849767607385,
+      "friction": 1.0370803905170445,
+      "yaw": -0.07631766525736676,
+      "source": [
+        -0.23149853413821642,
+        -0.16220545421899163,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2566569989372521,
+      0.15830835686094236,
+      0.0599717663694394
+    ],
+    "min_tail_support_force": 0.41349983622022835,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 104,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.03250138578310934,
+      "friction": 0.7064353540734238,
+      "yaw": -0.06813868122556209,
+      "source": [
+        -0.22729148150104372,
+        -0.15846281481098123,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2300000000000049,
+      0.16007529468919485,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.31883859453230246,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 104,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.03250138578310934,
+      "friction": 0.7064353540734238,
+      "yaw": -0.06813868122556209,
+      "source": [
+        -0.22729148150104372,
+        -0.15846281481098123,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22729148150104372,
+      -0.15846281481098123,
+      0.019987351689069423
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 104,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.03250138578310934,
+      "friction": 0.7064353540734238,
+      "yaw": -0.06813868122556209,
+      "source": [
+        -0.22729148150104372,
+        -0.15846281481098123,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0014503766264584634,
+      0.0009095096611552816,
+      0.019987351689069392
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 104,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.03250138578310934,
+      "friction": 0.7064353540734238,
+      "yaw": -0.06813868122556209,
+      "source": [
+        -0.22729148150104372,
+        -0.15846281481098123,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2766043679701167,
+      0.16195909852869556,
+      0.059985241200781976
+    ],
+    "min_tail_support_force": 0.31883857341527183,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 104,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.03250138578310934,
+      "friction": 0.7064353540734238,
+      "yaw": -0.06813868122556209,
+      "source": [
+        -0.22729148150104372,
+        -0.15846281481098123,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000473,
+      0.16008288374541518,
+      0.05997494499175152
+    ],
+    "min_tail_support_force": 0.2823810457150343,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 104,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.03250138578310934,
+      "friction": 0.7064353540734238,
+      "yaw": -0.06813868122556209,
+      "source": [
+        -0.22729148150104372,
+        -0.15846281481098123,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26754865158092633,
+      0.16007529468919485,
+      0.059974586268249516
+    ],
+    "min_tail_support_force": 0.31883859317546115,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 104,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.03250138578310934,
+      "friction": 0.7064353540734238,
+      "yaw": -0.06813868122556209,
+      "source": [
+        -0.22729148150104372,
+        -0.15846281481098123,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999993,
+      0.1600283188550192,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.3188385945323024,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 104,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.03250138578310934,
+      "friction": 0.7064353540734238,
+      "yaw": -0.06813868122556209,
+      "source": [
+        -0.22729148150104372,
+        -0.15846281481098123,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26710689806386323,
+      0.16195896548929475,
+      0.05998731261305786
+    ],
+    "min_tail_support_force": 0.3188385943126946,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 105,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.03292877902965911,
+      "friction": 0.8780169537963896,
+      "yaw": -0.0967849306928103,
+      "source": [
+        -0.22889443733118767,
+        -0.15606832179614993,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000387,
+      0.16018036151276507,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.32303132228095566,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 105,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.03292877902965911,
+      "friction": 0.8780169537963896,
+      "yaw": -0.0967849306928103,
+      "source": [
+        -0.22889443733118767,
+        -0.15606832179614993,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22889443733118767,
+      -0.15606832179614993,
+      0.01998735168906941
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 105,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.03292877902965911,
+      "friction": 0.8780169537963896,
+      "yaw": -0.0967849306928103,
+      "source": [
+        -0.22889443733118767,
+        -0.15606832179614993,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0006480825722628228,
+      0.0022079983618091387,
+      0.019987351689069434
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 105,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.03292877902965911,
+      "friction": 0.8780169537963896,
+      "yaw": -0.0967849306928103,
+      "source": [
+        -0.22889443733118767,
+        -0.15606832179614993,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.27328199282807086,
+      0.16324972967936383,
+      0.05998648997327737
+    ],
+    "min_tail_support_force": 0.32303131527863327,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 105,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.03292877902965911,
+      "friction": 0.8780169537963896,
+      "yaw": -0.0967849306928103,
+      "source": [
+        -0.22889443733118767,
+        -0.15606832179614993,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000378,
+      0.1601887006067035,
+      0.059986537170560315
+    ],
+    "min_tail_support_force": 0.27239824550591124,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 105,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.03292877902965911,
+      "friction": 0.8780169537963896,
+      "yaw": -0.0967849306928103,
+      "source": [
+        -0.22889443733118767,
+        -0.15606832179614993,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2675486450057799,
+      0.16018036151276507,
+      0.059974586268894854
+    ],
+    "min_tail_support_force": 0.32303132091528264,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 105,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.03292877902965911,
+      "friction": 0.8780169537963896,
+      "yaw": -0.0967849306928103,
+      "source": [
+        -0.22889443733118767,
+        -0.15606832179614993,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999995,
+      0.16012678221262133,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.3230313222809556,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 105,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.03292877902965911,
+      "friction": 0.8780169537963896,
+      "yaw": -0.0967849306928103,
+      "source": [
+        -0.22889443733118767,
+        -0.15606832179614993,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.25829625977675,
+      0.16324725757658898,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.323031322280955,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 106,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.04428884589206165,
+      "friction": 0.8589194584073594,
+      "yaw": -0.09053119444057539,
+      "source": [
+        -0.22614073715629332,
+        -0.16367679877685073,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999995757,
+      0.16013655346244096,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.43447357820112353,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 106,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.04428884589206165,
+      "friction": 0.8589194584073594,
+      "yaw": -0.09053119444057539,
+      "source": [
+        -0.22614073715629332,
+        -0.16367679877685073,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22614073715629332,
+      -0.16367679877685073,
+      0.019987351689069417
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 106,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.04428884589206165,
+      "friction": 0.8589194584073594,
+      "yaw": -0.09053119444057539,
+      "source": [
+        -0.22614073715629332,
+        -0.16367679877685073,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0019938119362706993,
+      -0.0016754651894086816,
+      0.019987351689069427
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 106,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.04428884589206165,
+      "friction": 0.8589194584073594,
+      "yaw": -0.09053119444057539,
+      "source": [
+        -0.22614073715629332,
+        -0.16367679877685073,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2728348252408199,
+      0.15874282412377055,
+      0.05998660179784941
+    ],
+    "min_tail_support_force": 0.4344735702314517,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 106,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.04428884589206165,
+      "friction": 0.8589194584073594,
+      "yaw": -0.09053119444057539,
+      "source": [
+        -0.22614073715629332,
+        -0.16367679877685073,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2299999999999863,
+      0.16014652755380837,
+      0.05997470337885195
+    ],
+    "min_tail_support_force": 0.4344735601957809,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 106,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.04428884589206165,
+      "friction": 0.8589194584073594,
+      "yaw": -0.09053119444057539,
+      "source": [
+        -0.22614073715629332,
+        -0.16367679877685073,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.267548651580882,
+      0.16013655346244096,
+      0.059974586268249516
+    ],
+    "min_tail_support_force": 0.434473576352189,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 106,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.04428884589206165,
+      "friction": 0.8589194584073594,
+      "yaw": -0.09053119444057539,
+      "source": [
+        -0.22614073715629332,
+        -0.16367679877685073,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000007,
+      0.16008720585226258,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.4344735782011245,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 106,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.04428884589206165,
+      "friction": 0.8589194584073594,
+      "yaw": -0.09053119444057539,
+      "source": [
+        -0.22614073715629332,
+        -0.16367679877685073,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.25722078901986195,
+      0.1587414269258081,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.43447357820112437,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 107,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.034823465587303384,
+      "friction": 0.980652748415973,
+      "yaw": 0.0006569716606191767,
+      "source": [
+        -0.22881171264479794,
+        -0.1601784914454251,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2299999999999974,
+      0.16011835107153527,
+      0.05997470337813883
+    ],
+    "min_tail_support_force": 0.3416181974114454,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 107,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.034823465587303384,
+      "friction": 0.980652748415973,
+      "yaw": 0.0006569716606191767,
+      "source": [
+        -0.22881171264479794,
+        -0.1601784914454251,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22881171264479794,
+      -0.1601784914454251,
+      0.019987351689069417
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 107,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.034823465587303384,
+      "friction": 0.980652748415973,
+      "yaw": 0.0006569716606191767,
+      "source": [
+        -0.22881171264479794,
+        -0.1601784914454251,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0006843456430428617,
+      9.489898824134046e-05,
+      0.0199873516890694
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 107,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.034823465587303384,
+      "friction": 0.980652748415973,
+      "yaw": 0.0006569716606191767,
+      "source": [
+        -0.22881171264479794,
+        -0.1601784914454251,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.27246535709849046,
+      0.159445179071334,
+      0.05998668622510993
+    ],
+    "min_tail_support_force": 0.3416181919760948,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 107,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.034823465587303384,
+      "friction": 0.980652748415973,
+      "yaw": 0.0006569716606191767,
+      "source": [
+        -0.22881171264479794,
+        -0.1601784914454251,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2299999999999977,
+      0.160126031080703,
+      0.059982556375688986
+    ],
+    "min_tail_support_force": 0.2782658797974221,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 107,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.034823465587303384,
+      "friction": 0.980652748415973,
+      "yaw": 0.0006569716606191767,
+      "source": [
+        -0.22881171264479794,
+        -0.1601784914454251,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26754865157924457,
+      0.16011835107153527,
+      0.05997458626824967
+    ],
+    "min_tail_support_force": 0.3416181959576736,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 107,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.034823465587303384,
+      "friction": 0.980652748415973,
+      "yaw": 0.0006569716606191767,
+      "source": [
+        -0.22881171264479794,
+        -0.1601784914454251,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999993,
+      0.160076206092639,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.34161819741144595,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 107,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.034823465587303384,
+      "friction": 0.980652748415973,
+      "yaw": 0.0006569716606191767,
+      "source": [
+        -0.22881171264479794,
+        -0.1601784914454251,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2562245273792139,
+      0.15944319091261813,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.3416181974114459,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 108,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.02980217780855284,
+      "friction": 0.8077847087795639,
+      "yaw": -0.09170266632968621,
+      "source": [
+        -0.22715204946137124,
+        -0.15894179875784348,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000956,
+      0.1603053413511485,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.2923593643019032,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 108,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.02980217780855284,
+      "friction": 0.8077847087795639,
+      "yaw": -0.09170266632968621,
+      "source": [
+        -0.22715204946137124,
+        -0.15894179875784348,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22715204946137127,
+      -0.15894179875784414,
+      0.019987351689069417
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 108,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.02980217780855284,
+      "friction": 0.8077847087795639,
+      "yaw": -0.09170266632968621,
+      "source": [
+        -0.22715204946137124,
+        -0.15894179875784348,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0015274019298819495,
+      0.0008440129528656639,
+      0.019987351689069385
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 108,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.02980217780855284,
+      "friction": 0.8077847087795639,
+      "yaw": -0.09170266632968621,
+      "source": [
+        -0.22715204946137124,
+        -0.15894179875784348,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2728036900087227,
+      0.1601166253674232,
+      0.05998660918378663
+    ],
+    "min_tail_support_force": 0.292359359002152,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 108,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.02980217780855284,
+      "friction": 0.8077847087795639,
+      "yaw": -0.09170266632968621,
+      "source": [
+        -0.22715204946137124,
+        -0.15894179875784348,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2300000000000096,
+      0.16031410113188851,
+      0.05998644186178165
+    ],
+    "min_tail_support_force": 0.24722111791679172,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 108,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.02980217780855284,
+      "friction": 0.8077847087795639,
+      "yaw": -0.09170266632968621,
+      "source": [
+        -0.22715204946137124,
+        -0.15894179875784348,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26754871707869793,
+      0.1603053413511485,
+      0.05997458626182065
+    ],
+    "min_tail_support_force": 0.29235936305769866,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 108,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.02980217780855284,
+      "friction": 0.8077847087795639,
+      "yaw": -0.09170266632968621,
+      "source": [
+        -0.22715204946137124,
+        -0.15894179875784348,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000004,
+      0.16019705369428908,
+      0.05997470337813882
+    ],
+    "min_tail_support_force": 0.29235936430190257,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 108,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.02980217780855284,
+      "friction": 0.8077847087795639,
+      "yaw": -0.09170266632968621,
+      "source": [
+        -0.22715204946137124,
+        -0.15894179875784348,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.25621336818422497,
+      0.16011712839154962,
+      0.05997470337813878
+    ],
+    "min_tail_support_force": 0.29235936430190307,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 109,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.036985062388738665,
+      "friction": 0.7992359425736177,
+      "yaw": 0.06001825815466491,
+      "source": [
+        -0.22965006200865778,
+        -0.15726872923536203,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999998855,
+      0.1600607080152666,
+      0.05997470337813878
+    ],
+    "min_tail_support_force": 0.3628234620335261,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 109,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.036985062388738665,
+      "friction": 0.7992359425736177,
+      "yaw": 0.06001825815466491,
+      "source": [
+        -0.22965006200865778,
+        -0.15726872923536203,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22965006200865778,
+      -0.15726872923536203,
+      0.019987351689069417
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 109,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.036985062388738665,
+      "friction": 0.7992359425736177,
+      "yaw": 0.06001825815466491,
+      "source": [
+        -0.22965006200865778,
+        -0.15726872923536203,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.00025950397161246644,
+      0.0014828425457888087,
+      0.019987351689069392
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 109,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.036985062388738665,
+      "friction": 0.7992359425736177,
+      "yaw": 0.06001825815466491,
+      "source": [
+        -0.22965006200865778,
+        -0.15726872923536203,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2731689574457328,
+      0.15727354705670182,
+      0.05998651927562997
+    ],
+    "min_tail_support_force": 0.362823454489917,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 109,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.036985062388738665,
+      "friction": 0.7992359425736177,
+      "yaw": 0.06001825815466491,
+      "source": [
+        -0.22965006200865778,
+        -0.15726872923536203,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999018,
+      0.16006741216316714,
+      0.05997487691642001
+    ],
+    "min_tail_support_force": 0.3072688517085007,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 109,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.036985062388738665,
+      "friction": 0.7992359425736177,
+      "yaw": 0.06001825815466491,
+      "source": [
+        -0.22965006200865778,
+        -0.15726872923536203,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2675486614410827,
+      0.1600607080152666,
+      0.05997458626728173
+    ],
+    "min_tail_support_force": 0.3628234604996035,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 109,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.036985062388738665,
+      "friction": 0.7992359425736177,
+      "yaw": 0.06001825815466491,
+      "source": [
+        -0.22965006200865778,
+        -0.15726872923536203,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999995,
+      0.160018103210414,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.36282346203352606,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 109,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.036985062388738665,
+      "friction": 0.7992359425736177,
+      "yaw": 0.06001825815466491,
+      "source": [
+        -0.22965006200865778,
+        -0.15726872923536203,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2581120197959579,
+      0.15727230622902694,
+      0.059974703378138844
+    ],
+    "min_tail_support_force": 0.3628234620335252,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 110,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.029797002156469774,
+      "friction": 0.8760007235606199,
+      "yaw": 0.05100559932537574,
+      "source": [
+        -0.2265560575079176,
+        -0.1599004977501275,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2300000000000086,
+      0.1602017438315655,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.2923085911549683,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 110,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.029797002156469774,
+      "friction": 0.8760007235606199,
+      "yaw": 0.05100559932537574,
+      "source": [
+        -0.2265560575079176,
+        -0.1599004977501275,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.2265560575079176,
+      -0.1599004977501275,
+      0.019987351689069423
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 110,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.029797002156469774,
+      "friction": 0.8760007235606199,
+      "yaw": 0.05100559932537574,
+      "source": [
+        -0.2265560575079176,
+        -0.1599004977501275,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.001825083024767315,
+      0.00032465640805057005,
+      0.0199873516890694
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 110,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.029797002156469774,
+      "friction": 0.8760007235606199,
+      "yaw": 0.05100559932537574,
+      "source": [
+        -0.2265560575079176,
+        -0.1599004977501275,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.27755252843407197,
+      0.1567540903662468,
+      0.05998470884058426
+    ],
+    "min_tail_support_force": 0.29230856520942855,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 110,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.029797002156469774,
+      "friction": 0.8760007235606199,
+      "yaw": 0.05100559932537574,
+      "source": [
+        -0.2265560575079176,
+        -0.1599004977501275,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000861,
+      0.16020721484527042,
+      0.059978427000702716
+    ],
+    "min_tail_support_force": 0.23788757847774816,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 110,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.029797002156469774,
+      "friction": 0.8760007235606199,
+      "yaw": 0.05100559932537574,
+      "source": [
+        -0.2265560575079176,
+        -0.1599004977501275,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26754859825752114,
+      0.1602017438315655,
+      0.05997458627348444
+    ],
+    "min_tail_support_force": 0.28963928647856774,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 110,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.029797002156469774,
+      "friction": 0.8760007235606199,
+      "yaw": 0.05100559932537574,
+      "source": [
+        -0.2265560575079176,
+        -0.1599004977501275,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23,
+      0.16015086905516698,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.2923085911549683,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 110,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.029797002156469774,
+      "friction": 0.8760007235606199,
+      "yaw": 0.05100559932537574,
+      "source": [
+        -0.2265560575079176,
+        -0.1599004977501275,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2693609685324107,
+      0.15676015284424055,
+      0.05998716243247501
+    ],
+    "min_tail_support_force": 0.2923085900526283,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 111,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.04035161754048611,
+      "friction": 0.9461534930541882,
+      "yaw": 0.0014314354795837425,
+      "source": [
+        -0.23277070915238135,
+        -0.16264557359232826,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999997373,
+      0.16006059592906607,
+      0.059974703378138816
+    ],
+    "min_tail_support_force": 0.3958493680721677,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 111,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.04035161754048611,
+      "friction": 0.9461534930541882,
+      "yaw": 0.0014314354795837425,
+      "source": [
+        -0.23277070915238135,
+        -0.16264557359232826,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.2327707091523811,
+      -0.16264557359232756,
+      0.019987351689069413
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 111,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.04035161754048611,
+      "friction": 0.9461534930541882,
+      "yaw": 0.0014314354795837425,
+      "source": [
+        -0.23277070915238135,
+        -0.16264557359232826,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      -0.0013094548533350864,
+      -0.0012123875795888204,
+      0.019987351689069406
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 111,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.04035161754048611,
+      "friction": 0.9461534930541882,
+      "yaw": 0.0014314354795837425,
+      "source": [
+        -0.23277070915238135,
+        -0.16264557359232826,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.27265734992941276,
+      0.1624431587443649,
+      0.05998664322273876
+    ],
+    "min_tail_support_force": 0.39584936128715753,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 111,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.04035161754048611,
+      "friction": 0.9461534930541882,
+      "yaw": 0.0014314354795837425,
+      "source": [
+        -0.23277070915238135,
+        -0.16264557359232826,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999998885,
+      0.16006934532423453,
+      0.0599873499822896
+    ],
+    "min_tail_support_force": 0.3958493597742871,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 111,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.04035161754048611,
+      "friction": 0.9461534930541882,
+      "yaw": 0.0014314354795837425,
+      "source": [
+        -0.23277070915238135,
+        -0.16264557359232826,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2675486515768652,
+      0.16006059592906607,
+      0.05997458626824989
+    ],
+    "min_tail_support_force": 0.39584936638760015,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 111,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.04035161754048611,
+      "friction": 0.9461534930541882,
+      "yaw": 0.0014314354795837425,
+      "source": [
+        -0.23277070915238135,
+        -0.16264557359232826,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999998,
+      0.1600232093915637,
+      0.05997470337813878
+    ],
+    "min_tail_support_force": 0.39584936807216853,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 111,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.04035161754048611,
+      "friction": 0.9461534930541882,
+      "yaw": 0.0014314354795837425,
+      "source": [
+        -0.23277070915238135,
+        -0.16264557359232826,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2567476393420662,
+      0.16244131745725446,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.3958493680721685,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 112,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.026538934369994074,
+      "friction": 0.6578284768837231,
+      "yaw": 0.07168162183791757,
+      "source": [
+        -0.23306832789593876,
+        -0.1572467714161141,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2300000000000081,
+      0.1602095480437409,
+      0.059974703378138844
+    ],
+    "min_tail_support_force": 0.26034694616964116,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 112,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.026538934369994074,
+      "friction": 0.6578284768837231,
+      "yaw": 0.07168162183791757,
+      "source": [
+        -0.23306832789593876,
+        -0.1572467714161141,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.23306832789593895,
+      -0.15724677141611484,
+      0.019987351689069413
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 112,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.026538934369994074,
+      "friction": 0.6578284768837231,
+      "yaw": 0.07168162183791757,
+      "source": [
+        -0.23306832789593876,
+        -0.1572467714161141,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      -0.0014207351514765655,
+      0.0016437711003424514,
+      0.019987351689069385
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 112,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.026538934369994074,
+      "friction": 0.6578284768837231,
+      "yaw": 0.07168162183791757,
+      "source": [
+        -0.23306832789593876,
+        -0.1572467714161141,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.27546841908058206,
+      0.1628248411485609,
+      0.05998576365860903
+    ],
+    "min_tail_support_force": 0.2603469341733455,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 112,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.026538934369994074,
+      "friction": 0.6578284768837231,
+      "yaw": 0.07168162183791757,
+      "source": [
+        -0.23306832789593876,
+        -0.1572467714161141,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000873,
+      0.160212226918612,
+      0.059984248097131446
+    ],
+    "min_tail_support_force": 0.22976107294421677,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 112,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.026538934369994074,
+      "friction": 0.6578284768837231,
+      "yaw": 0.07168162183791757,
+      "source": [
+        -0.23306832789593876,
+        -0.1572467714161141,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2675486515809296,
+      0.1602095480437409,
+      0.05997458626824949
+    ],
+    "min_tail_support_force": 0.26034694506171535,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 112,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.026538934369994074,
+      "friction": 0.6578284768837231,
+      "yaw": 0.07168162183791757,
+      "source": [
+        -0.23306832789593876,
+        -0.1572467714161141,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000007,
+      0.16015015209060984,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.2603469461696417,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 112,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.026538934369994074,
+      "friction": 0.6578284768837231,
+      "yaw": 0.07168162183791757,
+      "source": [
+        -0.23306832789593876,
+        -0.1572467714161141,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26294330153278705,
+      0.16282630271488485,
+      0.05997470337813886
+    ],
+    "min_tail_support_force": 0.2603469461696417,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 113,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.034190668593154075,
+      "friction": 0.9247220161677714,
+      "yaw": -0.08525693810874421,
+      "source": [
+        -0.23343537514975554,
+        -0.16279304840088196,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999945,
+      0.1601018893563957,
+      0.059974703378138844
+    ],
+    "min_tail_support_force": 0.33541045889884064,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 113,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.034190668593154075,
+      "friction": 0.9247220161677714,
+      "yaw": -0.08525693810874421,
+      "source": [
+        -0.23343537514975554,
+        -0.16279304840088196,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.23343537514975565,
+      -0.16279304840088132,
+      0.019987351689069413
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 113,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.034190668593154075,
+      "friction": 0.9247220161677714,
+      "yaw": -0.08525693810874421,
+      "source": [
+        -0.23343537514975554,
+        -0.16279304840088196,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      -0.001624861249999849,
+      -0.0012269481753983957,
+      0.01998735168906941
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 113,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.034190668593154075,
+      "friction": 0.9247220161677714,
+      "yaw": -0.08525693810874421,
+      "source": [
+        -0.23343537514975554,
+        -0.16279304840088196,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2780049545605043,
+      0.16007765367919405,
+      0.05998441912006346
+    ],
+    "min_tail_support_force": 0.33541042474855404,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 113,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.034190668593154075,
+      "friction": 0.9247220161677714,
+      "yaw": -0.08525693810874421,
+      "source": [
+        -0.23343537514975554,
+        -0.16279304840088196,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999945,
+      0.16010936811479937,
+      0.05997523789890939
+    ],
+    "min_tail_support_force": 0.28613329502641105,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 113,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.034190668593154075,
+      "friction": 0.9247220161677714,
+      "yaw": -0.08525693810874421,
+      "source": [
+        -0.23343537514975554,
+        -0.16279304840088196,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26754865157736424,
+      0.1601018893563957,
+      0.059974586268249835
+    ],
+    "min_tail_support_force": 0.3354104574714719,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 113,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.034190668593154075,
+      "friction": 0.9247220161677714,
+      "yaw": -0.08525693810874421,
+      "source": [
+        -0.23343537514975554,
+        -0.16279304840088196,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999993,
+      0.1600600361185236,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.33541045889884125,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 113,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.034190668593154075,
+      "friction": 0.9247220161677714,
+      "yaw": -0.08525693810874421,
+      "source": [
+        -0.23343537514975554,
+        -0.16279304840088196,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2709876943203523,
+      0.16007774017139975,
+      0.05998695996958022
+    ],
+    "min_tail_support_force": 0.33541045602444486,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 114,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.037166092981944183,
+      "friction": 0.966850481691513,
+      "yaw": -0.015987785827188197,
+      "source": [
+        -0.22817689380392253,
+        -0.1628627270629742,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999998785,
+      0.16009627657428285,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.3645993721528724,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 114,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.037166092981944183,
+      "friction": 0.966850481691513,
+      "yaw": -0.015987785827188197,
+      "source": [
+        -0.22817689380392253,
+        -0.1628627270629742,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22817689380392278,
+      -0.16286272706297347,
+      0.019987351689069423
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 114,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.037166092981944183,
+      "friction": 0.966850481691513,
+      "yaw": -0.015987785827188197,
+      "source": [
+        -0.22817689380392253,
+        -0.1628627270629742,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0009953290435748934,
+      -0.001277945885410611,
+      0.019987351689069385
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 114,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.037166092981944183,
+      "friction": 0.966850481691513,
+      "yaw": -0.015987785827188197,
+      "source": [
+        -0.22817689380392253,
+        -0.1628627270629742,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2758754697122201,
+      0.15957695065884114,
+      0.059985589553147485
+    ],
+    "min_tail_support_force": 0.3645993529865942,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 114,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.037166092981944183,
+      "friction": 0.966850481691513,
+      "yaw": -0.015987785827188197,
+      "source": [
+        -0.22817689380392253,
+        -0.1628627270629742,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999002,
+      0.16010326395195493,
+      0.059974709135022924
+    ],
+    "min_tail_support_force": 0.33192130598156844,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 114,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.037166092981944183,
+      "friction": 0.966850481691513,
+      "yaw": -0.015987785827188197,
+      "source": [
+        -0.22817689380392253,
+        -0.1628627270629742,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2675485807766041,
+      0.16009627657428285,
+      0.059974586275199
+    ],
+    "min_tail_support_force": 0.36459937060185615,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 114,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.037166092981944183,
+      "friction": 0.966850481691513,
+      "yaw": -0.015987785827188197,
+      "source": [
+        -0.22817689380392253,
+        -0.1628627270629742,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999995,
+      0.1600514030221438,
+      0.05997470337813886
+    ],
+    "min_tail_support_force": 0.3645993721528724,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 114,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.037166092981944183,
+      "friction": 0.966850481691513,
+      "yaw": -0.015987785827188197,
+      "source": [
+        -0.22817689380392253,
+        -0.1628627270629742,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26532486900797475,
+      0.15957447701601776,
+      0.05998735084159831
+    ],
+    "min_tail_support_force": 0.3645993721478985,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 115,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.02501543564283555,
+      "friction": 1.0195162510308458,
+      "yaw": 0.010600574627478876,
+      "source": [
+        -0.22838129580648978,
+        -0.15917032742827722,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000417,
+      0.160328628822373,
+      0.05997318883840165
+    ],
+    "min_tail_support_force": 0.2454014236562167,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 115,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.02501543564283555,
+      "friction": 1.0195162510308458,
+      "yaw": 0.010600574627478876,
+      "source": [
+        -0.22838129580648978,
+        -0.15917032742827722,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22838129580648978,
+      -0.15917032742827722,
+      0.01998659441920081
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 115,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.02501543564283555,
+      "friction": 1.0195162510308458,
+      "yaw": 0.010600574627478876,
+      "source": [
+        -0.22838129580648978,
+        -0.15917032742827722,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0009257210342713982,
+      0.0008072363796681124,
+      0.019986594419200837
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 115,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.02501543564283555,
+      "friction": 1.0195162510308458,
+      "yaw": 0.010600574627478876,
+      "source": [
+        -0.22838129580648978,
+        -0.15917032742827722,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.27327792550558394,
+      0.16133327336132752,
+      0.059985682340855113
+    ],
+    "min_tail_support_force": 0.2454014176899772,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 115,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.02501543564283555,
+      "friction": 1.0195162510308458,
+      "yaw": 0.010600574627478876,
+      "source": [
+        -0.22838129580648978,
+        -0.15917032742827722,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000487,
+      0.16033153416174323,
+      0.05997331584659899
+    ],
+    "min_tail_support_force": 0.2106295294649192,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 115,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.02501543564283555,
+      "friction": 1.0195162510308458,
+      "yaw": 0.010600574627478876,
+      "source": [
+        -0.22838129580648978,
+        -0.15917032742827722,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2584191464525839,
+      0.160328628822373,
+      0.05997318883840168
+    ],
+    "min_tail_support_force": 0.24540141216169553,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 115,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.02501543564283555,
+      "friction": 1.0195162510308458,
+      "yaw": 0.010600574627478876,
+      "source": [
+        -0.22838129580648978,
+        -0.15917032742827722,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.23000000000000004,
+      0.1602746883186767,
+      0.05997318883840159
+    ],
+    "min_tail_support_force": 0.2454014236562166,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 115,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.02501543564283555,
+      "friction": 1.0195162510308458,
+      "yaw": 0.010600574627478876,
+      "source": [
+        -0.22838129580648978,
+        -0.15917032742827722,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.25688502945007413,
+      0.1613337263217813,
+      0.05997318883840162
+    ],
+    "min_tail_support_force": 0.2454014236562167,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 116,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.035153697222653935,
+      "friction": 1.0778857501256973,
+      "yaw": 0.10972275826378186,
+      "source": [
+        -0.23262104187302912,
+        -0.15698462308290678,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2299999999999968,
+      0.1601883162696414,
+      0.05996823476380534
+    ],
+    "min_tail_support_force": 0.3448577697542342,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 116,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.035153697222653935,
+      "friction": 1.0778857501256973,
+      "yaw": 0.10972275826378186,
+      "source": [
+        -0.23262104187302912,
+        -0.15698462308290678,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.232621041873029,
+      -0.15698462308290678,
+      0.019984117381902693
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 116,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.035153697222653935,
+      "friction": 1.0778857501256973,
+      "yaw": 0.10972275826378186,
+      "source": [
+        -0.23262104187302912,
+        -0.15698462308290678,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      -0.0012200346556632622,
+      0.0017493414611329085,
+      0.01998411738190265
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 116,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.035153697222653935,
+      "friction": 1.0778857501256973,
+      "yaw": 0.10972275826378186,
+      "source": [
+        -0.23262104187302912,
+        -0.15698462308290678,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.27561812043938494,
+      0.1585923962437978,
+      0.05998204600448942
+    ],
+    "min_tail_support_force": 0.3448577434578476,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 116,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.035153697222653935,
+      "friction": 1.0778857501256973,
+      "yaw": 0.10972275826378186,
+      "source": [
+        -0.23262104187302912,
+        -0.15698462308290678,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999693,
+      0.16019798931954302,
+      0.05996879482434603
+    ],
+    "min_tail_support_force": 0.2857840059964599,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 116,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.035153697222653935,
+      "friction": 1.0778857501256973,
+      "yaw": 0.10972275826378186,
+      "source": [
+        -0.23262104187302912,
+        -0.15698462308290678,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.3134689468128686,
+      0.1601883162696414,
+      0.019984117381902672
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 116,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.035153697222653935,
+      "friction": 1.0778857501256973,
+      "yaw": 0.10972275826378186,
+      "source": [
+        -0.23262104187302912,
+        -0.15698462308290678,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999995,
+      0.1601298188461331,
+      0.05996823476380534
+    ],
+    "min_tail_support_force": 0.34485776975423493,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 116,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.035153697222653935,
+      "friction": 1.0778857501256973,
+      "yaw": 0.10972275826378186,
+      "source": [
+        -0.23262104187302912,
+        -0.15698462308290678,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26457327707525935,
+      0.15858965098596076,
+      0.059968234763805375
+    ],
+    "min_tail_support_force": 0.34485776975423427,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 117,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.03526706793640724,
+      "friction": 0.8122098220091445,
+      "yaw": 0.024974673660928204,
+      "source": [
+        -0.22699990591940913,
+        -0.16273695211434613,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999582,
+      0.16010534129949944,
+      0.05997470337813883
+    ],
+    "min_tail_support_force": 0.34596993645615415,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 117,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.03526706793640724,
+      "friction": 0.8122098220091445,
+      "yaw": 0.024974673660928204,
+      "source": [
+        -0.22699990591940913,
+        -0.16273695211434613,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22699990591940913,
+      -0.16273695211434613,
+      0.01998735168906942
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 117,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.03526706793640724,
+      "friction": 0.8122098220091445,
+      "yaw": 0.024974673660928204,
+      "source": [
+        -0.22699990591940913,
+        -0.16273695211434613,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0015887054452305579,
+      -0.0012042104793351328,
+      0.019987351689069434
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 117,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.03526706793640724,
+      "friction": 0.8122098220091445,
+      "yaw": 0.024974673660928204,
+      "source": [
+        -0.22699990591940913,
+        -0.16273695211434613,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2738178937235624,
+      0.16168883423332012,
+      0.05998634099954245
+    ],
+    "min_tail_support_force": 0.34596992735527815,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 117,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.03526706793640724,
+      "friction": 0.8122098220091445,
+      "yaw": 0.024974673660928204,
+      "source": [
+        -0.22699990591940913,
+        -0.16273695211434613,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999615,
+      0.16011122293553842,
+      0.05997470338072132
+    ],
+    "min_tail_support_force": 0.2921211544531721,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 117,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.03526706793640724,
+      "friction": 0.8122098220091445,
+      "yaw": 0.024974673660928204,
+      "source": [
+        -0.22699990591940913,
+        -0.16273695211434613,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26754865157924285,
+      0.16010534129949944,
+      0.059974586268249676
+    ],
+    "min_tail_support_force": 0.3459699349838495,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 117,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.03526706793640724,
+      "friction": 0.8122098220091445,
+      "yaw": 0.024974673660928204,
+      "source": [
+        -0.22699990591940913,
+        -0.16273695211434613,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999995,
+      0.1600574526307303,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.34596993645615487,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 117,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.03526706793640724,
+      "friction": 0.8122098220091445,
+      "yaw": 0.024974673660928204,
+      "source": [
+        -0.22699990591940913,
+        -0.16273695211434613,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2598391368728724,
+      0.16168807326458617,
+      0.05997470337813878
+    ],
+    "min_tail_support_force": 0.3459699364561548,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 118,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.03560768396463955,
+      "friction": 0.746962528728507,
+      "yaw": -0.05338698503900585,
+      "source": [
+        -0.22655448284299867,
+        -0.15649950466558454,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999482,
+      0.16014726563323764,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.3493113796931139,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 118,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.03560768396463955,
+      "friction": 0.746962528728507,
+      "yaw": -0.05338698503900585,
+      "source": [
+        -0.22655448284299867,
+        -0.15649950466558454,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22655448284299895,
+      -0.15649950466558454,
+      0.019987351689069417
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 118,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.03560768396463955,
+      "friction": 0.746962528728507,
+      "yaw": -0.05338698503900585,
+      "source": [
+        -0.22655448284299867,
+        -0.15649950466558454,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.001810437313700298,
+      0.0019550262181092424,
+      0.01998735168906939
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 118,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.03560768396463955,
+      "friction": 0.746962528728507,
+      "yaw": -0.05338698503900585,
+      "source": [
+        -0.22655448284299867,
+        -0.15649950466558454,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.27222265566490594,
+      0.16153056085422443,
+      0.059986737977695624
+    ],
+    "min_tail_support_force": 0.3493113746431766,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 118,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.03560768396463955,
+      "friction": 0.746962528728507,
+      "yaw": -0.05338698503900585,
+      "source": [
+        -0.22655448284299867,
+        -0.15649950466558454,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2299999999999953,
+      0.16015663080445583,
+      0.05997470763326762
+    ],
+    "min_tail_support_force": 0.3097339869989455,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 118,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.03560768396463955,
+      "friction": 0.746962528728507,
+      "yaw": -0.05338698503900585,
+      "source": [
+        -0.22655448284299867,
+        -0.15649950466558454,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2675485807766109,
+      0.16014726563323764,
+      0.05997458627519901
+    ],
+    "min_tail_support_force": 0.3493113782071334,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 118,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.03560768396463955,
+      "friction": 0.746962528728507,
+      "yaw": -0.05338698503900585,
+      "source": [
+        -0.22655448284299867,
+        -0.15649950466558454,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999993,
+      0.16009717720671338,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.3493113796931139,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 118,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.03560768396463955,
+      "friction": 0.746962528728507,
+      "yaw": -0.05338698503900585,
+      "source": [
+        -0.22655448284299867,
+        -0.15649950466558454,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.25558683499341495,
+      0.16152840421212933,
+      0.059974703378138795
+    ],
+    "min_tail_support_force": 0.3493113796931139,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 119,
+    "scenario": "nominal",
+    "params": {
+      "mass": 0.040132739661709535,
+      "friction": 0.7145994404336735,
+      "yaw": 0.07656420258780655,
+      "source": [
+        -0.22635007680500313,
+        -0.15814310230017797,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999997492,
+      0.16003833116452873,
+      0.05997470337813878
+    ],
+    "min_tail_support_force": 0.39370217608137026,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 119,
+    "scenario": "missed_grasp",
+    "params": {
+      "mass": 0.040132739661709535,
+      "friction": 0.7145994404336735,
+      "yaw": 0.07656420258780655,
+      "source": [
+        -0.22635007680500313,
+        -0.15814310230017797,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": false,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": null,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      -0.22635007680500313,
+      -0.15814310230017797,
+      0.01998735168906942
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 119,
+    "scenario": "early_release",
+    "params": {
+      "mass": 0.040132739661709535,
+      "friction": 0.7145994404336735,
+      "yaw": 0.07656420258780655,
+      "source": [
+        -0.22635007680500313,
+        -0.15814310230017797,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": false,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 235,
+    "decision_cutoff": 204,
+    "end_position": [
+      0.0019004879551784515,
+      0.0010047475952685262,
+      0.019987351689069434
+    ],
+    "min_tail_support_force": 0.0,
+    "triggers": {
+      "command_open": 97,
+      "measured_open": 97,
+      "wait8": 105,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 119,
+    "scenario": "edge_release",
+    "params": {
+      "mass": 0.040132739661709535,
+      "friction": 0.7145994404336735,
+      "yaw": 0.07656420258780655,
+      "source": [
+        -0.22635007680500313,
+        -0.15814310230017797,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.2721449885445489,
+      0.16054751999888198,
+      0.05998675394063182
+    ],
+    "min_tail_support_force": 0.3937021705638863,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": null,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 119,
+    "scenario": "no_release",
+    "params": {
+      "mass": 0.040132739661709535,
+      "friction": 0.7145994404336735,
+      "yaw": 0.07656420258780655,
+      "source": [
+        -0.22635007680500313,
+        -0.15814310230017797,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": false,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.229999999999989,
+      0.16004779374744466,
+      0.05997470338752697
+    ],
+    "min_tail_support_force": 0.38763805714621113,
+    "triggers": {
+      "command_open": null,
+      "measured_open": null,
+      "wait8": null,
+      "pose_only": 119,
+      "release_pose5": null,
+      "release_stable5": null,
+      "contact5": null
+    }
+  },
+  {
+    "seed": 119,
+    "scenario": "delayed_disturbance",
+    "params": {
+      "mass": 0.040132739661709535,
+      "friction": 0.7145994404336735,
+      "yaw": 0.07656420258780655,
+      "source": [
+        -0.22635007680500313,
+        -0.15814310230017797,
+        0.02
+      ]
+    },
+    "actual": "fail",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": false,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.26754886898033914,
+      0.16003833116452873,
+      0.059974586246910135
+    ],
+    "min_tail_support_force": 0.39370217441659094,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  },
+  {
+    "seed": 119,
+    "scenario": "high_release",
+    "params": {
+      "mass": 0.040132739661709535,
+      "friction": 0.7145994404336735,
+      "yaw": 0.07656420258780655,
+      "source": [
+        -0.22635007680500313,
+        -0.15814310230017797,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.22999999999999998,
+      0.1599985423451952,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.39370217608137026,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 139,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 144
+    }
+  },
+  {
+    "seed": 119,
+    "scenario": "boundary_release",
+    "params": {
+      "mass": 0.040132739661709535,
+      "friction": 0.7145994404336735,
+      "yaw": 0.07656420258780655,
+      "source": [
+        -0.22635007680500313,
+        -0.15814310230017797,
+        0.02
+      ]
+    },
+    "actual": "pass",
+    "lifted": true,
+    "target_support": true,
+    "no_finger": true,
+    "in_footprint": true,
+    "first_lift": 57,
+    "frames": 222,
+    "decision_cutoff": 191,
+    "end_position": [
+      0.25538200767798536,
+      0.16054549142891358,
+      0.05997470337813881
+    ],
+    "min_tail_support_force": 0.39370217608137037,
+    "triggers": {
+      "command_open": 140,
+      "measured_open": 140,
+      "wait8": 148,
+      "pose_only": 119,
+      "release_pose5": 144,
+      "release_stable5": 144,
+      "contact5": 141
+    }
+  }
+]
