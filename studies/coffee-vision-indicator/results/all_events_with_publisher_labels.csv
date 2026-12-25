@@ -1,0 +1,34 @@
+clip,episode_index,run,frames,elementary_sha256,right_min_first10,right_max_first10,left_max_first10,right_first_on_frame,right_confirm_frame,right_state,right_no_baseline_first_on_frame,right_no_baseline_confirm_frame,right_no_baseline_state,left_first_on_frame,left_confirm_frame,left_state,left_no_baseline_first_on_frame,left_no_baseline_confirm_frame,left_no_baseline_state,step_index,outcome
+V01,96,coffee_new08,284,beffe30afaa1fb52f4caffb43c152d7804992ddb70d93d78cbf4edea39ad6c67,-0.1021,0.5993,13.3301,,,not observed,,,not observed,,,no initial OFF baseline,,,not observed,6,fail
+V02,107,coffee_new09,327,49f0999ca6eaacea2b4aabdc5a83627fe55ef2e475e6fc36973bcb0fa31a2748,2.0183,2.9242,15.3673,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V03,178,coffee_new15,174,bd8334e6e6a081139a8c37dadbce78c0dac186b5842835ea2f1058c0de1a40e6,2.2021,2.8082,15.9565,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V04,157,coffee_new13,122,a87f193246305729b4e057feb768182916a58ef6447a69e313bd2d9143957b55,2.2817,2.948,6.3392,63.0,65.0,observed ON,63.0,65.0,observed ON,,,not observed,,,not observed,6,success
+V05,8,coffee_new01,314,3432436d74486853f49e91f133cc03edb1193835cd85f44defeecb65600719d5,2.0349,2.5848,15.9934,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V06,155,coffee_new13,184,0900d0fd4e3e331d499a62fef32ada6fc54e81c7675af25444c529a3877d3e8d,2.5115,3.2168,16.6366,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V07,179,coffee_new15,181,a884e11a1e79ad34b339a7840d6f5097687c08f11f5e172be15a6803418dcab0,2.0498,2.63,16.5375,100.0,102.0,observed ON,100.0,102.0,observed ON,,,no initial OFF baseline,0.0,2.0,observed ON,6,unstable
+V08,84,coffee_new07,223,0f343b8efb6550ba12ee6939d8b4cda98f5049a695b3a3519a1b64a2e6996d96,1.4655,2.1455,4.4805,85.0,87.0,observed ON,85.0,87.0,observed ON,,,not observed,,,not observed,6,success
+V09,168,coffee_new14,154,4e91e595655ed8de76b020e1a5f36904416ba9785371d6633084ae57f4284b40,0.275,0.9064,4.1802,89.0,91.0,observed ON,89.0,91.0,observed ON,,,not observed,,,not observed,6,success
+V10,156,coffee_new13,191,ec75bf747fc4e275ce30f7e146688b1cac89098b602f6cbb244761c9fb996b90,2.3215,3.2155,16.4006,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V11,108,coffee_new09,170,0022687657a91bef02248033074fe5193791f4d4fd6514977eea02a37ade5387,1.9235,2.8679,5.5789,88.0,90.0,observed ON,88.0,90.0,observed ON,,,not observed,,,not observed,6,success
+V12,118,coffee_new10,169,a5731a643656ce19a40d9a26a616864e91e554ec477b98c60001500685e9890b,1.9649,2.6678,16.258,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V13,44,coffee_new04,348,b9282a78b18d4b843be41c914060ca07d9aa6a20018da616ab62e5c90421fdc1,0.0897,0.7969,3.9224,,,not observed,,,not observed,,,not observed,,,not observed,6,fail
+V14,141,coffee_new12,180,32a4f68259f401637c431823f4ecdbc10e1b2229b48be0ee8c7f296433e4aa19,1.7419,2.8645,16.1628,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V15,130,coffee_new11,378,869378f55741557c44a6a66bfe519ba28222de98c5a41191171723bd5d195f45,1.9565,2.9464,15.8549,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V16,97,coffee_new08,145,7357d7addf66ebccfe2b6fef7a9d0769db97e0add8e8ed29732df915fed0961b,-0.1314,0.534,2.7879,61.0,63.0,observed ON,61.0,63.0,observed ON,,,not observed,,,not observed,6,success
+V17,143,coffee_new12,190,bee867548e3976ff8bd7fd288eef4e4587fc6be581dbf228b658d52b5275e2e6,2.1084,2.5382,5.5964,88.0,90.0,observed ON,88.0,90.0,observed ON,,,not observed,,,not observed,6,success
+V18,55,coffee_new05,524,01454ff455cc0c1eab9c75c2034cf983704c745a23abf49b7799cd5d0db2cc2c,1.8146,2.5734,16.7228,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V19,45,coffee_new04,313,7a140c56b11042fa9418a1630472f5c5cc463fe8db0317f876e8e0e039c36b8f,-0.2216,0.7671,4.0821,165.0,167.0,observed ON,165.0,167.0,observed ON,,,not observed,,,not observed,6,success
+V20,9,coffee_new01,231,7e2dc201753944ac5df9bd14c967b80cb5cdbc2d0b77cd46d52c395a522bc782,1.6581,2.4996,6.0948,56.0,58.0,observed ON,56.0,58.0,observed ON,,,not observed,,,not observed,6,success
+V21,120,coffee_new10,151,b2afe04be37bd36d1e36075138fc142be5f634cf536466bd68288e3dc93715d6,2.4714,3.0668,6.0981,63.0,65.0,observed ON,63.0,65.0,observed ON,,,not observed,,,not observed,6,success
+V22,20,coffee_new02,188,81c16525b51a72c24f1ce7b05884d2156c89a5ddf70c29c3541a4ebe745d2a1d,0.5574,1.3012,4.193,62.0,64.0,observed ON,62.0,64.0,observed ON,,,not observed,,,not observed,6,success
+V23,119,coffee_new10,197,97d80fc4968d326cc129bc990df3f7f7dd1502c300df3091d723131c78968ec2,2.6494,2.8595,16.3771,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V24,131,coffee_new11,148,1a443c22e626679fcbf572d7a723f63b39f11388496a6c5f60dbc871f389bd31,2.0988,2.4419,5.7894,77.0,79.0,observed ON,77.0,79.0,observed ON,,,not observed,,,not observed,6,success
+V25,7,coffee_new01,346,6916b82c6edd8467775d25e2a3cfdda171e04fe9869f1afb6752caa2e47d093e,1.9855,2.5012,15.5818,,,not observed,,,not observed,,,no initial OFF baseline,1.0,3.0,observed ON,6,fail
+V26,32,coffee_new03,192,6a54034fabbe7b3529bad179a338f9ace4792f52d05c1c3505f2ada49fafbfee,1.7019,2.029,5.7,64.0,66.0,observed ON,64.0,66.0,observed ON,,,not observed,,,not observed,6,success
+V27,142,coffee_new12,158,e89af15279842370560ea6a913a5d4299db093e8e2643a36a9b0615e59041296,2.1054,2.7631,16.28,,,not observed,,,not observed,,,no initial OFF baseline,0.0,2.0,observed ON,6,fail
+V28,56,coffee_new05,190,b5411d870aa3b6e145abc380f9ab37daa589a43b20914ff29f0580a454749a6f,1.8742,2.5841,5.4597,99.0,101.0,observed ON,99.0,101.0,observed ON,,,not observed,,,not observed,6,success
+V29,71,coffee_new06,292,747ff0394628be3abc6c7cea67774f94d21e6dbb32d4878363ce7669a538c0f1,1.8997,2.6474,15.9395,,,not observed,,,not observed,,,no initial OFF baseline,4.0,6.0,observed ON,6,fail
+V30,83,coffee_new07,185,a097b86aeab81754050e2470045d10c4a9e21067b056c8c4eed5dd95677f4710,1.3569,1.9577,14.9195,,,not observed,,,not observed,,,no initial OFF baseline,,,not observed,6,fail
+V31,42,coffee_new04,208,7898dda9e1bef4495bfb6b9d03b93fd0bd8c4c0b1215c449ab0a49c1994cf5c0,-0.1224,0.707,14.5886,,,not observed,,,not observed,,,no initial OFF baseline,,,not observed,6,fail
+V32,43,coffee_new04,241,5589795d6269e6f3ff90009af78cbed1c16bd7b0b086730b242125b2fdd950a8,-0.0067,0.5601,14.8538,,,not observed,,,not observed,,,no initial OFF baseline,,,not observed,6,fail
+V33,72,coffee_new06,231,bf90c4fbdb254f9365784bc1d3ba8577a211c345b3d82568c40aae8e81607908,1.8696,2.4013,5.6454,68.0,70.0,observed ON,68.0,70.0,observed ON,,,not observed,,,not observed,6,success

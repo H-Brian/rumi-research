@@ -1,0 +1,20 @@
+{
+  "range_hashes_verified": true,
+  "total_media_bytes": 94029123,
+  "sample_hashes_verified": {
+    "front": 580,
+    "wrist": 580
+  },
+  "native_decode_spotcheck": {
+    "front": {
+      "frames": 3,
+      "same_rgb_bytes": true,
+      "sha256": "b5ae45f5cbe08965fe4cf7712e7f7902327e0dcecdc1c73d7b3a2b58c2198cd8"
+    },
+    "wrist": {
+      "frames": 3,
+      "same_rgb_bytes": true,
+      "sha256": "0378f16095112b42be3d512edb4269b92ea63f7dcd05311413935cb5a37502d3"
+    }
+  }
+}

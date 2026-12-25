@@ -1,0 +1,1090 @@
+{
+  "source_revision": "eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d",
+  "media_bytes": 94029123,
+  "decode": {
+    "front": {
+      "clips": 33,
+      "sampled_frames": 580,
+      "decoded_samples_including_gop_edges": 7562,
+      "hashes": {
+        "decoded_manifest_sha256": "3609b3ffaffc12c61ba1952299172e9ed3dd396c9c8e25f10a8d5350e91e5142"
+      }
+    },
+    "wrist": {
+      "clips": 33,
+      "sampled_frames": 580,
+      "decoded_samples_including_gop_edges": 7562,
+      "hashes": {
+        "decoded_manifest_sha256": "ea30a8d0f1da4b005ab7e20b95ba15c29cce764b531cd69989be299070e7e99e"
+      }
+    }
+  },
+  "held_runs": 12,
+  "held_attempts": 28,
+  "held_manual_transition": 12,
+  "held_detector_transition": 12,
+  "held_manual_agreement": 28,
+  "first_ON_within_manual_onset_interval": 12,
+  "held_timing": {
+    "first_ON_seconds_min": 2.033333333333333,
+    "confirm_seconds_min": 2.1,
+    "confirm_seconds_median": 2.95,
+    "confirm_seconds_max": 5.566666666666666
+  },
+  "all_episode_frames": 7529,
+  "tables": {
+    "all_33": {
+      "60": {
+        "right": {
+          "success": {
+            "n": 14,
+            "approved": 1,
+            "not_approved": 13
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 14,
+            "approved": 1,
+            "not_approved": 13
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left": {
+          "success": {
+            "n": 14,
+            "approved": 0,
+            "not_approved": 14
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 14,
+            "approved": 0,
+            "not_approved": 14
+          },
+          "fail": {
+            "n": 18,
+            "approved": 13,
+            "not_approved": 5
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "step": {
+          "success": {
+            "n": 14,
+            "approved": 0,
+            "not_approved": 14
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "step_motion": {
+          "success": {
+            "n": 14,
+            "approved": 2,
+            "not_approved": 12
+          },
+          "fail": {
+            "n": 18,
+            "approved": 1,
+            "not_approved": 17
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        }
+      },
+      "90": {
+        "right": {
+          "success": {
+            "n": 14,
+            "approved": 9,
+            "not_approved": 5
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 14,
+            "approved": 9,
+            "not_approved": 5
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left": {
+          "success": {
+            "n": 14,
+            "approved": 0,
+            "not_approved": 14
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 14,
+            "approved": 0,
+            "not_approved": 14
+          },
+          "fail": {
+            "n": 18,
+            "approved": 13,
+            "not_approved": 5
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "step": {
+          "success": {
+            "n": 14,
+            "approved": 0,
+            "not_approved": 14
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "step_motion": {
+          "success": {
+            "n": 14,
+            "approved": 5,
+            "not_approved": 9
+          },
+          "fail": {
+            "n": 18,
+            "approved": 3,
+            "not_approved": 15
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        }
+      },
+      "120": {
+        "right": {
+          "success": {
+            "n": 14,
+            "approved": 13,
+            "not_approved": 1
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 14,
+            "approved": 13,
+            "not_approved": 1
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "left": {
+          "success": {
+            "n": 14,
+            "approved": 0,
+            "not_approved": 14
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 14,
+            "approved": 0,
+            "not_approved": 14
+          },
+          "fail": {
+            "n": 18,
+            "approved": 13,
+            "not_approved": 5
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        }
+      },
+      "full_retrospective": {
+        "right": {
+          "success": {
+            "n": 14,
+            "approved": 14,
+            "not_approved": 0
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 14,
+            "approved": 14,
+            "not_approved": 0
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "left": {
+          "success": {
+            "n": 14,
+            "approved": 0,
+            "not_approved": 14
+          },
+          "fail": {
+            "n": 18,
+            "approved": 0,
+            "not_approved": 18
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 14,
+            "approved": 0,
+            "not_approved": 14
+          },
+          "fail": {
+            "n": 18,
+            "approved": 13,
+            "not_approved": 5
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        }
+      }
+    },
+    "held_28": {
+      "60": {
+        "right": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 11,
+            "not_approved": 5
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "step": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "step_motion": {
+          "success": {
+            "n": 11,
+            "approved": 1,
+            "not_approved": 10
+          },
+          "fail": {
+            "n": 16,
+            "approved": 1,
+            "not_approved": 15
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        }
+      },
+      "90": {
+        "right": {
+          "success": {
+            "n": 11,
+            "approved": 6,
+            "not_approved": 5
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 11,
+            "approved": 6,
+            "not_approved": 5
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 11,
+            "not_approved": 5
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "step": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "step_motion": {
+          "success": {
+            "n": 11,
+            "approved": 5,
+            "not_approved": 6
+          },
+          "fail": {
+            "n": 16,
+            "approved": 2,
+            "not_approved": 14
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        }
+      },
+      "120": {
+        "right": {
+          "success": {
+            "n": 11,
+            "approved": 10,
+            "not_approved": 1
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 11,
+            "approved": 10,
+            "not_approved": 1
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "left": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 11,
+            "not_approved": 5
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        }
+      },
+      "full_retrospective": {
+        "right": {
+          "success": {
+            "n": 11,
+            "approved": 11,
+            "not_approved": 0
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 11,
+            "approved": 11,
+            "not_approved": 0
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        },
+        "left": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 0,
+            "not_approved": 16
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 0,
+            "not_approved": 1
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 11,
+            "approved": 0,
+            "not_approved": 11
+          },
+          "fail": {
+            "n": 16,
+            "approved": 11,
+            "not_approved": 5
+          },
+          "unstable": {
+            "n": 1,
+            "approved": 1,
+            "not_approved": 0
+          }
+        }
+      }
+    },
+    "development_5": {
+      "60": {
+        "right": {
+          "success": {
+            "n": 3,
+            "approved": 1,
+            "not_approved": 2
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 3,
+            "approved": 1,
+            "not_approved": 2
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "left": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 2,
+            "not_approved": 0
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "step": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "step_motion": {
+          "success": {
+            "n": 3,
+            "approved": 1,
+            "not_approved": 2
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        }
+      },
+      "90": {
+        "right": {
+          "success": {
+            "n": 3,
+            "approved": 3,
+            "not_approved": 0
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 3,
+            "approved": 3,
+            "not_approved": 0
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "left": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 2,
+            "not_approved": 0
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "step": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "step_motion": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 1,
+            "not_approved": 1
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        }
+      },
+      "120": {
+        "right": {
+          "success": {
+            "n": 3,
+            "approved": 3,
+            "not_approved": 0
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 3,
+            "approved": 3,
+            "not_approved": 0
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "left": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 2,
+            "not_approved": 0
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        }
+      },
+      "full_retrospective": {
+        "right": {
+          "success": {
+            "n": 3,
+            "approved": 3,
+            "not_approved": 0
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "right_no_baseline": {
+          "success": {
+            "n": 3,
+            "approved": 3,
+            "not_approved": 0
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "left": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 0,
+            "not_approved": 2
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        },
+        "left_no_baseline": {
+          "success": {
+            "n": 3,
+            "approved": 0,
+            "not_approved": 3
+          },
+          "fail": {
+            "n": 2,
+            "approved": 2,
+            "not_approved": 0
+          },
+          "unstable": {
+            "n": 0,
+            "approved": 0,
+            "not_approved": 0
+          }
+        }
+      }
+    }
+  },
+  "annotation_sha256": "e194e5619350c6cbcc27da1e972369194299b4c8db57caa9c783774ed33b2c3e",
+  "previous_episode_table_sha256": "1ba76caa49af884be20d296b7831152b6a03893092d4453b590d4de3d85870bf",
+  "previous_predictions_sha256": "29964d013eb41f74d471f2b5342e978149bc13f8e0cce8a3c680b1e249da8533"
+}

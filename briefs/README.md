@@ -4,6 +4,12 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [Can the robot see that a button press worked?](coffee-vision-indicator.md)
+
+A tiny color check saw a new right-machine light in 12 of 28 held-out button attempts. It approved no publisher-labeled failures, but did approve an unstable attempt. The light is evidence of a state change, not the complete result.
+
+*Physical SO-101 recordings and a CPU-only color check*
+
 ## [Can a small robot tell that it made a mistake?](coffee-outcome-review.md)
 
 In 184 published coffee-making attempts, two seconds of joint data helped rank failures but approved more failed attempts at a fixed cutoff. Later label-review events and reused end-event IDs show why outcome provenance matters.

@@ -1,0 +1,29 @@
+clip,initial,first_lit_s,previous_unlit_s,final_sample,annotation
+V01,off,,,off,no lit sampled frame
+V02,off,,,off,no lit sampled frame
+V03,off,,,off,no lit sampled frame
+V04,off,2.5,2.0,on,right halo transition
+V06,off,,,off,no lit sampled frame
+V07,off,3.5,3.0,on,right halo transition
+V08,off,3.0,2.5,on,right halo transition
+V09,off,3.0,2.5,on,right halo transition
+V10,off,,,off,no lit sampled frame
+V11,off,3.0,2.5,on,right halo transition
+V12,off,,,off,no lit sampled frame
+V13,off,,,off,no lit sampled frame
+V14,off,,,off,no lit sampled frame
+V15,off,,,off,no lit sampled frame
+V16,off,2.5,2.0,on,right halo transition
+V17,off,3.0,2.5,on,right halo transition
+V18,off,,,off,no lit sampled frame
+V19,off,5.5,5.0,on,right halo transition after four seconds
+V21,off,2.5,2.0,on,right halo transition
+V23,off,,,off,no lit sampled frame
+V24,off,3.0,2.5,on,right halo transition
+V27,off,,,off,no lit sampled frame
+V28,off,3.5,3.0,on,right halo transition
+V29,off,,,off,no lit sampled frame
+V30,off,,,off,no lit sampled frame
+V31,off,,,off,no lit sampled frame
+V32,off,,,off,no lit sampled frame
+V33,off,2.5,2.0,on,right halo transition

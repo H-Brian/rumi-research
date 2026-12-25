@@ -1,0 +1,133 @@
+{
+  "repo": "nevertmr/so101_coffee_rollouts",
+  "revision": "eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d",
+  "bytes": 49353318,
+  "files": [
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 0,
+      "range_end": 65535,
+      "bytes": 65536,
+      "sha256": "905fe66c6b6e025c3b01f5bed7bb76e0e5c0623cf6809e4f124f3cb808e0a481"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 32,
+      "range_end": 237656,
+      "bytes": 237625,
+      "sha256": "311350b5f474f2d9e9f966f2acaad74894348629558318aac07404a831d38504"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 25763058,
+      "range_end": 26929052,
+      "bytes": 1165995,
+      "sha256": "9bfb0f5318bd76587abc3b7e420a7eec359915b304b247e605f65ec98b81abbe"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 8918297,
+      "range_end": 15032948,
+      "bytes": 6114652,
+      "sha256": "0bea069a52c6e16651ea6bec1d7d373311a0fdaaa3fa61b9e4992657b9120b41"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 58643946,
+      "range_end": 63012504,
+      "bytes": 4368559,
+      "sha256": "1909f14513c152d01599a076f86070d4f3a67056ac87d980c8b0d4a47208ca57"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 36040057,
+      "range_end": 37231353,
+      "bytes": 1191297,
+      "sha256": "6f466f35a35cfad69ec2405723728956520add61e2eaaf419900010692e09e0d"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 43872487,
+      "range_end": 50963085,
+      "bytes": 7090599,
+      "sha256": "d0cd23bdee24a0e986f7c7222f200e3a615ebe42f04d9d8d58a3c17c8d91a624"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 112054809,
+      "range_end": 115469120,
+      "bytes": 3414312,
+      "sha256": "62a8756bf92a4b251e808c57e04b11fe1d815ae1af3f62f78c86ba9d533626bb"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 88851877,
+      "range_end": 91475120,
+      "bytes": 2623244,
+      "sha256": "2fb41c65270d705c3271bae2e14466753010f6a9a5b7a0f2d102532554e13791"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 123272246,
+      "range_end": 126533901,
+      "bytes": 3261656,
+      "sha256": "7af292a65379a68c48221bcf6200c7de5cced6b7d062dbcab13b2e8d1645fd16"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 75036816,
+      "range_end": 78654126,
+      "bytes": 3617311,
+      "sha256": "a9ced9bf32649726fc926a586ecf68f94356d5fcab15b28c83513103644af0bc"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 101190096,
+      "range_end": 103882184,
+      "bytes": 2692089,
+      "sha256": "b6de030ee132a609e80926fa8b67d4899488905a24c94c12d1090fc73a8fef32"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 157481890,
+      "range_end": 160676433,
+      "bytes": 3194544,
+      "sha256": "ada6b7023a2424170761b3355d784a83aa361ce5344d103b3b9795f80dfd480e"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 144589025,
+      "range_end": 147964622,
+      "bytes": 3375598,
+      "sha256": "237d123d3f68178cd8640dd2c3e9d0a30135d8d2d95584796069d43c13acfe20"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 134422350,
+      "range_end": 137975612,
+      "bytes": 3553263,
+      "sha256": "ab96471d79f28d698a2f33eb4d4ed21d958e0a66697f27ba9eb7641787709776"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 180492336,
+      "range_end": 182870807,
+      "bytes": 2378472,
+      "sha256": "a303e34a1a443b37b5a0909da4cef13c980b9c49ab2164f29196ca03c74d5c1f"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 171464572,
+      "range_end": 172407601,
+      "bytes": 943030,
+      "sha256": "ff7907c014087fe72b8d23be0da74708eb9af259419cd941d0237b8e8e0790b7"
+    },
+    {
+      "source_path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "range_start": 237657,
+      "range_end": 303192,
+      "bytes": 65536,
+      "sha256": "4fdcff486eae0be04d7e90509725cd0522dc1cb61595785fd6512e75d8af4a7b"
+    }
+  ]
+}

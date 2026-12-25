@@ -1,0 +1,7 @@
+Python 3.12.16
+ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
+pandas 2.2.3 numpy 2.3.5 pyarrow 25.0.1 Pillow 13.0.0
+d33feed5d3478a166a6df3141d4f8ea28a565c723685e83875170e2c3ee77dfb  coffee-vision/results/lamp_events.json
+82bb8a62fbe6ee7aaed1461c3b65d37851ebf9e900d58c1195da77fd68ff62ba  coffee-vision/results/frame_scores.csv
+fe2f66c4b25cd2be8adbc84c6bcf3074b2511b77ce1f239abbc8e6f2c4f8f020  coffee-vision/results/held_comparison.csv
+a8059a02ab1a61b980b41479e844d522e1be125fc5c2b13eebb81932009879f2  coffee-vision/results/results.json
