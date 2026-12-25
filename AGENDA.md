@@ -12,6 +12,15 @@
 
 Before each sprint, check this list and the [reuse audit](https://github.com/H-Brian/nightbench/blob/main/experiments/bin_checks/AUDIT.md). Reuse public tasks and existing tools. Defer generic simulator rankings, new simulation infrastructure and broad reward leaderboards. Expand only if paired evidence changes a decision beyond a simple control. If errors disappear at realistic tolerances, document that result before pursuing a bug. The longer-term proposals below remain a backlog. The following track runs alongside the core work.
 
+## Changing instructions and physical contact
+
+**December 25, 2026.** When a robot keeps reaching after a person changes their mind, the remedy depends on which decision went wrong. When a gripper closes, a builder also needs evidence that it actually touched the object. Test these in order, using existing software and published recordings.
+
+1. **Does the old instruction still move the arm?** [LeRobot’s cube example](https://huggingface.co/blog/lerobot/language-conditioned-policies) raises a question about training bias. Its [inference guide](https://github.com/huggingface/lerobot/blob/9f4476652dc4371618fcbe1607620e2e3b9e46a2/docs/source/inference.mdx#L435) also describes when accepted actions can continue. Change only when a correction arrives. Compare fresh commands against previously accepted ones, then test how much time remains to change direction in simulation. Separate a wrong fresh answer, an old command and a correct answer arriving too late. Stop short of diagnosing the published demonstration without its runtime trace.
+2. **Can an SO-101 detect touch from motion alone?** Compare the gripper position requested on earlier steps with what the fingers reached. Use [SoTac](https://huggingface.co/datasets/Jingyi-Z/sotac) fingertip readings as an independent reference. Hold out whole objects and recordings. Compare with simple gripper position and motion rules. Count false contact alarms, misses, timing and release errors. Check whether the data support a separate test of force. [ExTra](https://arxiv.org/abs/2612.24864) uses motor effort and dynamics. Our simpler test asks what ordinary motion logs can reveal. Contact alone cannot establish a successful pickup.
+
+Three follow-ups stay on the backlog. Test when to [recheck a remembered location](https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201) after a hidden object moves, whether [near misses](https://arxiv.org/abs/2612.30370) are worth keeping at a fixed demonstration budget, and whether [visual failure warnings](https://arxiv.org/abs/2612.35168) also fire during successful grasps that briefly obscure the object. Keep these studies at Rumi until a repeatable result changes a builder’s decision.
+
 ## Emerging Technology Experiments
 
 Rumi Robotics explores ideas from outside robotics. Nightbench is the open-source toolkit where repeatable checks can become useful to other builders. A promising experiment can start without a planned product feature.
