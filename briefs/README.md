@@ -8,7 +8,7 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 We asked a moving robot arm to switch targets. In all 192 immediate switches, the fingertip moved farther from the new target for the first 20 milliseconds. The software had already switched every command.
 
-*Learned controller in simulation*
+*Learned controller in MuJoCo and Drake*
 
 ## [Why does the arm keep reaching after you change the instruction?](instruction-changes.md)
 

@@ -37,6 +37,26 @@ The extra commands cost a median 180 milliseconds to reach the new target. At th
 
 We had decided to pursue timing further only if the difference was at least 15 percentage points in each training run. The gaps were 15.6, 7.8 and 17.2 points. The second run fell short.
 
+## Would a different simulator agree?
+
+We rebuilt the same arm in a second simulator, Drake. It matched the original MuJoCo test on the exact 20-millisecond sample when each reach counted as successful. Both also reproduced the initial movement away from the target in all 192 immediate switches.
+
+Then we changed how the simulators calculate motion between commands. Both engines still agreed with each other. The number of delayed reaches that made the deadline changed.
+
+**Reached within 640 ms with eight old commands**
+
+| Motion calculation | MuJoCo | Drake |
+|---|---:|---:|
+| Original comparison | 166/192 | 166/192 |
+| Euler every 10 ms | 149/192 | 149/192 |
+| Euler every 1 ms | 165/192 | 165/192 |
+
+With the simpler calculation at 10 milliseconds, the difference was large enough to pass our research rule. All 17 extra misses shifted from exactly 640 to 660 milliseconds, just one reading later. With smaller steps the count came back to within one reach of the original and the rule fell short again. All 192 reached by 960 milliseconds in every setting.
+
+The robot got a command every 20 milliseconds throughout. Only the calculation between commands changed. Before relying on a simulation to make a training decision, try a smaller physics step and check how close the misses were to the deadline.
+
+[Second simulator study, code and results](../studies/redirection-drake/)
+
 ## What this leaves open
 
 We also trained three networks using only examples that requested the nearer target. Their first fresh predictions still helped in every pair. We did not reproduce a model ignoring the correction.

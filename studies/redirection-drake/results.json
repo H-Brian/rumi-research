@@ -1,0 +1,853 @@
+{
+  "primary_motion_repeated": true,
+  "primary_timing_stable": true,
+  "networks_sha256": {
+    "random_17": "b7eb3bdc103739280b2812c91efa721f0ddf95880802e71790651a09aed5499d",
+    "random_29": "e20b17266dd85c8cbdd663e15df2274ec8c91405833de59b9544836dced626d2",
+    "random_43": "7c232624985372550b35bf170c160de46611ccd98c20f2551fda8dce423c9ffc",
+    "closer_17": "a62bec7c473c5cd634a6dd618b2da55d65c74d7bfb912eb96efe4ac88e7b5d78",
+    "closer_29": "d6116098f3449e88e5fcc50cb6e806393d4d5bda36c24f8aaa8d8ea70fd7a0af",
+    "closer_43": "899ffad125fe6ffc9509345f88f3c85dae5a8414d0e605c96dc310e3d5c5a967"
+  },
+  "calibration": {
+    "position_m": 5.551115123125783e-17,
+    "inertia_kg_m2": 2.168404344971009e-19,
+    "acceleration_rad_s2": 8.526512829121202e-14
+  },
+  "settings": {
+    "mj_rk4": {
+      "pooled": {
+        "random": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 166,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 26,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 192,
+          "toward": 0,
+          "rest_toward": 192,
+          "reversal": 192,
+          "median_moving_mm": 2.4332,
+          "median_rest_mm": -3.2434
+        },
+        "closer": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 174,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 18,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 192,
+          "toward": 0,
+          "rest_toward": 192,
+          "reversal": 192,
+          "median_moving_mm": 2.4851,
+          "median_rest_mm": -3.2643
+        }
+      },
+      "main_seeds": {
+        "17": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 54,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 10,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 64,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 64,
+          "median_moving_mm": 2.4377,
+          "median_rest_mm": -3.2455
+        },
+        "29": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 59,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 5,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 64,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 64,
+          "median_moving_mm": 2.4374,
+          "median_rest_mm": -3.2362
+        },
+        "43": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 53,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 11,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 64,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 64,
+          "median_moving_mm": 2.4219,
+          "median_rest_mm": -3.2346
+        }
+      },
+      "decisions": {
+        "timing": false,
+        "training_coverage": false,
+        "motion": true
+      },
+      "vs_parent": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        }
+      },
+      "vs_mujoco_in_pair": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        }
+      },
+      "max_abs_elbow_rad_at_samples": 1.828998
+    },
+    "dr_rk3": {
+      "pooled": {
+        "random": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 166,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 26,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 192,
+          "toward": 0,
+          "rest_toward": 192,
+          "reversal": 192,
+          "median_moving_mm": 2.4332,
+          "median_rest_mm": -3.2434
+        },
+        "closer": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 174,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 18,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 192,
+          "toward": 0,
+          "rest_toward": 192,
+          "reversal": 192,
+          "median_moving_mm": 2.4851,
+          "median_rest_mm": -3.2643
+        }
+      },
+      "main_seeds": {
+        "17": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 54,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 10,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 64,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 64,
+          "median_moving_mm": 2.4377,
+          "median_rest_mm": -3.2455
+        },
+        "29": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 59,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 5,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 64,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 64,
+          "median_moving_mm": 2.4374,
+          "median_rest_mm": -3.2362
+        },
+        "43": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 53,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 11,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 64,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 64,
+          "median_moving_mm": 2.4219,
+          "median_rest_mm": -3.2346
+        }
+      },
+      "decisions": {
+        "timing": false,
+        "training_coverage": false,
+        "motion": true
+      },
+      "vs_parent": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 3e-05
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 3e-05
+        }
+      },
+      "vs_mujoco_in_pair": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 3e-05
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 3e-05
+        }
+      },
+      "max_abs_elbow_rad_at_samples": 1.828998
+    },
+    "mj_e10": {
+      "pooled": {
+        "random": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 149,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 43,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 155,
+          "toward": 31,
+          "rest_toward": 192,
+          "reversal": 155,
+          "median_moving_mm": 0.742,
+          "median_rest_mm": -4.9227
+        },
+        "closer": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 149,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 43,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 157,
+          "toward": 26,
+          "rest_toward": 192,
+          "reversal": 157,
+          "median_moving_mm": 0.8171,
+          "median_rest_mm": -4.9562
+        }
+      },
+      "main_seeds": {
+        "17": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 48,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 16,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 52,
+          "toward": 10,
+          "rest_toward": 64,
+          "reversal": 52,
+          "median_moving_mm": 0.742,
+          "median_rest_mm": -4.9253
+        },
+        "29": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 52,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 12,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 51,
+          "toward": 10,
+          "rest_toward": 64,
+          "reversal": 51,
+          "median_moving_mm": 0.7254,
+          "median_rest_mm": -4.9136
+        },
+        "43": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 49,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 15,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 52,
+          "toward": 11,
+          "rest_toward": 64,
+          "reversal": 52,
+          "median_moving_mm": 0.784,
+          "median_rest_mm": -4.9162
+        }
+      },
+      "decisions": {
+        "timing": true,
+        "training_coverage": false,
+        "motion": false
+      },
+      "vs_parent": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 17,
+          "changed_any_reach_tick": 93,
+          "changed_away": 37,
+          "max_abs_change_in_first_step_mm": 2.02852
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 25,
+          "changed_any_reach_tick": 99,
+          "changed_away": 35,
+          "max_abs_change_in_first_step_mm": 2.05577
+        }
+      },
+      "vs_mujoco_in_pair": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        }
+      },
+      "max_abs_elbow_rad_at_samples": 1.828919
+    },
+    "dr_e10": {
+      "pooled": {
+        "random": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 149,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 43,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 155,
+          "toward": 31,
+          "rest_toward": 192,
+          "reversal": 155,
+          "median_moving_mm": 0.742,
+          "median_rest_mm": -4.9227
+        },
+        "closer": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 149,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 43,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 157,
+          "toward": 26,
+          "rest_toward": 192,
+          "reversal": 157,
+          "median_moving_mm": 0.8171,
+          "median_rest_mm": -4.9562
+        }
+      },
+      "main_seeds": {
+        "17": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 48,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 16,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 52,
+          "toward": 10,
+          "rest_toward": 64,
+          "reversal": 52,
+          "median_moving_mm": 0.742,
+          "median_rest_mm": -4.9253
+        },
+        "29": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 52,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 12,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 51,
+          "toward": 10,
+          "rest_toward": 64,
+          "reversal": 51,
+          "median_moving_mm": 0.7254,
+          "median_rest_mm": -4.9136
+        },
+        "43": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 49,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 15,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 52,
+          "toward": 11,
+          "rest_toward": 64,
+          "reversal": 52,
+          "median_moving_mm": 0.784,
+          "median_rest_mm": -4.9162
+        }
+      },
+      "decisions": {
+        "timing": true,
+        "training_coverage": false,
+        "motion": false
+      },
+      "vs_parent": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 17,
+          "changed_any_reach_tick": 93,
+          "changed_away": 37,
+          "max_abs_change_in_first_step_mm": 2.02852
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 25,
+          "changed_any_reach_tick": 99,
+          "changed_away": 35,
+          "max_abs_change_in_first_step_mm": 2.05577
+        }
+      },
+      "vs_mujoco_in_pair": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        }
+      },
+      "max_abs_elbow_rad_at_samples": 1.828919
+    },
+    "mj_e1": {
+      "pooled": {
+        "random": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 165,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 27,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 191,
+          "toward": 0,
+          "rest_toward": 192,
+          "reversal": 191,
+          "median_moving_mm": 2.2916,
+          "median_rest_mm": -3.4099
+        },
+        "closer": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 172,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 20,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 192,
+          "toward": 0,
+          "rest_toward": 192,
+          "reversal": 192,
+          "median_moving_mm": 2.336,
+          "median_rest_mm": -3.4317
+        }
+      },
+      "main_seeds": {
+        "17": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 54,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 10,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 64,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 64,
+          "median_moving_mm": 2.3058,
+          "median_rest_mm": -3.4119
+        },
+        "29": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 59,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 5,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 64,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 64,
+          "median_moving_mm": 2.2751,
+          "median_rest_mm": -3.4021
+        },
+        "43": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 52,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 12,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 63,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 63,
+          "median_moving_mm": 2.2961,
+          "median_rest_mm": -3.4008
+        }
+      },
+      "decisions": {
+        "timing": false,
+        "training_coverage": false,
+        "motion": true
+      },
+      "vs_parent": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 1,
+          "changed_any_reach_tick": 11,
+          "changed_away": 1,
+          "max_abs_change_in_first_step_mm": 0.20078
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 2,
+          "changed_any_reach_tick": 16,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.20347
+        }
+      },
+      "vs_mujoco_in_pair": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        }
+      },
+      "max_abs_elbow_rad_at_samples": 1.828991
+    },
+    "dr_e1": {
+      "pooled": {
+        "random": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 165,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 27,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 191,
+          "toward": 0,
+          "rest_toward": 192,
+          "reversal": 191,
+          "median_moving_mm": 2.2916,
+          "median_rest_mm": -3.4099
+        },
+        "closer": {
+          "pairs": 192,
+          "early_640": 192,
+          "late_640": 172,
+          "early_960": 192,
+          "late_960": 192,
+          "unchanged_960": 192,
+          "only_early_640": 20,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 192,
+          "helpful_both": 192,
+          "away": 192,
+          "toward": 0,
+          "rest_toward": 192,
+          "reversal": 192,
+          "median_moving_mm": 2.336,
+          "median_rest_mm": -3.4317
+        }
+      },
+      "main_seeds": {
+        "17": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 54,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 10,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 64,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 64,
+          "median_moving_mm": 2.3058,
+          "median_rest_mm": -3.4119
+        },
+        "29": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 59,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 5,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 64,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 64,
+          "median_moving_mm": 2.2751,
+          "median_rest_mm": -3.4021
+        },
+        "43": {
+          "pairs": 64,
+          "early_640": 64,
+          "late_640": 52,
+          "early_960": 64,
+          "late_960": 64,
+          "unchanged_960": 64,
+          "only_early_640": 12,
+          "only_late_640": 0,
+          "median_delay_ms": 180.0,
+          "helpful_early": 64,
+          "helpful_both": 64,
+          "away": 63,
+          "toward": 0,
+          "rest_toward": 64,
+          "reversal": 63,
+          "median_moving_mm": 2.2961,
+          "median_rest_mm": -3.4008
+        }
+      },
+      "decisions": {
+        "timing": false,
+        "training_coverage": false,
+        "motion": true
+      },
+      "vs_parent": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 1,
+          "changed_any_reach_tick": 11,
+          "changed_away": 1,
+          "max_abs_change_in_first_step_mm": 0.20078
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 2,
+          "changed_any_reach_tick": 16,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.20347
+        }
+      },
+      "vs_mujoco_in_pair": {
+        "random": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        },
+        "closer": {
+          "changed_early_640": 0,
+          "changed_late_640": 0,
+          "changed_any_reach_tick": 0,
+          "changed_away": 0,
+          "max_abs_change_in_first_step_mm": 0.0
+        }
+      },
+      "max_abs_elbow_rad_at_samples": 1.828991
+    }
+  }
+}

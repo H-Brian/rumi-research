@@ -12,7 +12,7 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 ## Recent studies
 
-**[Did the robot ignore you, or was it still slowing down?](briefs/learned-redirection.md)** · December 25, 2026. In 192 simulated reaches the fingertip initially moved away from the new target even with zero old commands. Starting from rest reversed that movement in every replay. Eight old commands delayed some reaches, but the gap fell short of our advance rule.
+**[Did the robot ignore you, or was it still slowing down?](briefs/learned-redirection.md)** · December 25, 2026. In MuJoCo and Drake the fingertip moved farther from the new target in 192 of 192 immediate switches. Changing the calculation in both simulators pushed 17 delayed reaches over the deadline by 20 milliseconds.
 
 **[Why does the arm keep reaching after you change the instruction?](briefs/instruction-changes.md)** · December 25, 2026. In 16 paired LeRobot tests, a correction just before a batch was accepted left zero old commands. Just after acceptance, 4 to 28 old commands still came out. The scripted policy answered every fresh request correctly.
 
