@@ -1,0 +1,81 @@
+{
+  "revision": "7d1afea96bfa96290d339690c5440e67baa700fc",
+  "episode_metadata": {
+    "source_path": "annotations/episode_annotations.json",
+    "sha256": "291962fc0214dba97b99b6fc7ba00f791c88ae3f77ce8d12b8cc5dd98f77e0cd"
+  },
+  "files": [
+    {
+      "episode_index": 93,
+      "source_path": "annotations/episode_000093.json",
+      "bytes": 2740,
+      "sha256": "3c313325b0533bf29ddd4d331e9ad28a6e110b2cc01348ea287024b6b838bb1f"
+    },
+    {
+      "episode_index": 94,
+      "source_path": "annotations/episode_000094.json",
+      "bytes": 2231,
+      "sha256": "cdae096514e7c0d61ac2837aa04464a136c66de41bca8f34d2036efbec38ab84"
+    },
+    {
+      "episode_index": 95,
+      "source_path": "annotations/episode_000095.json",
+      "bytes": 1743,
+      "sha256": "5f737d918b351f1290758d75af573f68d4492c8659d809c7682aeddda4480c30"
+    },
+    {
+      "episode_index": 96,
+      "source_path": "annotations/episode_000096.json",
+      "bytes": 2402,
+      "sha256": "daeb880256acef425b7a1aecb883192041ac79bd41954e59155973fc86ce12bb"
+    },
+    {
+      "episode_index": 97,
+      "source_path": "annotations/episode_000097.json",
+      "bytes": 2752,
+      "sha256": "69e0acc5d5aaf80758035e36fad1b09503975d27b5c711653ab68c2ac452ba10"
+    },
+    {
+      "episode_index": 98,
+      "source_path": "annotations/episode_000098.json",
+      "bytes": 2589,
+      "sha256": "8fb6e9643f26d5d9626ce65d384ab46f61e0cd430c4aa0ce89be9e2d95a82e5c"
+    },
+    {
+      "episode_index": 99,
+      "source_path": "annotations/episode_000099.json",
+      "bytes": 3774,
+      "sha256": "5fde3f3f304e2394288d2b9fef9762f5eadffe1b90beb99017f7315e3068c595"
+    },
+    {
+      "episode_index": 100,
+      "source_path": "annotations/episode_000100.json",
+      "bytes": 3094,
+      "sha256": "1170e307f1df032b0e6fac84cb29c6f18b53f3b21047508ee3046504d0002a49"
+    },
+    {
+      "episode_index": 101,
+      "source_path": "annotations/episode_000101.json",
+      "bytes": 3256,
+      "sha256": "1ee7babb1f73c28cca8da0c013c03c69715aadd03d6e90453aca247d72c02915"
+    },
+    {
+      "episode_index": 102,
+      "source_path": "annotations/episode_000102.json",
+      "bytes": 2414,
+      "sha256": "1ec09ee7fd917de4bed7ebd55838067444c1851d07913946c68fc24ed5ac3a66"
+    },
+    {
+      "episode_index": 105,
+      "source_path": "annotations/episode_000105.json",
+      "bytes": 2571,
+      "sha256": "5a82ca06af7f412b3dcb9e901fdf778b8daedf6f26c8b83f92d78e57be52cfe0"
+    },
+    {
+      "episode_index": 106,
+      "source_path": "annotations/episode_000106.json",
+      "bytes": 3961,
+      "sha256": "f098faf7bb1944ef56412c916680eb657d55d38c4c96d5f188f14ff8a72d7b86"
+    }
+  ]
+}

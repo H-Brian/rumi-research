@@ -12,6 +12,8 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 ## Recent studies
 
+**[Can a change in the room fool a robot’s success detector?](briefs/visual-state-robustness.md)** · December 25, 2026. Across 18 synthetic perturbations of 28 held button attempts, a red lighting step made the original cue approve all 16 no-transition clips; registered local contrast approved none, but missed 11 of 12 transitions at +8° camera roll. In a separate SoTac case-control slice, stable-grasp tags appeared in all five successes and five non-successes. No independent physical outcome or real-camera validation. [Methods and evidence](studies/visual-state-robustness/).
+
 **[Can the robot see that a button press worked?](briefs/coffee-vision-indicator.md)** · December 25, 2026. On 28 held-out physical SO-101 button attempts, a tiny fixed-camera indicator check approved 6/11 successes and 0/16 failures by three seconds versus 5/11 and 2/16 for prior joint motion plus task. By four seconds it approved 10 successes, no failures and one unstable attempt. Visual-state evidence is not a verified stop rule. [Methods and evidence](studies/coffee-vision-indicator/).
 
 **[Can a small robot tell that it made a mistake?](briefs/coffee-outcome-review.md)** · December 25, 2026. On 184 published physical SO-101 attempts across 15 coffee runs, two-second joint telemetry improved failure ranking but increased incorrect approvals from 6/31 to 11/31. Simple task/order review caught 18/31 failures in 30 reviews versus 16/31 for telemetry plus task. Raw logs revealed two later label revisions and seven end-event ID ambiguities, all resolved by metadata matching. [Methods and evidence](studies/coffee-outcome-review/).

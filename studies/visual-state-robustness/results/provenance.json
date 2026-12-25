@@ -1,0 +1,25 @@
+{
+  "prior_coffee_source": {
+    "repo": "nevertmr/so101_coffee_rollouts",
+    "revision": "eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d",
+    "previous_study_commit": "c71adbd0bef397ff7ee1fd24fa00c39ffbf13708"
+  },
+  "grasp_source": {
+    "repo": "Jingyi-Z/sotac",
+    "revision": "7d1afea96bfa96290d339690c5440e67baa700fc",
+    "publisher_license": "apache-2.0",
+    "annotation_files": "sotac-annotation-manifest.json",
+    "video_check": "unknown: HTTP 503 on first requested range (top camera); no source video decoded; wrist not attempted",
+    "raw_tactile_detector_rerun": false
+  },
+  "physical_trials": 0,
+  "aggregate_rerun": "Byte identical on four CSV and JSON outputs; no second full video decode in this sprint",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "pillow": "13.0.0",
+    "ffmpeg": "7.1.6"
+  }
+}
