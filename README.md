@@ -12,6 +12,8 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 ## Recent studies
 
+**[Can a cheap marker show when the gripper really lets go?](briefs/marker-placement-check.md)** · December 25, 2026. Two scripted MuJoCo held sets of 100 each. Camera registration recovered 18/30 successes but approved 10 stuck grasps. In fresh scenes a second marker measured visible withdrawal: same 16/30 correct final approvals, 8→0 of 70 incorrect final approvals vs object marker or extra wait. Seven later revocations; no physical trial. [Methods and evidence](studies/marker-placement-check/).
+
 **[Can a change in the room fool a robot’s success detector?](briefs/visual-state-robustness.md)** · December 25, 2026. Across 18 synthetic perturbations of 28 held button attempts, a red lighting step made the original cue approve all 16 no-transition clips; registered local contrast approved none, but missed 11 of 12 transitions at +8° camera roll. In a separate SoTac case-control slice, stable-grasp tags appeared in all five successes and five non-successes. No independent physical outcome or real-camera validation. [Methods and evidence](studies/visual-state-robustness/).
 
 **[Can the robot see that a button press worked?](briefs/coffee-vision-indicator.md)** · December 25, 2026. On 28 held-out physical SO-101 button attempts, a tiny fixed-camera indicator check approved 6/11 successes and 0/16 failures by three seconds versus 5/11 and 2/16 for prior joint motion plus task. By four seconds it approved 10 successes, no failures and one unstable attempt. Visual-state evidence is not a verified stop rule. [Methods and evidence](studies/coffee-vision-indicator/).

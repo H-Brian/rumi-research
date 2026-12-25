@@ -1,0 +1,4 @@
+method,n,true_success,true_non_success,ever_true,ever_false,final_true,final_false,first_not_yet_stable,first_not_released,revoked_false,unknown_final,median_delay_success_s
+online_dwell,100,30,70,16,16,16,8,11,8,8,17,0.17799999999999994
+wait_05_then_dwell,100,30,70,16,8,16,8,8,8,0,17,0.47799999999999976
+visual_clearance_dwell,100,30,70,16,7,16,0,0,0,7,26,0.2779999999999996

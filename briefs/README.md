@@ -4,6 +4,12 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [Can a cheap marker show when the gripper really lets go?](marker-placement-check.md)
+
+In two scripted simulation checks, a marker found the object but could not prove release. A second marker measuring visible gripper retreat kept the same correct final approvals while avoiding eight wrong ones; later disturbances still revoked seven provisional approvals. No physical trials.
+
+*Two CPU-only MuJoCo RGB and independent simulator-state comparisons*
+
 ## [Can a change in the room fool a robot’s success detector?](visual-state-robustness.md)
 
 A simulated lighting change made the old cue approve all 16 clips without an observed light transition. Local contrast avoided those false alarms, but simple registration failed under rotation and scale. Stable-grasp annotations appeared in successes and incomplete tasks alike.

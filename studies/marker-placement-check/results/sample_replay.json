@@ -1,0 +1,34 @@
+[
+  {
+    "split": "held",
+    "config": "H0",
+    "case": "normal",
+    "reference_exact": true,
+    "raw_pixels_corners_exact": true,
+    "episode_exact": true
+  },
+  {
+    "split": "held",
+    "config": "H6",
+    "case": "stuck_grasp",
+    "reference_exact": true,
+    "raw_pixels_corners_exact": true,
+    "episode_exact": true
+  },
+  {
+    "split": "retreat-held",
+    "config": "G1",
+    "case": "normal",
+    "reference_exact": true,
+    "raw_pixels_corners_exact": true,
+    "episode_exact": true
+  },
+  {
+    "split": "retreat-held",
+    "config": "G6",
+    "case": "late_disturbance",
+    "reference_exact": true,
+    "raw_pixels_corners_exact": true,
+    "episode_exact": true
+  }
+]

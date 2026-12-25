@@ -1,0 +1,141 @@
+{
+  "split": "held",
+  "n_episodes": 100,
+  "methods": [
+    {
+      "method": "grasp_command",
+      "n": 100,
+      "true_success": 30,
+      "true_non_success": 70,
+      "ever_true": 30,
+      "ever_false": 70,
+      "final_true": 30,
+      "final_false": 70,
+      "first_not_yet_stable": 100,
+      "first_not_released": 80,
+      "revoked_false": 0,
+      "unknown_final": 0
+    },
+    {
+      "method": "open_command",
+      "n": 100,
+      "true_success": 30,
+      "true_non_success": 70,
+      "ever_true": 30,
+      "ever_false": 60,
+      "final_true": 30,
+      "final_false": 60,
+      "first_not_yet_stable": 90,
+      "first_not_released": 10,
+      "revoked_false": 0,
+      "unknown_final": 0
+    },
+    {
+      "method": "fixed_snapshot",
+      "n": 100,
+      "true_success": 30,
+      "true_non_success": 70,
+      "ever_true": 10,
+      "ever_false": 9,
+      "final_true": 4,
+      "final_false": 4,
+      "first_not_yet_stable": 19,
+      "first_not_released": 4,
+      "revoked_false": 5,
+      "unknown_final": 16
+    },
+    {
+      "method": "fixed_dwell",
+      "n": 100,
+      "true_success": 30,
+      "true_non_success": 70,
+      "ever_true": 4,
+      "ever_false": 6,
+      "final_true": 4,
+      "final_false": 4,
+      "first_not_yet_stable": 10,
+      "first_not_released": 4,
+      "revoked_false": 2,
+      "unknown_final": 16
+    },
+    {
+      "method": "online_snapshot",
+      "n": 100,
+      "true_success": 30,
+      "true_non_success": 70,
+      "ever_true": 20,
+      "ever_false": 20,
+      "final_true": 18,
+      "final_false": 10,
+      "first_not_yet_stable": 40,
+      "first_not_released": 10,
+      "revoked_false": 10,
+      "unknown_final": 13
+    },
+    {
+      "method": "online_dwell",
+      "n": 100,
+      "true_success": 30,
+      "true_non_success": 70,
+      "ever_true": 18,
+      "ever_false": 19,
+      "final_true": 18,
+      "final_false": 10,
+      "first_not_yet_stable": 25,
+      "first_not_released": 10,
+      "revoked_false": 9,
+      "unknown_final": 13
+    },
+    {
+      "method": "online_dwell_release_oracle",
+      "n": 100,
+      "true_success": 30,
+      "true_non_success": 70,
+      "ever_true": 18,
+      "ever_false": 9,
+      "final_true": 18,
+      "final_false": 0,
+      "first_not_yet_stable": 15,
+      "first_not_released": 0,
+      "revoked_false": 9,
+      "unknown_final": 13
+    }
+  ],
+  "nominal_pose": {
+    "rotation": [
+      [
+        0.999972299267345,
+        -0.0074288955312245926,
+        0.00046066166060256724
+      ],
+      [
+        -0.0026916799264393556,
+        -0.4186297446351228,
+        -0.9081530112078611
+      ],
+      [
+        0.006939420519971481,
+        0.9081266147503431,
+        -0.41863814449346226
+      ]
+    ],
+    "translation": [
+      0.0017538877075294246,
+      0.10640994796313043,
+      0.883746966418623
+    ],
+    "reproj_error_px": 0.3617604060215302
+  },
+  "configurations": [
+    "H0",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "H7",
+    "H8",
+    "H9"
+  ]
+}

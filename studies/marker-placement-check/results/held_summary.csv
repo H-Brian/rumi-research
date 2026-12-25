@@ -1,0 +1,8 @@
+method,n,true_success,true_non_success,ever_true,ever_false,final_true,final_false,first_not_yet_stable,first_not_released,revoked_false,unknown_final
+grasp_command,100,30,70,30,70,30,70,100,80,0,0
+open_command,100,30,70,30,60,30,60,90,10,0,0
+fixed_snapshot,100,30,70,10,9,4,4,19,4,5,16
+fixed_dwell,100,30,70,4,6,4,4,10,4,2,16
+online_snapshot,100,30,70,20,20,18,10,40,10,10,13
+online_dwell,100,30,70,18,19,18,10,25,10,9,13
+online_dwell_release_oracle,100,30,70,18,9,18,0,15,0,9,13

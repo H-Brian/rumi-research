@@ -1,0 +1,63 @@
+{
+  "split": "held",
+  "n_episodes": 100,
+  "methods": [
+    {
+      "method": "online_dwell",
+      "n": 100,
+      "true_success": 30,
+      "true_non_success": 70,
+      "ever_true": 16,
+      "ever_false": 16,
+      "final_true": 16,
+      "final_false": 8,
+      "first_not_yet_stable": 11,
+      "first_not_released": 8,
+      "revoked_false": 8,
+      "unknown_final": 17,
+      "median_delay_success_s": 0.17799999999999994
+    },
+    {
+      "method": "wait_05_then_dwell",
+      "n": 100,
+      "true_success": 30,
+      "true_non_success": 70,
+      "ever_true": 16,
+      "ever_false": 8,
+      "final_true": 16,
+      "final_false": 8,
+      "first_not_yet_stable": 8,
+      "first_not_released": 8,
+      "revoked_false": 0,
+      "unknown_final": 17,
+      "median_delay_success_s": 0.47799999999999976
+    },
+    {
+      "method": "visual_clearance_dwell",
+      "n": 100,
+      "true_success": 30,
+      "true_non_success": 70,
+      "ever_true": 16,
+      "ever_false": 7,
+      "final_true": 16,
+      "final_false": 0,
+      "first_not_yet_stable": 0,
+      "first_not_released": 0,
+      "revoked_false": 7,
+      "unknown_final": 26,
+      "median_delay_success_s": 0.2779999999999996
+    }
+  ],
+  "configurations": [
+    "G0",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "G9"
+  ]
+}

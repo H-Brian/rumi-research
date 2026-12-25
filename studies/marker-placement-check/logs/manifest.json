@@ -1,0 +1,146 @@
+[
+  {
+    "name": "dev-00.jsonl.gz",
+    "split": "dev",
+    "configs": [
+      "D0",
+      "D1"
+    ],
+    "episodes": 20,
+    "bytes": 127652,
+    "sha256": "f3f67b41ef7d5c14cc7a796b70cfe0ca5220ad894387cd257531afd455e38a61",
+    "raw_sha256": "25fde2aa0d8c3fa1ba0763cb0520a0cde90810fcdd951d04eb5a7ca1065d128f"
+  },
+  {
+    "name": "held-00.jsonl.gz",
+    "split": "held",
+    "configs": [
+      "H0",
+      "H1"
+    ],
+    "episodes": 20,
+    "bytes": 126478,
+    "sha256": "1b5b3eb65979c9b52033db0e130547975250e513cbdf96816239c02297c59e06",
+    "raw_sha256": "92729e05ff2dd9cb3f19084a00ad7d1c9815856cc50b4d970cd307730e8c6945"
+  },
+  {
+    "name": "held-01.jsonl.gz",
+    "split": "held",
+    "configs": [
+      "H2",
+      "H3"
+    ],
+    "episodes": 20,
+    "bytes": 127364,
+    "sha256": "44a8638c69d1868eb79f0733fa220720bd1f58226d7b5fe07c1c2d8196e29190",
+    "raw_sha256": "e5fe1b3a4006abd0d4e4de5df0bdd7ba3f0705373e8cc9c7087089652d9fb78d"
+  },
+  {
+    "name": "held-02.jsonl.gz",
+    "split": "held",
+    "configs": [
+      "H4",
+      "H5"
+    ],
+    "episodes": 20,
+    "bytes": 126214,
+    "sha256": "e1dcebb4dd1520764b29a1c1bb49501e1745a062a9a867175995b3a0daa45592",
+    "raw_sha256": "67af457388590038d8c415bf6a3ee46f5a6ab6e185e4cccd36cd4e1b6cc1e8d5"
+  },
+  {
+    "name": "held-03.jsonl.gz",
+    "split": "held",
+    "configs": [
+      "H6",
+      "H7"
+    ],
+    "episodes": 20,
+    "bytes": 134244,
+    "sha256": "4644f2afd17fe92f111dc04131f0c3c251039ffeee4cf715061dc30bdabacd2e",
+    "raw_sha256": "d1792c896d9438c8e5780ad0ced62b17108753d818992c528378b6c002feb959"
+  },
+  {
+    "name": "held-04.jsonl.gz",
+    "split": "held",
+    "configs": [
+      "H8",
+      "H9"
+    ],
+    "episodes": 20,
+    "bytes": 138084,
+    "sha256": "bc6ee8e532dee60c8d973abb6e9301c3ddb8aaabb4da13960c75af44f5c23c24",
+    "raw_sha256": "7d3974e3e281b333f17a123a6a6943635d2d9d6a5507820221d3f2ab5dc9be8f"
+  },
+  {
+    "name": "retreat-dev-00.jsonl.gz",
+    "split": "retreat-dev",
+    "configs": [
+      "Gdev0",
+      "Gdev1"
+    ],
+    "episodes": 20,
+    "bytes": 182372,
+    "sha256": "27c2597d5aab844b0611cbc5280ce8dd492a7fdd4e341dbb65d0cd25de0bd081",
+    "raw_sha256": "8231f24596dfc06d0f8f23a1269d059dd4ca5f9cf627a93fa856ed762b494b4b"
+  },
+  {
+    "name": "retreat-held-00.jsonl.gz",
+    "split": "retreat-held",
+    "configs": [
+      "G0",
+      "G1"
+    ],
+    "episodes": 20,
+    "bytes": 183655,
+    "sha256": "e8c4f571fd4aa75693ca79a9b01126e280d637fcd61ea6b14b57c1666f85d0c4",
+    "raw_sha256": "8ccfb6bca4c718449d0aaf60f3478f76b7c7e99d31421cf4c2937b49a9f5915f"
+  },
+  {
+    "name": "retreat-held-01.jsonl.gz",
+    "split": "retreat-held",
+    "configs": [
+      "G2",
+      "G3"
+    ],
+    "episodes": 20,
+    "bytes": 181121,
+    "sha256": "35594bc5674f85f064f1d9721b36997dd6b772275bda29d0fb709b88d8d5a53c",
+    "raw_sha256": "afa29282e711dbfabd3a671f71525232ad26cdd3ddbd6cd10f707af85856988b"
+  },
+  {
+    "name": "retreat-held-02.jsonl.gz",
+    "split": "retreat-held",
+    "configs": [
+      "G4",
+      "G5"
+    ],
+    "episodes": 20,
+    "bytes": 181085,
+    "sha256": "e123d9b9e544b5a8c48b8996360410c4f9f323ba72d25c1a43848855589e0e7e",
+    "raw_sha256": "105ee1a5dc02b4d5f728c3983dd90fb5bddf90db182590f49b7ce1a007c7ca83"
+  },
+  {
+    "name": "retreat-held-03.jsonl.gz",
+    "split": "retreat-held",
+    "configs": [
+      "G6",
+      "G7"
+    ],
+    "episodes": 20,
+    "bytes": 189318,
+    "sha256": "dd4b0c8fc9e58a91e191964003b9a98d75d585e0251f7c23013058952d535c6c",
+    "raw_sha256": "5f9c1031680e215f49eee467db4ca13f145d37172dcdc989428358451d39b5e8"
+  },
+  {
+    "name": "retreat-held-04.jsonl.gz",
+    "split": "retreat-held",
+    "configs": [
+      "G8",
+      "G9"
+    ],
+    "episodes": 20,
+    "bytes": 192018,
+    "sha256": "60b669632a631d4c479453dd6d8724379c3057a52490d6b4b7988de0964ddef5",
+    "raw_sha256": "d1831d67ff99706df20f6a6af602ded68164671bfd7a717a5f8cc389a83b5d4e"
+  }
+]
