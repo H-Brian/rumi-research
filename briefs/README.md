@@ -4,6 +4,12 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+## [Can a small robot tell that it made a mistake?](coffee-outcome-review.md)
+
+In 184 published coffee-making attempts, two seconds of joint data helped rank failures but approved more failed attempts at a fixed cutoff. Later label-review events and reused end-event IDs show why outcome provenance matters.
+
+*Physical SO-101 recordings and offline CPU models*
+
 ## [Did the robot finish, or did it just open its gripper?](completion-audit.md)
 
 A gripper can reopen while leaving the task incomplete. In 160 simulated attempts, checking pose and release reduced wrong approvals; the remaining false approvals needed a revocable status. Separate virtual recordings show how a final picture can miss the intended object or release quality.

@@ -1,0 +1,158 @@
+{
+  "method": "Secondary post-hoc unique match by task_index, cycle, n_frames and end timestamp within 10 ms; no outcome label used for matching. These are recording events, not physical-completion timestamps. Label revisions inspected separately.",
+  "unique_matches": 184,
+  "matching_event_id_equal": 180,
+  "max_abs_end_timestamp_difference_s": 0.0032176971435546875,
+  "direct_id_anomalies": [
+    {
+      "episode_index": 37,
+      "run": "coffee_new04",
+      "source_episode": 0,
+      "matching_event_episode": 0,
+      "step": 1,
+      "frames": 176,
+      "direct_id_hit_count": 2,
+      "metadata_time_disagreement_s": 0.0003745555877685547
+    },
+    {
+      "episode_index": 38,
+      "run": "coffee_new04",
+      "source_episode": 1,
+      "matching_event_episode": 1,
+      "step": 2,
+      "frames": 193,
+      "direct_id_hit_count": 2,
+      "metadata_time_disagreement_s": 0.00039839744567871094
+    },
+    {
+      "episode_index": 39,
+      "run": "coffee_new04",
+      "source_episode": 2,
+      "matching_event_episode": 2,
+      "step": 3,
+      "frames": 165,
+      "direct_id_hit_count": 2,
+      "metadata_time_disagreement_s": 0.0003917217254638672
+    },
+    {
+      "episode_index": 46,
+      "run": "coffee_new04",
+      "source_episode": 15,
+      "matching_event_episode": 0,
+      "step": 7,
+      "frames": 139,
+      "direct_id_hit_count": 0,
+      "metadata_time_disagreement_s": 0.0003571510314941406
+    },
+    {
+      "episode_index": 47,
+      "run": "coffee_new04",
+      "source_episode": 16,
+      "matching_event_episode": 1,
+      "step": 8,
+      "frames": 205,
+      "direct_id_hit_count": 0,
+      "metadata_time_disagreement_s": 0.0003802776336669922
+    },
+    {
+      "episode_index": 48,
+      "run": "coffee_new04",
+      "source_episode": 17,
+      "matching_event_episode": 2,
+      "step": 9,
+      "frames": 220,
+      "direct_id_hit_count": 0,
+      "metadata_time_disagreement_s": 0.0003345012664794922
+    },
+    {
+      "episode_index": 49,
+      "run": "coffee_new04",
+      "source_episode": 18,
+      "matching_event_episode": 3,
+      "step": 10,
+      "frames": 234,
+      "direct_id_hit_count": 0,
+      "metadata_time_disagreement_s": 0.0002620220184326172
+    }
+  ],
+  "reconciled_end_button_marker": {
+    "success": {
+      "count": 149,
+      "flag_true": 38
+    },
+    "fail": {
+      "count": 31,
+      "flag_true": 31
+    },
+    "unstable": {
+      "count": 4,
+      "flag_true": 4
+    }
+  },
+  "label_record_disagreements": [
+    {
+      "episode_index": 60,
+      "run": "coffee_new05",
+      "source_episode": 14,
+      "step": 8,
+      "raw_episode_label": "success",
+      "converted_episode_label": "success",
+      "merged_label": "fail",
+      "label_events": [
+        {
+          "label": null,
+          "event_source": null,
+          "seconds_after_raw_end": 8.081785678863525
+        },
+        {
+          "label": "fail",
+          "event_source": "label_review",
+          "seconds_after_raw_end": 320127.21032071114
+        },
+        {
+          "label": "fail",
+          "event_source": "label_review",
+          "seconds_after_raw_end": 320145.1479537487
+        }
+      ],
+      "converted_meta_pin": {
+        "path": "runs/coffee_new05/lerobot_ds/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new05/lerobot_ds/run_meta.json",
+        "bytes": 18294,
+        "sha256": "f83b65acbbf485758ac5f11b27ed73d21274f7c27988cd5fb11a8df68769927a"
+      }
+    },
+    {
+      "episode_index": 119,
+      "run": "coffee_new10",
+      "source_episode": 6,
+      "step": 6,
+      "raw_episode_label": "success",
+      "converted_episode_label": "success",
+      "merged_label": "fail",
+      "label_events": [
+        {
+          "label": null,
+          "event_source": null,
+          "seconds_after_raw_end": 7.909548997879028
+        },
+        {
+          "label": "success",
+          "event_source": null,
+          "seconds_after_raw_end": 58.21589398384094
+        },
+        {
+          "label": "fail",
+          "event_source": "label_review",
+          "seconds_after_raw_end": 317898.80989956856
+        }
+      ],
+      "converted_meta_pin": {
+        "path": "runs/coffee_new10/lerobot_ds/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new10/lerobot_ds/run_meta.json",
+        "bytes": 11782,
+        "sha256": "df131b03869a50805c328d2dc95ed58dd3644cb9e9e7affcfdc45400cb61e1fb"
+      }
+    }
+  ]
+}

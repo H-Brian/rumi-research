@@ -1,0 +1,3485 @@
+{
+  "note": "Post-hoc offline triage based on primary held-out scores; inspecting complete run only. Ties resolved in original episode order, plus exact random-tie expectation. All unstable episodes retained in the queue. Not a stopping rule. No tune or model retraining.",
+  "budgets": {
+    "1": {
+      "always_success": {
+        "reviewed": 15,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 0,
+            "expected_fail": 0.2857142857142857,
+            "success": 1,
+            "expected_success": 0.7142857142857143,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              0
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.09090909090909091,
+            "success": 1,
+            "expected_success": 0.9090909090909091,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              14
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.16666666666666666,
+            "success": 1,
+            "expected_success": 0.8333333333333334,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              25
+            ]
+          },
+          "coffee_new04": {
+            "fail": 0,
+            "expected_fail": 0.23076923076923078,
+            "success": 1,
+            "expected_success": 0.7692307692307693,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              37
+            ]
+          },
+          "coffee_new05": {
+            "fail": 0,
+            "expected_fail": 0.2,
+            "success": 1,
+            "expected_success": 0.7333333333333333,
+            "unstable": 0,
+            "expected_unstable": 0.06666666666666667,
+            "episodes": [
+              50
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 0.23076923076923078,
+            "success": 0,
+            "expected_success": 0.7692307692307693,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              65
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.09090909090909091,
+            "success": 1,
+            "expected_success": 0.9090909090909091,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              78
+            ]
+          },
+          "coffee_new08": {
+            "fail": 0,
+            "expected_fail": 0.23076923076923078,
+            "success": 1,
+            "expected_success": 0.7692307692307693,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              89
+            ]
+          },
+          "coffee_new09": {
+            "fail": 0,
+            "expected_fail": 0.09090909090909091,
+            "success": 1,
+            "expected_success": 0.9090909090909091,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              102
+            ]
+          },
+          "coffee_new10": {
+            "fail": 0,
+            "expected_fail": 0.16666666666666666,
+            "success": 1,
+            "expected_success": 0.75,
+            "unstable": 0,
+            "expected_unstable": 0.08333333333333333,
+            "episodes": [
+              113
+            ]
+          },
+          "coffee_new11": {
+            "fail": 0,
+            "expected_fail": 0.09090909090909091,
+            "success": 1,
+            "expected_success": 0.8181818181818182,
+            "unstable": 0,
+            "expected_unstable": 0.09090909090909091,
+            "episodes": [
+              125
+            ]
+          },
+          "coffee_new12": {
+            "fail": 0,
+            "expected_fail": 0.21428571428571427,
+            "success": 1,
+            "expected_success": 0.7857142857142857,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              136
+            ]
+          },
+          "coffee_new13": {
+            "fail": 0,
+            "expected_fail": 0.16666666666666666,
+            "success": 1,
+            "expected_success": 0.8333333333333334,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              150
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.09090909090909091,
+            "success": 1,
+            "expected_success": 0.9090909090909091,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              162
+            ]
+          },
+          "coffee_new15": {
+            "fail": 0,
+            "expected_fail": 0.09090909090909091,
+            "success": 1,
+            "expected_success": 0.8181818181818182,
+            "unstable": 0,
+            "expected_unstable": 0.09090909090909091,
+            "episodes": [
+              173
+            ]
+          }
+        },
+        "totals": {
+          "fail": 1,
+          "success": 14,
+          "unstable": 0,
+          "expected_fail": 2.4377622377622377,
+          "expected_success": 12.23041958041958,
+          "expected_unstable": 0.3318181818181818
+        }
+      },
+      "duration": {
+        "reviewed": 15,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              7
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              14
+            ]
+          },
+          "coffee_new03": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              28
+            ]
+          },
+          "coffee_new04": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              44
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55
+            ]
+          },
+          "coffee_new06": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              75
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              82
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              107
+            ]
+          },
+          "coffee_new10": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              124
+            ]
+          },
+          "coffee_new11": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              127
+            ]
+          },
+          "coffee_new12": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              149
+            ]
+          },
+          "coffee_new13": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              151
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              166
+            ]
+          },
+          "coffee_new15": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              174
+            ]
+          }
+        },
+        "totals": {
+          "fail": 6,
+          "success": 7,
+          "unstable": 2,
+          "expected_fail": 6.0,
+          "expected_success": 7.0,
+          "expected_unstable": 2.0
+        }
+      },
+      "motion": {
+        "reviewed": 15,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              8
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              24
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32
+            ]
+          },
+          "coffee_new04": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              43
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              80
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96
+            ]
+          },
+          "coffee_new09": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              105
+            ]
+          },
+          "coffee_new10": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              119
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              130
+            ]
+          },
+          "coffee_new12": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              142
+            ]
+          },
+          "coffee_new13": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              155
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              165
+            ]
+          },
+          "coffee_new15": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              178
+            ]
+          }
+        },
+        "totals": {
+          "fail": 10,
+          "success": 5,
+          "unstable": 0,
+          "expected_fail": 10.0,
+          "expected_success": 5.0,
+          "expected_unstable": 0.0
+        }
+      },
+      "step": {
+        "reviewed": 15,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 1,
+            "expected_fail": 0.6666666666666666,
+            "success": 0,
+            "expected_success": 0.3333333333333333,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              7
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              20
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32
+            ]
+          },
+          "coffee_new04": {
+            "fail": 1,
+            "expected_fail": 0.75,
+            "success": 0,
+            "expected_success": 0.25,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              42
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 0.5,
+            "success": 0,
+            "expected_success": 0.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 0.5,
+            "success": 0,
+            "expected_success": 0.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71
+            ]
+          },
+          "coffee_new07": {
+            "fail": 1,
+            "expected_fail": 0.5,
+            "success": 0,
+            "expected_success": 0.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              83
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 0.5,
+            "success": 0,
+            "expected_success": 0.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 0.5,
+            "success": 0,
+            "expected_success": 0.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              107
+            ]
+          },
+          "coffee_new10": {
+            "fail": 1,
+            "expected_fail": 0.6666666666666666,
+            "success": 0,
+            "expected_success": 0.3333333333333333,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              118
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 0.5,
+            "success": 0,
+            "expected_success": 0.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              130
+            ]
+          },
+          "coffee_new12": {
+            "fail": 1,
+            "expected_fail": 0.6666666666666666,
+            "success": 0,
+            "expected_success": 0.3333333333333333,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              141
+            ]
+          },
+          "coffee_new13": {
+            "fail": 1,
+            "expected_fail": 0.6666666666666666,
+            "success": 0,
+            "expected_success": 0.3333333333333333,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              155
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              168
+            ]
+          },
+          "coffee_new15": {
+            "fail": 1,
+            "expected_fail": 0.5,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.5,
+            "episodes": [
+              178
+            ]
+          }
+        },
+        "totals": {
+          "fail": 12,
+          "success": 3,
+          "unstable": 0,
+          "expected_fail": 6.916666666666666,
+          "expected_success": 7.583333333333333,
+          "expected_unstable": 0.5
+        }
+      },
+      "step_duration": {
+        "reviewed": 15,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              7
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              14
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32
+            ]
+          },
+          "coffee_new04": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              44
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              84
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              107
+            ]
+          },
+          "coffee_new10": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              119
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              130
+            ]
+          },
+          "coffee_new12": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              143
+            ]
+          },
+          "coffee_new13": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              156
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              166
+            ]
+          },
+          "coffee_new15": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              179
+            ]
+          }
+        },
+        "totals": {
+          "fail": 9,
+          "success": 5,
+          "unstable": 1,
+          "expected_fail": 9.0,
+          "expected_success": 5.0,
+          "expected_unstable": 1.0
+        }
+      },
+      "step_motion": {
+        "reviewed": 15,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              8
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              24
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32
+            ]
+          },
+          "coffee_new04": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              43
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              84
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96
+            ]
+          },
+          "coffee_new09": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              105
+            ]
+          },
+          "coffee_new10": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              119
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              130
+            ]
+          },
+          "coffee_new12": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              142
+            ]
+          },
+          "coffee_new13": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              155
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              168
+            ]
+          },
+          "coffee_new15": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              176
+            ]
+          }
+        },
+        "totals": {
+          "fail": 9,
+          "success": 6,
+          "unstable": 0,
+          "expected_fail": 9.0,
+          "expected_success": 6.0,
+          "expected_unstable": 0.0
+        }
+      }
+    },
+    "2": {
+      "always_success": {
+        "reviewed": 30,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 0,
+            "expected_fail": 0.5714285714285714,
+            "success": 2,
+            "expected_success": 1.4285714285714286,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              0,
+              1
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.18181818181818182,
+            "success": 2,
+            "expected_success": 1.8181818181818181,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              14,
+              15
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.3333333333333333,
+            "success": 2,
+            "expected_success": 1.6666666666666667,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              25,
+              26
+            ]
+          },
+          "coffee_new04": {
+            "fail": 0,
+            "expected_fail": 0.46153846153846156,
+            "success": 2,
+            "expected_success": 1.5384615384615385,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              37,
+              38
+            ]
+          },
+          "coffee_new05": {
+            "fail": 0,
+            "expected_fail": 0.4,
+            "success": 2,
+            "expected_success": 1.4666666666666666,
+            "unstable": 0,
+            "expected_unstable": 0.13333333333333333,
+            "episodes": [
+              50,
+              51
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 0.46153846153846156,
+            "success": 1,
+            "expected_success": 1.5384615384615385,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              65,
+              66
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.18181818181818182,
+            "success": 2,
+            "expected_success": 1.8181818181818181,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              78,
+              79
+            ]
+          },
+          "coffee_new08": {
+            "fail": 0,
+            "expected_fail": 0.46153846153846156,
+            "success": 2,
+            "expected_success": 1.5384615384615385,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              89,
+              90
+            ]
+          },
+          "coffee_new09": {
+            "fail": 0,
+            "expected_fail": 0.18181818181818182,
+            "success": 2,
+            "expected_success": 1.8181818181818181,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              102,
+              103
+            ]
+          },
+          "coffee_new10": {
+            "fail": 0,
+            "expected_fail": 0.3333333333333333,
+            "success": 2,
+            "expected_success": 1.5,
+            "unstable": 0,
+            "expected_unstable": 0.16666666666666666,
+            "episodes": [
+              113,
+              114
+            ]
+          },
+          "coffee_new11": {
+            "fail": 0,
+            "expected_fail": 0.18181818181818182,
+            "success": 2,
+            "expected_success": 1.6363636363636365,
+            "unstable": 0,
+            "expected_unstable": 0.18181818181818182,
+            "episodes": [
+              125,
+              126
+            ]
+          },
+          "coffee_new12": {
+            "fail": 0,
+            "expected_fail": 0.42857142857142855,
+            "success": 2,
+            "expected_success": 1.5714285714285714,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              136,
+              137
+            ]
+          },
+          "coffee_new13": {
+            "fail": 0,
+            "expected_fail": 0.3333333333333333,
+            "success": 2,
+            "expected_success": 1.6666666666666667,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              150,
+              151
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.18181818181818182,
+            "success": 2,
+            "expected_success": 1.8181818181818181,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              162,
+              163
+            ]
+          },
+          "coffee_new15": {
+            "fail": 0,
+            "expected_fail": 0.18181818181818182,
+            "success": 2,
+            "expected_success": 1.6363636363636365,
+            "unstable": 0,
+            "expected_unstable": 0.18181818181818182,
+            "episodes": [
+              173,
+              174
+            ]
+          }
+        },
+        "totals": {
+          "fail": 1,
+          "success": 29,
+          "unstable": 0,
+          "expected_fail": 4.875524475524475,
+          "expected_success": 24.46083916083916,
+          "expected_unstable": 0.6636363636363636
+        }
+      },
+      "duration": {
+        "reviewed": 30,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              7,
+              3
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              14,
+              16
+            ]
+          },
+          "coffee_new03": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              28,
+              36
+            ]
+          },
+          "coffee_new04": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              44,
+              45
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              55,
+              52
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              75,
+              71
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              82,
+              88
+            ]
+          },
+          "coffee_new08": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96,
+              91
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              107,
+              104
+            ]
+          },
+          "coffee_new10": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              124,
+              122
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              127,
+              130
+            ]
+          },
+          "coffee_new12": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              149,
+              147
+            ]
+          },
+          "coffee_new13": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              151,
+              161
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              166,
+              163
+            ]
+          },
+          "coffee_new15": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              174,
+              177
+            ]
+          }
+        },
+        "totals": {
+          "fail": 11,
+          "success": 16,
+          "unstable": 3,
+          "expected_fail": 11.0,
+          "expected_success": 16.0,
+          "expected_unstable": 3.0
+        }
+      },
+      "motion": {
+        "reviewed": 30,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              8,
+              3
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              24,
+              16
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32,
+              36
+            ]
+          },
+          "coffee_new04": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              43,
+              39
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55,
+              50
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71,
+              68
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              80,
+              84
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96,
+              89
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              105,
+              107
+            ]
+          },
+          "coffee_new10": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              119,
+              115
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              130,
+              133
+            ]
+          },
+          "coffee_new12": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              142,
+              141
+            ]
+          },
+          "coffee_new13": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              155,
+              156
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              165,
+              168
+            ]
+          },
+          "coffee_new15": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              178,
+              176
+            ]
+          }
+        },
+        "totals": {
+          "fail": 14,
+          "success": 16,
+          "unstable": 0,
+          "expected_fail": 14.0,
+          "expected_success": 16.0,
+          "expected_unstable": 0.0
+        }
+      },
+      "step": {
+        "reviewed": 30,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 2,
+            "expected_fail": 1.3333333333333333,
+            "success": 0,
+            "expected_success": 0.6666666666666666,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              7,
+              8
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              20,
+              16
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32,
+              27
+            ]
+          },
+          "coffee_new04": {
+            "fail": 2,
+            "expected_fail": 1.5,
+            "success": 0,
+            "expected_success": 0.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              42,
+              43
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55,
+              56
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71,
+              72
+            ]
+          },
+          "coffee_new07": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              83,
+              84
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96,
+              97
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              107,
+              108
+            ]
+          },
+          "coffee_new10": {
+            "fail": 2,
+            "expected_fail": 1.3333333333333333,
+            "success": 0,
+            "expected_success": 0.6666666666666666,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              118,
+              119
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              130,
+              131
+            ]
+          },
+          "coffee_new12": {
+            "fail": 2,
+            "expected_fail": 1.3333333333333333,
+            "success": 0,
+            "expected_success": 0.6666666666666666,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              141,
+              142
+            ]
+          },
+          "coffee_new13": {
+            "fail": 2,
+            "expected_fail": 1.3333333333333333,
+            "success": 0,
+            "expected_success": 0.6666666666666666,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              155,
+              156
+            ]
+          },
+          "coffee_new14": {
+            "fail": 1,
+            "expected_fail": 0.5,
+            "success": 1,
+            "expected_success": 1.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              168,
+              164
+            ]
+          },
+          "coffee_new15": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              178,
+              179
+            ]
+          }
+        },
+        "totals": {
+          "fail": 18,
+          "success": 11,
+          "unstable": 1,
+          "expected_fail": 14.333333333333332,
+          "expected_success": 14.666666666666666,
+          "expected_unstable": 1.0
+        }
+      },
+      "step_duration": {
+        "reviewed": 30,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              7,
+              8
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              14,
+              20
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32,
+              27
+            ]
+          },
+          "coffee_new04": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              44,
+              45
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55,
+              56
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71,
+              72
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              84,
+              82
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96,
+              97
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              107,
+              108
+            ]
+          },
+          "coffee_new10": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              119,
+              118
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              130,
+              127
+            ]
+          },
+          "coffee_new12": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              143,
+              141
+            ]
+          },
+          "coffee_new13": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              156,
+              155
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              166,
+              162
+            ]
+          },
+          "coffee_new15": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              179,
+              178
+            ]
+          }
+        },
+        "totals": {
+          "fail": 14,
+          "success": 14,
+          "unstable": 2,
+          "expected_fail": 14.0,
+          "expected_success": 14.0,
+          "expected_unstable": 2.0
+        }
+      },
+      "step_motion": {
+        "reviewed": 30,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              8,
+              3
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              24,
+              17
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32,
+              36
+            ]
+          },
+          "coffee_new04": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              43,
+              42
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55,
+              50
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71,
+              68
+            ]
+          },
+          "coffee_new07": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              84,
+              83
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96,
+              89
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              105,
+              107
+            ]
+          },
+          "coffee_new10": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              119,
+              115
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              130,
+              133
+            ]
+          },
+          "coffee_new12": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              142,
+              141
+            ]
+          },
+          "coffee_new13": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              155,
+              156
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              168,
+              165
+            ]
+          },
+          "coffee_new15": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              176,
+              178
+            ]
+          }
+        },
+        "totals": {
+          "fail": 16,
+          "success": 14,
+          "unstable": 0,
+          "expected_fail": 16.0,
+          "expected_success": 14.0,
+          "expected_unstable": 0.0
+        }
+      }
+    },
+    "3": {
+      "always_success": {
+        "reviewed": 45,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 1,
+            "expected_fail": 0.8571428571428571,
+            "success": 2,
+            "expected_success": 2.142857142857143,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.2727272727272727,
+            "success": 3,
+            "expected_success": 2.727272727272727,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              14,
+              15,
+              16
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.5,
+            "success": 3,
+            "expected_success": 2.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              25,
+              26,
+              27
+            ]
+          },
+          "coffee_new04": {
+            "fail": 0,
+            "expected_fail": 0.6923076923076923,
+            "success": 3,
+            "expected_success": 2.307692307692308,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              37,
+              38,
+              39
+            ]
+          },
+          "coffee_new05": {
+            "fail": 0,
+            "expected_fail": 0.6000000000000001,
+            "success": 2,
+            "expected_success": 2.1999999999999997,
+            "unstable": 1,
+            "expected_unstable": 0.2,
+            "episodes": [
+              50,
+              51,
+              52
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 0.6923076923076923,
+            "success": 2,
+            "expected_success": 2.307692307692308,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              65,
+              66,
+              67
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.2727272727272727,
+            "success": 3,
+            "expected_success": 2.727272727272727,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              78,
+              79,
+              80
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 0.6923076923076923,
+            "success": 2,
+            "expected_success": 2.307692307692308,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              89,
+              90,
+              91
+            ]
+          },
+          "coffee_new09": {
+            "fail": 0,
+            "expected_fail": 0.2727272727272727,
+            "success": 3,
+            "expected_success": 2.727272727272727,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              102,
+              103,
+              104
+            ]
+          },
+          "coffee_new10": {
+            "fail": 0,
+            "expected_fail": 0.5,
+            "success": 3,
+            "expected_success": 2.25,
+            "unstable": 0,
+            "expected_unstable": 0.25,
+            "episodes": [
+              113,
+              114,
+              115
+            ]
+          },
+          "coffee_new11": {
+            "fail": 0,
+            "expected_fail": 0.2727272727272727,
+            "success": 2,
+            "expected_success": 2.4545454545454546,
+            "unstable": 1,
+            "expected_unstable": 0.2727272727272727,
+            "episodes": [
+              125,
+              126,
+              127
+            ]
+          },
+          "coffee_new12": {
+            "fail": 0,
+            "expected_fail": 0.6428571428571428,
+            "success": 3,
+            "expected_success": 2.357142857142857,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              136,
+              137,
+              138
+            ]
+          },
+          "coffee_new13": {
+            "fail": 0,
+            "expected_fail": 0.5,
+            "success": 3,
+            "expected_success": 2.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              150,
+              151,
+              152
+            ]
+          },
+          "coffee_new14": {
+            "fail": 1,
+            "expected_fail": 0.2727272727272727,
+            "success": 2,
+            "expected_success": 2.727272727272727,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              162,
+              163,
+              164
+            ]
+          },
+          "coffee_new15": {
+            "fail": 0,
+            "expected_fail": 0.2727272727272727,
+            "success": 3,
+            "expected_success": 2.4545454545454546,
+            "unstable": 0,
+            "expected_unstable": 0.2727272727272727,
+            "episodes": [
+              173,
+              174,
+              175
+            ]
+          }
+        },
+        "totals": {
+          "fail": 4,
+          "success": 39,
+          "unstable": 2,
+          "expected_fail": 7.313286713286713,
+          "expected_success": 36.69125874125874,
+          "expected_unstable": 0.9954545454545454
+        }
+      },
+      "duration": {
+        "reviewed": 45,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 3,
+            "expected_fail": 3.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              7,
+              3,
+              2
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              14,
+              16,
+              15
+            ]
+          },
+          "coffee_new03": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              28,
+              36,
+              35
+            ]
+          },
+          "coffee_new04": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              44,
+              45,
+              43
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              55,
+              52,
+              64
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              75,
+              71,
+              77
+            ]
+          },
+          "coffee_new07": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              82,
+              88,
+              84
+            ]
+          },
+          "coffee_new08": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96,
+              91,
+              100
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              107,
+              104,
+              110
+            ]
+          },
+          "coffee_new10": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              124,
+              122,
+              115
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              127,
+              130,
+              132
+            ]
+          },
+          "coffee_new12": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              149,
+              147,
+              145
+            ]
+          },
+          "coffee_new13": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              151,
+              161,
+              152
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              166,
+              163,
+              172
+            ]
+          },
+          "coffee_new15": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              174,
+              177,
+              175
+            ]
+          }
+        },
+        "totals": {
+          "fail": 13,
+          "success": 29,
+          "unstable": 3,
+          "expected_fail": 13.0,
+          "expected_success": 29.0,
+          "expected_unstable": 3.0
+        }
+      },
+      "motion": {
+        "reviewed": 45,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              8,
+              3,
+              10
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              24,
+              16,
+              17
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32,
+              36,
+              26
+            ]
+          },
+          "coffee_new04": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              43,
+              39,
+              44
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55,
+              50,
+              51
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71,
+              68,
+              72
+            ]
+          },
+          "coffee_new07": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              80,
+              84,
+              83
+            ]
+          },
+          "coffee_new08": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96,
+              89,
+              95
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              105,
+              107,
+              108
+            ]
+          },
+          "coffee_new10": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              119,
+              115,
+              120
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              130,
+              133,
+              131
+            ]
+          },
+          "coffee_new12": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              142,
+              141,
+              143
+            ]
+          },
+          "coffee_new13": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              155,
+              156,
+              152
+            ]
+          },
+          "coffee_new14": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              165,
+              168,
+              164
+            ]
+          },
+          "coffee_new15": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              178,
+              176,
+              179
+            ]
+          }
+        },
+        "totals": {
+          "fail": 17,
+          "success": 27,
+          "unstable": 1,
+          "expected_fail": 17.0,
+          "expected_success": 27.0,
+          "expected_unstable": 1.0
+        }
+      },
+      "step": {
+        "reviewed": 45,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              7,
+              8,
+              9
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              20,
+              16,
+              17
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32,
+              27,
+              34
+            ]
+          },
+          "coffee_new04": {
+            "fail": 3,
+            "expected_fail": 2.25,
+            "success": 0,
+            "expected_success": 0.75,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              42,
+              43,
+              44
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              55,
+              56,
+              52
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71,
+              72,
+              68
+            ]
+          },
+          "coffee_new07": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              83,
+              84,
+              80
+            ]
+          },
+          "coffee_new08": {
+            "fail": 2,
+            "expected_fail": 1.5,
+            "success": 1,
+            "expected_success": 1.5,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96,
+              97,
+              91
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              107,
+              108,
+              104
+            ]
+          },
+          "coffee_new10": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              118,
+              119,
+              120
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              130,
+              131,
+              127
+            ]
+          },
+          "coffee_new12": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              141,
+              142,
+              143
+            ]
+          },
+          "coffee_new13": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              155,
+              156,
+              157
+            ]
+          },
+          "coffee_new14": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              168,
+              164,
+              165
+            ]
+          },
+          "coffee_new15": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              178,
+              179,
+              175
+            ]
+          }
+        },
+        "totals": {
+          "fail": 20,
+          "success": 22,
+          "unstable": 3,
+          "expected_fail": 18.75,
+          "expected_success": 23.25,
+          "expected_unstable": 3.0
+        }
+      },
+      "step_duration": {
+        "reviewed": 45,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              7,
+              8,
+              9
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              14,
+              20,
+              16
+            ]
+          },
+          "coffee_new03": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32,
+              27,
+              28
+            ]
+          },
+          "coffee_new04": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              44,
+              45,
+              43
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              55,
+              56,
+              52
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71,
+              72,
+              75
+            ]
+          },
+          "coffee_new07": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              84,
+              82,
+              83
+            ]
+          },
+          "coffee_new08": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96,
+              97,
+              91
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              107,
+              108,
+              104
+            ]
+          },
+          "coffee_new10": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              119,
+              118,
+              120
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              130,
+              127,
+              131
+            ]
+          },
+          "coffee_new12": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              143,
+              141,
+              142
+            ]
+          },
+          "coffee_new13": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              156,
+              155,
+              152
+            ]
+          },
+          "coffee_new14": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              166,
+              162,
+              168
+            ]
+          },
+          "coffee_new15": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              179,
+              178,
+              176
+            ]
+          }
+        },
+        "totals": {
+          "fail": 19,
+          "success": 23,
+          "unstable": 3,
+          "expected_fail": 19.0,
+          "expected_success": 23.0,
+          "expected_unstable": 3.0
+        }
+      },
+      "step_motion": {
+        "reviewed": 45,
+        "by_run": {
+          "coffee_new01": {
+            "fail": 3,
+            "expected_fail": 3.0,
+            "success": 0,
+            "expected_success": 0.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              8,
+              3,
+              7
+            ]
+          },
+          "coffee_new02": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              24,
+              17,
+              16
+            ]
+          },
+          "coffee_new03": {
+            "fail": 0,
+            "expected_fail": 0.0,
+            "success": 3,
+            "expected_success": 3.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              32,
+              36,
+              34
+            ]
+          },
+          "coffee_new04": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              43,
+              42,
+              37
+            ]
+          },
+          "coffee_new05": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              55,
+              50,
+              51
+            ]
+          },
+          "coffee_new06": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              71,
+              68,
+              72
+            ]
+          },
+          "coffee_new07": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              84,
+              83,
+              80
+            ]
+          },
+          "coffee_new08": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              96,
+              89,
+              91
+            ]
+          },
+          "coffee_new09": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              105,
+              107,
+              108
+            ]
+          },
+          "coffee_new10": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              119,
+              115,
+              120
+            ]
+          },
+          "coffee_new11": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              130,
+              133,
+              131
+            ]
+          },
+          "coffee_new12": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              142,
+              141,
+              143
+            ]
+          },
+          "coffee_new13": {
+            "fail": 2,
+            "expected_fail": 2.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              155,
+              156,
+              152
+            ]
+          },
+          "coffee_new14": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 2,
+            "expected_success": 2.0,
+            "unstable": 0,
+            "expected_unstable": 0.0,
+            "episodes": [
+              168,
+              165,
+              164
+            ]
+          },
+          "coffee_new15": {
+            "fail": 1,
+            "expected_fail": 1.0,
+            "success": 1,
+            "expected_success": 1.0,
+            "unstable": 1,
+            "expected_unstable": 1.0,
+            "episodes": [
+              176,
+              178,
+              179
+            ]
+          }
+        },
+        "totals": {
+          "fail": 19,
+          "success": 25,
+          "unstable": 1,
+          "expected_fail": 19.0,
+          "expected_success": 25.0,
+          "expected_unstable": 1.0
+        }
+      }
+    }
+  }
+}

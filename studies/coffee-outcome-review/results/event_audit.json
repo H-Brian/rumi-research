@@ -1,0 +1,222 @@
+{
+  "manifest": {
+    "revision": "eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d",
+    "repo": "nevertmr/so101_coffee_rollouts",
+    "files": {
+      "coffee_new01": {
+        "source_path": "runs/coffee_new01/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new01/run_meta.json",
+        "bytes": 12993,
+        "sha256": "71daaa4b89a3a79fcc4f0fee8af6b63e43812692ef9b3d6bb7151a3cf959d6ec"
+      },
+      "coffee_new02": {
+        "source_path": "runs/coffee_new02/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new02/run_meta.json",
+        "bytes": 10882,
+        "sha256": "847450e49ee420d557206ee834d64ab6dce84883e091d29763312729da51ad13"
+      },
+      "coffee_new03": {
+        "source_path": "runs/coffee_new03/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new03/run_meta.json",
+        "bytes": 12443,
+        "sha256": "2711ff0f1b9ee98a382a90b204bb70b3c25289281af3b43e385bf3d799d43547"
+      },
+      "coffee_new04": {
+        "source_path": "runs/coffee_new04/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new04/run_meta.json",
+        "bytes": 17852,
+        "sha256": "bf10da4e949b0232bc37f2a1d398996a6b5e125c924b0dbb0e11f15fcb20d9bf"
+      },
+      "coffee_new05": {
+        "source_path": "runs/coffee_new05/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new05/run_meta.json",
+        "bytes": 16518,
+        "sha256": "d8f46cdb0beda64fba6f22fdf47ef2e18faa1b96ad289fe810900eecb667ad39"
+      },
+      "coffee_new06": {
+        "source_path": "runs/coffee_new06/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new06/run_meta.json",
+        "bytes": 13998,
+        "sha256": "f5e65aa4bcb6591316fd05a585143cde6d6ae64ed3b042246fd77d5b498e54b6"
+      },
+      "coffee_new07": {
+        "source_path": "runs/coffee_new07/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new07/run_meta.json",
+        "bytes": 11384,
+        "sha256": "b9be0f51a3d19cb6d162ff787084d8133b59c27f4b3bea443c623f4473d923a8"
+      },
+      "coffee_new08": {
+        "source_path": "runs/coffee_new08/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new08/run_meta.json",
+        "bytes": 12561,
+        "sha256": "ab55a2d9631f9b3688ab4af6dba6ed2fa8b7111f890de4361ebdfe8730b314b6"
+      },
+      "coffee_new09": {
+        "source_path": "runs/coffee_new09/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new09/run_meta.json",
+        "bytes": 11066,
+        "sha256": "7b17bf5f8562d73a6cd63829896dac98d77d55629dca347c28c8d1e2191bc320"
+      },
+      "coffee_new10": {
+        "source_path": "runs/coffee_new10/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new10/run_meta.json",
+        "bytes": 10761,
+        "sha256": "8fc2873b48d44277bd2f073db62ff4a3c03342f92d38684ab0a33671f8d0bee8"
+      },
+      "coffee_new11": {
+        "source_path": "runs/coffee_new11/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new11/run_meta.json",
+        "bytes": 10840,
+        "sha256": "24fb51d332070ee04a1bc249ba3ed0e1bca81e9ea49ee43f71ea1e1dc57d3394"
+      },
+      "coffee_new12": {
+        "source_path": "runs/coffee_new12/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new12/run_meta.json",
+        "bytes": 14724,
+        "sha256": "6a33c3b24c4698617b26f7876239b3afad760a40563103a2fb2d1df0c518d453"
+      },
+      "coffee_new13": {
+        "source_path": "runs/coffee_new13/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new13/run_meta.json",
+        "bytes": 11608,
+        "sha256": "c0bf674fa8b1665b4fd3c4406ff9cbb0950696354401c4fc7180fd963928f22a"
+      },
+      "coffee_new14": {
+        "source_path": "runs/coffee_new14/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new14/run_meta.json",
+        "bytes": 12403,
+        "sha256": "1ef9dfce53b9cce68eaf7677e209f80e636c937ffc9957442acc004d1de946f3"
+      },
+      "coffee_new15": {
+        "source_path": "runs/coffee_new15/run_meta.json",
+        "url": "https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/resolve/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d/runs/coffee_new15/run_meta.json",
+        "bytes": 10831,
+        "sha256": "3fb2018131debc75e1cf7bfb22cc4e6adf890358babedca1ae66009b64236234"
+      }
+    }
+  },
+  "counts": {
+    "raw_episodes": 200,
+    "raw_deleted": 16,
+    "raw_non_deleted": 184
+  },
+  "merged_rows": 184,
+  "raw_label_alignment_count": 182,
+  "issues": [
+    {
+      "episode_index": 37,
+      "end_event_count": 2
+    },
+    {
+      "episode_index": 38,
+      "end_event_count": 2
+    },
+    {
+      "episode_index": 39,
+      "end_event_count": 2
+    },
+    {
+      "episode_index": 46,
+      "end_event_count": 0
+    },
+    {
+      "episode_index": 47,
+      "end_event_count": 0
+    },
+    {
+      "episode_index": 48,
+      "end_event_count": 0
+    },
+    {
+      "episode_index": 49,
+      "end_event_count": 0
+    },
+    {
+      "episode_index": 60,
+      "disagreement": [
+        "label"
+      ]
+    },
+    {
+      "episode_index": 119,
+      "disagreement": [
+        "label"
+      ]
+    }
+  ],
+  "end_event_count": 177,
+  "button_marker": {
+    "evaluated": 177,
+    "by_outcome": {
+      "fail": {
+        "count": 31,
+        "flag_true": 31
+      },
+      "success": {
+        "count": 142,
+        "flag_true": 31
+      },
+      "unstable": {
+        "count": 4,
+        "flag_true": 4
+      }
+    }
+  },
+  "next_same_step_cycle": {
+    "evaluated": 169,
+    "by_outcome": {
+      "fail": {
+        "count": 31,
+        "flag_true": 28
+      },
+      "success": {
+        "count": 135,
+        "flag_true": 0
+      },
+      "unstable": {
+        "count": 3,
+        "flag_true": 0
+      }
+    }
+  },
+  "label_update_after_end": {
+    "success": {
+      "n": 140,
+      "min": 0.7998898029327393,
+      "median": 34.43907880783081,
+      "max": 260.71886134147644
+    },
+    "fail": {
+      "n": 31,
+      "min": 0.7243955135345459,
+      "median": 1.6791050434112549,
+      "max": 320127.21009016037
+    },
+    "unstable": {
+      "n": 4,
+      "min": 0.5430481433868408,
+      "median": 1.4365410804748535,
+      "max": 7.322298765182495
+    }
+  },
+  "duration_by_outcome": {
+    "success": {
+      "n": 149,
+      "min": 4.534,
+      "median": 6.674,
+      "max": 14.497
+    },
+    "fail": {
+      "n": 31,
+      "min": 5.257,
+      "median": 7.838,
+      "max": 17.734
+    },
+    "unstable": {
+      "n": 4,
+      "min": 6.65,
+      "median": 11.205,
+      "max": 13.389
+    }
+  }
+}

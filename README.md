@@ -12,6 +12,8 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 ## Recent studies
 
+**[Can a small robot tell that it made a mistake?](briefs/coffee-outcome-review.md)** · December 25, 2026. On 184 published physical SO-101 attempts across 15 coffee runs, two-second joint telemetry improved failure ranking but increased incorrect approvals from 6/31 to 11/31. Simple task/order review caught 18/31 failures in 30 reviews versus 16/31 for telemetry plus task. Raw logs revealed two later label revisions and seven end-event ID ambiguities, all resolved by metadata matching. [Methods and evidence](studies/coffee-outcome-review/).
+
 **[Did the robot finish, or did it just open its gripper?](briefs/completion-audit.md)** · December 25, 2026. In 160 engineered MuJoCo attempts, reopening approved 83/103 failures; pose plus release approved 19/103 and withheld 5/57 successes. A provisional monitor later revoked all 19 before the planned cutoff. Public ManiSkill and Exylos recordings show why geometry, object identity and release quality need separate checks. [Methods and evidence](studies/completion-audit/).
 
 **[How can 87 successes hide 16 changed outcomes?](briefs/benchmark-deadlines.md)** · December 25, 2026. In the Fetch Slide simulation, smaller physics steps changed 16 of 128 outcomes while the score stayed at 87. On 128 new starts, 25 outcomes changed and the score rose from 79 to 102. Five other tasks stayed below our threshold.

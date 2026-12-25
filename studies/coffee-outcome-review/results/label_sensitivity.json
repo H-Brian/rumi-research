@@ -1,0 +1,220 @@
+{
+  "note": "Post-hoc retraining and reevaluation after using two older success labels, not a claim that they are correct. Primary retains publisher merged labels.",
+  "methods": {
+    "step": {
+      "fail_total": 29,
+      "success_total": 151,
+      "eligible_fail": 29,
+      "eligible_success": 151,
+      "unknown_short_or_invalid": 0,
+      "ap_failure": 0.36099772610108244,
+      "roc_auc": 0.724480474994291,
+      "balanced_accuracy_at_0.5": 0.7315597168303265,
+      "at_0.5": {
+        "failure_flagged": 19,
+        "failure_missed": 10,
+        "success_flagged": 29,
+        "success_not_flagged": 122
+      },
+      "selective": {
+        "false_approvals": 5,
+        "correct_approvals": 37,
+        "failure_review": 17,
+        "success_review": 15,
+        "failure_unknown": 7,
+        "success_unknown": 99,
+        "total_known": 74
+      },
+      "unstable_scores": [
+        {
+          "episode_index": 52,
+          "failure_score": 0.5622149219113342
+        },
+        {
+          "episode_index": 124,
+          "failure_score": 0.2864562530326237
+        },
+        {
+          "episode_index": 127,
+          "failure_score": 0.5631565280374528
+        },
+        {
+          "episode_index": 179,
+          "failure_score": 0.8077920199345865
+        }
+      ]
+    },
+    "duration": {
+      "fail_total": 29,
+      "success_total": 151,
+      "eligible_fail": 29,
+      "eligible_success": 151,
+      "unknown_short_or_invalid": 0,
+      "ap_failure": 0.36332892690245044,
+      "roc_auc": 0.6802923041790363,
+      "balanced_accuracy_at_0.5": 0.6301667047271067,
+      "at_0.5": {
+        "failure_flagged": 16,
+        "failure_missed": 13,
+        "success_flagged": 44,
+        "success_not_flagged": 107
+      },
+      "selective": {
+        "false_approvals": 0,
+        "correct_approvals": 10,
+        "failure_review": 2,
+        "success_review": 3,
+        "failure_unknown": 27,
+        "success_unknown": 138,
+        "total_known": 15
+      },
+      "unstable_scores": [
+        {
+          "episode_index": 52,
+          "failure_score": 0.7917912776567999
+        },
+        {
+          "episode_index": 124,
+          "failure_score": 0.7227704961510288
+        },
+        {
+          "episode_index": 127,
+          "failure_score": 0.8402866980951885
+        },
+        {
+          "episode_index": 179,
+          "failure_score": 0.3707239815170886
+        }
+      ]
+    },
+    "step_duration": {
+      "fail_total": 29,
+      "success_total": 151,
+      "eligible_fail": 29,
+      "eligible_success": 151,
+      "unknown_short_or_invalid": 0,
+      "ap_failure": 0.5789779550467514,
+      "roc_auc": 0.7791733272436628,
+      "balanced_accuracy_at_0.5": 0.7587348709751085,
+      "at_0.5": {
+        "failure_flagged": 20,
+        "failure_missed": 9,
+        "success_flagged": 26,
+        "success_not_flagged": 125
+      },
+      "selective": {
+        "false_approvals": 5,
+        "correct_approvals": 53,
+        "failure_review": 9,
+        "success_review": 6,
+        "failure_unknown": 15,
+        "success_unknown": 92,
+        "total_known": 73
+      },
+      "unstable_scores": [
+        {
+          "episode_index": 52,
+          "failure_score": 0.7604230860229103
+        },
+        {
+          "episode_index": 124,
+          "failure_score": 0.45740978034460394
+        },
+        {
+          "episode_index": 127,
+          "failure_score": 0.8221270089032439
+        },
+        {
+          "episode_index": 179,
+          "failure_score": 0.7113458168813708
+        }
+      ]
+    },
+    "motion": {
+      "fail_total": 29,
+      "success_total": 151,
+      "eligible_fail": 29,
+      "eligible_success": 151,
+      "unknown_short_or_invalid": 0,
+      "ap_failure": 0.42360612218016985,
+      "roc_auc": 0.7029002055263759,
+      "balanced_accuracy_at_0.5": 0.6791504909796757,
+      "at_0.5": {
+        "failure_flagged": 15,
+        "failure_missed": 14,
+        "success_flagged": 24,
+        "success_not_flagged": 127
+      },
+      "selective": {
+        "false_approvals": 10,
+        "correct_approvals": 98,
+        "failure_review": 13,
+        "success_review": 8,
+        "failure_unknown": 6,
+        "success_unknown": 45,
+        "total_known": 129
+      },
+      "unstable_scores": [
+        {
+          "episode_index": 52,
+          "failure_score": 0.39610363855703695
+        },
+        {
+          "episode_index": 124,
+          "failure_score": 0.08808864411239095
+        },
+        {
+          "episode_index": 127,
+          "failure_score": 0.017201029132312893
+        },
+        {
+          "episode_index": 179,
+          "failure_score": 0.6766324256294867
+        }
+      ]
+    },
+    "step_motion": {
+      "fail_total": 29,
+      "success_total": 151,
+      "eligible_fail": 29,
+      "eligible_success": 151,
+      "unknown_short_or_invalid": 0,
+      "ap_failure": 0.42017455943646753,
+      "roc_auc": 0.6942224252112354,
+      "balanced_accuracy_at_0.5": 0.6758392327015301,
+      "at_0.5": {
+        "failure_flagged": 15,
+        "failure_missed": 14,
+        "success_flagged": 25,
+        "success_not_flagged": 126
+      },
+      "selective": {
+        "false_approvals": 10,
+        "correct_approvals": 99,
+        "failure_review": 14,
+        "success_review": 8,
+        "failure_unknown": 5,
+        "success_unknown": 44,
+        "total_known": 131
+      },
+      "unstable_scores": [
+        {
+          "episode_index": 52,
+          "failure_score": 0.399241814215117
+        },
+        {
+          "episode_index": 124,
+          "failure_score": 0.09197194727332347
+        },
+        {
+          "episode_index": 127,
+          "failure_score": 0.015553732082636053
+        },
+        {
+          "episode_index": 179,
+          "failure_score": 0.7112491421146032
+        }
+      ]
+    }
+  }
+}
