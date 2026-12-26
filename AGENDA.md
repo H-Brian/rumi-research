@@ -4,6 +4,8 @@
 
 ## Current priorities
 
+**December 26 proposed pilot · [Which test should we run next?](studies/test-selection/PLAN.md)** Compare uniform random, even coverage, a simple physics-informed risk rule and a small adaptive selector at equal test budgets on the archived five-engine placements. Hold out rotated starts, reveal outcomes only after selection, report exact disagreement counts and stop if adaptation does not beat strong controls. This does not identify the correct physical outcome. See [reading notes](READING.md) for the source papers and industry context.
+
 **December 26 update** · [Five simulated arms](studies/arm-transfer/) disagreed about 67 of 128 placements. The first four implementations split on 28. Drake’s contact stiffness alone changed 32 verdicts in a follow-up. The next useful physical test pairs centered and offset starts with a rotated cube, with and without feedback, and scores the settled position independently. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix)
 
 1. **Separate changes in physics from changes in scoring.** Score the same attempts under multiple rules, then hold each rule fixed across engines. Our [128 paired drops](https://github.com/H-Brian/nightbench/tree/main/experiments/bin_checks/) produced seven cross-engine disagreements under one rule and zero under another at 480 Hz. Report tolerances and paired cases before recommending a simulator.

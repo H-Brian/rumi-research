@@ -45,6 +45,12 @@ python workshops/robot-success/audit.py --height 65 --radius 30
 
 One cube landed at floor height but 42 mm off target. Which test caught it? [Try stricter rules in the workshop](workshops/robot-success/) or [share an independent result](REPLICATE.md).
 
+## What we want to help builders decide
+
+- **What should my robot learn from?** Check demonstrations and recording integrity; investigate data selection and corrective examples at matched budgets.
+- **Why did it fail?** Compare competing explanations through measured, reproducible software tests and simulation.
+- **Did it improve?** Compare matched outcomes and failure conditions rather than a single score. Adaptive test selection, recovery coverage and continuous policy regression testing are research directions, not shipped features. [Research agenda](AGENDA.md) · [Reading notes](READING.md).
+
 ## Explore the lab
 
 - [Study index and earlier results](STUDIES.md) and [plain-English research briefs](briefs/)
