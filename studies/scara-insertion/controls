@@ -1,0 +1,8 @@
+240 60 0.8 False [1, 1, 1, 1, np.float64(0.001), np.float64(-0.117), np.float64(135.508), np.float64(0.002), np.float64(-0.001), np.float64(-0.117), np.float64(19.978), np.float64(0.0)]
+240 60 0.8 True [0, 0, 0, 0, np.float64(0.0), np.float64(-320.0), np.float64(19.978), np.float64(0.0), np.float64(0.0), np.float64(-320.0), np.float64(19.978), np.float64(0.0)]
+240 38 0.8 False [1, 1, 1, 0, np.float64(0.032), np.float64(-0.118), np.float64(139.866), np.float64(0.092), np.float64(0.002), np.float64(-0.118), np.float64(139.991), np.float64(0.007)]
+240 60 0 False [0, 0, 0, 0, np.float64(9.497), np.float64(-320.31), np.float64(19.978), np.float64(0.0), np.float64(14.539), np.float64(-320.484), np.float64(19.978), np.float64(0.0)]
+480 60 0.8 False [1, 1, 1, 1, np.float64(0.001), np.float64(-0.058), np.float64(135.508), np.float64(0.001), np.float64(-0.001), np.float64(-0.058), np.float64(19.978), np.float64(0.0)]
+480 60 0.8 True [0, 0, 0, 0, np.float64(0.0), np.float64(-320.0), np.float64(19.978), np.float64(0.0), np.float64(0.0), np.float64(-320.0), np.float64(19.978), np.float64(0.0)]
+480 38 0.8 False [1, 1, 1, 0, np.float64(0.032), np.float64(-0.059), np.float64(139.866), np.float64(0.092), np.float64(0.002), np.float64(-0.059), np.float64(139.991), np.float64(0.007)]
+480 60 0 False [0, 0, 0, 0, np.float64(9.2), np.float64(-320.161), np.float64(19.978), np.float64(0.0), np.float64(14.003), np.float64(-320.3), np.float64(19.978), np.float64(0.0)]

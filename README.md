@@ -16,6 +16,8 @@ Choose an experiment by the decision you need to make, explore paired results on
 
 ## Recent studies
 
+**[Can a robot look lined up and still miss?](studies/scara-insertion/)** · December 26, 2026. In MuJoCo, an articulated arm passed the approach check yet missed 16/16 tight, offset placements after lowering. A scripted 2 mm correction restored 16/16 with known error direction. [Paired data](studies/scara-insertion/results.csv)
+
 **[Does lowering the cube before release improve insertion?](briefs/contact-grasp-insertion.md)** · December 25, 2026. Contact-based, force-limited two-finger rig in Bullet, MuJoCo and Godot/Jolt. All 384 trials lifted and carried; 302 placed. All 192 wide-opening trials succeeded; narrow opening fell from 86/96 centered to 24/96 with 3 mm offset. All 192 lower-first runs met an approach proxy but 48 failed completion. Bullet's high/lower preference reversed with the timestep. Jolt repeat matched all sampled numeric values and final outcomes but not every native contact flag. All 24 controls passed. No articulated or physical robot or contact calibration. [Methods, code and raw data](studies/contact-grasp-insertion/).
 
 **[Can a cube fit through the same hole in three simulators?](briefs/passive-insertion.md)** · December 25, 2026. A passive contact-only test of 64 starts at two physics rates across Bullet, MuJoCo and Godot/Jolt: 384 trials, all six control pairs passed. At 240 Hz 32/38/20 passes, at 480 Hz 21/37/20; Jolt changed two individual verdicts despite unchanged totals. A same-machine rerun matched every sampled trajectory. No robot policy or physical validation. [Methods and evidence](studies/passive-insertion/).
