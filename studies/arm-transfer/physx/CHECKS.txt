@@ -1,0 +1,33 @@
+simulate.py: OK
+PREDICTION.md: OK
+../cases.csv: OK
+../protocol.py: OK
+control 8 lift carry near done 4 4 2 2 approach passed but missed 0
+main 128 lift carry near done 128 128 62 91 approach passed but missed 20
+fixed 48 lift carry near done 48 48 42 20 approach passed but missed 22
+stress 168 lift carry near done 168 168 167 105 approach passed but missed 62
+main 240 lower 0 done 25 of 32
+main 240 lower 1 done 21 of 32
+main 480 lower 0 done 24 of 32
+main 480 lower 1 done 21 of 32
+main 44 mm, lower, offset 0 done 10 of 16
+main 44 mm, lower, offset 3 done 0 of 16
+fixed 1 mm done 0 of 16, gain/loss 0 0
+fixed 2 mm done 10 of 16, gain/loss 10 0
+fixed 3 mm done 10 of 16, gain/loss 10 0
+stress scenario, baseline done, feedback done, gained, lost (seven pairs each)
+clean 3 7 4 0
+friction35 3 7 4 0
+friction15 3 7 4 0
+delay500 3 7 4 0
+delay1000 3 6 3 0
+bias1 3 7 4 0
+bias3 3 2 2 3
+noise1 3 7 4 0
+noise3 3 3 1 1
+loss1 3 7 4 0
+loss3 3 3 0 0
+mixed 3 6 3 0
+Two fresh processes finished all cases. The two outputs matched byte for byte.
+9842af6bdb9a58c91a6901bf66dc72c33fe38e56d426debc4b782ff93d69c79f  out.csv
+9842af6bdb9a58c91a6901bf66dc72c33fe38e56d426debc4b782ff93d69c79f  repeat.csv

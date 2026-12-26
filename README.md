@@ -8,6 +8,22 @@ We test the recordings that train affordable robots and the rules that decide wh
 
 *MuJoCo replay. A 40 mm cube meets a 44 mm opening. The arm aims 3 mm off center. [Change the release strategy](https://rumirobotics.com/research/briefs/scara-insertion/) or [render the recorded cases](studies/scara-insertion/REPLAY.md).*
 
+**[Do five simulators agree?](https://rumirobotics.com/research/cross-simulator/)** Every arm lifted and carried the cube in every case. The five implementations disagreed on 67 of 128 final placements. With a clean position reading all five placed 7/7. A 3 mm sensor bias dropped four to 2/7. [Inspect the matched trials](https://rumirobotics.com/research/cross-simulator/#compare) · [Reproduce the comparison](studies/arm-transfer/)
+
+## Cross-simulator evidence matrix
+
+| Experiment | MuJoCo | Bullet | Jolt | PhysX | Drake | Hardware |
+|---|---:|---:|---:|---:|---:|---:|
+| [Passive insertion](studies/passive-insertion/) | 128 | 128 | 128 | — | — | — |
+| [Two-finger grasp](studies/contact-grasp-insertion/) | 128 | 128 | 128 | — | — | — |
+| [Articulated arm](studies/arm-transfer/) | 128 | 128 | 128 | 128 | 128 | — |
+| [Known correction](https://rumirobotics.com/research/cross-simulator/#repair) | 48 | 48 | 48 | 48 | 48 | — |
+| [Feedback and stress tests](https://rumirobotics.com/research/cross-simulator/#feedback) | 168 | 168 | 168 | 168 | 168 | — |
+| [Rotation follow-up](studies/arm-transfer/extra.csv) | 32 | 32 | 32 | 32 | 32 | — |
+| [Shoulder play follow-up](studies/arm-transfer/followup.py) | 42 | 42 | 42 | 42 | 42 | — |
+
+Cells count scored rows. Dashes mark untested combinations. Paired tests include both settings and reuse some baselines. The earlier studies used Jolt through Godot. The arm study uses native Jolt and runs PhysX through SAPIEN. Each of the five arm configurations passed eight controls.
+
 ## Five questions you can test
 
 | Question and demonstration | What we observed | Evidence and code |

@@ -4,6 +4,8 @@
 
 ## Current priorities
 
+**December 26 update** · [Five simulated arms](studies/arm-transfer/) disagreed about 67 of 128 placements. The first four implementations split on 28. Drake’s contact stiffness alone changed 32 verdicts in a follow-up. The next useful physical test pairs centered and offset starts with a rotated cube, with and without feedback, and scores the settled position independently. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix)
+
 1. **Separate changes in physics from changes in scoring.** Score the same attempts under multiple rules, then hold each rule fixed across engines. Our [128 paired drops](https://github.com/H-Brian/nightbench/tree/main/experiments/bin_checks/) produced seven cross-engine disagreements under one rule and zero under another at 480 Hz. Report tolerances and paired cases before recommending a simulator.
    **December 25 update.** Our [six-task audit](studies/benchmark-deadlines/) found that smaller MuJoCo steps changed which attempts succeeded in Fetch Slide. Comparing 2 ms with 0.5 ms changed 16/128 outcomes and then 25/128 on new starts. No task met the timing rule. Record gained and lost successes separately, along with the control interval and scoring time. Close this screen. Require a second independently trained Slide controller before generalizing and physical measurements before recommending a setting.
 2. **Test a builder’s success detector.** Next, freeze a public LeRobot checkpoint, camera mapping, threshold and sampling rate. Use continuous recordings with independently verified successes, failed pickups, hovering and near misses. Check observation alignment and training overlap first. If evidence is ambiguous, mark it unresolved and publish the gap.

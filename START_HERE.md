@@ -4,6 +4,7 @@ Rumi Robotics is independent, software-first research for affordable robots. [Ni
 ## Pick a decision
 | Decision | Practical starting point | Evidence and limitation |
 |---|---|---|
+| Will a correction survive a change of simulator? | [Compare five engines](https://rumirobotics.com/research/cross-simulator/) or run `python studies/arm-transfer/analyze.py` and `python studies/arm-transfer/check.py` from the root. | The five implementations split on 67 of 128 placements. Both commands use saved simulation outputs and the Python standard library. |
 | Can I trust the pictures in my demonstrations? | [Nightbench Inspect demo](https://github.com/H-Brian/nightbench#run-nightbench-inspect) and [camera-read reproduction](https://github.com/H-Brian/nightbench/tree/main/experiments/camera_reads/) | Synthetic demo and public recording reads; not proof of task success. |
 | Did the robot really release the object? | [Completion audit](studies/completion-audit/) and [marker placement check](studies/marker-placement-check/) | Engineered simulation; independent simulator state, not physical validation. |
 | Does a new camera calibration generalize? | [Fixture calibration](studies/fixture-calibration/) | Archived and fresh paired simulation paths; improvement did not generalize consistently. |

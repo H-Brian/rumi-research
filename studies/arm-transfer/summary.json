@@ -1,0 +1,766 @@
+{
+  "mj": {
+    "lift": 128,
+    "carry": 128,
+    "near": 64,
+    "falseNear": 16,
+    "done": 109,
+    "wide": 64,
+    "high": 61,
+    "low": 48,
+    "center": 16,
+    "off": 0,
+    "highOff": 13,
+    "fixed": [
+      15,
+      16,
+      16
+    ],
+    "fixedYaw": [
+      8,
+      8
+    ],
+    "stepChanges": 3,
+    "stress": {
+      "clean": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "friction35": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "friction15": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "delay500": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "delay1000": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "bias1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "bias3": {
+        "n": 7,
+        "off": 3,
+        "on": 2,
+        "rescued": 2,
+        "lost": 3
+      },
+      "noise1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "noise3": {
+        "n": 7,
+        "off": 3,
+        "on": 3,
+        "rescued": 1,
+        "lost": 1
+      },
+      "loss1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "loss3": {
+        "n": 7,
+        "off": 3,
+        "on": 3,
+        "rescued": 0,
+        "lost": 0
+      },
+      "mixed": {
+        "n": 7,
+        "off": 3,
+        "on": 6,
+        "rescued": 3,
+        "lost": 0
+      }
+    },
+    "yaw": [
+      {
+        "n": 8,
+        "off": 0,
+        "on": 8,
+        "rescued": 8,
+        "lost": 0
+      },
+      {
+        "n": 8,
+        "off": 0,
+        "on": 8,
+        "rescued": 8,
+        "lost": 0
+      }
+    ],
+    "play": [
+      {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      {
+        "n": 7,
+        "off": 0,
+        "on": 2,
+        "rescued": 2,
+        "lost": 0
+      }
+    ]
+  },
+  "bullet": {
+    "lift": 128,
+    "carry": 128,
+    "near": 64,
+    "falseNear": 24,
+    "done": 93,
+    "wide": 64,
+    "high": 53,
+    "low": 40,
+    "center": 8,
+    "off": 0,
+    "highOff": 9,
+    "fixed": [
+      8,
+      8,
+      8
+    ],
+    "fixedYaw": [
+      8,
+      0
+    ],
+    "stepChanges": 5,
+    "stress": {
+      "clean": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "friction35": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "friction15": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "delay500": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "delay1000": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "bias1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "bias3": {
+        "n": 7,
+        "off": 3,
+        "on": 2,
+        "rescued": 2,
+        "lost": 3
+      },
+      "noise1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "noise3": {
+        "n": 7,
+        "off": 3,
+        "on": 3,
+        "rescued": 1,
+        "lost": 1
+      },
+      "loss1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "loss3": {
+        "n": 7,
+        "off": 3,
+        "on": 3,
+        "rescued": 0,
+        "lost": 0
+      },
+      "mixed": {
+        "n": 7,
+        "off": 3,
+        "on": 6,
+        "rescued": 3,
+        "lost": 0
+      }
+    },
+    "yaw": [
+      {
+        "n": 8,
+        "off": 0,
+        "on": 8,
+        "rescued": 8,
+        "lost": 0
+      },
+      {
+        "n": 8,
+        "off": 0,
+        "on": 0,
+        "rescued": 0,
+        "lost": 0
+      }
+    ],
+    "play": [
+      {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      {
+        "n": 7,
+        "off": 0,
+        "on": 3,
+        "rescued": 3,
+        "lost": 0
+      }
+    ]
+  },
+  "jolt": {
+    "lift": 128,
+    "carry": 128,
+    "near": 64,
+    "falseNear": 20,
+    "done": 98,
+    "wide": 64,
+    "high": 54,
+    "low": 44,
+    "center": 12,
+    "off": 0,
+    "highOff": 10,
+    "fixed": [
+      12,
+      12,
+      12
+    ],
+    "fixedYaw": [
+      8,
+      4
+    ],
+    "stepChanges": 4,
+    "stress": {
+      "clean": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "friction35": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "friction15": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "delay500": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "delay1000": {
+        "n": 7,
+        "off": 3,
+        "on": 6,
+        "rescued": 3,
+        "lost": 0
+      },
+      "bias1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "bias3": {
+        "n": 7,
+        "off": 3,
+        "on": 2,
+        "rescued": 2,
+        "lost": 3
+      },
+      "noise1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "noise3": {
+        "n": 7,
+        "off": 3,
+        "on": 3,
+        "rescued": 1,
+        "lost": 1
+      },
+      "loss1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "loss3": {
+        "n": 7,
+        "off": 3,
+        "on": 3,
+        "rescued": 0,
+        "lost": 0
+      },
+      "mixed": {
+        "n": 7,
+        "off": 3,
+        "on": 6,
+        "rescued": 3,
+        "lost": 0
+      }
+    },
+    "yaw": [
+      {
+        "n": 8,
+        "off": 0,
+        "on": 8,
+        "rescued": 8,
+        "lost": 0
+      },
+      {
+        "n": 8,
+        "off": 0,
+        "on": 4,
+        "rescued": 4,
+        "lost": 0
+      }
+    ],
+    "play": [
+      {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      {
+        "n": 7,
+        "off": 0,
+        "on": 2,
+        "rescued": 2,
+        "lost": 0
+      }
+    ]
+  },
+  "physx": {
+    "lift": 128,
+    "carry": 128,
+    "near": 62,
+    "falseNear": 20,
+    "done": 91,
+    "wide": 64,
+    "high": 49,
+    "low": 42,
+    "center": 10,
+    "off": 0,
+    "highOff": 5,
+    "fixed": [
+      0,
+      10,
+      10
+    ],
+    "fixedYaw": [
+      8,
+      2
+    ],
+    "stepChanges": 3,
+    "stress": {
+      "clean": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "friction35": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "friction15": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "delay500": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "delay1000": {
+        "n": 7,
+        "off": 3,
+        "on": 6,
+        "rescued": 3,
+        "lost": 0
+      },
+      "bias1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "bias3": {
+        "n": 7,
+        "off": 3,
+        "on": 2,
+        "rescued": 2,
+        "lost": 3
+      },
+      "noise1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "noise3": {
+        "n": 7,
+        "off": 3,
+        "on": 3,
+        "rescued": 1,
+        "lost": 1
+      },
+      "loss1": {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      "loss3": {
+        "n": 7,
+        "off": 3,
+        "on": 3,
+        "rescued": 0,
+        "lost": 0
+      },
+      "mixed": {
+        "n": 7,
+        "off": 3,
+        "on": 6,
+        "rescued": 3,
+        "lost": 0
+      }
+    },
+    "yaw": [
+      {
+        "n": 8,
+        "off": 0,
+        "on": 8,
+        "rescued": 8,
+        "lost": 0
+      },
+      {
+        "n": 8,
+        "off": 0,
+        "on": 2,
+        "rescued": 2,
+        "lost": 0
+      }
+    ],
+    "play": [
+      {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      {
+        "n": 7,
+        "off": 3,
+        "on": 7,
+        "rescued": 4,
+        "lost": 0
+      },
+      {
+        "n": 7,
+        "off": 0,
+        "on": 2,
+        "rescued": 2,
+        "lost": 0
+      }
+    ]
+  },
+  "drake": {
+    "lift": 128,
+    "carry": 128,
+    "near": 64,
+    "falseNear": 17,
+    "done": 85,
+    "wide": 43,
+    "high": 38,
+    "low": 47,
+    "center": 11,
+    "off": 13,
+    "highOff": 9,
+    "fixed": [
+      14,
+      10,
+      10
+    ],
+    "fixedYaw": [
+      6,
+      4
+    ],
+    "stepChanges": 31,
+    "stress": {
+      "clean": {
+        "n": 7,
+        "off": 6,
+        "on": 7,
+        "rescued": 1,
+        "lost": 0
+      },
+      "friction35": {
+        "n": 7,
+        "off": 4,
+        "on": 0,
+        "rescued": 0,
+        "lost": 4
+      },
+      "friction15": {
+        "n": 7,
+        "off": 6,
+        "on": 7,
+        "rescued": 1,
+        "lost": 0
+      },
+      "delay500": {
+        "n": 7,
+        "off": 6,
+        "on": 7,
+        "rescued": 1,
+        "lost": 0
+      },
+      "delay1000": {
+        "n": 7,
+        "off": 6,
+        "on": 6,
+        "rescued": 1,
+        "lost": 1
+      },
+      "bias1": {
+        "n": 7,
+        "off": 6,
+        "on": 6,
+        "rescued": 0,
+        "lost": 0
+      },
+      "bias3": {
+        "n": 7,
+        "off": 6,
+        "on": 7,
+        "rescued": 1,
+        "lost": 0
+      },
+      "noise1": {
+        "n": 7,
+        "off": 6,
+        "on": 7,
+        "rescued": 1,
+        "lost": 0
+      },
+      "noise3": {
+        "n": 7,
+        "off": 6,
+        "on": 6,
+        "rescued": 0,
+        "lost": 0
+      },
+      "loss1": {
+        "n": 7,
+        "off": 6,
+        "on": 6,
+        "rescued": 0,
+        "lost": 0
+      },
+      "loss3": {
+        "n": 7,
+        "off": 6,
+        "on": 6,
+        "rescued": 0,
+        "lost": 0
+      },
+      "mixed": {
+        "n": 7,
+        "off": 4,
+        "on": 1,
+        "rescued": 0,
+        "lost": 3
+      }
+    },
+    "yaw": [
+      {
+        "n": 8,
+        "off": 8,
+        "on": 6,
+        "rescued": 0,
+        "lost": 2
+      },
+      {
+        "n": 8,
+        "off": 5,
+        "on": 3,
+        "rescued": 1,
+        "lost": 3
+      }
+    ],
+    "play": [
+      {
+        "n": 7,
+        "off": 6,
+        "on": 7,
+        "rescued": 1,
+        "lost": 0
+      },
+      {
+        "n": 7,
+        "off": 7,
+        "on": 6,
+        "rescued": 0,
+        "lost": 1
+      },
+      {
+        "n": 7,
+        "off": 5,
+        "on": 6,
+        "rescued": 1,
+        "lost": 0
+      }
+    ]
+  },
+  "mainVotes": [
+    4,
+    19,
+    6,
+    8,
+    34,
+    57
+  ],
+  "fixedVotes": [
+    0,
+    5,
+    11,
+    6,
+    14,
+    12
+  ],
+  "stressVotes": [
+    1,
+    61,
+    0,
+    1,
+    33,
+    72
+  ]
+}

@@ -4,6 +4,7 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+- [Do five simulators agree on the same 128 placements?](https://rumirobotics.com/research/cross-simulator/) Compare individual trials, change the feedback conditions or [reproduce the analysis](../studies/arm-transfer/).
 - [Can a cube fit through the same hole in three simulators?](passive-insertion.md) — matched passive contact tests across three engines and two time steps.
 
 - [Can a robot look lined up and still miss?](../studies/scara-insertion/) — 128 simulated SCARA attempts and a scripted correction test.

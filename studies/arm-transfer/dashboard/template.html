@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b0f">
+<title>Do five robot simulators agree? · Rumi Robotics</title>
+<meta name="description" content="Compare 128 matched pickups and placements across MuJoCo, Bullet, Jolt, PhysX and Drake. See how a robot correction can fail when a sensor is off by 3 mm.">
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:20px;color-scheme:dark}body{margin:0;background:#080b0f;color:#f7f7f8;font:17px/1.55 system-ui,-apple-system,sans-serif;--mint:#84e1c5;--orange:#ff915c;--muted:#bcc6cd;--edge:#323940}
+a{color:var(--orange);text-underline-offset:.24em;text-decoration-thickness:1px}a:hover{color:#fff}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+header,footer,main{width:min(1140px,90vw);margin:auto}header,footer,nav,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.4rem}header,footer{justify-content:space-between;padding:24px 0}header{border-bottom:1px solid var(--edge)}header a,footer a{text-decoration:none;color:#dee7ed;font-size:.94rem}header .brand{font-size:1.38rem;color:#fff;font-weight:670;letter-spacing:-.045em;display:flex;gap:8px;align-items:center}
+main>section{padding:clamp(42px,5vw,76px) 0;border-bottom:1px solid var(--edge)}h1,h2,h3{letter-spacing:-.046em;line-height:1.12;font-weight:610;margin:0 0 1rem;text-wrap:balance}h1{font-size:clamp(2.6rem,5.2vw,4.9rem);line-height:1.01}h2{font-size:clamp(2rem,3.65vw,3.5rem)}h3{font-size:1.48rem;margin-top:1.6rem}p{max-width:74ch;margin:.8rem 0;color:var(--muted)}strong,b{color:#fff}
+.intro,.split{display:grid;grid-template-columns:1.04fr .96fr;gap:5%;align-items:center}.intro>* ,.split>*{min-width:0}.intro p{font-size:clamp(1.04rem,1.5vw,1.27rem)}.kicker, .intro .kicker{font:600 .78rem/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--mint);margin:0 0 16px}.intro a{display:inline-block;margin-top:12px}
+figure{margin:0}figure img{display:block;width:100%;border-radius:10px;background:#121c24}figcaption,.small,small{font-size:.9rem;color:#adb9c3;line-height:1.55}figcaption{margin-top:10px}
+.orange{color:var(--orange)}.yes{color:var(--mint)}.no{color:#ffac86}.label{color:#e1e6ed;font-weight:540}
+select,button{font:inherit;color:#f6f7fb;border:1px solid #475460;background:#131a20;border-radius:7px;padding:10px 13px;cursor:pointer;max-width:100%}select{display:block;margin-top:5px}button:hover,select:hover{border-color:#fff}.choices{display:flex;align-items:flex-end;flex-wrap:wrap;gap:14px;margin:24px 0 18px}.choices label{font-size:.9rem;color:var(--muted)}.choices select{color:white;width:100%;min-width:112px}button[aria-pressed=true],.pill{color:var(--orange);border-color:#e08258;background:#211612}button[disabled]{opacity:.45;cursor:default}
+.panel{background:#10161d;border:1px solid #2e363f;border-radius:14px;padding:clamp(15px,2.5vw,32px);margin:24px 0}.panel h3{margin-top:0}.panel p:first-child{margin-top:0}.bar{display:grid;grid-template-columns:90px 1fr 83px;gap:15px;align-items:center;margin:14px 0;font-variant-numeric:tabular-nums}.bar span:last-child{text-align:right}.track{height:13px;border-radius:3px;background:#34404b}.track i{display:block;height:100%;background:var(--mint);border-radius:3px}
+.tablebox{overflow-x:auto;margin:1rem 0;max-width:100%}table{border-collapse:separate;border-spacing:0;width:100%;text-align:right;line-height:1.42;font-size:1rem;font-variant-numeric:tabular-nums}td,th{padding:13px 11px;border-bottom:1px solid var(--edge);white-space:nowrap}th{font-weight:620}thead th{font-size:.87rem;letter-spacing:.015em;color:#b8c5ce;vertical-align:bottom}th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:#080b0f;padding-left:0;z-index:1}.panel th:first-child{background:#10161d}.matrix td{font-weight:540;color:#c8f5e6;background:#11221f}.matrix th:first-child{white-space:normal;min-width:156px;max-width:230px}.matrix .empty{color:#9ba6ad;background:#13191e;font-size:.88rem}.matrix td,.matrix th{border-bottom:3px solid #080b0f;padding:12px 14px}.matrix th:first-child{padding-left:0}.matrix td+td{border-left:3px solid #080b0f}
+details{margin:18px 0}summary{color:var(--mint);cursor:pointer}summary:focus-visible{outline:2px solid var(--mint)}
+#case-label{font-variant-numeric:tabular-nums}.caseButtons{gap:.5rem}.caseButtons button{padding:6px 13px}.heat{display:grid;grid-template-columns:repeat(16,1fr);gap:5px;margin:18px 0}.heat button{padding:.44em 0;border:1px solid #364553;font:600 14px/1.2 ui-monospace,monospace;border-radius:5px}.heat .all{background:#194639;color:#a2f8d8}.heat .some{background:#4a2e20;color:#ffc69e}.heat button[aria-pressed=true]{outline:2px solid white;outline-offset:1px}.heat button:hover{border-color:white}.heat .none{background:#27323e;color:#b9c9d8}
+.small a,footer a{color:var(--orange)}.pairtoggle{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.pairtoggle button{font-size:.94rem}.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.88rem;color:#c1cbd4}.legend span:before{content:"";display:inline-block;width:11px;height:11px;margin-right:7px;background:#26323d;border-radius:2px}.legend span:first-child:before{background:#258970}.legend span:nth-child(2):before{background:#be7445}.numbers{font-size:clamp(1.1rem,2vw,1.5rem);letter-spacing:-.015em}.smallview{display:none}
+@media(max-width:850px){.intro,.split{grid-template-columns:1fr;gap:26px}.intro figure{max-width:610px}.choices{gap:10px}.heat{grid-template-columns:repeat(8,1fr)}.smallview{display:block}nav{gap:8px 14px}header a{font-size:.84rem}main{width:92vw}.bar{grid-template-columns:76px 1fr 70px;gap:8px;font-size:.91rem}header{padding:18px 0}.matrix th:first-child{min-width:115px;font-size:.86rem}.matrix td,.matrix th,td,th{font-size:.9rem;padding:10px 9px}.matrix{min-width:678px}.tablebox{scrollbar-width:thin}.panel{padding:13px}select,button{font-size:16px}.choices label{flex:1 1 38%}.choices select{min-width:0;padding:9px 5px}h1{max-width:15ch}#condition{min-width:0;width:100%}}
+@media(max-width:600px){.matrix th:first-child{width:130px;max-width:130px;min-width:130px;overflow-wrap:anywhere;padding-right:8px}.matrix{min-width:0}.matrix td,.matrix th{padding-inline:6px}}
+@media print{body{background:#fff;color:#000;--edge:#777;--muted:#222;--mint:#174638;--orange:#783500}nav,.heat,.caseButtons,button{display:none}.matrix td,.matrix th,th,td{white-space:normal;color:#111!important;font-size:9pt!important;padding:4px!important}*{background:white!important;color:#111!important}section{break-inside:avoid}.tablebox{overflow:visible}}
+</style></head>
+<body>
+<header><a class="brand" href="https://rumirobotics.com/">LOGO_HERE Rumi Robotics</a><nav><a href="#matrix">Evidence matrix</a><a href="#compare">Trials</a><a href="#feedback">Feedback</a><a href="#methods">Methods</a><a href="https://rumirobotics.com/workshop/">Workshop ↗</a></nav></header>
+<main>
+<section class="intro"><div><p class="kicker">Simulation study / 26 December 2026</p><h1>Do five robot simulators agree<span class="orange">?</span></h1><p>We gave five simulated arms the same 128 placement tests. All five picked up and carried the cube every time. They disagreed about the finish in <strong>67 of 128 cases.</strong></p><a href="#compare">Find a split decision ↓</a></div>
+<figure><img src="CUBE_HERE" alt="MuJoCo rendering of an orange cube gripped above a narrow square opening"><figcaption>MuJoCo, just before release. A 40 mm cube has 2 mm to spare on each side of a 44 mm opening when it is square to the rim. <a href="https://rumirobotics.com/research/briefs/scara-insertion/">Play the replay ↗</a></figcaption></figure></section>
+<section id="matrix"><p class="kicker">01 / Coverage</p><h2>Cross-simulator evidence matrix</h2>
+<p>Each number is the count of scored rows for that engine and test. A dash means we haven’t run that combination. All five current configurations passed eight controls before scoring.</p>
+<p class="small smallview">Scroll the table sideways to see all five engines and the hardware column.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Study coverage by engine"><table class="matrix"><thead><tr><th>Test</th><th>MuJoCo</th><th>Bullet</th><th>Jolt</th><th>PhysX</th><th>Drake</th><th>Hardware</th></tr></thead><tbody>MATRIX_HERE</tbody></table></div>
+<p class="small">Earlier studies used Jolt through Godot. This arm study uses native Jolt. PhysX runs through SAPIEN. Paired tests count the attempts with and without correction. Some baseline settings recur across tests. No physical trials.</p>
+<p><a href="#feedback">Compare sensor conditions</a> &nbsp; <a href="REPO_HERE">Browse the source files ↗</a></p>
+</section>
+<section id="compare"><p class="kicker">02 / Matched placements</p><h2>Which attempts split the simulators?</h2>
+<p>In 57 cases every engine placed the cube. In four, every engine missed. MuJoCo, Bullet, Jolt and PhysX disagreed on 28 cases. Adding Drake brought that count to 67. Completion requires a released cube that settles below the plate and near the target.</p>
+<div class="choices" id="filters">
+<label>Opening<select id="width"><option value="">Both</option><option value="44">44 mm</option><option value="60">60 mm</option></select></label>
+<label>Release<select id="lower"><option value="">Both</option><option value="0">High</option><option value="1">Lower first</option></select></label>
+<label>Aiming error<select id="offset"><option value="">Both</option><option value="0">Centered</option><option value="3">3 mm</option></select></label>
+<label>Start angle<select id="yaw"><option value="">Both</option><option value="0">0°</option><option value="15">15°</option></select></label>
+<label>Steps per second<select id="hz"><option value="">Both</option><option>240</option><option>480</option></select></label>
+<label>Friction<select id="mu"><option value="">Both</option><option>0.35</option><option>0.8</option></select></label>
+<button id="reset">Reset</button></div>
+<div class="flex"><button id="tight" class="pill">Try the 3 mm miss</button><button id="wide">Try the wider opening</button></div>
+<div class="panel"><h3>Completed placements</h3><div id="bars"></div><p class="numbers" id="agreement" aria-live="polite"></p></div>
+<h3>Select a trial</h3><p>Each number shows how many engines completed that trial. Choose a number to see where each cube landed. Trial IDs match the downloadable data.</p>
+<div class="legend"><span>All five placed</span><span>Split decision</span><span>All missed</span></div><div id="heat" class="heat"></div>
+<div class="panel"><div class="flex caseButtons"><button id="prev" aria-label="Previous trial">←</button><b id="case-title"></b><button id="next" aria-label="Next trial">→</button><button id="split">Next split decision</button></div>
+<p id="case-label"></p><div id="detail" class="tablebox" tabindex="0" role="region" aria-label="Per engine trial measurements"></div>
+<p class="small">Heights measure the cube’s center above the floor. Distance measures horizontal error. The approach check comes before release. A high drop can succeed without passing it.</p></div>
+<button id="save">Download selected trials (CSV)</button>
+</section>
+<section id="repair"><p class="kicker">03 / Known correction</p><h2>Does a 2 mm adjustment fix the miss?</h2>
+<p>We told the controller which way to move. In the 16 tight, lowered cases with a 3 mm aiming error, MuJoCo went from 0 to 16 successes. Drake went from 13 to 10. These results come from different contact models and controllers.</p>
+<div class="choices"><label>Known correction<select id="fixed"><option value="1">1 mm</option><option value="2" selected>2 mm</option><option value="3">3 mm</option></select></label><label>Starting angle<select id="fixedYaw"><option value="">Both angles</option><option value="0">0°</option><option value="15">15°</option></select></label></div>
+<div class="tablebox" id="fixedTable" tabindex="0" role="region" aria-label="Known correction results"></div>
+<p class="small">A rescue changes a miss to a placement. A new miss changes a placement to a failure. Compare those columns to see changes that cancel out in the totals.</p></section>
+<section id="feedback"><p class="kicker">04 / Automatic correction</p><h2>What if the arm has to find the error?</h2>
+<p>Once during each attempt the controller reads the cube’s lateral position relative to the opening. It can move up to 4 mm in either direction before release. The correction rule gets a single simulated measurement. It never sees the commanded offset or the outcome.</p>
+<div class="pairtoggle"><button data-key="clean">Clean reading</button><button data-key="bias3">3 mm sensor bias</button><button data-key="yaw15">15° rotation</button><button data-key="play50">Shoulder play</button></div>
+<label for="condition">Test condition</label><select id="condition">OPTIONS_HERE</select>
+<div class="panel"><h3 id="condition-title"></h3><p id="explain"></p><div class="tablebox" id="stressTable" tabindex="0" role="region" aria-label="Placement before and after feedback"></div><p class="small" id="condition-note"></p></div>
+<div class="flex"><label>Inspect a matched pair<select id="pair"></select></label></div>
+<div id="pairs" class="tablebox" tabindex="0" role="region" aria-label="Simulated measurements and corrections"></div>
+<p class="small">The correction column shows the amount subtracted from the X target after any travel loss. A negative value moves the target right. The uncorrected run ignores the reading. The wrist never adjusts for rotation.</p>
+<p><strong>What changed?</strong> The clean test finished seven of seven in each engine. With a +3 mm calibration error, four engines dropped to two of seven. In those four, feedback rescued two failures but introduced three new ones. Drake still finished seven. A single clean test would have hidden that difference.</p></section>
+<section id="methods"><p class="kicker">05 / Reproduction</p><h2>What these results can tell you</h2>
+<p>For a builder, the most useful hardware test is a case where the engines disagree. Start with a centered cube, try a known 3 mm offset, then repeat with a 15° rotation. Measure the settled position independently from the sensor used to steer.</p>
+<details open><summary>What did we hold constant?</summary>
+<p>The nominal SCARA arm has two 280 mm links, a rotating wrist, a vertical slide and two jaws. The cube weighs 50 g. Tests last 7.5 seconds. We checked the cube 20 times per second and scored lift, carry, approach and final placement separately. The last six samples must show a slow, released cube below 65 mm and within 30 mm of the target.</p>
+<p>All arms use the same nominal paths. Native motors, friction rules, inertia approximations, contact solvers and geometry details vary. The counts compare implementations. They cannot tell us which engine best predicts a real robot.</p></details>
+<details><summary>How sensitive was Drake to its settings?</summary>
+<p>Drake used a compliant hydroelastic contact model for the cube and SAP dynamics. It changed 31 of 64 final verdicts when we doubled the physics rate. The other engines changed three to five. That tells us the setup matters. It does not isolate a cause.</p>
+<p>SENSITIVITY_HERE</p></details>
+<details><summary>How much evidence is there for recovery?</summary>
+<p>The seven clean tests use one starting angle, one pickup position and one physics rate. Each noise level uses one fixed draw per offset. The 12 conditions deliberately reuse baseline runs. The later angle and shoulder-play checks were exploratory. Shoulder play models command history with a dead band, without physical gears. The controller acts once before release. It cannot pick up a dropped cube or verify by vision.</p></details>
+<p><a href="REPO_HERE">Code, plan and results ↗</a> &nbsp; <a href="https://rumirobotics.com/workshop/">Try the workshop ↗</a></p>
+<button id="download">Download both grids (CSV)</button>
+</section>
+</main><footer><a href="https://rumirobotics.com/">Rumi Robotics</a><a href="https://github.com/H-Brian/rumi-research">Research on GitHub ↗</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const raw=DATA_HERE;
+JS_HERE
+</script></body></html>
