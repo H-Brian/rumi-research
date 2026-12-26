@@ -1,0 +1,17 @@
+# Try to change a result
+
+Choose one question. Work in a fresh checkout and record the commit with `git rev-parse HEAD`. Start with the linked study's dependencies. Some commands recount saved data while others rerun a simulator.
+
+| Question | Where to start | First check |
+|---|---|---|
+| Does an aligned approach guarantee insertion? | [SCARA](studies/scara-insertion/) | Run `python verify.py` on the CSVs. For a new simulation, follow the study instructions. |
+| Could a clock guess success? | [ArmnetBench](studies/robot-judge-audit/) | Run `python verify_results.py` in the study directory. Compare the two-task subset with all eight tasks. |
+| Which image goes with a command? | [Nightbench video boundary](https://github.com/H-Brian/nightbench/tree/main/experiments/video_boundary) | Run `python recount.py` there. Separate the forced drop from the public metadata screen. |
+| Does an open gripper prove success? | [Shelf experiment](studies/completion-audit/physics/) | Install the study requirements and run `python checks.py` there. |
+| Does changing the time step affect release strategy? | [Three engines](studies/contact-grasp-insertion/) | Extract the trajectory archives as documented before running `python analyze.py`. |
+
+## Share a result
+
+[Open a GitHub issue](https://github.com/H-Brian/rumi-research/issues/new) with the study name, code revision, OS, package versions, exact command, input revision, expected count and observed count. Describe what changed. Include the smallest shareable example and any skipped checks. Keep private recordings, identifying details, credentials and machine paths out of the issue.
+
+Use **recount** for existing rows, **rerun** for new execution of the same code, or **independent implementation** for a separate method. Say whether the evidence came from simulation, public recordings or physical hardware. A result on a second simulation engine does not establish hardware performance. A mismatch is as useful as a match.
