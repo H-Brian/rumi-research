@@ -16,6 +16,8 @@ Choose an experiment by the decision you need to make, explore paired results on
 
 ## Recent studies
 
+**[Which test should we run next?](studies/test-selection/)** · December 26, 2026. On 64 held-out rotated starts, adaptive selection tied a physics-informed control at 13 of 40 disagreements in 20 tests. It passed the promotion gate only in the four-engine sensitivity analysis (9 of 22 versus 7). Archived replay, not new simulator runs. [Frozen plan](studies/test-selection/PLAN.md)
+
 **[Does a placement fix work across five simulators?](studies/arm-transfer/)** · December 26, 2026. All five implementations lifted and carried the cube 128 times. They split on 67 final placements. A known 2 mm shift helped in four implementations and lost more placements than it saved in Drake. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix) · [Feedback, bias and play](https://rumirobotics.com/research/cross-simulator/#feedback)
 
 **[Can a robot look lined up and still miss?](studies/scara-insertion/)** · December 26, 2026. In MuJoCo, an articulated arm passed the approach check yet missed 16/16 tight, offset placements after lowering. A scripted 2 mm correction restored 16/16 with known error direction. [Paired data](studies/scara-insertion/results.csv)

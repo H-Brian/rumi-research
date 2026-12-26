@@ -1,0 +1,58 @@
+[
+  {
+    "path": "studies/arm-transfer/SHA256SUMS",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "38a08f4d9b216462a4d27146892c330d77508865",
+    "size": 5086,
+    "url": "https://api.github.com/repos/H-Brian/rumi-research/git/blobs/38a08f4d9b216462a4d27146892c330d77508865"
+  },
+  {
+    "path": "studies/arm-transfer/bullet/out.csv",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "745f768e92bb86d12761addbc04ede4a64ebd588",
+    "size": 27581,
+    "url": "https://api.github.com/repos/H-Brian/rumi-research/git/blobs/745f768e92bb86d12761addbc04ede4a64ebd588"
+  },
+  {
+    "path": "studies/arm-transfer/cases.csv",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "86eb2f7eab344198753d02c644d79b7eef05a1ee",
+    "size": 19108,
+    "url": "https://api.github.com/repos/H-Brian/rumi-research/git/blobs/86eb2f7eab344198753d02c644d79b7eef05a1ee"
+  },
+  {
+    "path": "studies/arm-transfer/drake/out.csv",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "49ed742fcbfacc254a4cbdbaa9c688ed812c15e2",
+    "size": 26370,
+    "url": "https://api.github.com/repos/H-Brian/rumi-research/git/blobs/49ed742fcbfacc254a4cbdbaa9c688ed812c15e2"
+  },
+  {
+    "path": "studies/arm-transfer/jolt/out.csv",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "7830292514ab1a5e6464a26f622e17e8aa876ffc",
+    "size": 29569,
+    "url": "https://api.github.com/repos/H-Brian/rumi-research/git/blobs/7830292514ab1a5e6464a26f622e17e8aa876ffc"
+  },
+  {
+    "path": "studies/arm-transfer/mj/out.csv",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "bf4ba9235001d1b78ff9062cf64020e95b5f11e5",
+    "size": 26891,
+    "url": "https://api.github.com/repos/H-Brian/rumi-research/git/blobs/bf4ba9235001d1b78ff9062cf64020e95b5f11e5"
+  },
+  {
+    "path": "studies/arm-transfer/physx/out.csv",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "f249b2302f8bb4ed1ab51c031bef5b292e5b3301",
+    "size": 26886,
+    "url": "https://api.github.com/repos/H-Brian/rumi-research/git/blobs/f249b2302f8bb4ed1ab51c031bef5b292e5b3301"
+  }
+]

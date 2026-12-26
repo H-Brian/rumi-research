@@ -4,7 +4,7 @@
 
 ## Current priorities
 
-**December 26 proposed pilot · [Which test should we run next?](studies/test-selection/PLAN.md)** Compare uniform random, even coverage, a simple physics-informed risk rule and a small adaptive selector at equal test budgets on the archived five-engine placements. Hold out rotated starts, reveal outcomes only after selection, report exact disagreement counts and stop if adaptation does not beat strong controls. This does not identify the correct physical outcome. See [reading notes](READING.md) for the source papers and industry context.
+**December 26 completed pilot · [Which test should we run next?](studies/test-selection/)** On held-out rotated starts, adaptive and risk-informed selection each found a median of 13 of 40 five-engine disagreements in 20 tests (200 paired seed orders). The adaptive method failed its pre-set promotion gate. Excluding Drake as a sensitivity check, it found 9 of 22 versus 7 for the controls and passed the gate only in that subset. Keep simple controls as the default; test adaptive selection on a separate task before promoting it. This is a replay of archived outcomes, not fresh simulation or evidence of physical correctness. [Frozen plan](studies/test-selection/PLAN.md) · [Reading notes](READING.md).
 
 **December 26 update** · [Five simulated arms](studies/arm-transfer/) disagreed about 67 of 128 placements. The first four implementations split on 28. Drake’s contact stiffness alone changed 32 verdicts in a follow-up. The next useful physical test pairs centered and offset starts with a rotated cube, with and without feedback, and scores the settled position independently. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix)
 

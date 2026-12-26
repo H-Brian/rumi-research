@@ -1,0 +1,1462 @@
+{
+  "5engines_yaw0": {
+    "pool_size": 64,
+    "total": {
+      "disagreement": 27,
+      "unanimous_failure": 0,
+      "any_failure": 27,
+      "factor_pair_coverage": 60
+    },
+    "methods": {
+      "random": {
+        "20": {
+          "disagreement": {
+            "mean": 8.45,
+            "median": 9.0,
+            "min": 3,
+            "max": 15
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 8.45,
+            "median": 9.0,
+            "min": 3,
+            "max": 15
+          },
+          "factor_pair_coverage": {
+            "mean": 59.96,
+            "median": 60.0,
+            "min": 59,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.313
+        },
+        "32": {
+          "disagreement": {
+            "mean": 13.485,
+            "median": 14.0,
+            "min": 6,
+            "max": 19
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 13.485,
+            "median": 14.0,
+            "min": 6,
+            "max": 19
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.4994
+        },
+        "50": {
+          "disagreement": {
+            "mean": 21.115,
+            "median": 21.0,
+            "min": 17,
+            "max": 25
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 21.115,
+            "median": 21.0,
+            "min": 17,
+            "max": 25
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.782
+        }
+      },
+      "coverage": {
+        "20": {
+          "disagreement": {
+            "mean": 8.34,
+            "median": 8.0,
+            "min": 5,
+            "max": 12
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 8.34,
+            "median": 8.0,
+            "min": 5,
+            "max": 12
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.3089
+        },
+        "32": {
+          "disagreement": {
+            "mean": 13.425,
+            "median": 14.0,
+            "min": 9,
+            "max": 18
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 13.425,
+            "median": 14.0,
+            "min": 9,
+            "max": 18
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.4972
+        },
+        "50": {
+          "disagreement": {
+            "mean": 21.105,
+            "median": 21.0,
+            "min": 17,
+            "max": 25
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 21.105,
+            "median": 21.0,
+            "min": 17,
+            "max": 25
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.7817
+        }
+      },
+      "risk": {
+        "20": {
+          "disagreement": {
+            "mean": 15.05,
+            "median": 15.0,
+            "min": 14,
+            "max": 16
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 15.05,
+            "median": 15.0,
+            "min": 14,
+            "max": 16
+          },
+          "factor_pair_coverage": {
+            "mean": 57.86,
+            "median": 58.0,
+            "min": 56,
+            "max": 58
+          },
+          "disagreement_recall_mean": 0.5574
+        },
+        "32": {
+          "disagreement": {
+            "mean": 18.26,
+            "median": 18.0,
+            "min": 15,
+            "max": 22
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 18.26,
+            "median": 18.0,
+            "min": 15,
+            "max": 22
+          },
+          "factor_pair_coverage": {
+            "mean": 59.995,
+            "median": 60.0,
+            "min": 59,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.6763
+        },
+        "50": {
+          "disagreement": {
+            "mean": 22.995,
+            "median": 23.0,
+            "min": 19,
+            "max": 27
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 22.995,
+            "median": 23.0,
+            "min": 19,
+            "max": 27
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.8517
+        }
+      },
+      "adaptive": {
+        "20": {
+          "disagreement": {
+            "mean": 10.145,
+            "median": 10.0,
+            "min": 6,
+            "max": 14
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 10.145,
+            "median": 10.0,
+            "min": 6,
+            "max": 14
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.3757
+        },
+        "32": {
+          "disagreement": {
+            "mean": 16.185,
+            "median": 16.0,
+            "min": 12,
+            "max": 21
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 16.185,
+            "median": 16.0,
+            "min": 12,
+            "max": 21
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.5994
+        },
+        "50": {
+          "disagreement": {
+            "mean": 23.975,
+            "median": 24.0,
+            "min": 20,
+            "max": 27
+          },
+          "unanimous_failure": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "any_failure": {
+            "mean": 23.975,
+            "median": 24.0,
+            "min": 20,
+            "max": 27
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.888
+        }
+      }
+    },
+    "best_control_at20": "risk",
+    "adaptive_vs_best": {
+      "20": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 200,
+        "median_delta": -5.0
+      },
+      "32": {
+        "wins": 11,
+        "ties": 20,
+        "losses": 169,
+        "median_delta": -2.0
+      },
+      "50": {
+        "wins": 120,
+        "ties": 52,
+        "losses": 28,
+        "median_delta": 1.0
+      }
+    },
+    "advance_gate": false
+  },
+  "5engines_yaw15": {
+    "pool_size": 64,
+    "total": {
+      "disagreement": 40,
+      "unanimous_failure": 4,
+      "any_failure": 44,
+      "factor_pair_coverage": 60
+    },
+    "methods": {
+      "random": {
+        "20": {
+          "disagreement": {
+            "mean": 12.58,
+            "median": 13.0,
+            "min": 8,
+            "max": 17
+          },
+          "unanimous_failure": {
+            "mean": 1.24,
+            "median": 1.0,
+            "min": 0,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 13.82,
+            "median": 14.0,
+            "min": 9,
+            "max": 18
+          },
+          "factor_pair_coverage": {
+            "mean": 59.96,
+            "median": 60.0,
+            "min": 59,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.3145
+        },
+        "32": {
+          "disagreement": {
+            "mean": 19.99,
+            "median": 20.0,
+            "min": 15,
+            "max": 25
+          },
+          "unanimous_failure": {
+            "mean": 2.025,
+            "median": 2.0,
+            "min": 0,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 22.015,
+            "median": 22.0,
+            "min": 17,
+            "max": 27
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.4997
+        },
+        "50": {
+          "disagreement": {
+            "mean": 31.44,
+            "median": 31.0,
+            "min": 27,
+            "max": 37
+          },
+          "unanimous_failure": {
+            "mean": 3.135,
+            "median": 3.0,
+            "min": 0,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 34.575,
+            "median": 34.5,
+            "min": 31,
+            "max": 39
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.786
+        }
+      },
+      "coverage": {
+        "20": {
+          "disagreement": {
+            "mean": 12.45,
+            "median": 12.0,
+            "min": 9,
+            "max": 17
+          },
+          "unanimous_failure": {
+            "mean": 1.305,
+            "median": 1.0,
+            "min": 0,
+            "max": 3
+          },
+          "any_failure": {
+            "mean": 13.755,
+            "median": 14.0,
+            "min": 11,
+            "max": 17
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.3112
+        },
+        "32": {
+          "disagreement": {
+            "mean": 20.04,
+            "median": 20.0,
+            "min": 15,
+            "max": 26
+          },
+          "unanimous_failure": {
+            "mean": 2.01,
+            "median": 2.0,
+            "min": 0,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 22.05,
+            "median": 22.0,
+            "min": 18,
+            "max": 27
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.501
+        },
+        "50": {
+          "disagreement": {
+            "mean": 31.325,
+            "median": 31.0,
+            "min": 27,
+            "max": 35
+          },
+          "unanimous_failure": {
+            "mean": 3.145,
+            "median": 3.0,
+            "min": 1,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 34.47,
+            "median": 35.0,
+            "min": 31,
+            "max": 39
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.7831
+        }
+      },
+      "risk": {
+        "20": {
+          "disagreement": {
+            "mean": 13.475,
+            "median": 13.0,
+            "min": 12,
+            "max": 16
+          },
+          "unanimous_failure": {
+            "mean": 4,
+            "median": 4.0,
+            "min": 4,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 17.475,
+            "median": 17.0,
+            "min": 16,
+            "max": 20
+          },
+          "factor_pair_coverage": {
+            "mean": 57.86,
+            "median": 58.0,
+            "min": 56,
+            "max": 58
+          },
+          "disagreement_recall_mean": 0.3369
+        },
+        "32": {
+          "disagreement": {
+            "mean": 20.755,
+            "median": 21.0,
+            "min": 17,
+            "max": 24
+          },
+          "unanimous_failure": {
+            "mean": 4,
+            "median": 4.0,
+            "min": 4,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 24.755,
+            "median": 25.0,
+            "min": 21,
+            "max": 28
+          },
+          "factor_pair_coverage": {
+            "mean": 59.995,
+            "median": 60.0,
+            "min": 59,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.5189
+        },
+        "50": {
+          "disagreement": {
+            "mean": 31.755,
+            "median": 32.0,
+            "min": 28,
+            "max": 37
+          },
+          "unanimous_failure": {
+            "mean": 4,
+            "median": 4.0,
+            "min": 4,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 35.755,
+            "median": 36.0,
+            "min": 32,
+            "max": 41
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.7939
+        }
+      },
+      "adaptive": {
+        "20": {
+          "disagreement": {
+            "mean": 13.43,
+            "median": 13.0,
+            "min": 11,
+            "max": 17
+          },
+          "unanimous_failure": {
+            "mean": 1.235,
+            "median": 1.0,
+            "min": 0,
+            "max": 3
+          },
+          "any_failure": {
+            "mean": 14.665,
+            "median": 15.0,
+            "min": 11,
+            "max": 18
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.3357
+        },
+        "32": {
+          "disagreement": {
+            "mean": 21.935,
+            "median": 22.0,
+            "min": 18,
+            "max": 26
+          },
+          "unanimous_failure": {
+            "mean": 1.83,
+            "median": 2.0,
+            "min": 0,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 23.765,
+            "median": 24.0,
+            "min": 21,
+            "max": 27
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.5484
+        },
+        "50": {
+          "disagreement": {
+            "mean": 33.425,
+            "median": 33.0,
+            "min": 30,
+            "max": 37
+          },
+          "unanimous_failure": {
+            "mean": 3.15,
+            "median": 3.0,
+            "min": 1,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 36.575,
+            "median": 37.0,
+            "min": 34,
+            "max": 40
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.8356
+        }
+      }
+    },
+    "best_control_at20": "risk",
+    "adaptive_vs_best": {
+      "20": {
+        "wins": 71,
+        "ties": 49,
+        "losses": 80,
+        "median_delta": 0.0
+      },
+      "32": {
+        "wins": 129,
+        "ties": 37,
+        "losses": 34,
+        "median_delta": 1.0
+      },
+      "50": {
+        "wins": 159,
+        "ties": 25,
+        "losses": 16,
+        "median_delta": 2.0
+      }
+    },
+    "advance_gate": false
+  },
+  "4engines_yaw0": {
+    "pool_size": 64,
+    "total": {
+      "disagreement": 6,
+      "unanimous_failure": 8,
+      "any_failure": 14,
+      "factor_pair_coverage": 60
+    },
+    "methods": {
+      "random": {
+        "20": {
+          "disagreement": {
+            "mean": 1.8,
+            "median": 2.0,
+            "min": 0,
+            "max": 5
+          },
+          "unanimous_failure": {
+            "mean": 2.63,
+            "median": 3.0,
+            "min": 0,
+            "max": 6
+          },
+          "any_failure": {
+            "mean": 4.43,
+            "median": 4.0,
+            "min": 1,
+            "max": 8
+          },
+          "factor_pair_coverage": {
+            "mean": 59.96,
+            "median": 60.0,
+            "min": 59,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.3
+        },
+        "32": {
+          "disagreement": {
+            "mean": 2.89,
+            "median": 3.0,
+            "min": 0,
+            "max": 6
+          },
+          "unanimous_failure": {
+            "mean": 4.125,
+            "median": 4.0,
+            "min": 0,
+            "max": 7
+          },
+          "any_failure": {
+            "mean": 7.015,
+            "median": 7.0,
+            "min": 3,
+            "max": 11
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.4817
+        },
+        "50": {
+          "disagreement": {
+            "mean": 4.74,
+            "median": 5.0,
+            "min": 2,
+            "max": 6
+          },
+          "unanimous_failure": {
+            "mean": 6.34,
+            "median": 6.0,
+            "min": 3,
+            "max": 8
+          },
+          "any_failure": {
+            "mean": 11.08,
+            "median": 11.0,
+            "min": 8,
+            "max": 14
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.79
+        }
+      },
+      "coverage": {
+        "20": {
+          "disagreement": {
+            "mean": 1.8,
+            "median": 2.0,
+            "min": 1,
+            "max": 4
+          },
+          "unanimous_failure": {
+            "mean": 2.51,
+            "median": 2.0,
+            "min": 1,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 4.31,
+            "median": 4.0,
+            "min": 2,
+            "max": 7
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.3
+        },
+        "32": {
+          "disagreement": {
+            "mean": 2.88,
+            "median": 3.0,
+            "min": 1,
+            "max": 6
+          },
+          "unanimous_failure": {
+            "mean": 3.995,
+            "median": 4.0,
+            "min": 1,
+            "max": 7
+          },
+          "any_failure": {
+            "mean": 6.875,
+            "median": 7.0,
+            "min": 4,
+            "max": 11
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.48
+        },
+        "50": {
+          "disagreement": {
+            "mean": 4.695,
+            "median": 5.0,
+            "min": 2,
+            "max": 6
+          },
+          "unanimous_failure": {
+            "mean": 6.33,
+            "median": 6.0,
+            "min": 2,
+            "max": 8
+          },
+          "any_failure": {
+            "mean": 11.025,
+            "median": 11.0,
+            "min": 7,
+            "max": 14
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.7825
+        }
+      },
+      "risk": {
+        "20": {
+          "disagreement": {
+            "mean": 6,
+            "median": 6.0,
+            "min": 6,
+            "max": 6
+          },
+          "unanimous_failure": {
+            "mean": 8,
+            "median": 8.0,
+            "min": 8,
+            "max": 8
+          },
+          "any_failure": {
+            "mean": 14,
+            "median": 14.0,
+            "min": 14,
+            "max": 14
+          },
+          "factor_pair_coverage": {
+            "mean": 57.86,
+            "median": 58.0,
+            "min": 56,
+            "max": 58
+          },
+          "disagreement_recall_mean": 1.0
+        },
+        "32": {
+          "disagreement": {
+            "mean": 6,
+            "median": 6.0,
+            "min": 6,
+            "max": 6
+          },
+          "unanimous_failure": {
+            "mean": 8,
+            "median": 8.0,
+            "min": 8,
+            "max": 8
+          },
+          "any_failure": {
+            "mean": 14,
+            "median": 14.0,
+            "min": 14,
+            "max": 14
+          },
+          "factor_pair_coverage": {
+            "mean": 59.995,
+            "median": 60.0,
+            "min": 59,
+            "max": 60
+          },
+          "disagreement_recall_mean": 1.0
+        },
+        "50": {
+          "disagreement": {
+            "mean": 6,
+            "median": 6.0,
+            "min": 6,
+            "max": 6
+          },
+          "unanimous_failure": {
+            "mean": 8,
+            "median": 8.0,
+            "min": 8,
+            "max": 8
+          },
+          "any_failure": {
+            "mean": 14,
+            "median": 14.0,
+            "min": 14,
+            "max": 14
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 1.0
+        }
+      },
+      "adaptive": {
+        "20": {
+          "disagreement": {
+            "mean": 2.83,
+            "median": 3.0,
+            "min": 1,
+            "max": 6
+          },
+          "unanimous_failure": {
+            "mean": 2.475,
+            "median": 2.0,
+            "min": 1,
+            "max": 4
+          },
+          "any_failure": {
+            "mean": 5.305,
+            "median": 5.0,
+            "min": 3,
+            "max": 8
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.4717
+        },
+        "32": {
+          "disagreement": {
+            "mean": 5.185,
+            "median": 6.0,
+            "min": 1,
+            "max": 6
+          },
+          "unanimous_failure": {
+            "mean": 3.965,
+            "median": 4.0,
+            "min": 2,
+            "max": 7
+          },
+          "any_failure": {
+            "mean": 9.15,
+            "median": 9.0,
+            "min": 6,
+            "max": 12
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.8642
+        },
+        "50": {
+          "disagreement": {
+            "mean": 5.99,
+            "median": 6.0,
+            "min": 5,
+            "max": 6
+          },
+          "unanimous_failure": {
+            "mean": 6.965,
+            "median": 7.0,
+            "min": 5,
+            "max": 8
+          },
+          "any_failure": {
+            "mean": 12.955,
+            "median": 13.0,
+            "min": 11,
+            "max": 14
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.9983
+        }
+      }
+    },
+    "best_control_at20": "risk",
+    "adaptive_vs_best": {
+      "20": {
+        "wins": 0,
+        "ties": 1,
+        "losses": 199,
+        "median_delta": -3.0
+      },
+      "32": {
+        "wins": 0,
+        "ties": 105,
+        "losses": 95,
+        "median_delta": 0.0
+      },
+      "50": {
+        "wins": 0,
+        "ties": 198,
+        "losses": 2,
+        "median_delta": 0.0
+      }
+    },
+    "advance_gate": false
+  },
+  "4engines_yaw15": {
+    "pool_size": 64,
+    "total": {
+      "disagreement": 22,
+      "unanimous_failure": 9,
+      "any_failure": 31,
+      "factor_pair_coverage": 60
+    },
+    "methods": {
+      "random": {
+        "20": {
+          "disagreement": {
+            "mean": 6.95,
+            "median": 7.0,
+            "min": 3,
+            "max": 11
+          },
+          "unanimous_failure": {
+            "mean": 2.85,
+            "median": 3.0,
+            "min": 0,
+            "max": 6
+          },
+          "any_failure": {
+            "mean": 9.8,
+            "median": 10.0,
+            "min": 5,
+            "max": 15
+          },
+          "factor_pair_coverage": {
+            "mean": 59.96,
+            "median": 60.0,
+            "min": 59,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.3159
+        },
+        "32": {
+          "disagreement": {
+            "mean": 10.88,
+            "median": 11.0,
+            "min": 6,
+            "max": 16
+          },
+          "unanimous_failure": {
+            "mean": 4.545,
+            "median": 4.0,
+            "min": 0,
+            "max": 8
+          },
+          "any_failure": {
+            "mean": 15.425,
+            "median": 16.0,
+            "min": 10,
+            "max": 20
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.4945
+        },
+        "50": {
+          "disagreement": {
+            "mean": 17.365,
+            "median": 17.0,
+            "min": 13,
+            "max": 21
+          },
+          "unanimous_failure": {
+            "mean": 7.095,
+            "median": 7.0,
+            "min": 3,
+            "max": 9
+          },
+          "any_failure": {
+            "mean": 24.46,
+            "median": 25.0,
+            "min": 20,
+            "max": 30
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.7893
+        }
+      },
+      "coverage": {
+        "20": {
+          "disagreement": {
+            "mean": 6.74,
+            "median": 7.0,
+            "min": 5,
+            "max": 10
+          },
+          "unanimous_failure": {
+            "mean": 2.795,
+            "median": 3.0,
+            "min": 1,
+            "max": 5
+          },
+          "any_failure": {
+            "mean": 9.535,
+            "median": 9.0,
+            "min": 7,
+            "max": 12
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.3064
+        },
+        "32": {
+          "disagreement": {
+            "mean": 10.98,
+            "median": 11.0,
+            "min": 8,
+            "max": 16
+          },
+          "unanimous_failure": {
+            "mean": 4.435,
+            "median": 4.0,
+            "min": 1,
+            "max": 7
+          },
+          "any_failure": {
+            "mean": 15.415,
+            "median": 15.0,
+            "min": 11,
+            "max": 22
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.4991
+        },
+        "50": {
+          "disagreement": {
+            "mean": 17.17,
+            "median": 17.0,
+            "min": 13,
+            "max": 22
+          },
+          "unanimous_failure": {
+            "mean": 7.085,
+            "median": 7.0,
+            "min": 3,
+            "max": 9
+          },
+          "any_failure": {
+            "mean": 24.255,
+            "median": 24.0,
+            "min": 20,
+            "max": 29
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.7805
+        }
+      },
+      "risk": {
+        "20": {
+          "disagreement": {
+            "mean": 7,
+            "median": 7.0,
+            "min": 7,
+            "max": 7
+          },
+          "unanimous_failure": {
+            "mean": 9,
+            "median": 9.0,
+            "min": 9,
+            "max": 9
+          },
+          "any_failure": {
+            "mean": 16,
+            "median": 16.0,
+            "min": 16,
+            "max": 16
+          },
+          "factor_pair_coverage": {
+            "mean": 57.86,
+            "median": 58.0,
+            "min": 56,
+            "max": 58
+          },
+          "disagreement_recall_mean": 0.3182
+        },
+        "32": {
+          "disagreement": {
+            "mean": 11.015,
+            "median": 11.0,
+            "min": 7,
+            "max": 15
+          },
+          "unanimous_failure": {
+            "mean": 9,
+            "median": 9.0,
+            "min": 9,
+            "max": 9
+          },
+          "any_failure": {
+            "mean": 20.015,
+            "median": 20.0,
+            "min": 16,
+            "max": 24
+          },
+          "factor_pair_coverage": {
+            "mean": 59.995,
+            "median": 60.0,
+            "min": 59,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.5007
+        },
+        "50": {
+          "disagreement": {
+            "mean": 17.35,
+            "median": 17.0,
+            "min": 14,
+            "max": 20
+          },
+          "unanimous_failure": {
+            "mean": 9,
+            "median": 9.0,
+            "min": 9,
+            "max": 9
+          },
+          "any_failure": {
+            "mean": 26.35,
+            "median": 26.0,
+            "min": 23,
+            "max": 29
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.7886
+        }
+      },
+      "adaptive": {
+        "20": {
+          "disagreement": {
+            "mean": 8.77,
+            "median": 9.0,
+            "min": 6,
+            "max": 12
+          },
+          "unanimous_failure": {
+            "mean": 2.59,
+            "median": 3.0,
+            "min": 1,
+            "max": 5
+          },
+          "any_failure": {
+            "mean": 11.36,
+            "median": 11.0,
+            "min": 9,
+            "max": 14
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.3986
+        },
+        "32": {
+          "disagreement": {
+            "mean": 14.66,
+            "median": 15.0,
+            "min": 12,
+            "max": 18
+          },
+          "unanimous_failure": {
+            "mean": 3.99,
+            "median": 4.0,
+            "min": 2,
+            "max": 7
+          },
+          "any_failure": {
+            "mean": 18.65,
+            "median": 19.0,
+            "min": 16,
+            "max": 22
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.6664
+        },
+        "50": {
+          "disagreement": {
+            "mean": 21.645,
+            "median": 22.0,
+            "min": 19,
+            "max": 22
+          },
+          "unanimous_failure": {
+            "mean": 6.935,
+            "median": 7.0,
+            "min": 4,
+            "max": 9
+          },
+          "any_failure": {
+            "mean": 28.58,
+            "median": 29.0,
+            "min": 25,
+            "max": 31
+          },
+          "factor_pair_coverage": {
+            "mean": 60,
+            "median": 60.0,
+            "min": 60,
+            "max": 60
+          },
+          "disagreement_recall_mean": 0.9839
+        }
+      }
+    },
+    "best_control_at20": "risk",
+    "adaptive_vs_best": {
+      "20": {
+        "wins": 168,
+        "ties": 26,
+        "losses": 6,
+        "median_delta": 2.0
+      },
+      "32": {
+        "wins": 193,
+        "ties": 7,
+        "losses": 0,
+        "median_delta": 4.0
+      },
+      "50": {
+        "wins": 200,
+        "ties": 0,
+        "losses": 0,
+        "median_delta": 4.0
+      }
+    },
+    "advance_gate": true
+  }
+}
