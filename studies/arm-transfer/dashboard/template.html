@@ -6,7 +6,7 @@
 <style>
 *{box-sizing:border-box}html{scroll-padding-top:20px;color-scheme:dark}body{margin:0;background:#080b0f;color:#f7f7f8;font:17px/1.55 system-ui,-apple-system,sans-serif;--mint:#84e1c5;--orange:#ff915c;--muted:#bcc6cd;--edge:#323940}
 a{color:var(--orange);text-underline-offset:.24em;text-decoration-thickness:1px}a:hover{color:#fff}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
-header,footer,main{width:min(1140px,90vw);margin:auto}header,footer,nav,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.4rem}header,footer{justify-content:space-between;padding:24px 0}header{border-bottom:1px solid var(--edge)}header a,footer a{text-decoration:none;color:#dee7ed;font-size:.94rem}header .brand{font-size:1.38rem;color:#fff;font-weight:670;letter-spacing:-.045em;display:flex;gap:8px;align-items:center}
+header,footer,main{width:min(1140px,90vw);margin:auto}header,footer,nav,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.4rem}header,footer{justify-content:space-between;padding:24px 0}header{border-bottom:1px solid var(--edge)}header a,footer a{text-decoration:none;color:#dee7ed;font-size:.94rem}header .brand svg{width:32px;height:28px;flex:none}header .brand{white-space:nowrap;font-size:1.38rem;color:#fff;font-weight:670;letter-spacing:-.045em;display:flex;gap:8px;align-items:center}
 main>section{padding:clamp(42px,5vw,76px) 0;border-bottom:1px solid var(--edge)}h1,h2,h3{letter-spacing:-.046em;line-height:1.12;font-weight:610;margin:0 0 1rem;text-wrap:balance}h1{font-size:clamp(2.6rem,5.2vw,4.9rem);line-height:1.01}h2{font-size:clamp(2rem,3.65vw,3.5rem)}h3{font-size:1.48rem;margin-top:1.6rem}p{max-width:74ch;margin:.8rem 0;color:var(--muted)}strong,b{color:#fff}
 .intro,.split{display:grid;grid-template-columns:1.04fr .96fr;gap:5%;align-items:center}.intro>* ,.split>*{min-width:0}.intro p{font-size:clamp(1.04rem,1.5vw,1.27rem)}.kicker, .intro .kicker{font:600 .78rem/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--mint);margin:0 0 16px}.intro a{display:inline-block;margin-top:12px}
 figure{margin:0}figure img{display:block;width:100%;border-radius:10px;background:#121c24}figcaption,.small,small{font-size:.9rem;color:#adb9c3;line-height:1.55}figcaption{margin-top:10px}
@@ -22,16 +22,16 @@ details{margin:18px 0}summary{color:var(--mint);cursor:pointer}summary:focus-vis
 @media print{body{background:#fff;color:#000;--edge:#777;--muted:#222;--mint:#174638;--orange:#783500}nav,.heat,.caseButtons,button{display:none}.matrix td,.matrix th,th,td{white-space:normal;color:#111!important;font-size:9pt!important;padding:4px!important}*{background:white!important;color:#111!important}section{break-inside:avoid}.tablebox{overflow:visible}}
 </style></head>
 <body>
-<header><a class="brand" href="https://rumirobotics.com/">LOGO_HERE Rumi Robotics</a><nav><a href="#matrix">Evidence matrix</a><a href="#compare">Trials</a><a href="#feedback">Feedback</a><a href="#methods">Methods</a><a href="https://rumirobotics.com/workshop/">Workshop ↗</a></nav></header>
+<header><a class="brand" href="https://rumirobotics.com/">LOGO_HERE Rumi Robotics</a><nav><a href="#matrix">Evidence matrix</a><a href="#compare">Trials</a><a href="#feedback">Feedback</a><a href="#methods">Methods</a></nav></header>
 <main>
-<section class="intro"><div><p class="kicker">Simulation study / 26 December 2026</p><h1>Do five robot simulators agree<span class="orange">?</span></h1><p>We gave five simulated arms the same 128 placement tests. All five picked up and carried the cube every time. They disagreed about the finish in <strong>67 of 128 cases.</strong></p><a href="#compare">Find a split decision ↓</a></div>
-<figure><img src="CUBE_HERE" alt="MuJoCo rendering of an orange cube gripped above a narrow square opening"><figcaption>MuJoCo, just before release. A 40 mm cube has 2 mm to spare on each side of a 44 mm opening when it is square to the rim. <a href="https://rumirobotics.com/research/briefs/scara-insertion/">Play the replay ↗</a></figcaption></figure></section>
+<section class="intro"><div><p class="kicker">Simulation study / 26 December 2026</p><h1>Do five robot simulators agree<span class="orange">?</span></h1><p>We gave five simulated arms the same 128 placement tests. All five picked up and carried the cube every time. They disagreed about the finish in <strong>67 of 128 cases.</strong></p><a href="#compare">Inspect a split decision ↓</a></div>
+<figure><img src="CUBE_HERE" alt="MuJoCo rendering of an orange cube gripped above a narrow square opening"><figcaption>MuJoCo, just before release. A 40 mm cube has 2 mm to spare on each side of a 44 mm opening when it is square to the rim. <a href="https://rumirobotics.com/research/briefs/scara-insertion/">Watch the attempt →</a></figcaption></figure></section>
 <section id="matrix"><p class="kicker">01 / Coverage</p><h2>Cross-simulator evidence matrix</h2>
 <p>Each number is the count of scored rows for that engine and test. A dash means we haven’t run that combination. All five current configurations passed eight controls before scoring.</p>
 <p class="small smallview">Scroll the table sideways to see all five engines and the hardware column.</p>
 <div class="tablebox" tabindex="0" role="region" aria-label="Study coverage by engine"><table class="matrix"><thead><tr><th>Test</th><th>MuJoCo</th><th>Bullet</th><th>Jolt</th><th>PhysX</th><th>Drake</th><th>Hardware</th></tr></thead><tbody>MATRIX_HERE</tbody></table></div>
 <p class="small">Earlier studies used Jolt through Godot. This arm study uses native Jolt. PhysX runs through SAPIEN. Paired tests count the attempts with and without correction. Some baseline settings recur across tests. No physical trials.</p>
-<p><a href="#feedback">Compare sensor conditions</a> &nbsp; <a href="REPO_HERE">Browse the source files ↗</a></p>
+<p><a href="#feedback">Compare sensor conditions</a> &nbsp; <a href="REPO_HERE">Browse the source files →</a></p>
 </section>
 <section id="compare"><p class="kicker">02 / Matched placements</p><h2>Which attempts split the simulators?</h2>
 <p>In 57 cases every engine placed the cube. In four, every engine missed. MuJoCo, Bullet, Jolt and PhysX disagreed on 28 cases. Adding Drake brought that count to 67. Completion requires a released cube that settles below the plate and near the target.</p>
@@ -76,10 +76,10 @@ details{margin:18px 0}summary{color:var(--mint);cursor:pointer}summary:focus-vis
 <p>SENSITIVITY_HERE</p></details>
 <details><summary>How much evidence is there for recovery?</summary>
 <p>The seven clean tests use one starting angle, one pickup position and one physics rate. Each noise level uses one fixed draw per offset. The 12 conditions deliberately reuse baseline runs. The later angle and shoulder-play checks were exploratory. Shoulder play models command history with a dead band, without physical gears. The controller acts once before release. It cannot pick up a dropped cube or verify by vision.</p></details>
-<p><a href="REPO_HERE">Code, plan and results ↗</a> &nbsp; <a href="https://rumirobotics.com/workshop/">Try the workshop ↗</a></p>
+<p><a href="REPO_HERE">Code, plan and results →</a> &nbsp; <a href="https://rumirobotics.com/workshop/">Try the workshop →</a></p>
 <button id="download">Download both grids (CSV)</button>
 </section>
-</main><footer><a href="https://rumirobotics.com/">Rumi Robotics</a><a href="https://github.com/H-Brian/rumi-research">Research on GitHub ↗</a><a href="#top">Back to top ↑</a></footer>
+</main><footer><a href="https://rumirobotics.com/">Rumi Robotics</a><a href="https://github.com/H-Brian/rumi-research">Research on GitHub →</a><a href="#top">Back to top ↑</a></footer>
 <script>
 const raw=DATA_HERE;
 JS_HERE
