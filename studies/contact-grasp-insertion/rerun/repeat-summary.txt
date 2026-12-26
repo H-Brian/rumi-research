@@ -1,0 +1,4 @@
+Jolt 240 Hz repeat: 9664 rows, 177 nonidentical; numeric maxima: {'x': 0.0, 'y': 0.0, 'z': 0.0, 'speed': 0.0, 'tilt_deg': 0.0, 'lx': 0.0, 'ly': 0.0, 'lz': 0.0, 'rx': 0.0, 'ry': 0.0, 'rz': 0.0, 'force_max': 0.0}
+Native contact flag differences: {'left': 140, 'right': 55} rows with any flag change: 177
+Changed cases with contact flags: 32 final placed outcome changes: 0
+Contact flag differences in lift window 0

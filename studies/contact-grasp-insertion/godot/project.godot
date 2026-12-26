@@ -1,0 +1,8 @@
+config_version=5
+[application]
+config/name="Contact grasp and aperture placement"
+[physics]
+3d/physics_engine="Jolt Physics"
+3d/default_gravity=9.81
+[rendering]
+renderer/rendering_method="gl_compatibility"

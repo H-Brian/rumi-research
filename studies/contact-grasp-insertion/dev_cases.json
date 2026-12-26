@@ -1,0 +1,46 @@
+[
+  {
+    "id": 0,
+    "width": 0.06,
+    "yaw": 0,
+    "start": 0,
+    "mu": 0.8,
+    "target": 0,
+    "mode": "lower",
+    "open": false,
+    "name": "wide_grip"
+  },
+  {
+    "id": 1,
+    "width": 0.06,
+    "yaw": 0,
+    "start": 0,
+    "mu": 0.8,
+    "target": 0,
+    "mode": "lower",
+    "open": true,
+    "name": "open_jaws"
+  },
+  {
+    "id": 2,
+    "width": 0.038,
+    "yaw": 0,
+    "start": 0,
+    "mu": 0.8,
+    "target": 0,
+    "mode": "lower",
+    "open": false,
+    "name": "blocked"
+  },
+  {
+    "id": 3,
+    "width": 0.06,
+    "yaw": 0,
+    "start": 0,
+    "mu": 0,
+    "target": 0,
+    "mode": "lower",
+    "open": false,
+    "name": "frictionless"
+  }
+]

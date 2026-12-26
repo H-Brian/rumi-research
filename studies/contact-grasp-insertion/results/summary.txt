@@ -1,0 +1,33 @@
+Bullet 240
+  high n 32 lift 32 carry 32 placed 25 full 25 entry proxy 0
+  lower n 32 lift 32 carry 32 placed 23 full 23 entry proxy 32
+  paired lower gains/losses 4 6
+Bullet 480
+  high n 32 lift 32 carry 32 placed 21 full 21 entry proxy 0
+  lower n 32 lift 32 carry 32 placed 23 full 23 entry proxy 32
+  paired lower gains/losses 4 2
+MuJoCo 240
+  high n 32 lift 32 carry 32 placed 32 full 32 entry proxy 0
+  lower n 32 lift 32 carry 32 placed 25 full 25 entry proxy 32
+  paired lower gains/losses 0 7
+MuJoCo 480
+  high n 32 lift 32 carry 32 placed 32 full 32 entry proxy 0
+  lower n 32 lift 32 carry 32 placed 25 full 25 entry proxy 32
+  paired lower gains/losses 0 7
+Jolt 240
+  high n 32 lift 32 carry 32 placed 24 full 24 entry proxy 0
+  lower n 32 lift 32 carry 32 placed 24 full 24 entry proxy 32
+  paired lower gains/losses 0 0
+Jolt 480
+  high n 32 lift 32 carry 32 placed 24 full 24 entry proxy 0
+  lower n 32 lift 32 carry 32 placed 24 full 24 entry proxy 32
+  paired lower gains/losses 0 0
+engine disagreement 240 Bullet MuJoCo 9
+engine disagreement 240 Bullet Jolt 10
+engine disagreement 240 MuJoCo Jolt 9
+engine disagreement 480 Bullet MuJoCo 13
+engine disagreement 480 Bullet Jolt 6
+engine disagreement 480 MuJoCo Jolt 9
+time-step disagreement Bullet 4
+time-step disagreement MuJoCo 2
+time-step disagreement Jolt 0

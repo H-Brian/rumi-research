@@ -1,0 +1,7 @@
+Bullet 240 [('wide_grip', True, True, True, True), ('open_jaws', False, False, False, False), ('blocked', True, True, False, False), ('frictionless', False, False, False, False)]
+Bullet 480 [('wide_grip', True, True, True, True), ('open_jaws', False, False, False, False), ('blocked', True, True, False, False), ('frictionless', False, False, False, False)]
+MuJoCo 240 [('wide_grip', True, True, True, True), ('open_jaws', False, False, False, False), ('blocked', True, True, False, False), ('frictionless', False, False, False, False)]
+MuJoCo 480 [('wide_grip', True, True, True, True), ('open_jaws', False, False, False, False), ('blocked', True, True, False, False), ('frictionless', False, False, False, False)]
+Jolt 240 [('wide_grip', True, True, True, True), ('open_jaws', False, False, False, False), ('blocked', True, True, False, False), ('frictionless', False, False, False, False)]
+Jolt 480 [('wide_grip', True, True, True, True), ('open_jaws', False, False, False, False), ('blocked', True, True, False, False), ('frictionless', False, False, False, False)]
+All available dev controls passed

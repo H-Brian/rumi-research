@@ -8,6 +8,7 @@ Rumi Robotics is independent, software-first research for affordable robots. [Ni
 | Did the robot really release the object? | [Completion audit](studies/completion-audit/) and [marker placement check](studies/marker-placement-check/) | Engineered simulation; independent simulator state, not physical validation. |
 | Does a new camera calibration generalize? | [Fixture calibration](studies/fixture-calibration/) | Archived and fresh paired simulation paths; improvement did not generalize consistently. |
 | Does the simulator change the verdict? | [Benchmark time steps](studies/benchmark-deadlines/) and [passive insertion](studies/passive-insertion/) | Paired CPU simulator experiments; no claim of which engine best matches a physical robot. |
+| Does lifting mean insertion will succeed? | [Contact-based grasp and insertion](studies/contact-grasp-insertion/) | 384 matched contact trials; clearance and release method matter; three engines, no hardware or learned policy. |
 | Can a simple visual cue verify a button press? | [Coffee indicator](studies/coffee-vision-indicator/) | Published physical SO-101 recordings with publisher labels; not our own hardware test. |
 
 ## Reproduce in one evening
