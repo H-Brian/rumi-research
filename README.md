@@ -1,6 +1,8 @@
 # Rumi Robotics Research
 
-We test the recordings that train affordable robots and the rules that decide whether a task succeeded. We use public data, controlled software tests and simulation. We have yet to run our own physical trials.
+Rumi Robotics is an independent research lab led by [H. Brian](https://github.com/H-Brian). We test the recordings that train affordable robots and the rules that decide whether a task succeeded. Our evidence comes from public data, controlled software tests and simulation. We have yet to run our own physical trials.
+
+**[Can we trust robot code written by AI?](https://rumirobotics.com/research/agentic-robotics/)** Imagine a gripper that opens over a shelf. The program reports success. A moment later the cube falls. Our [proposed agentic robotics study](programs/agentic-robotics/) asks whether a fix still works on unfamiliar starting positions. We plan to compare the original code, a revision and a hand-written routine, then check independently whether the cube stayed on the shelf.
 
 [**Start the workshop**](https://rumirobotics.com/workshop/) · [Five selected studies](https://rumirobotics.com/research/highlights/) · [Run a check](REPLICATE.md) · [Lab Journal](https://rumirobotics.com/library/)
 
@@ -55,7 +57,7 @@ One cube landed at floor height but 42 mm off target. Which test caught it? [Try
 
 - **What should my robot learn from?** Check demonstrations and recording integrity; investigate data selection and corrective examples at matched budgets.
 - **Why did it fail?** Compare competing explanations through measured, reproducible software tests and simulation.
-- **Did it improve?** Compare matched outcomes and failure conditions rather than a single score. [Adaptive test selection](studies/test-selection/) did not beat simple controls on the primary five-simulator replay; a four-simulator sensitivity check was promising. Recovery coverage and continuous policy regression testing remain research directions, not shipped features. [Research agenda](AGENDA.md) · [Reading notes](READING.md).
+- **Did it improve?** Count the failures a [code change](programs/agentic-robotics/) fixes and the successes it breaks on the same starts. [Adaptive test selection](studies/test-selection/) did not beat simple controls on the primary five-simulator replay; a four-simulator sensitivity check was promising. Recovery coverage and continuous policy regression testing remain research directions, not shipped features. [Research agenda](AGENDA.md) · [Reading notes](READING.md).
 
 ## Explore the lab
 

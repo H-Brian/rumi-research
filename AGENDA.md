@@ -4,6 +4,8 @@
 
 ## Current priorities
 
+**December 27 · Proposed study · [Can we trust robot code written by AI?](programs/agentic-robotics/)** If a coding agent fixes a missed pickup, can a builder keep the change without losing placements that used to work? Run the original program, one revision and a hand-written control on the same unseen starts in MuJoCo. Check each completion claim against a separate record of where the cube ended up. Count both fixes and new failures. [Plain-English overview](https://rumirobotics.com/research/agentic-robotics/)
+
 **December 27 update:** **[Can AI identify robot events?](studies/gam-robot-timing/)** On 12 authored MuJoCo clips, every one of 22 absent-event queries triggered GAM under four sampling/resolution settings; RGB triggered 2. No configuration cleared the frozen gate. A local positive benchmark subset ran successfully, but it did not test absent events. [Recount and protocol](studies/gam-robot-timing/). No physical validation. Follow-up: [relative visual motion passed the episode gate in two physics backends](studies/gripper-drop-timing/); [the second-marker study](studies/two-gripper-markers/) now tests occlusion and ambiguity. No automatic stopping or real-robot guarantee.
 
 **December 26 completed pilot · [Which test should we run next?](studies/test-selection/)** On held-out rotated starts, adaptive and risk-informed selection each found a median of 13 of 40 five-engine disagreements in 20 tests (200 paired seed orders). The adaptive method failed its pre-set promotion gate. Excluding Drake as a sensitivity check, it found 9 of 22 versus 7 for the controls and passed the gate only in that subset. Keep simple controls as the default; test adaptive selection on a separate task before promoting it. This is a replay of archived outcomes, not fresh simulation or evidence of physical correctness. [Frozen plan](studies/test-selection/PLAN.md) · [Reading notes](READING.md).
@@ -150,7 +152,9 @@ We haven’t run our own hardware trials. A future comparison could test a selec
 
 Our [eight connected investigations](https://github.com/H-Brian/nightbench/tree/main/experiments/robot_agent_verification/) include a new analysis of published EmbodiedBench simulated traces: 1,217 of 1,578 all-positive command sequences ended in task failure. In 680 separately staged MuJoCo renders, an explicit fixed-target and freshness check cut false confirmations from 85 to 43 but raised unknowns from 46 to 246. These are artificial stress cases, not physical tests or field error rates. We also found that simple checks sometimes match complex ones and that re-timestamped images or jointly moving references can defeat deterministic checks.
 
-**Next:** examine observation provenance in existing camera adapters before adding a new gate. Use supported / contradicted / unknown outcomes with a declared scope. No LLM-judge comparison or hardware safety certification. Keep other programs and Field Notes active.
+Command status and a program’s claim of task completion are separate signals. A command can execute successfully even if the gripper misses. In the [proposed CPU study](programs/agentic-robotics/), record exactly when a routine declares success. Hold back the final second of simulator contact and position data for independent scoring. Missing observations leave a claim unresolved. This study would test the saved routines in simulation only.
+
+In parallel, trace observations through camera adapters before adding a new check. Define the scope and classify each claim as supported, contradicted or unknown. This work does not compare language models as judges or certify hardware safety. Keep data quality, simulator comparisons and Field Notes active.
 
 ### Agent-assisted model specialization and independent evaluation — exploratory
 
@@ -158,7 +162,7 @@ Our [eight connected investigations](https://github.com/H-Brian/nightbench/tree/
 
 [First CPU pilot](https://github.com/H-Brian/nightbench/tree/main/experiments/model_specializer/): SmolLM2-135M selected the requested fixed skill on 16/64 synthetic held-out instructions; dev-selected prompting scored 11/64, a fitted frozen-base head 22/64 and partial fine-tuning 15/64. A traditional text classifier scored 43/64 and a rule-plus-model hybrid 42/64; the text classifier failed every indirect request. A selective rule completed 32/32 attempted tasks and abstained on 32. The 320 actual MuJoCo trials shared a coordinate-aware pusher, not an SO-101 or camera policy. On all ordinary scenes, even a wrongly selected skill could succeed on its own terms. The reference labels know the actual requested goal.
 
-**Next:** use independent instructions, a stronger local model, a compositional parser and goal clarification, with a separate development set and untouched final test. Score intended task completion, wrongly selected skills, abstention, latency, and budget separately. Expand to camera-based feedback only once the language interface is reliable. Keep data/observation verification and upstream regression work as the near-term priority. Stop if simple existing approaches suffice.
+**Next:** use independent instructions, a stronger local model, a compositional parser and goal clarification, with a separate development set and untouched final test. Score intended task completion, wrongly selected skills, abstention, latency, and budget separately. Expand to camera-based feedback only once the language interface is reliable. Keep this work exploratory while testing AI-written routines, checking recordings and investigating upstream regressions. Stop if simple existing approaches suffice.
 
 ## Ongoing Field Notes
 
@@ -190,7 +194,9 @@ Better robot AI does not eliminate the need to test the software around it. A po
 
 **First test:** Select two accessible adapters, pin their revisions and compare historical problem cases with current and clean configurations. Exercise the actual conversion code with known joint, gripper and coordinate commands. Use a documented reference or an independently computed expected result, not merely round-tripping through the same implementation. Compare against ordinary schema, dimension and range validation; record the exact affected fields, intended and interpreted values and false alarms. Use simulation or mock controllers only. If the existing checks already catch the problem, prefer a regression test or upstream contribution to another tool.
 
-### 2. AI-generated robot skills and small models — longer-term opportunity
+### 2. AI-generated robot skills and small models
+
+**December 27 update.** The [first proposed test](programs/agentic-robotics/) focuses on saved programs that can run on a laptop CPU. Comparisons between language models remain a longer-term question.
 
 **Question:** Can a robot-control program written by an AI agent be treated like software that has tests, rather than relying on a successful demo or the agent's own claim that it finished?
 
