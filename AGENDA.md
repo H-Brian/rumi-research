@@ -4,6 +4,8 @@
 
 ## Current priorities
 
+**December 27 update:** **[Can AI identify robot events?](studies/gam-robot-timing/)** On 12 authored MuJoCo clips, every one of 22 absent-event queries triggered GAM under four sampling/resolution settings; RGB triggered 2. No configuration cleared the frozen gate. A local positive benchmark subset ran successfully, but it did not test absent events. [Recount and protocol](studies/gam-robot-timing/). No physical validation. Next: a CPU-first fall-detection comparison; no automatic stopping or real-robot guarantee.
+
 **December 26 completed pilot · [Which test should we run next?](studies/test-selection/)** On held-out rotated starts, adaptive and risk-informed selection each found a median of 13 of 40 five-engine disagreements in 20 tests (200 paired seed orders). The adaptive method failed its pre-set promotion gate. Excluding Drake as a sensitivity check, it found 9 of 22 versus 7 for the controls and passed the gate only in that subset. Keep simple controls as the default; test adaptive selection on a separate task before promoting it. This is a replay of archived outcomes, not fresh simulation or evidence of physical correctness. [Frozen plan](studies/test-selection/PLAN.md) · [Reading notes](READING.md).
 
 **December 26 update** · [Five simulated arms](studies/arm-transfer/) disagreed about 67 of 128 placements. The first four implementations split on 28. Drake’s contact stiffness alone changed 32 verdicts in a follow-up. The next useful physical test pairs centered and offset starts with a rotated cube, with and without feedback, and scores the settled position independently. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix)
@@ -56,7 +58,7 @@ Choose a pilot for the decision it could change. The lab publishes exploratory s
 
 **Completed pilot · [Forecasting joint motion](studies/forecasting-vs-physics/)** A frozen T0-beta model lost to a simple delay estimate on 24 of 24 scheduled movements. Its corrections beat a constant correction to calibrated physics on 4 of 24. Stop this approach for now. Preserve original command timestamps and test simple per-joint baselines before adding a learned correction.
 
-**Completed pilot · [Choosing moments for video review](https://github.com/H-Brian/nightbench/tree/main/experiments/frame_budget/).** A TimeTD-inspired novelty proxy helped at some budgets. Keep uniform sampling as a control, report large timing gaps alongside averages and use complete recordings. [GAM preparation](https://github.com/H-Brian/nightbench/tree/main/experiments/event_timing/) found that 40 of 44 successful bowl attempts already had a positive cue at the start of the final four seconds. GAM inference remains pending.
+**Completed pilot · [Choosing moments for video review](https://github.com/H-Brian/nightbench/tree/main/experiments/frame_budget/).** A TimeTD-inspired novelty proxy helped at some budgets. Keep uniform sampling as a control, report large timing gaps alongside averages and use complete recordings. [GAM preparation](https://github.com/H-Brian/nightbench/tree/main/experiments/event_timing/) found that 40 of 44 successful bowl attempts already had a positive cue at the start of the final four seconds. The four-sprint [GAM follow-up](studies/gam-robot-timing/) is complete; do not promote it as a robot judge.
 
 **Training follow-up · [Can two frames teach a push?](https://github.com/H-Brian/nightbench/tree/main/experiments/demo_budget/)** Randomly keeping 5% of synthetic marker observations beat the full-data baseline in two batches. Test stronger baselines and real camera features before recommending data deletion.
 
@@ -64,9 +66,11 @@ Choose a pilot for the decision it could change. The lab publishes exploratory s
 
 **ACT follow-up · [Training budgets](https://github.com/H-Brian/nightbench/tree/main/experiments/act_budget/).** At equal optimizer steps, reducing starts gave little time benefit. Keep a read-only command coverage check experimental. Defer destructive compression and test full-resolution camera policies against early stopping before promoting a feature.
 
-### First candidate · When did the gripper let go?
+### Completed candidate · Can GAM identify robot events?
 
-Assess [GAM (Ground Any Moment)](https://arxiv.org/abs/2612.09057) alongside the LeRobot detector study. Confirm usable weights and feasible inference first. On the same continuous recordings, compare predicted grasp, release and stable placement times with independent annotations and a simple object-motion baseline. Include attempts with no release or no successful placement. Report timing error, missed events, false detections and compute cost. A model that sees future frames can help review recordings. Test with frames available so far before making any claim about live stopping. If access, labels or compute prevent a fair test, document the gap and move on.
+**[Can AI identify robot events?](studies/gam-robot-timing/)** On 12 authored MuJoCo clips, every one of 22 absent-event queries triggered GAM under four sampling/resolution settings; RGB triggered 2. No configuration cleared the frozen gate. A local positive benchmark subset ran successfully, but it did not test absent events. [Recount and protocol](studies/gam-robot-timing/). No physical validation.
+
+**Next sprint: detect falls with a small causal visual rule.** The two 0.2-second falls were missed by both models at the primary overlap threshold. Freeze a simple RGB/motion control, compare causal object trajectory and downward acceleration on new held-out scenes (including controlled lowering and occlusion), and score independently timed falls, false alerts and detection delay. No future frames for a live warning; keep review-only until physical footage independently validates the method. Do not return to GAM without a materially improved checkpoint or explicit new evidence.
 
 [Research on the web](https://rumirobotics.com/research/) · [Search the Lab Journal](https://rumirobotics.com/library/) · [Browse the experiments](https://github.com/H-Brian/nightbench/blob/main/experiments/)
 

@@ -10,6 +10,8 @@ We test the recordings that train affordable robots and the rules that decide wh
 
 **[Do five simulators agree?](https://rumirobotics.com/research/cross-simulator/)** Every arm lifted and carried the cube in every case. The five implementations disagreed on 67 of 128 final placements. With a clean position reading all five placed 7/7. A 3 mm sensor bias dropped four to 2/7. [Inspect the matched trials](https://rumirobotics.com/research/cross-simulator/#compare) · [Reproduce the comparison](studies/arm-transfer/)
 
+**[Can AI identify robot events?](studies/gam-robot-timing/)** On 12 authored MuJoCo clips, every one of 22 absent-event queries triggered GAM under four sampling/resolution settings; RGB triggered 2. No configuration cleared the frozen gate. A local positive benchmark subset ran successfully, but it did not test absent events. [Recount and protocol](studies/gam-robot-timing/). No physical validation.
+
 ## Cross-simulator evidence matrix
 
 | Experiment | MuJoCo | Bullet | Jolt | PhysX | Drake | Hardware |
