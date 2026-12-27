@@ -1,0 +1,9 @@
+Jolt old_rgb_offline hits 9 false alerts 0 missed id [2, 8, 10, 14, 18, 20, 24, 26, 30, 32, 34, 38, 40, 42, 46]
+Jolt causal_speed hits 24 false alerts 12 missed id []
+Jolt causal_acceleration hits 24 false alerts 7 missed id []
+Jolt causal_relative hits 20 false alerts 0 missed id [12, 24, 38, 44]
+GodotPhysics3D old_rgb_offline hits 8 false alerts 0 missed id [2, 4, 8, 10, 14, 18, 20, 24, 26, 30, 32, 34, 38, 40, 42, 46]
+GodotPhysics3D causal_speed hits 24 false alerts 12 missed id []
+GodotPhysics3D causal_acceleration hits 24 false alerts 5 missed id []
+GodotPhysics3D causal_relative hits 20 false alerts 0 missed id [12, 24, 38, 44]
+All eight method/engine counts agree.

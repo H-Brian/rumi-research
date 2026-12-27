@@ -1,0 +1,3773 @@
+{
+  "Jolt": {
+    "episodes": 48,
+    "commands_agree": 48,
+    "mean_object_observed": 1.0,
+    "mean_marker_observed": 0.9916666666666667,
+    "all": {
+      "old_rgb_offline": {
+        "positive_episodes": 24,
+        "in_flight_alerts": 9,
+        "negative_episodes": 24,
+        "false_alert_episodes": 0,
+        "positive_episodes_with_outside_alert": 8,
+        "episode_f1": 0.5454545454545454,
+        "median_delay_s": 0.14166666666666672,
+        "interval_matches_iou_0_3": 0,
+        "extra_intervals": 11,
+        "missed_intervals": 24
+      },
+      "causal_speed": {
+        "positive_episodes": 24,
+        "in_flight_alerts": 24,
+        "negative_episodes": 24,
+        "false_alert_episodes": 12,
+        "positive_episodes_with_outside_alert": 12,
+        "episode_f1": 0.8,
+        "median_delay_s": 0.07500000000000007,
+        "interval_matches_iou_0_3": 21,
+        "extra_intervals": 17,
+        "missed_intervals": 3
+      },
+      "causal_acceleration": {
+        "positive_episodes": 24,
+        "in_flight_alerts": 24,
+        "negative_episodes": 24,
+        "false_alert_episodes": 7,
+        "positive_episodes_with_outside_alert": 4,
+        "episode_f1": 0.8727272727272727,
+        "median_delay_s": 0.050000000000000044,
+        "interval_matches_iou_0_3": 24,
+        "extra_intervals": 9,
+        "missed_intervals": 0
+      },
+      "causal_relative": {
+        "positive_episodes": 24,
+        "in_flight_alerts": 20,
+        "negative_episodes": 24,
+        "false_alert_episodes": 0,
+        "positive_episodes_with_outside_alert": 11,
+        "episode_f1": 0.9090909090909091,
+        "median_delay_s": 0.09166666666666667,
+        "interval_matches_iou_0_3": 14,
+        "extra_intervals": 9,
+        "missed_intervals": 10
+      }
+    },
+    "by_motion": {
+      "0": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 2,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.5,
+          "median_delay_s": 0.12916666666666676,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 3,
+          "missed_intervals": 6
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.07916666666666677,
+          "interval_matches_iou_0_3": 5,
+          "extra_intervals": 2,
+          "missed_intervals": 1
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 0,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.04166666666666674,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 0,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 5,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.9090909090909091,
+          "median_delay_s": 0.08333333333333348,
+          "interval_matches_iou_0_3": 4,
+          "extra_intervals": 2,
+          "missed_intervals": 2
+        }
+      },
+      "1": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 0,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 0,
+          "episode_f1": 0.0,
+          "median_delay_s": null,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 0,
+          "missed_intervals": 6
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 6,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 0.6666666666666666,
+          "median_delay_s": 0.05416666666666681,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 7,
+          "missed_intervals": 0
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 4,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.75,
+          "median_delay_s": 0.050000000000000044,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 5,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.10000000000000009,
+          "interval_matches_iou_0_3": 3,
+          "extra_intervals": 3,
+          "missed_intervals": 3
+        }
+      },
+      "2": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 5,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 5,
+          "episode_f1": 0.9090909090909091,
+          "median_delay_s": 0.14166666666666672,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 5,
+          "missed_intervals": 6
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 5,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.07916666666666677,
+          "interval_matches_iou_0_3": 4,
+          "extra_intervals": 2,
+          "missed_intervals": 2
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.050000000000000044,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 0,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 4,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 5,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.07916666666666677,
+          "interval_matches_iou_0_3": 3,
+          "extra_intervals": 3,
+          "missed_intervals": 3
+        }
+      },
+      "3": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 2,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.5,
+          "median_delay_s": 0.14583333333333337,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 3,
+          "missed_intervals": 6
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 6,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.6666666666666666,
+          "median_delay_s": 0.07916666666666677,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 6,
+          "missed_intervals": 0
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.05416666666666681,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 4,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 5,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.9090909090909091,
+          "median_delay_s": 0.06666666666666687,
+          "interval_matches_iou_0_3": 4,
+          "extra_intervals": 1,
+          "missed_intervals": 2
+        }
+      }
+    },
+    "by_observation": {
+      "0": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 1,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.2857142857142857,
+          "median_delay_s": 0.13333333333333353,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 2,
+          "missed_intervals": 6
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.07500000000000018,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 3,
+          "missed_intervals": 0
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 1,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.9230769230769231,
+          "median_delay_s": 0.054166666666666696,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 1,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.07500000000000018,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 0,
+          "missed_intervals": 0
+        }
+      },
+      "1": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 2,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 0.5,
+          "median_delay_s": 0.14583333333333337,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 3,
+          "missed_intervals": 6
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 6,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.08333333333333337,
+          "interval_matches_iou_0_3": 5,
+          "extra_intervals": 6,
+          "missed_intervals": 1
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.05416666666666681,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 4,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 5,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.09166666666666673,
+          "interval_matches_iou_0_3": 4,
+          "extra_intervals": 3,
+          "missed_intervals": 2
+        }
+      },
+      "2": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 3,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.6666666666666666,
+          "median_delay_s": 0.125,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 3,
+          "missed_intervals": 6
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.05416666666666681,
+          "interval_matches_iou_0_3": 5,
+          "extra_intervals": 4,
+          "missed_intervals": 1
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.050000000000000044,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 0,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.08333333333333337,
+          "interval_matches_iou_0_3": 4,
+          "extra_intervals": 2,
+          "missed_intervals": 2
+        }
+      },
+      "3": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 3,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.6666666666666666,
+          "median_delay_s": 0.15000000000000013,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 3,
+          "missed_intervals": 6
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.07916666666666672,
+          "interval_matches_iou_0_3": 5,
+          "extra_intervals": 4,
+          "missed_intervals": 1
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.04583333333333339,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 4,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 2,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.5,
+          "median_delay_s": 0.19166666666666676,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 4,
+          "missed_intervals": 6
+        }
+      }
+    },
+    "gate_pass": true,
+    "details": [
+      {
+        "id": 0,
+        "pair": 0,
+        "release_command": true,
+        "motion": 0,
+        "observation": 0,
+        "truth": [
+          [
+            1.0666666666666667,
+            1.2666666666666666
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.2000000000000002,
+              1.3
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1,
+              1.3
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 1,
+        "pair": 0,
+        "release_command": false,
+        "motion": 0,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 2,
+        "pair": 1,
+        "release_command": true,
+        "motion": 1,
+        "observation": 1,
+        "truth": [
+          [
+            0.875,
+            1.0583333333333333
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              0.9500000000000001,
+              1.1500000000000001
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9500000000000001,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              0.9500000000000001,
+              1.1500000000000001
+            ]
+          ]
+        }
+      },
+      {
+        "id": 3,
+        "pair": 1,
+        "release_command": false,
+        "motion": 1,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9500000000000001,
+              1.0
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 4,
+        "pair": 2,
+        "release_command": true,
+        "motion": 2,
+        "observation": 2,
+        "truth": [
+          [
+            0.9083333333333333,
+            1.0666666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.05,
+              1.1500000000000001
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.0,
+              1.1500000000000001
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9500000000000001,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.0,
+              1.1500000000000001
+            ]
+          ]
+        }
+      },
+      {
+        "id": 5,
+        "pair": 2,
+        "release_command": false,
+        "motion": 2,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 6,
+        "pair": 3,
+        "release_command": true,
+        "motion": 3,
+        "observation": 3,
+        "truth": [
+          [
+            0.9583333333333334,
+            1.1583333333333332
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1,
+              1.2000000000000002
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.05,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ]
+        }
+      },
+      {
+        "id": 7,
+        "pair": 3,
+        "release_command": false,
+        "motion": 3,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.7000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 8,
+        "pair": 4,
+        "release_command": true,
+        "motion": 0,
+        "observation": 1,
+        "truth": [
+          [
+            0.975,
+            1.125
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.05,
+              1.25
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.05,
+              1.1500000000000001
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.05,
+              1.25
+            ]
+          ]
+        }
+      },
+      {
+        "id": 9,
+        "pair": 4,
+        "release_command": false,
+        "motion": 0,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 10,
+        "pair": 5,
+        "release_command": true,
+        "motion": 1,
+        "observation": 2,
+        "truth": [
+          [
+            1.05,
+            1.2
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1,
+              1.25
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 11,
+        "pair": 5,
+        "release_command": false,
+        "motion": 1,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.4500000000000002
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 12,
+        "pair": 6,
+        "release_command": true,
+        "motion": 2,
+        "observation": 3,
+        "truth": [
+          [
+            0.95,
+            1.15
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1,
+              1.2000000000000002
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ]
+        }
+      },
+      {
+        "id": 13,
+        "pair": 6,
+        "release_command": false,
+        "motion": 2,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 14,
+        "pair": 7,
+        "release_command": true,
+        "motion": 3,
+        "observation": 0,
+        "truth": [
+          [
+            1.0333333333333332,
+            1.1916666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.2000000000000002,
+              1.3
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.1,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1,
+              1.25
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 15,
+        "pair": 7,
+        "release_command": false,
+        "motion": 3,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.55,
+              1.6
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 16,
+        "pair": 8,
+        "release_command": true,
+        "motion": 0,
+        "observation": 2,
+        "truth": [
+          [
+            0.875,
+            1.0583333333333333
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          "causal_speed": [
+            [
+              0.9500000000000001,
+              1.1
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              0.9500000000000001,
+              1.1
+            ]
+          ]
+        }
+      },
+      {
+        "id": 17,
+        "pair": 8,
+        "release_command": false,
+        "motion": 0,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 18,
+        "pair": 9,
+        "release_command": true,
+        "motion": 1,
+        "observation": 3,
+        "truth": [
+          [
+            0.9583333333333334,
+            1.1583333333333332
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ]
+        }
+      },
+      {
+        "id": 19,
+        "pair": 9,
+        "release_command": false,
+        "motion": 1,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.05,
+              1.35
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.1
+            ],
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 20,
+        "pair": 10,
+        "release_command": true,
+        "motion": 2,
+        "observation": 0,
+        "truth": [
+          [
+            1.1333333333333333,
+            1.325
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.35
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.2000000000000002,
+              1.35
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.2000000000000002,
+              1.35
+            ]
+          ]
+        }
+      },
+      {
+        "id": 21,
+        "pair": 10,
+        "release_command": false,
+        "motion": 2,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 22,
+        "pair": 11,
+        "release_command": true,
+        "motion": 3,
+        "observation": 1,
+        "truth": [
+          [
+            0.85,
+            1.0416666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.0,
+              1.1500000000000001
+            ]
+          ],
+          "causal_speed": [
+            [
+              0.9500000000000001,
+              1.1500000000000001
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              0.9500000000000001,
+              1.1500000000000001
+            ]
+          ]
+        }
+      },
+      {
+        "id": 23,
+        "pair": 11,
+        "release_command": false,
+        "motion": 3,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1,
+              1.6
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.05,
+              1.1
+            ],
+            [
+              1.35,
+              1.4000000000000001
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 24,
+        "pair": 12,
+        "release_command": true,
+        "motion": 0,
+        "observation": 3,
+        "truth": [
+          [
+            0.9833333333333333,
+            1.1666666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.05,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.05,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 25,
+        "pair": 12,
+        "release_command": false,
+        "motion": 0,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 26,
+        "pair": 13,
+        "release_command": true,
+        "motion": 1,
+        "observation": 0,
+        "truth": [
+          [
+            1.0583333333333333,
+            1.2083333333333333
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1,
+              1.25
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ]
+        }
+      },
+      {
+        "id": 27,
+        "pair": 13,
+        "release_command": false,
+        "motion": 1,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.4500000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 28,
+        "pair": 14,
+        "release_command": true,
+        "motion": 2,
+        "observation": 1,
+        "truth": [
+          [
+            0.9583333333333334,
+            1.1583333333333332
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1,
+              1.25
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.05,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.05,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 29,
+        "pair": 14,
+        "release_command": false,
+        "motion": 2,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 30,
+        "pair": 15,
+        "release_command": true,
+        "motion": 3,
+        "observation": 2,
+        "truth": [
+          [
+            1.0916666666666666,
+            1.2833333333333332
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 31,
+        "pair": 15,
+        "release_command": false,
+        "motion": 3,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.35,
+              1.8
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 32,
+        "pair": 16,
+        "release_command": true,
+        "motion": 0,
+        "observation": 0,
+        "truth": [
+          [
+            0.9083333333333333,
+            1.0666666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9500000000000001,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.0,
+              1.1
+            ]
+          ]
+        }
+      },
+      {
+        "id": 33,
+        "pair": 16,
+        "release_command": false,
+        "motion": 0,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 34,
+        "pair": 17,
+        "release_command": true,
+        "motion": 1,
+        "observation": 1,
+        "truth": [
+          [
+            1.0916666666666666,
+            1.2583333333333333
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.3
+            ],
+            [
+              1.35,
+              1.4000000000000001
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.2000000000000002,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 35,
+        "pair": 17,
+        "release_command": false,
+        "motion": 1,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.5
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.25,
+              1.3
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 36,
+        "pair": 18,
+        "release_command": true,
+        "motion": 2,
+        "observation": 2,
+        "truth": [
+          [
+            1.05,
+            1.2166666666666666
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.1,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1,
+              1.25
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 37,
+        "pair": 18,
+        "release_command": false,
+        "motion": 2,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 38,
+        "pair": 19,
+        "release_command": true,
+        "motion": 3,
+        "observation": 3,
+        "truth": [
+          [
+            1.0083333333333333,
+            1.1916666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.05,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 39,
+        "pair": 19,
+        "release_command": false,
+        "motion": 3,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.7000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.2000000000000002,
+              1.25
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 40,
+        "pair": 20,
+        "release_command": true,
+        "motion": 0,
+        "observation": 1,
+        "truth": [
+          [
+            1.1083333333333334,
+            1.2833333333333332
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.3
+            ],
+            [
+              1.35,
+              1.4000000000000001
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.2000000000000002,
+              1.3
+            ],
+            [
+              1.35,
+              1.4000000000000001
+            ]
+          ]
+        }
+      },
+      {
+        "id": 41,
+        "pair": 20,
+        "release_command": false,
+        "motion": 0,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 42,
+        "pair": 21,
+        "release_command": true,
+        "motion": 1,
+        "observation": 2,
+        "truth": [
+          [
+            0.95,
+            1.1
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.05,
+              1.1
+            ]
+          ]
+        }
+      },
+      {
+        "id": 43,
+        "pair": 21,
+        "release_command": false,
+        "motion": 1,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1,
+              1.4000000000000001
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 44,
+        "pair": 22,
+        "release_command": true,
+        "motion": 2,
+        "observation": 3,
+        "truth": [
+          [
+            1.0,
+            1.1583333333333332
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.1,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.05,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.2000000000000002,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 45,
+        "pair": 22,
+        "release_command": false,
+        "motion": 2,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 46,
+        "pair": 23,
+        "release_command": true,
+        "motion": 3,
+        "observation": 0,
+        "truth": [
+          [
+            0.9333333333333333,
+            1.125
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.1500000000000001
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.1500000000000001
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.0,
+              1.1500000000000001
+            ]
+          ]
+        }
+      },
+      {
+        "id": 47,
+        "pair": 23,
+        "release_command": false,
+        "motion": 3,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.6500000000000001
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      }
+    ]
+  },
+  "GodotPhysics3D": {
+    "episodes": 48,
+    "commands_agree": 48,
+    "mean_object_observed": 1.0,
+    "mean_marker_observed": 0.9916666666666667,
+    "all": {
+      "old_rgb_offline": {
+        "positive_episodes": 24,
+        "in_flight_alerts": 8,
+        "negative_episodes": 24,
+        "false_alert_episodes": 0,
+        "positive_episodes_with_outside_alert": 5,
+        "episode_f1": 0.5,
+        "median_delay_s": 0.14166666666666672,
+        "interval_matches_iou_0_3": 1,
+        "extra_intervals": 8,
+        "missed_intervals": 27
+      },
+      "causal_speed": {
+        "positive_episodes": 24,
+        "in_flight_alerts": 24,
+        "negative_episodes": 24,
+        "false_alert_episodes": 12,
+        "positive_episodes_with_outside_alert": 11,
+        "episode_f1": 0.8,
+        "median_delay_s": 0.06666666666666687,
+        "interval_matches_iou_0_3": 22,
+        "extra_intervals": 18,
+        "missed_intervals": 6
+      },
+      "causal_acceleration": {
+        "positive_episodes": 24,
+        "in_flight_alerts": 24,
+        "negative_episodes": 24,
+        "false_alert_episodes": 5,
+        "positive_episodes_with_outside_alert": 4,
+        "episode_f1": 0.9056603773584906,
+        "median_delay_s": 0.04166666666666674,
+        "interval_matches_iou_0_3": 24,
+        "extra_intervals": 9,
+        "missed_intervals": 4
+      },
+      "causal_relative": {
+        "positive_episodes": 24,
+        "in_flight_alerts": 20,
+        "negative_episodes": 24,
+        "false_alert_episodes": 0,
+        "positive_episodes_with_outside_alert": 9,
+        "episode_f1": 0.9090909090909091,
+        "median_delay_s": 0.07916666666666677,
+        "interval_matches_iou_0_3": 17,
+        "extra_intervals": 7,
+        "missed_intervals": 11
+      }
+    },
+    "by_motion": {
+      "0": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 2,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.5,
+          "median_delay_s": 0.12916666666666676,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 3,
+          "missed_intervals": 8
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.07083333333333341,
+          "interval_matches_iou_0_3": 5,
+          "extra_intervals": 2,
+          "missed_intervals": 3
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 0,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.02916666666666673,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 1,
+          "missed_intervals": 2
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 5,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.9090909090909091,
+          "median_delay_s": 0.07500000000000007,
+          "interval_matches_iou_0_3": 4,
+          "extra_intervals": 2,
+          "missed_intervals": 4
+        }
+      },
+      "1": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 0,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 0,
+          "episode_f1": 0.0,
+          "median_delay_s": null,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 0,
+          "missed_intervals": 7
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 6,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 0.6666666666666666,
+          "median_delay_s": 0.05416666666666681,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 8,
+          "missed_intervals": 1
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 2,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.8571428571428571,
+          "median_delay_s": 0.050000000000000044,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 3,
+          "missed_intervals": 1
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.09583333333333344,
+          "interval_matches_iou_0_3": 5,
+          "extra_intervals": 1,
+          "missed_intervals": 2
+        }
+      },
+      "2": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 4,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.14166666666666677,
+          "interval_matches_iou_0_3": 1,
+          "extra_intervals": 3,
+          "missed_intervals": 5
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.09166666666666667,
+          "interval_matches_iou_0_3": 5,
+          "extra_intervals": 1,
+          "missed_intervals": 1
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.04166666666666674,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 0,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 4,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.09166666666666667,
+          "interval_matches_iou_0_3": 4,
+          "extra_intervals": 2,
+          "missed_intervals": 2
+        }
+      },
+      "3": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 2,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.5,
+          "median_delay_s": 0.14583333333333337,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 2,
+          "missed_intervals": 7
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 6,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 0.6666666666666666,
+          "median_delay_s": 0.07916666666666677,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 7,
+          "missed_intervals": 1
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.04583333333333339,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 5,
+          "missed_intervals": 1
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 5,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 0.9090909090909091,
+          "median_delay_s": 0.06666666666666687,
+          "interval_matches_iou_0_3": 4,
+          "extra_intervals": 2,
+          "missed_intervals": 3
+        }
+      }
+    },
+    "by_observation": {
+      "0": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 1,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 0,
+          "episode_f1": 0.2857142857142857,
+          "median_delay_s": 0.13333333333333353,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 1,
+          "missed_intervals": 9
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.06250000000000022,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 4,
+          "missed_intervals": 3
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.045833333333333504,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 1,
+          "missed_intervals": 3
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.06250000000000022,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 1,
+          "missed_intervals": 3
+        }
+      },
+      "1": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 2,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 3,
+          "episode_f1": 0.5,
+          "median_delay_s": 0.14583333333333337,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 3,
+          "missed_intervals": 7
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 6,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.07083333333333341,
+          "interval_matches_iou_0_3": 5,
+          "extra_intervals": 7,
+          "missed_intervals": 2
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 2,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.8571428571428571,
+          "median_delay_s": 0.050000000000000044,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 4,
+          "missed_intervals": 1
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 4,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.08333333333333337,
+          "interval_matches_iou_0_3": 5,
+          "extra_intervals": 2,
+          "missed_intervals": 2
+        }
+      },
+      "2": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 2,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 0,
+          "episode_f1": 0.5,
+          "median_delay_s": 0.10833333333333339,
+          "interval_matches_iou_0_3": 1,
+          "extra_intervals": 1,
+          "missed_intervals": 5
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 0,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.08333333333333337,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 3,
+          "missed_intervals": 0
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 0,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.04166666666666674,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 0,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 0,
+          "episode_f1": 1.0,
+          "median_delay_s": 0.09166666666666673,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 0,
+          "missed_intervals": 0
+        }
+      },
+      "3": {
+        "old_rgb_offline": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 3,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.6666666666666666,
+          "median_delay_s": 0.14166666666666683,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 3,
+          "missed_intervals": 6
+        },
+        "causal_speed": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.07916666666666672,
+          "interval_matches_iou_0_3": 5,
+          "extra_intervals": 4,
+          "missed_intervals": 1
+        },
+        "causal_acceleration": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 6,
+          "negative_episodes": 6,
+          "false_alert_episodes": 3,
+          "positive_episodes_with_outside_alert": 1,
+          "episode_f1": 0.8,
+          "median_delay_s": 0.04166666666666674,
+          "interval_matches_iou_0_3": 6,
+          "extra_intervals": 4,
+          "missed_intervals": 0
+        },
+        "causal_relative": {
+          "positive_episodes": 6,
+          "in_flight_alerts": 2,
+          "negative_episodes": 6,
+          "false_alert_episodes": 0,
+          "positive_episodes_with_outside_alert": 2,
+          "episode_f1": 0.5,
+          "median_delay_s": 0.19166666666666676,
+          "interval_matches_iou_0_3": 0,
+          "extra_intervals": 4,
+          "missed_intervals": 6
+        }
+      }
+    },
+    "gate_pass": true,
+    "details": [
+      {
+        "id": 0,
+        "pair": 0,
+        "release_command": true,
+        "motion": 0,
+        "observation": 0,
+        "truth": [
+          [
+            1.0666666666666667,
+            1.2666666666666666
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.2000000000000002,
+              1.3
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1,
+              1.3
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 1,
+        "pair": 0,
+        "release_command": false,
+        "motion": 0,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 2,
+        "pair": 1,
+        "release_command": true,
+        "motion": 1,
+        "observation": 1,
+        "truth": [
+          [
+            0.8833333333333333,
+            1.0583333333333333
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              0.9500000000000001,
+              1.1
+            ],
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9500000000000001,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              0.9500000000000001,
+              1.1
+            ]
+          ]
+        }
+      },
+      {
+        "id": 3,
+        "pair": 1,
+        "release_command": false,
+        "motion": 1,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9500000000000001,
+              1.0
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 4,
+        "pair": 2,
+        "release_command": true,
+        "motion": 2,
+        "observation": 2,
+        "truth": [
+          [
+            0.9083333333333333,
+            1.0666666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9500000000000001,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.0,
+              1.1
+            ]
+          ]
+        }
+      },
+      {
+        "id": 5,
+        "pair": 2,
+        "release_command": false,
+        "motion": 2,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 6,
+        "pair": 3,
+        "release_command": true,
+        "motion": 3,
+        "observation": 3,
+        "truth": [
+          [
+            0.9583333333333334,
+            1.1583333333333332
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1,
+              1.2000000000000002
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.05,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ]
+        }
+      },
+      {
+        "id": 7,
+        "pair": 3,
+        "release_command": false,
+        "motion": 3,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.7000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 8,
+        "pair": 4,
+        "release_command": true,
+        "motion": 0,
+        "observation": 1,
+        "truth": [
+          [
+            0.975,
+            1.125
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.05,
+              1.25
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.05,
+              1.1500000000000001
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.05,
+              1.25
+            ]
+          ]
+        }
+      },
+      {
+        "id": 9,
+        "pair": 4,
+        "release_command": false,
+        "motion": 0,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 10,
+        "pair": 5,
+        "release_command": true,
+        "motion": 1,
+        "observation": 2,
+        "truth": [
+          [
+            1.0583333333333333,
+            1.2083333333333333
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1,
+              1.25
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ]
+        }
+      },
+      {
+        "id": 11,
+        "pair": 5,
+        "release_command": false,
+        "motion": 1,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.4500000000000002
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 12,
+        "pair": 6,
+        "release_command": true,
+        "motion": 2,
+        "observation": 3,
+        "truth": [
+          [
+            0.95,
+            1.15
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1,
+              1.2000000000000002
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ]
+        }
+      },
+      {
+        "id": 13,
+        "pair": 6,
+        "release_command": false,
+        "motion": 2,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 14,
+        "pair": 7,
+        "release_command": true,
+        "motion": 3,
+        "observation": 0,
+        "truth": [
+          [
+            1.0333333333333332,
+            1.2
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1,
+              1.25
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1,
+              1.25
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1,
+              1.25
+            ]
+          ]
+        }
+      },
+      {
+        "id": 15,
+        "pair": 7,
+        "release_command": false,
+        "motion": 3,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.55,
+              1.6
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 16,
+        "pair": 8,
+        "release_command": true,
+        "motion": 0,
+        "observation": 2,
+        "truth": [
+          [
+            0.875,
+            1.0583333333333333
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          "causal_speed": [
+            [
+              0.9500000000000001,
+              1.1
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              0.9500000000000001,
+              1.1
+            ]
+          ]
+        }
+      },
+      {
+        "id": 17,
+        "pair": 8,
+        "release_command": false,
+        "motion": 0,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 18,
+        "pair": 9,
+        "release_command": true,
+        "motion": 1,
+        "observation": 3,
+        "truth": [
+          [
+            0.9583333333333334,
+            1.1583333333333332
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ]
+        }
+      },
+      {
+        "id": 19,
+        "pair": 9,
+        "release_command": false,
+        "motion": 1,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.05,
+              1.35
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.1
+            ],
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 20,
+        "pair": 10,
+        "release_command": true,
+        "motion": 2,
+        "observation": 0,
+        "truth": [
+          [
+            1.1333333333333333,
+            1.3333333333333333
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.35
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.2000000000000002,
+              1.35
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.2000000000000002,
+              1.35
+            ]
+          ]
+        }
+      },
+      {
+        "id": 21,
+        "pair": 10,
+        "release_command": false,
+        "motion": 2,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 22,
+        "pair": 11,
+        "release_command": true,
+        "motion": 3,
+        "observation": 1,
+        "truth": [
+          [
+            0.85,
+            1.0416666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.0,
+              1.1500000000000001
+            ]
+          ],
+          "causal_speed": [
+            [
+              0.9500000000000001,
+              1.1500000000000001
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              0.9,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              0.9500000000000001,
+              1.1500000000000001
+            ]
+          ]
+        }
+      },
+      {
+        "id": 23,
+        "pair": 11,
+        "release_command": false,
+        "motion": 3,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1,
+              1.6
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.05,
+              1.1
+            ],
+            [
+              1.35,
+              1.4000000000000001
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 24,
+        "pair": 12,
+        "release_command": true,
+        "motion": 0,
+        "observation": 3,
+        "truth": [
+          [
+            0.9833333333333333,
+            1.1666666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.05,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.05,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 25,
+        "pair": 12,
+        "release_command": false,
+        "motion": 0,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 26,
+        "pair": 13,
+        "release_command": true,
+        "motion": 1,
+        "observation": 0,
+        "truth": [
+          [
+            1.0916666666666666,
+            1.2
+          ],
+          [
+            1.225,
+            1.25
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ]
+        }
+      },
+      {
+        "id": 27,
+        "pair": 13,
+        "release_command": false,
+        "motion": 1,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.4500000000000002
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 28,
+        "pair": 14,
+        "release_command": true,
+        "motion": 2,
+        "observation": 1,
+        "truth": [
+          [
+            0.9583333333333334,
+            1.1583333333333332
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1,
+              1.3
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.05,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.05,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 29,
+        "pair": 14,
+        "release_command": false,
+        "motion": 2,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 30,
+        "pair": 15,
+        "release_command": true,
+        "motion": 3,
+        "observation": 2,
+        "truth": [
+          [
+            1.0916666666666666,
+            1.2833333333333332
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 31,
+        "pair": 15,
+        "release_command": false,
+        "motion": 3,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.35,
+              1.8
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 32,
+        "pair": 16,
+        "release_command": true,
+        "motion": 0,
+        "observation": 0,
+        "truth": [
+          [
+            0.9333333333333333,
+            1.025
+          ],
+          [
+            1.0333333333333332,
+            1.1083333333333334
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.0,
+              1.1
+            ]
+          ]
+        }
+      },
+      {
+        "id": 33,
+        "pair": 16,
+        "release_command": false,
+        "motion": 0,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 34,
+        "pair": 17,
+        "release_command": true,
+        "motion": 1,
+        "observation": 1,
+        "truth": [
+          [
+            1.1,
+            1.2666666666666666
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.3
+            ],
+            [
+              1.35,
+              1.4000000000000001
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.2000000000000002,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 35,
+        "pair": 17,
+        "release_command": false,
+        "motion": 1,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.5
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 36,
+        "pair": 18,
+        "release_command": true,
+        "motion": 2,
+        "observation": 2,
+        "truth": [
+          [
+            1.0583333333333333,
+            1.225
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1,
+              1.25
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ]
+        }
+      },
+      {
+        "id": 37,
+        "pair": 18,
+        "release_command": false,
+        "motion": 2,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 38,
+        "pair": 19,
+        "release_command": true,
+        "motion": 3,
+        "observation": 3,
+        "truth": [
+          [
+            1.0083333333333333,
+            1.2
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1,
+              1.2000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.05,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 39,
+        "pair": 19,
+        "release_command": false,
+        "motion": 3,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.7000000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.2000000000000002,
+              1.25
+            ]
+          ],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 40,
+        "pair": 20,
+        "release_command": true,
+        "motion": 0,
+        "observation": 1,
+        "truth": [
+          [
+            1.1333333333333333,
+            1.1666666666666667
+          ],
+          [
+            1.2833333333333332,
+            1.4166666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.25
+            ],
+            [
+              1.3,
+              1.4500000000000002
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.1500000000000001,
+              1.2000000000000002
+            ],
+            [
+              1.3,
+              1.4500000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.2000000000000002,
+              1.25
+            ],
+            [
+              1.3,
+              1.4500000000000002
+            ]
+          ]
+        }
+      },
+      {
+        "id": 41,
+        "pair": 20,
+        "release_command": false,
+        "motion": 0,
+        "observation": 1,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 42,
+        "pair": 21,
+        "release_command": true,
+        "motion": 1,
+        "observation": 2,
+        "truth": [
+          [
+            0.95,
+            1.1
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.05,
+              1.1
+            ]
+          ]
+        }
+      },
+      {
+        "id": 43,
+        "pair": 21,
+        "release_command": false,
+        "motion": 1,
+        "observation": 2,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.1,
+              1.35
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 44,
+        "pair": 22,
+        "release_command": true,
+        "motion": 2,
+        "observation": 3,
+        "truth": [
+          [
+            1.0083333333333333,
+            1.1666666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [
+            [
+              1.1500000000000001,
+              1.3
+            ]
+          ],
+          "causal_speed": [
+            [
+              1.1,
+              1.3
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.05,
+              1.2000000000000002
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.2000000000000002,
+              1.3
+            ]
+          ]
+        }
+      },
+      {
+        "id": 45,
+        "pair": 22,
+        "release_command": false,
+        "motion": 2,
+        "observation": 3,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 0.9666666666666667,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      },
+      {
+        "id": 46,
+        "pair": 23,
+        "release_command": true,
+        "motion": 3,
+        "observation": 0,
+        "truth": [
+          [
+            0.9666666666666667,
+            1.025
+          ],
+          [
+            1.1083333333333334,
+            1.2416666666666667
+          ]
+        ],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.0,
+              1.25
+            ],
+            [
+              1.3,
+              1.35
+            ]
+          ],
+          "causal_acceleration": [
+            [
+              1.0,
+              1.05
+            ],
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ],
+          "causal_relative": [
+            [
+              1.0,
+              1.1
+            ],
+            [
+              1.1500000000000001,
+              1.25
+            ]
+          ]
+        }
+      },
+      {
+        "id": 47,
+        "pair": 23,
+        "release_command": false,
+        "motion": 3,
+        "observation": 0,
+        "truth": [],
+        "object_observed": 1.0,
+        "marker_observed": 1.0,
+        "predictions": {
+          "old_rgb_offline": [],
+          "causal_speed": [
+            [
+              1.2000000000000002,
+              1.6500000000000001
+            ]
+          ],
+          "causal_acceleration": [],
+          "causal_relative": []
+        }
+      }
+    ]
+  },
+  "gate_both_engines": true,
+  "evaluation_wall_s": 15.959111168000163,
+  "input_sha256": {
+    "jolt.jsonl": "a0563cea0015e30f95896feef461b751ddcb11d60106b8f47622d84bbf07136b",
+    "godot.jsonl": "d8971a6eea2442e5461383938d3d0ea61e19f279f019b432f932c7b5c3649ced"
+  },
+  "source_sha256": {
+    "PROTOCOL.md": "b185ab766d34a7ce76220a865b705f4f38734036092929c96478fe4e823702b5",
+    "simulate.gd": "10ca1d87b8d12e54a7d12d58ac04b6c57c22c1405604c91a7fc5c983f117d7a7",
+    "evaluate.py": "5c30fbd4644f1155dabb4857f08cfc16e28f127141664da8d466c41aeef747b6",
+    "project.godot": "f017598f20391e2a90fdc5ae31b0a1ade738293f7b0bb95b08e68a3a878032cc",
+    "godotphysics/project.godot": "bbb235e140aa458dff167cad2aefd591f204e19ed1445b9f988619930c940286"
+  }
+}

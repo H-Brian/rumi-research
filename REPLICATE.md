@@ -9,6 +9,7 @@ Choose one question. Work in a fresh checkout and record the commit with `git re
 | Which image goes with a command? | [Nightbench video boundary](https://github.com/H-Brian/nightbench/tree/main/experiments/video_boundary) | Run `python recount.py` there. Separate the forced drop from the public metadata screen. |
 | Does an open gripper prove success? | [Shelf experiment](studies/completion-audit/physics/) | Install the study requirements and run `python checks.py` there. |
 | Can a video model reject absent robot events? | [GAM timing](studies/gam-robot-timing/) | Run `python recount.py` on saved counts. For inference use the frozen fixture package; no weights bundled. |
+| Can relative motion distinguish released objects from lowering? | [Drop timing](studies/gripper-drop-timing/) | `python recount.py results/summary.json`; see the frozen Godot CPU runner. |
 | Does changing the time step affect release strategy? | [Three engines](studies/contact-grasp-insertion/) | Extract the trajectory archives as documented before running `python analyze.py`. |
 
 ## Share a result

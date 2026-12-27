@@ -12,6 +12,8 @@ We test the recordings that train affordable robots and the rules that decide wh
 
 **[Can AI identify robot events?](studies/gam-robot-timing/)** On 12 authored MuJoCo clips, every one of 22 absent-event queries triggered GAM under four sampling/resolution settings; RGB triggered 2. No configuration cleared the frozen gate. A local positive benchmark subset ran successfully, but it did not test absent events. [Recount and protocol](studies/gam-robot-timing/). No physical validation.
 
+**[Can a gripper marker distinguish a fall from lowering?](studies/gripper-drop-timing/)** A causal relative-motion rule caught 20/24 falls and triggered on 0/24 negatives in each of two Godot physics backends (96 scored episodes, matched seeds). The preset episode gate passed; the same four marker/distractor cases were missed, and exact interval matching was worse than acceleration. Research-only, stylized camera projections and support jaws; no physical validation.
+
 ## Cross-simulator evidence matrix
 
 | Experiment | MuJoCo | Bullet | Jolt | PhysX | Drake | Hardware |
