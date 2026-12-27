@@ -12,6 +12,8 @@ We test the recordings that train affordable robots and the rules that decide wh
 
 **[Can AI identify robot events?](studies/gam-robot-timing/)** On 12 authored MuJoCo clips, every one of 22 absent-event queries triggered GAM under four sampling/resolution settings; RGB triggered 2. No configuration cleared the frozen gate. A local positive benchmark subset ran successfully, but it did not test absent events. [Recount and protocol](studies/gam-robot-timing/). No physical validation.
 
+**[Does a second gripper marker catch more falls?](studies/two-gripper-markers/)** On fresh simulations with one marker briefly covered and a small distractor, the backup raised in-flight detections from 0/32 to 32/32 per engine. Neither method flagged a retained load. Both already caught 32/32 with a clear view. With two similar orange objects, the guarded rule returned unknown in all 64 cases per engine. Timing errors remain. No physical trials.
+
 **[Can a gripper marker distinguish a fall from lowering?](studies/gripper-drop-timing/)** A causal relative-motion rule caught 20/24 falls and triggered on 0/24 negatives in each of two Godot physics backends (96 scored episodes, matched seeds). The preset episode gate passed; the same four marker/distractor cases were missed, and exact interval matching was worse than acceleration. Research-only, stylized camera projections and support jaws; no physical validation.
 
 ## Cross-simulator evidence matrix

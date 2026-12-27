@@ -1,0 +1,6 @@
+jolt positive episodes 32 in-flight hits 32 pre-onset samples 0 gap samples 0 tail episodes 13 tail samples 21 at end boundary 3
+first from onset ms min/median/max [50.0, 75.0, 116.67]
+tail from exclusive end ms min/median/max [0.0, 33.33, 83.33]
+godot positive episodes 32 in-flight hits 32 pre-onset samples 0 gap samples 0 tail episodes 5 tail samples 6 at end boundary 3
+first from onset ms min/median/max [50.0, 75.0, 116.67]
+tail from exclusive end ms min/median/max [0.0, 8.33, 75.0]

@@ -30,6 +30,10 @@ Episode F1 (relative: 0.909 in both; acceleration: 0.873/0.906) cleared the pred
 
 To recount saved outputs without rerunning physics: python recount.py results/summary.json. If raw state logs are bundled, score them directly with python evaluate.py --jolt results/jolt.jsonl --godot results/godot.jsonl --out rerun/summary.json. Exact byte-level simulation reproduction can vary by platform.
 
+## Follow-up on the four misses
+
+[Two gripper markers](../two-gripper-markers/) recovered all four on replay in each backend. Separate fresh trials show when a backup helps and when the answer must remain unknown. The original study counts are unchanged.
+
 ## Limitations and next test
 
 Images are stylized color projections of actual logged physics poses (not native simulator camera renders; approximated axis-aligned cube, kinematic gripper marker, known calibration). Orange distractors and marker occlusion are engineered. No physical validation, arbitrary objects, articulated SO-101 dynamics, RGB camera latency or measured sensor noise. The labels are an operational definition, and thresholds are not universal; contact models differ. Same seed/commands across engines are paired, not independent external confirmation. Zero observed negative alerts in 24 negatives per solver is not a zero underlying false-alarm probability. A genuine alert precision/latency guarantee would require more positives, timing-matched negatives and new camera/marker conditions. Keep the result **research-only**. Next: maintain an explicit UNKNOWN when marker is missing or object identity ambiguous, try a second marker or independent view, and freeze a coverage/error gate before new scenes and separately timed footage. Do not tune on these four failures as a held-out test.
