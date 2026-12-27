@@ -76,7 +76,6 @@ Choose a pilot for the decision it could change. The lab publishes exploratory s
 
 **Completed follow-up:** [Can a gripper marker distinguish a fall from lowering?](studies/gripper-drop-timing/) A causal relative-motion rule caught 20/24 falls and triggered on 0/24 negatives in each of two Godot physics backends (96 scored episodes, matched seeds). The preset episode gate passed; the same four marker/distractor cases were missed, and exact interval matching was worse than acceleration. Research-only, stylized camera projections and support jaws; no physical validation.
 
-**Next: missing-observation and identity controls.** Freeze explicit UNKNOWN/coverage rules, compare a second visual marker or independent view with the fixed single-marker baseline on new scenes and eventually independently timed footage. Treat all four misses as development cases, never as holdout. Keep any alert review-only.
 
 **Historical proposal (completed): detect falls with a small causal visual rule.** The two 0.2-second falls were missed by both models at the primary overlap threshold. Freeze a simple RGB/motion control, compare causal object trajectory and downward acceleration on new held-out scenes (including controlled lowering and occlusion), and score independently timed falls, false alerts and detection delay. No future frames for a live warning; keep review-only until physical footage independently validates the method. Do not return to GAM without a materially improved checkpoint or explicit new evidence.
 
