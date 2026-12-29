@@ -2,11 +2,46 @@
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](https://github.com/H-Brian/nightbench/blob/main/README.md) to make our checks repeatable. Our focus is independent testing for builders of affordable robots. We ask whether the evidence behind a reported success is good enough to choose a model, keep a demonstration or stop an attempt.
 
+## Software priorities
+
+December 29, 2026
+
+**Turn recurring problems into tools a builder can run.** Each sprint starts with a decision, a real example or a clearly labeled simulation, and a comparison with existing software. It ends with runnable code and evidence for keeping, changing or dropping it. We will track whether another person can reproduce a failure, how much work the tool saves, and how often it gives misleading advice.
+
+The three projects below are planned research prototypes. Their names are working titles. The [Nightbench diagnostic](https://rumirobotics.com/diagnose/) and [Inspect](https://github.com/H-Brian/nightbench/blob/main/INSPECT.md) remain the supported starting points.
+
+### 1. Nightbench Reproduce
+
+Can a builder give a maintainer a small failing test without sharing a private recording? Start with the [independently reproduced LeRobot window](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929) in which the last picture came from the next episode. Preserve the shared video, selected episode, frame identity and padding behavior. Generate a smaller example with synthetic frames, a clean counterpart and a regression test.
+
+Build on [failure reduction in Hypothesis](https://hypothesis.readthedocs.io/en/latest/tutorial/replaying-failures.html) and the [existing Nightbench example](https://github.com/H-Brian/nightbench/tree/main/experiments/video_boundary). Compare with [LeRobot dataset tools](https://huggingface.co/docs/lerobot/using_dataset_tools) and a manual reproduction. Keep the reduction only if the same failure survives and the control stays clean. Check intentional overlap and missing evidence. A synthetic example alone cannot establish what happened in an unlabeled video.
+
+### 2. Rumi Breaker
+
+How close is a working robot routine to failing? Start with a simulated push and change one measured condition at a time. Return a nearby passing case, a failing case and the change in physical units. Compare the search with a simple sweep and seeded random trials under the same budget. Repeat candidate failures in a second engine and at a smaller time step when available.
+
+[Robowright](https://github.com/JeremiahM37/robowright) already supports robot tests, [ROBOGATE](https://arxiv.org/abs/2603.22126) searches near failure boundaries and [RoboMD](https://arxiv.org/abs/2412.02818) studies failure discovery. Our question is whether a builder can replay a small change that produces the same failure across settings. Report the closest tested failure. If the engines disagree, preserve that disagreement. A finite search cannot establish a safe operating limit.
+
+### 3. Rumi Judge
+
+Can a test expose a robot routine that claims success too soon? Start with a part that crosses a line and then rolls out or fails to settle. Generate independent checks from a written task definition. Challenge them with incomplete actions, near misses, clean successes and missing observations. Compare the routine’s claim and a simple final-position check with separately recorded outcomes.
+
+[RTAMT](https://github.com/nickovic/rtamt) already checks time-based requirements. Our first experiment will deliberately weaken one scoring rule at a time and look for a saved trace that exposes the change. A rule that survives a limited test remains unresolved. Count false successes, missed successes and unknowns separately. Hold back examples until the rules are fixed. A checker that simply rejects everything fails the test. Start with the [handoff evidence](studies/camera-clearance/) before trying more general [AI-written robot routines](programs/agentic-robotics/).
+
+### From prototype to supported software
+
+- **Choose.** Check what exists, identify who would use the code and name the decision it could change.
+- **Build.** Favor local CPU runs, unchanged source files, small test cases and a clear explanation of what failed. Keep private recordings and robot commands out of shared examples.
+- **Test.** Reproduce the result from a clean copy. Compare against the simplest working alternative and retain negative results. Review dependencies, data exposure and failure handling before release.
+- **Ship selectively.** Seek a second person’s successful rerun and evidence of a better decision before promoting a prototype into Nightbench. Keep unsupported cases explicit. No prototype authorizes a physical robot to move.
+
+The proposed [webcam check](studies/camera-clearance/#one-evening-with-a-webcam) remains open. Demonstration coaching and broader simulator comparisons can follow if builders show a need for them.
+
 ## Current priorities
 
 **December 29 · Completed simulation · [Can a camera tell when a part will fit?](studies/camera-clearance/)** In a 320 × 180 view tilted up half a degree, two marks kept 99 of 105 useful pushes and avoided 44 jams. Of the 99 accepted parts, 39 had less than the intended 2 mm clearance. Bullet and MuJoCo disagreed on every exact fit. [Compare the same push in both engines](https://rumirobotics.com/research/briefs/camera-clearance/replay/).
 
-**Next test · Check the camera on a real bench.** Photograph six measured heights at three distances and three angles. Compare the reference marks and a fixed line on the same 54 images. Record decisions before measuring clearance and trying a manual fit. Stop at the first confirmed obstruction accepted by the markers. Keep the 2 mm requirement separate. This is a proposed webcam test with no powered robot. The camera rule remains experimental.
+**Proposed physical test · Check the camera on a real bench.** Photograph six measured heights at three distances and three angles. Compare the reference marks and a fixed line on the same 54 images. Record decisions before measuring clearance and trying a manual fit. Stop at the first confirmed obstruction accepted by the markers. Keep the 2 mm requirement separate. This is a proposed webcam test with no powered robot. The camera rule remains experimental.
 
 **December 29 · Completed simulation · [Can the same change help lifting and lowering?](#learned-corrections-on-a-square-path)** A change in how the arm compensated for weight helped all 36 lifts. When the weight estimate was 20% low, it helped only 5 of 12 descents. [Read the study](studies/b601-controller/)
 
