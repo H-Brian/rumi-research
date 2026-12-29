@@ -4,6 +4,12 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## [How old was the observation when the robot moved?](studies/observation-age/)
+
+December 29 · CPU simulation · [Interactive comparison](https://rumirobotics.com/clock-check/)
+
+A 200 ms observation delay changed a moving-target score from 34 to 11 of 50. A timing correction recovered 22, with a higher acceleration demand. This pilot measures a clock assumption under a fixed model. It does not rank AI systems.
+
 ## [Start here: reproduce a practical finding](START_HERE.md)
 
 Choose an experiment by the decision you need to make, explore paired results on the [interactive evidence page](https://rumirobotics.com/research/interactive/), or read [five practical findings](https://rumirobotics.com/research/highlights/). CPU-only options and limitations are listed in the guide.

@@ -2,6 +2,8 @@
 
 Rumi Robotics is an independent research lab led by [H. Brian](https://github.com/H-Brian). We test the recordings that train affordable robots and the rules that decide whether a task succeeded. Our evidence comes from public data, controlled software tests and simulation. We have yet to run our own physical trials.
 
+**[Can a robot act on an old picture?](https://rumirobotics.com/clock-check/)** In 50 simulated insertions, a moving target and a 200 ms delay cut successful placements from 34 to 11. Estimating where the target would be recovered 22 placements, with higher peak acceleration. These are model results. No physical placements were tested. [Reproduce on CPU](studies/observation-age/) · [Research direction](AGENDA.md#verifying-generated-routines)
+
 **[Can a camera tell when a part will fit?](studies/camera-clearance/)** With a simulated camera tilted up half a degree, two reference marks avoided 44 jams that a fixed line allowed. They also skipped six useful pushes. The test set aside 15 exact fits where MuJoCo and Bullet disagreed. [Try the replay](https://rumirobotics.com/research/briefs/camera-clearance/replay/).
 
 **[Does a robot lift straighter when it knows the weight?](studies/b601-controller/)** In 144 simulated moves, changing when the arm compensated for a load reduced sideways drift on all 36 matched lifts. When the estimate was 20% low, the change helped on only 5 of 12 descents. [Explore the results](https://rumirobotics.com/research/briefs/b601-controller/) · [Check the numbers](studies/b601-controller/recount.py)

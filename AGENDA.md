@@ -2,13 +2,35 @@
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](https://github.com/H-Brian/nightbench/blob/main/README.md) to make our checks repeatable. Our focus is independent testing for builders of affordable robots. We ask whether the evidence behind a reported success is good enough to choose a model, keep a demonstration or stop an attempt.
 
+## Verifying generated routines
+
+December 29, 2026 · Active research
+
+**Can a builder trust a routine after the scene changes?** An agent can plan a move and local software can execute it smoothly while the target has already moved. We want to know how old the observation was when the arm acted, whether the object actually separated from the fingers, and whether it stayed in place.
+
+- **Rumi Factory** is a proposed workflow for generating small, inspectable routines. Hold the task, controller options and test cases fixed outside the generator. Compare each revision with a simple hand-written routine.
+- **Rumi Judge** is an experimental checker. Evaluate timed evidence independently of the program’s own completion message. Keep unknown outcomes visible when a camera loses the object or the clocks cannot be aligned.
+- **Nightbench** is the public toolkit for checking recordings. Publish reproducible experiments here at Rumi Research. Move a check into [Nightbench](https://github.com/H-Brian/nightbench) when it helps a builder decide what to keep, repair or rerun.
+
+### A moving target changes the result
+
+In a [preliminary CPU experiment](studies/observation-age/), the earlier-start routine passed 34 of 50 modeled insertions when the scene stopped for the planning delay. With the target moving and readings 200 ms old, it passed 11. Advancing the predicted target by the observation age brought the count to 33. Peak requested horizontal acceleration rose about 68%. All variants used the same simplified motor response and assumed gripper release point. The data are constructed, the target has constant acceleration and the scenes are visible. We did not run a foundation model or a physical arm. [Explore the comparison](https://rumirobotics.com/clock-check/).
+
+### Why test the clock?
+
+[Seeed’s December 24 overview](https://www.seeedstudio.com/blog/2026/12/24/are-vlas-dead-cloud-frontier-agents-vs-on-device-world-action-models/) describes combining high-level planning with local control. The model family, where it runs and how often it uses fresh evidence are separate choices. [Native-RUA](https://arxiv.org/html/2612.28879v1) generates Python subgoals and pauses simulated physics during reasoning. [Unified-RUA](https://arxiv.org/abs/2612.16356) can produce continuous trajectories directly. [NVIDIA’s Cosmos 3 Edge example](https://developer.nvidia.com/blog/post-train-nvidia-cosmos-3-edge-for-on-device-robot-control/) sends groups of actions, so the robot can keep moving between model calls. [VLALagBench](https://arxiv.org/abs/2611.03103) already studies how delay changes task success. Our question is how to verify the handoff from a plan to an observed physical outcome.
+
+### Next test · Watch the object leave the fingers
+
+Use the same moving scenes under a paused clock, stale observations and time-aware prediction. Add unexpected motion after the last observation. Compare command time and visible separation in independently timed frames against a separate reference. Include missed frames, occlusion, a gripper that opens without letting go and a part that bounces back out. Report new losses as well as recoveries. Stop short of assigning a release time when the available frames cannot resolve it. Synthetic tests and real recordings will be reported separately.
+
 ## Software priorities
 
 December 29, 2026
 
 **Turn recurring problems into tools a builder can run.** Each sprint starts with a decision, a real example or a clearly labeled simulation, and a comparison with existing software. It ends with runnable code and evidence for keeping, changing or dropping it. We will track whether another person can reproduce a failure, how much work the tool saves, and how often it gives misleading advice.
 
-The three projects below are planned research prototypes. Their names are working titles. The [Nightbench diagnostic](https://rumirobotics.com/diagnose/) and [Inspect](https://github.com/H-Brian/nightbench/blob/main/INSPECT.md) remain the supported starting points.
+The three projects below are experiments at different stages. Their names are working titles. The [Nightbench diagnostic](https://rumirobotics.com/diagnose/) and [Inspect](https://github.com/H-Brian/nightbench/blob/main/INSPECT.md) remain the supported starting points.
 
 ### 1. Nightbench Reproduce
 
@@ -26,7 +48,7 @@ How close is a working robot routine to failing? Start with a simulated push and
 
 Can a test expose a robot routine that claims success too soon? Start with a part that crosses a line and then rolls out or fails to settle. Generate independent checks from a written task definition. Challenge them with incomplete actions, near misses, clean successes and missing observations. Compare the routine’s claim and a simple final-position check with separately recorded outcomes.
 
-[RTAMT](https://github.com/nickovic/rtamt) already checks time-based requirements. Our first experiment will deliberately weaken one scoring rule at a time and look for a saved trace that exposes the change. A rule that survives a limited test remains unresolved. Count false successes, missed successes and unknowns separately. Hold back examples until the rules are fixed. A checker that simply rejects everything fails the test. Start with the [handoff evidence](studies/camera-clearance/) before trying more general [AI-written robot routines](programs/agentic-robotics/).
+[RTAMT](https://github.com/nickovic/rtamt) already checks time-based requirements. One planned test will deliberately weaken one scoring rule at a time and look for a saved trace that exposes the change. A rule that survives a limited test remains unresolved. Count false successes, missed successes and unknowns separately. Hold back examples until the rules are fixed. A checker that simply rejects everything fails the test. Start with the [handoff evidence](studies/camera-clearance/) before trying more general [AI-written robot routines](programs/agentic-robotics/).
 
 ### From prototype to supported software
 
