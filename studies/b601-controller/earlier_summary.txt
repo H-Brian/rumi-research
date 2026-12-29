@@ -1,0 +1,27 @@
+full finished / stable / tight 24 24 24
+up median drift / late / peak hold / time 0.5839 0.4032 0.54959 2.372
+down median drift / late / peak hold / time 0.61936 0.20013 0.42064 2.372
+ramp finished / stable / tight 24 24 24
+up median drift / late / peak hold / time 0.37629 0.38691 0.54969 2.372
+down median drift / late / peak hold / time 0.27048 0.30976 0.42253 2.372
+up wins 12 of 12 median reduction % 33.348 by mass [(50, 6.662), (100, 33.348), (150, 41.562)]
+down wins 10 of 12 median reduction % 40.01 by mass [(50, -0.59), (100, 40.01), (150, 63.067)]
+hold_change_mm median, max, count >0.10 0.00124 0.00222 0
+late_change_mm median, max, count >0.10 0.00266 0.20232 4
+last30_mm_delta median, max, count >0.10 0.00104 0.1509 2
+step_change_mm median, max, count >0.10 0.00273 0.03234 0
+last30_step_mm_delta median, max, count >0.10 0.00232 0.01422 0
+time_cost_pct median, max, count >0.10 0.0 0.0 0
+Passed original rule False
+earlier finished / stable / tight 24 24 24
+up median drift / late / peak hold / time 0.37569 0.40396 0.55014 2.372
+down median drift / late / peak hold / time 0.2373 0.20014 0.42057 2.372
+up wins 12 of 12 median reduction % 33.323 by mass [(50, 5.907), (100, 33.323), (150, 50.4)]
+down wins 10 of 12 median reduction % 44.645 by mass [(50, -0.582), (100, 44.645), (150, 68.287)]
+hold_change_mm median, max, count >0.10 6e-05 0.00117 0
+late_change_mm median, max, count >0.10 0.00046 0.00676 0
+last30_mm_delta median, max, count >0.10 -5e-05 0.04485 0
+step_change_mm median, max, count >0.10 0.00299 0.01667 0
+last30_step_mm_delta median, max, count >0.10 0.00325 0.01422 0
+time_cost_pct median, max, count >0.10 0.0 0.0 0
+Passed original rule True

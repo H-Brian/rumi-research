@@ -2,6 +2,8 @@
 
 Rumi Robotics is an independent research lab led by [H. Brian](https://github.com/H-Brian). We test the recordings that train affordable robots and the rules that decide whether a task succeeded. Our evidence comes from public data, controlled software tests and simulation. We have yet to run our own physical trials.
 
+**[Does a robot lift straighter when it knows the weight?](studies/b601-controller/)** In 144 simulated moves, changing when the arm compensated for a load reduced sideways drift on all 36 matched lifts. When the estimate was 20% low, the change helped on only 5 of 12 descents. [Explore the results](https://rumirobotics.com/research/briefs/b601-controller/) · [Check the numbers](studies/b601-controller/recount.py)
+
 **[Can we trust robot code written by AI?](https://rumirobotics.com/research/agentic-robotics/)** Imagine a gripper that opens over a shelf. The program reports success. A moment later the cube falls. Our [proposed agentic robotics study](programs/agentic-robotics/) asks whether a fix still works on unfamiliar starting positions. We plan to compare the original code, a revision and a hand-written routine, then check independently whether the cube stayed on the shelf.
 
 [**Start the workshop**](https://rumirobotics.com/workshop/) · [Five selected studies](https://rumirobotics.com/research/highlights/) · [Run a check](REPLICATE.md) · [Lab Journal](https://rumirobotics.com/library/)

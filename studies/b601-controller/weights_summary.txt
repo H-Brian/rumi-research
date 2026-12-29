@@ -1,0 +1,31 @@
+Reported mass error % -20
+full completed / 2mm / 1mm 24 24 20
+earlier completed / 2mm / 1mm 24 24 20
+up median % 23.274 wins 12 of 12 gains % by grams [(50, 4.843), (100, 26.413), (150, 36.778)]
+down median % -1.399 wins 5 of 12 gains % by grams [(50, -3.53), (100, 5.854), (150, 35.562)]
+hold_change_mm median / worst / count above 0.1 -8e-05 0.00091 0
+late_change_mm median / worst / count above 0.1 -5e-05 0.01587 0
+last30_delta_mm median / worst / count above 0.1 0.00097 0.15036 2
+time_cost_pct median / worst / count above 0.1 0.0 0.0 0
+Passed False
+Reported mass error % 0
+full completed / 2mm / 1mm 24 24 24
+earlier completed / 2mm / 1mm 24 24 24
+up median % 30.435 wins 12 of 12 gains % by grams [(50, 6.852), (100, 30.435), (150, 43.465)]
+down median % 27.319 wins 8 of 12 gains % by grams [(50, -1.705), (100, 27.319), (150, 57.68)]
+hold_change_mm median / worst / count above 0.1 4e-05 0.00157 0
+late_change_mm median / worst / count above 0.1 6e-05 0.01847 0
+last30_delta_mm median / worst / count above 0.1 0.00015 0.10062 1
+time_cost_pct median / worst / count above 0.1 0.0 0.0 0
+Passed True
+Reported mass error % 20
+full completed / 2mm / 1mm 24 24 20
+earlier completed / 2mm / 1mm 24 24 20
+up median % 33.694 wins 12 of 12 gains % by grams [(50, 8.673), (100, 33.694), (150, 44.907)]
+down median % 41.678 wins 10 of 12 gains % by grams [(50, 2.029), (100, 41.678), (150, 65.447)]
+hold_change_mm median / worst / count above 0.1 0.00017 0.00173 0
+late_change_mm median / worst / count above 0.1 -0.00017 0.00372 0
+last30_delta_mm median / worst / count above 0.1 -0.00238 0.04599 0
+time_cost_pct median / worst / count above 0.1 0.0 0.0 0
+Passed True
+Pass all three False

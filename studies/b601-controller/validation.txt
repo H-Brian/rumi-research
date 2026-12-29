@@ -1,0 +1,1 @@
+Worst static torque discrepancy on 11 poses (Nm) 2.3314683517128287e-15

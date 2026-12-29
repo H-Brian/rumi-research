@@ -1,0 +1,5 @@
+# Weight error stress test · 29 December 2026
+
+Freeze the earlier compensation schedule and full compensation. The same reported mass is used by both controllers. The actual fixed load remains with the simulator. Pair both controllers at y offsets −50, −35, 35 and 50 mm in both directions for each actual load (50, 100, 150 g) and each reporting error (−20%, 0%, +20%). This gives 72 paired cases, 144 runs. The simulated estimate can reach 180 g. Keep all other limits unchanged.
+
+Require the existing timing rule separately within each error stratum. The schedule must reduce median paired middle-of-path drift by at least 20% in each direction. Allow no lost completions or 2 mm / 1° hold passes, no individual increase above 0.10 mm in peak hold error or lateral drift after 90% travel, and no more than 5% median added travel time. Track a 1 mm hold as sensitivity. Show 50 g lowering separately. Record peak lateral deviation after 70% too. Do not select a replacement schedule on these paths. If the rule fails for either error sign keep full compensation as default and defer contact pickup. Rigid loads and a shared arm model limit transfer.

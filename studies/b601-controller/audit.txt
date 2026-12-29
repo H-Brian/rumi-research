@@ -1,0 +1,57 @@
+32 matched triplets and all completed corner holds verified
+Corner tolerance mm 2
+zero finished 12 applied / edges / runs 0 0 0 over tolerance during travel 0
+p95_mm median, max [1.190086 1.516839]
+peak_mm median, max [1.227548 1.572861]
+end_mm median, max [1.077053 1.325302]
+seconds median, max [ 9.244 12.732]
+dls finished 16 applied / edges / runs 48 4 4 over tolerance during travel 4
+p95_mm median, max [1.233899 2.957873]
+peak_mm median, max [1.315368 3.017934]
+end_mm median, max [1.172456 1.775844]
+seconds median, max [10.966 13.144]
+ppo finished 16 applied / edges / runs 47 4 4 over tolerance during travel 4
+p95_mm median, max [1.233899 2.957873]
+peak_mm median, max [1.315368 3.017934]
+end_mm median, max [1.172456 1.775859]
+seconds median, max [10.966 13.144]
+PPO vs zero new completions / losses 4 0
+p95_mm better/tie/worse 0 12 0 control - PPO min/median/max [0. 0. 0.]
+end_mm better/tie/worse 0 12 0 control - PPO min/median/max [0. 0. 0.]
+seconds better/tie/worse 0 12 0 control - PPO min/median/max [0. 0. 0.]
+median paired time increase % 0.0
+PPO vs dls new completions / losses 0 0
+p95_mm better/tie/worse 0 15 1 control - PPO min/median/max [-0.003135  0.        0.      ]
+end_mm better/tie/worse 0 14 2 control - PPO min/median/max [-0.0048613  0.         0.       ]
+seconds better/tie/worse 1 15 0 control - PPO min/median/max [0.    0.    0.048]
+median paired time increase % 0.0
+Corner tolerance mm 1
+zero finished 9 applied / edges / runs 0 0 0 over tolerance during travel 4
+p95_mm median, max [0.896132 1.327075]
+peak_mm median, max [0.950186 1.374375]
+end_mm median, max [0.883979 0.926617]
+seconds median, max [10.176 13.844]
+dls finished 16 applied / edges / runs 477 31 14 over tolerance during travel 11
+p95_mm median, max [1.230518 2.573098]
+peak_mm median, max [1.300445 2.628576]
+end_mm median, max [0.651588 0.926617]
+seconds median, max [11.556 14.408]
+ppo finished 16 applied / edges / runs 468 31 14 over tolerance during travel 11
+p95_mm median, max [1.230518 2.584413]
+peak_mm median, max [1.300005 2.641439]
+end_mm median, max [0.653148 0.926617]
+seconds median, max [11.556 14.376]
+PPO vs zero new completions / losses 7 0
+p95_mm better/tie/worse 4 2 3 control - PPO min/median/max [-0.0117165  0.         0.1377867]
+end_mm better/tie/worse 6 3 0 control - PPO min/median/max [0.        0.1532774 0.4143199]
+seconds better/tie/worse 6 2 1 control - PPO min/median/max [-0.24   0.16   0.836]
+median paired time increase % -1.5910898965791564
+PPO vs dls new completions / losses 0 0
+p95_mm better/tie/worse 2 6 8 control - PPO min/median/max [-0.0209916 -0.         0.003105 ]
+end_mm better/tie/worse 5 7 4 control - PPO min/median/max [-0.0084279  0.         0.0680243]
+seconds better/tie/worse 7 8 1 control - PPO min/median/max [-0.032  0.     0.1  ]
+median paired time increase % 0.0
+Exploratory check (2, 'front', 100, -20) peak mm, peak s, first proposal s 3.017934395441299 8.424 10.064
+Exploratory check (2, 'front', 100, -10) peak mm, peak s, first proposal s 3.017747020906791 8.336 9.932
+Exploratory check (2, 'front', 100, 10) peak mm, peak s, first proposal s 2.3848672601113132 1.992 6.064
+Exploratory check (2, 'front', 100, 20) peak mm, peak s, first proposal s 2.36859080772976 2.068 6.024

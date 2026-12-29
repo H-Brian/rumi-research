@@ -1,0 +1,19 @@
+Rows 96 matched sets 24
+up zero finished / 2mm / 1mm 12 12 9 medians drift / late / step / hold / time 0.55722 0.70803 0.34566 0.93725 2.53
+up half finished / 2mm / 1mm 12 12 8 medians drift / late / step / hold / time 0.33281 0.4513 0.36097 0.80322 2.372
+up full finished / 2mm / 1mm 12 12 12 medians drift / late / step / hold / time 0.54083 0.29881 0.36937 0.48464 2.372
+up ramp finished / 2mm / 1mm 12 12 12 medians drift / late / step / hold / time 0.33281 0.3623 0.36101 0.4847 2.372
+half up wins vs full 12 of 12 median improvement % 41.515 by grams [(50, 5.626), (100, 41.515), (150, 48.33)]
+ramp up wins vs full 12 of 12 median improvement % 41.515 by grams [(50, 5.626), (100, 41.515), (150, 48.33)]
+down zero finished / 2mm / 1mm 12 12 8 medians drift / late / step / hold / time 0.55854 0.53066 0.42513 0.86266 2.78
+down half finished / 2mm / 1mm 12 12 4 medians drift / late / step / hold / time 0.30746 0.37149 0.40821 1.03559 2.372
+down full finished / 2mm / 1mm 12 12 12 medians drift / late / step / hold / time 0.56548 0.18303 0.39272 0.45993 2.372
+down ramp finished / 2mm / 1mm 12 12 12 medians drift / late / step / hold / time 0.30746 0.3031 0.40821 0.46186 2.372
+half down wins vs full 9 of 12 median improvement % 39.087 by grams [(50, -2.985), (100, 41.368), (150, 60.262)]
+ramp down wins vs full 9 of 12 median improvement % 39.087 by grams [(50, -2.985), (100, 41.368), (150, 60.262)]
+hold_change_mm median / worst 0.0012918414288510538 0.0022744353490862235
+late_change_mm median / worst 0.03959745416721949 0.2083122506265735
+step_change_mm median / worst 0.0027436014132866116 0.02876386113564322
+time_cost_pct median / worst 0.0 0.0
+Minimum ramp gain during hold 0.9999999999988144
+Promote transition: False

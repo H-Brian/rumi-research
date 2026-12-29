@@ -4,7 +4,7 @@
 
 ## Current priorities
 
-**December 29 · Pilot started · [Does a learned correction keep the pointer on the line?](#learned-corrections-on-a-square-path)** A robot can reach all four corners and still bow away from the edges. We’re testing whether a small learned correction earns its place alongside classical control on a simulated reBot B601-RS.
+**December 29 · Completed simulation · [Can the same change help lifting and lowering?](#learned-corrections-on-a-square-path)** A change in how the arm compensated for weight helped all 36 lifts. When the weight estimate was 20% low, it helped only 5 of 12 descents. [Read the study](studies/b601-controller/)
 
 **December 27 · Proposed study · [Can we trust robot code written by AI?](programs/agentic-robotics/)** If a coding agent fixes a missed pickup, can a builder keep the change without losing placements that used to work? Run the original program, one revision and a hand-written control on the same unseen starts in MuJoCo. Check each completion claim against a separate record of where the cube ended up. Count both fixes and new failures. [Plain-English overview](https://rumirobotics.com/research/agentic-robotics/)
 
@@ -154,9 +154,11 @@ We haven’t run our own hardware trials. A future comparison could test a selec
 
 [Turning refinement off](https://github.com/LAN-GER/Rebot-PolicyIK/blob/dfc257204f18efd5987b02f2a9dba24fd068362f/rebot_policyik_sdk/controller.py#L722-L816) also changes how the arm follows the path and confirms arrival. Instead, keep one controller and swap only [the proposed joint correction](https://github.com/LAN-GER/Rebot-PolicyIK/blob/dfc257204f18efd5987b02f2a9dba24fd068362f/rebot_policyik_sdk/motion.py#L764-L818). Compare zero correction, tuned damped least squares and the supplied six-axis policy. The [original PolicyIK study](https://arxiv.org/pdf/2611.05372#page=9) found tuned classical control competitive on a different simulated arm.
 
-- **First check.** Run both planes in MuJoCo on a CPU, empty and with a 100 g load hidden from the controller. Use the same approach to the first corner, motion settings, compensation, speed limits and time budget. Count how often a correction actually moves the command.
-- **Score the whole square.** Use the simulated tool position to measure distance to the intended edge throughout each move. Report the 95th percentile and worst error, corner accuracy, elapsed time and every failure. Score each square once. Tune the classical control on separate starts.
-- **Decision.** Keep the simpler method unless the learned correction improves tracking on unseen starts without sacrificing completion or slowing the arm materially. If it only helps settling, test a loaded hold before trying a lift. Physical accuracy needs separate measurements of the pointer.
+**What we found on December 29.** In [96 simulated square trials](studies/b601-controller/test.csv), the learned and tuned classical corrections each finished all 32 of their squares. Neither showed a median advantage in tracking. The biggest errors on four loaded vertical squares occurred before the first correction.
+
+**What changed the decision.** We kept the classical correction and varied when it compensated for the load. In [144 follow-up moves](studies/b601-controller/weights.csv), gradually increasing compensation helped all 36 lifts. When the estimated weight was 20% low, median sideways drift increased by 1.4% on descents. Keep full compensation as the general baseline. [Explore the comparison](https://rumirobotics.com/research/briefs/b601-controller/).
+
+**Open question.** Does the lifting result survive a change of simulator? Freeze the controller settings and repeat the three weight estimates. The simulated mass was attached to the tool. Grasping and real-arm accuracy remain open.
 
 ### Robot agent verification
 
