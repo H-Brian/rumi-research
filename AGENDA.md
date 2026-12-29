@@ -4,6 +4,8 @@
 
 ## Current priorities
 
+**December 29 · Pilot started · [Does a learned correction keep the pointer on the line?](#learned-corrections-on-a-square-path)** A robot can reach all four corners and still bow away from the edges. We’re testing whether a small learned correction earns its place alongside classical control on a simulated reBot B601-RS.
+
 **December 27 · Proposed study · [Can we trust robot code written by AI?](programs/agentic-robotics/)** If a coding agent fixes a missed pickup, can a builder keep the change without losing placements that used to work? Run the original program, one revision and a hand-written control on the same unseen starts in MuJoCo. Check each completion claim against a separate record of where the cube ended up. Count both fixes and new failures. [Plain-English overview](https://rumirobotics.com/research/agentic-robotics/)
 
 **December 27 update:** **[Can AI identify robot events?](studies/gam-robot-timing/)** On 12 authored MuJoCo clips, every one of 22 absent-event queries triggered GAM under four sampling/resolution settings; RGB triggered 2. No configuration cleared the frozen gate. A local positive benchmark subset ran successfully, but it did not test absent events. [Recount and protocol](studies/gam-robot-timing/). No physical validation. Follow-up: [relative visual motion passed the episode gate in two physics backends](studies/gripper-drop-timing/); [the second-marker study](studies/two-gripper-markers/) now tests occlusion and ambiguity. No automatic stopping or real-robot guarantee.
@@ -145,6 +147,16 @@ A smaller change gave a different result. When we [advanced one camera by one fr
 MuJoCo and Bullet disagreed on [35 of 256 simulated pushes](https://rumirobotics.com/#sim) when a hit meant finishing within 20 mm of the target. Changing the cutoff changes which pushes count. Neither simulator tells us on its own what a physical arm will do.
 
 We haven’t run our own hardware trials. A future comparison could test a selection of cases where the simulators disagree alongside matched cases where they agree. We would report the final distances as well as the hit rates.
+
+### Learned corrections on a square path
+
+**When would a builder benefit from adding PolicyIK?** The [December 29 reBot example](https://github.com/LAN-GER/Rebot-PolicyIK/blob/dfc257204f18efd5987b02f2a9dba24fd068362f/examples/15_cartesian_square_lin.py#L83-L104) draws 160 mm squares vertically and horizontally. Its default 2 mm tolerance applies to arrival at each corner. It tells us little about the path between them. The team’s [earlier simulation](https://github.com/LAN-GER/Rebot-PolicyIK/blob/dfc257204f18efd5987b02f2a9dba24fd068362f/docs/development-notes.en.md#L32-L55) tested a single target. With a 100 g load, starting the learned correction earlier saved 128 ms while final error rose from 0.45 to 0.60 mm. Both modes used the learned policy. Each ran once.
+
+[Turning refinement off](https://github.com/LAN-GER/Rebot-PolicyIK/blob/dfc257204f18efd5987b02f2a9dba24fd068362f/rebot_policyik_sdk/controller.py#L722-L816) also changes how the arm follows the path and confirms arrival. Instead, keep one controller and swap only [the proposed joint correction](https://github.com/LAN-GER/Rebot-PolicyIK/blob/dfc257204f18efd5987b02f2a9dba24fd068362f/rebot_policyik_sdk/motion.py#L764-L818). Compare zero correction, tuned damped least squares and the supplied six-axis policy. The [original PolicyIK study](https://arxiv.org/pdf/2611.05372#page=9) found tuned classical control competitive on a different simulated arm.
+
+- **First check.** Run both planes in MuJoCo on a CPU, empty and with a 100 g load hidden from the controller. Use the same approach to the first corner, motion settings, compensation, speed limits and time budget. Count how often a correction actually moves the command.
+- **Score the whole square.** Use the simulated tool position to measure distance to the intended edge throughout each move. Report the 95th percentile and worst error, corner accuracy, elapsed time and every failure. Score each square once. Tune the classical control on separate starts.
+- **Decision.** Keep the simpler method unless the learned correction improves tracking on unseen starts without sacrificing completion or slowing the arm materially. If it only helps settling, test a loaded hold before trying a lift. Physical accuracy needs separate measurements of the pointer.
 
 ### Robot agent verification
 
