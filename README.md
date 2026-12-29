@@ -2,6 +2,8 @@
 
 Rumi Robotics is an independent research lab led by [H. Brian](https://github.com/H-Brian). We test the recordings that train affordable robots and the rules that decide whether a task succeeded. Our evidence comes from public data, controlled software tests and simulation. We have yet to run our own physical trials.
 
+**[Can a camera tell when a part will fit?](studies/camera-clearance/)** With a simulated camera tilted up half a degree, two reference marks avoided 44 jams that a fixed line allowed. They also skipped six useful pushes. The test set aside 15 exact fits where MuJoCo and Bullet disagreed. [Try the replay](https://rumirobotics.com/research/briefs/camera-clearance/replay/).
+
 **[Does a robot lift straighter when it knows the weight?](studies/b601-controller/)** In 144 simulated moves, changing when the arm compensated for a load reduced sideways drift on all 36 matched lifts. When the estimate was 20% low, the change helped on only 5 of 12 descents. [Explore the results](https://rumirobotics.com/research/briefs/b601-controller/) · [Check the numbers](studies/b601-controller/recount.py)
 
 **[Can we trust robot code written by AI?](https://rumirobotics.com/research/agentic-robotics/)** Imagine a gripper that opens over a shelf. The program reports success. A moment later the cube falls. Our [proposed agentic robotics study](programs/agentic-robotics/) asks whether a fix still works on unfamiliar starting positions. We plan to compare the original code, a revision and a hand-written routine, then check independently whether the cube stayed on the shelf.
@@ -31,8 +33,11 @@ Rumi Robotics is an independent research lab led by [H. Brian](https://github.co
 | [Feedback and stress tests](https://rumirobotics.com/research/cross-simulator/#feedback) | 168 | 168 | 168 | 168 | 168 | — |
 | [Rotation follow-up](studies/arm-transfer/extra.csv) | 32 | 32 | 32 | 32 | 32 | — |
 | [Shoulder play follow-up](studies/arm-transfer/followup.py) | 42 | 42 | 42 | 42 | 42 | — |
+| [Camera clearance and follow-on push](studies/camera-clearance/) | 1,524 | 1,524 | — | — | — | — |
 
 Cells count scored rows. Dashes mark untested combinations. Paired tests include both settings and reuse some baselines. The earlier studies used Jolt through Godot. The arm study uses native Jolt and runs PhysX through SAPIEN. Each of the five arm configurations passed eight controls.
+
+The [camera study](studies/camera-clearance/) used 381 poses at two openings and two time steps per engine. Only the push was rerun in Bullet. At the taller opening all 107 successful hand placements cleared the roof, but only 32 stayed in the lane and settled in all four settings.
 
 ## Five questions you can test
 

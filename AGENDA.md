@@ -4,6 +4,10 @@
 
 ## Current priorities
 
+**December 29 · Completed simulation · [Can a camera tell when a part will fit?](studies/camera-clearance/)** In a 320 × 180 view tilted up half a degree, two marks kept 99 of 105 useful pushes and avoided 44 jams. Of the 99 accepted parts, 39 had less than the intended 2 mm clearance. Bullet and MuJoCo disagreed on every exact fit. [Compare the same push in both engines](https://rumirobotics.com/research/briefs/camera-clearance/replay/).
+
+**Next test · Check the camera on a real bench.** Photograph six measured heights at three distances and three angles. Compare the reference marks and a fixed line on the same 54 images. Record decisions before measuring clearance and trying a manual fit. Stop at the first confirmed obstruction accepted by the markers. Keep the 2 mm requirement separate. This is a proposed webcam test with no powered robot. The camera rule remains experimental.
+
 **December 29 · Completed simulation · [Can the same change help lifting and lowering?](#learned-corrections-on-a-square-path)** A change in how the arm compensated for weight helped all 36 lifts. When the weight estimate was 20% low, it helped only 5 of 12 descents. [Read the study](studies/b601-controller/)
 
 **December 27 · Proposed study · [Can we trust robot code written by AI?](programs/agentic-robotics/)** If a coding agent fixes a missed pickup, can a builder keep the change without losing placements that used to work? Run the original program, one revision and a hand-written control on the same unseen starts in MuJoCo. Check each completion claim against a separate record of where the cube ended up. Count both fixes and new failures. [Plain-English overview](https://rumirobotics.com/research/agentic-robotics/)

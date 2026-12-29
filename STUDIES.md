@@ -16,6 +16,8 @@ Choose an experiment by the decision you need to make, explore paired results on
 
 ## Recent studies
 
+**[Can a camera tell when a part will fit?](studies/camera-clearance/)** With a simulated camera tilted up half a degree, two reference marks avoided 44 jams that a fixed line allowed. They also skipped six useful pushes. The test set aside 15 exact fits where MuJoCo and Bullet disagreed. [Try the replay](https://rumirobotics.com/research/briefs/camera-clearance/replay/).
+
 **[Does a robot lift straighter when it knows the weight?](studies/b601-controller/)** In 144 simulated moves, changing when the arm compensated for a load reduced sideways drift on all 36 matched lifts. When the estimate was 20% low, the change helped on only 5 of 12 descents. [Explore the results](https://rumirobotics.com/research/briefs/b601-controller/) · [Check the numbers](studies/b601-controller/recount.py)
 
 **[Which test should we run next?](studies/test-selection/)** · December 26, 2026. On 64 held-out rotated starts, adaptive selection tied a physics-informed control at 13 of 40 disagreements in 20 tests. It passed the promotion gate only in the four-engine sensitivity analysis (9 of 22 versus 7). Archived replay, not new simulator runs. [Frozen plan](studies/test-selection/PLAN.md)

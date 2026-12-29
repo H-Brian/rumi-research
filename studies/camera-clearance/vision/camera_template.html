@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Will the part fit? A camera replay · Rumi Robotics</title>
+<meta name="description" content="Tilt a simulated camera by half a degree and compare two ways to spot a jam. Replay the same push in MuJoCo and Bullet at two opening heights and time steps.">
+<meta name="author" content="H-Brian">
+<meta name="theme-color" content="#0a101a">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCAzNCIgZmlsbD0iI2ZmNmIyZSI+CiAgPHBhdGggZD0iTTEwIDJoMTcuNGM2LjQgMCAxMC40IDMuOSAxMC40IDkuMyAwIDUuOS00LjQgMTAuMy0xMC44IDExLjJsNy4zIDkuNUgyMy45bC05LjgtMTMuMSAxLjMtMy45SDI2YzIuNCAwIDMuNi0xLjMgMy42LTMuMSAwLTEuNS0xLjEtMi41LTMuMS0yLjVINy43eiIvPgogIDxwYXRoIGQ9Ik02LjkgMTJoOC43TDkuNCAzMkguN3oiLz4KPC9zdmc+" type="image/svg+xml">
+<link rel="canonical" href="https://rumirobotics.com/research/briefs/camera-clearance/replay/">
+<meta property="og:title" content="Will the part fit? A camera replay · Rumi Robotics">
+<meta property="og:description" content="Tilt a simulated camera by half a degree and compare two ways to spot a jam. Replay the same push in MuJoCo and Bullet at two opening heights and time steps.">
+<meta property="og:url" content="https://rumirobotics.com/research/briefs/camera-clearance/replay/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rumi Robotics">
+<meta property="og:image" content="https://rumirobotics.com/assets/nightbench-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nightbench by Rumi Robotics with an image from a simulated cube placement trial">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+ --bg:#0a101a;--panel:#121d2b;--ink:#fbf7ed;--soft:#c4d1dc;--dim:#9aaec1;--border:#2b3b4d;
+ --dark:#0c1521;--sky:#74e7ea;--amber:#ffac68;--pass:#8de4b1;--rose:#ffaaa0;
+ --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+ color-scheme:dark;font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ background:var(--bg);color:var(--ink)
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:1.6rem}
+body,h1,h2,h3,h4,p,figure,ul{margin:0}
+body{font-variant-numeric:tabular-nums;background:radial-gradient(ellipse 75% 36rem at 25% 2%,#15243682,transparent)}
+header,footer,main{width:min(1170px,92%);margin-inline:auto}
+header,footer,.spread,.flex,.brand,.pill,.key,.transport{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1.1rem}
+header,footer,.spread{justify-content:space-between}
+header{padding:1.15rem 0;border-bottom:1px solid var(--border)}
+.brand{gap:.68rem;font-size:1.13rem;letter-spacing:-.04em;font-weight:670}
+.brand svg{color:var(--amber)}
+.meta,.cap,.tag,.key,.unit,.micro,.count,.clock{font:500 .8rem/1.35 var(--mono);color:var(--dim)}
+.cap,.tag{text-transform:uppercase;font-size:.76rem;letter-spacing:.1em}
+.tag{color:var(--sky)}
+.tag em{color:var(--dim);font-style:normal}
+h1,h2,h3,h4{line-height:1.12;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(2.15rem,4.8vw,3.9rem);font-weight:630;margin:.55rem 0}
+h2{font-size:clamp(1.65rem,3vw,2.35rem);font-weight:590}
+h3{font-size:1.2rem;font-weight:610;letter-spacing:-.025em}
+p{font-size:1.02rem;line-height:1.56;max-width:73ch;text-wrap:pretty;color:var(--soft)}
+p strong{font-weight:590;color:var(--ink)}
+.hero{padding:clamp(1.7rem,3.3vw,3rem) 0 1.5rem}
+.hero p{max-width:69ch;font-size:clamp(1rem,1.43vw,1.19rem);color:var(--soft)}
+button,input,select{font:inherit;font-size:.93rem;line-height:1.3;color:inherit;min-width:0}
+button,select{background:#1b293b;border:1px solid #394c60;border-radius:.5rem;padding:.63rem .92rem;cursor:pointer;font-weight:530;min-height:42px}
+select{background-color:var(--dark);max-width:100%;text-overflow:ellipsis}
+button{display:inline-flex;align-items:center;justify-content:center;gap:.42rem}
+button svg{flex-shrink:0}
+button:not(:disabled):hover,select:hover{border-color:var(--sky)}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+button[aria-pressed="true"],#play{background:var(--sky);color:#0a2730;border-color:var(--sky);font-weight:620}
+button[aria-pressed="true"]:hover,#play:hover{background:#8af4f5}
+a{color:var(--sky);text-underline-offset:4px}
+.segmented{display:flex;align-items:stretch;padding:3px;gap:3px;border:1px solid var(--border);background:#0a121e;border-radius:.56rem}
+.segmented button{flex:1;min-height:36px;padding:.35rem .84rem;border:1px solid transparent;background:transparent;color:var(--soft);font-size:.88rem;white-space:nowrap;border-radius:.36rem}
+.segmented button[aria-pressed="true"]{background:#31485e;color:var(--ink);box-shadow:0 1px 3px #0002}
+.frame{background:var(--panel);border:1px solid var(--border);border-radius:.92rem;overflow:hidden;min-width:0}
+.pager,.minirow{display:flex;gap:.45rem;align-items:center}
+.pager button,.step{min-width:42px;padding:.55rem}
+.bar{display:flex;gap:1rem;align-items:center;justify-content:space-between}
+.guide{stroke:var(--sky);stroke-width:1.7;vector-effect:non-scaling-stroke}
+.pill{width:max-content;max-width:100%;display:inline-flex;gap:.46rem;font-size:.84rem;font-weight:600}
+.pill::before{content:"";width:.48rem;height:.48rem;border-radius:50%;background:currentColor;flex:none}
+.pass{color:var(--pass)}
+.fail{color:var(--amber)}
+.warn{color:var(--rose)}
+section.block{border-top:1px solid var(--border);margin-top:clamp(2.4rem,4vw,4rem);padding-top:clamp(1.55rem,3vw,2.7rem)}
+.block h2{margin:.53rem 0 .68rem}
+.key{list-style:none;padding:1rem 0;gap:.6rem 1.4rem}
+.key li{display:flex;align-items:center;gap:.46rem}
+.key i{display:inline-block;width:.78rem;height:.78rem;border-radius:.15rem}
+.motion{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border)}
+.motion figure{background:var(--dark);min-width:0}
+.motion .bar{padding:.94rem 1.24rem;border-bottom:1px solid var(--border);background:var(--panel);flex-wrap:wrap;gap:.5rem}
+.motion svg{display:block;width:100%;height:auto}
+.motion figcaption{padding:.05rem 1rem 1rem;display:flex;flex-wrap:wrap;gap:.32rem .88rem;justify-content:space-between}
+.transport{padding:1rem 1.15rem;border-top:1px solid var(--border);gap:.8rem}
+input[type="range"]{margin:0;flex:1 1 9rem;accent-color:var(--sky);cursor:pointer;height:36px}
+.clock{color:var(--soft);white-space:nowrap}
+#play{min-width:6.3rem}
+.caption{font-size:.91rem;line-height:1.55;color:var(--dim);margin-top:.9rem;max-width:84ch}
+details{margin:1.42rem 0 0;padding:1rem 0;border-block:1px solid var(--border)}
+summary{cursor:pointer;color:var(--sky);font-weight:550}
+details p{margin-top:.76rem}
+footer{margin-top:2.3rem;padding:0 0 1.8rem;font-size:.84rem;color:var(--dim)}
+
+.picker{display:grid;grid-template-columns:minmax(0,1.23fr) auto minmax(0,1fr);gap:.75rem;align-items:end;margin-bottom:1.15rem}
+.pick{display:grid;min-width:0;gap:.45rem}
+.pick select{width:100%}
+.pick:last-child{padding-left:.76rem}
+.board{display:grid;grid-template-columns:1.38fr 1fr;min-width:0}
+.lens{background:#0b1521;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--border);min-width:0}
+.lens>.bar{padding:.8rem 1.1rem;gap:.5rem;flex-wrap:wrap}
+.lens .micro{color:var(--soft)}
+.stage{position:relative;aspect-ratio:16/9;overflow:hidden;background:#04080d}
+.stage img,.stage svg{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:fill}
+.stage img{image-rendering:pixelated}
+.stage svg{pointer-events:none;overflow:hidden}
+.stage line{vector-effect:non-scaling-stroke}
+.lens figcaption{padding:.1rem 1.1rem .3rem}
+.lens figcaption .key{gap:.42rem 1.1rem}
+.lens figcaption .key li{color:var(--soft)}
+.lens figcaption .key i{border-top:2px solid;width:1.1rem;height:0;border-radius:0}
+.toggle{display:inline-flex;align-items:center;gap:.45rem;font-size:.85rem;cursor:pointer}
+.toggle input{width:1.1rem;height:1.1rem;accent-color:var(--sky);margin:0;cursor:pointer}
+.call{padding:clamp(1rem,2vw,1.8rem);display:flex;flex-direction:column;justify-content:center;min-width:0}
+.call>p{font-size:.96rem;line-height:1.48}
+.answer{display:flex;align-items:baseline;justify-content:space-between;gap:.25rem 1rem;flex-wrap:wrap;margin:.35rem 0 .42rem}
+#decision{font-size:clamp(2rem,3vw,2.75rem);font-weight:610;line-height:1.12;letter-spacing:-.05em}
+#margin{font:500 .81rem/1.4 var(--mono);color:var(--soft)}
+#ruleText{min-height:2.95em}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:1.05rem 0 1.18rem}
+.comparison>div{background:#0c1622;padding:.7rem .9rem;border-radius:.55rem}
+.comparison span,.engine-summary span{font-size:.86rem;color:var(--soft);line-height:1.4}
+.comparison b,.engine-summary b{display:block;margin-top:.14rem;font-weight:600}
+.engine-summary{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding-top:.42rem}
+#decisionTitle{border-top:1px solid #304256;padding-top:1rem}
+.context{display:grid;grid-template-columns:minmax(10rem,.8fr) minmax(0,2fr);gap:.5rem 2rem;margin-top:1.25rem}
+.context .meta{display:block;margin-top:.34rem;line-height:1.6}
+.context p{font-size:.98rem}
+.motion-title{display:flex;align-items:end;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap}
+.trace-caption{display:flex;gap:.48rem 1.4rem;justify-content:space-between;flex-wrap:wrap;margin-top:1rem}
+.trace-caption p{font-size:.95rem;color:var(--soft)}
+.reason{max-width:68ch}
+.reason b{color:var(--ink);font-weight:580}
+table{border-collapse:collapse;margin:1.45rem 0 1.05rem;width:100%;font-size:.99rem}
+th,td{padding:.84rem .95rem;border-bottom:1px solid var(--border);text-align:right;font-weight:500}
+th:first-child{text-align:left}
+thead{background:var(--panel);color:var(--soft);font-size:.88rem}
+tbody td:nth-child(2){color:var(--sky)}
+tbody td:nth-child(3){color:var(--amber)}
+tbody tr:hover{background:#142234}
+.insights{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.4rem}
+.insights p{font-size:.95rem}
+.card{border-left:2px solid #4c647d;padding:.1rem .4rem .1rem 1rem}
+.card h3{font-size:1.03rem;margin-bottom:.39rem}
+@media(max-width:970px){
+ .board{grid-template-columns:1.15fr 1fr}
+ .key{font-size:.72rem}
+ .comparison>div{padding:.6rem .7rem}
+ .lens figcaption .key{gap:.5rem .72rem}
+ .controls{gap:.45rem}
+ .call{padding:1rem}
+ .call>p{font-size:.92rem}
+ .pick:last-child{padding-left:0}
+ .micro{font-size:.73rem}
+}
+@media(max-width:805px){
+ .board{grid-template-columns:1fr}
+ .lens{border-right:0;border-bottom:1px solid var(--border)}
+ .call{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 1rem;padding:1.3rem}
+ .call>div,.call>p{grid-column:1}
+ .answer,.comparison{margin:0}
+ .call>.comparison{grid-column:2;grid-row:1/4}
+ .comparison{display:flex;flex-direction:column}
+ .comparison>div{padding:.55rem .82rem;flex:1}
+ #ruleText{min-height:0}
+ .call>#decisionTitle,.call>.engine-summary{grid-column:1/-1}
+ #decisionTitle{padding-top:1rem;margin-top:.38rem}
+ .engine-summary{padding-top:0}
+ .engine-summary>div{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1.05rem}
+ .engine-summary b{margin-top:0}
+ .picker{grid-template-columns:minmax(0,1fr) auto}
+ .pick:last-child{grid-column:1/-1}
+ .meta{font-size:.72rem}
+ .context{grid-template-columns:1fr}
+ .context h3{font-size:1.1rem}
+ .insights{grid-template-columns:1fr}
+ .motion .bar{padding:.78rem .85rem}
+ .motion figcaption{padding:.28rem .8rem .8rem;font-size:.75rem}
+ .transport{display:grid;grid-template-columns:1fr auto auto;padding:.85rem .98rem;gap:.5rem}
+ .transport input{grid-column:1/-1;grid-row:1;width:100%}
+ .clock{font-size:.75rem}
+ th,td{padding:.75rem .5rem}
+}
+@media(max-width:610px){
+ header{padding:.91rem 0;gap:.4rem}
+ .brand{font-size:1rem;gap:.42rem}
+ .brand svg{width:28px}
+ .meta{font-size:.69rem}
+ .hero{padding:1.36rem 0 1.12rem}
+ .hero p{font-size:.98rem}
+ .motion{grid-template-columns:1fr}
+ .motion svg{max-height:57vh}
+ .motion figcaption{padding:.28rem .85rem .75rem}
+ .lens>.bar{padding:.6rem .78rem}
+ .lens figcaption{padding:0 .78rem}
+ .lens figcaption .key{font-size:.71rem;padding:.7rem 0}
+ .lens figcaption .key i{width:.78rem}
+ .picker{gap:.64rem .42rem;margin-bottom:.86rem}
+ .pick{gap:.3rem}
+ .pick select{padding-left:.6rem}
+ .call{padding:.94rem;gap:.45rem .8rem;grid-template-columns:1.1fr .9fr}
+ .call>p{font-size:.88rem}
+ .call .cap{font-size:.68rem;letter-spacing:.06em}
+ .comparison>div{padding:.58rem .67rem}
+ .comparison span{display:block;font-size:.75rem}
+ #margin{font-size:.74rem}
+ .engine-summary{gap:.4rem 1.15rem}
+ .engine-summary>div{gap:.08rem .48rem}
+ .engine-summary b{font-size:.87rem}
+ .context{margin-top:1rem}
+ .context p,.caption{font-size:.92rem}
+ .motion-title .segmented{width:100%}
+ .key{gap:.45rem 1rem}
+ .transport{padding:.5rem .78rem .72rem}
+ #play{min-width:0;padding:.55rem .73rem}
+ .transport select{padding:.42rem .2rem}
+ .step{min-width:36px}
+ .transport .minirow{gap:.3rem}
+ table{table-layout:fixed}
+ th:first-child{width:34%}
+ th,td{font-size:clamp(.71rem,3.16vw,.9rem);padding:.68rem .22rem;overflow-wrap:anywhere}
+ thead th{font-size:clamp(.67rem,2.95vw,.8rem)}
+ th:last-child{width:18.5%}
+ footer{margin-top:1.5rem;gap:.32rem}
+}
+@media(max-width:420px){
+ .transport{grid-template-columns:minmax(0,1fr) auto auto;padding-inline:.6rem;gap:.3rem}
+ #play svg{display:none}
+ .step{min-width:32px}
+ #play{font-size:.85rem;padding:.55rem .61rem}
+ .clock{font-size:.7rem}
+ .count{display:none}
+ .transport select{font-size:.8rem}
+}
+@media(max-width:370px){
+ .brand{font-size:.93rem}
+ header .meta{font-size:.62rem}
+ .call{padding:.82rem;grid-template-columns:minmax(0,1fr)}
+ .call>.comparison{grid-column:1;grid-row:auto;display:grid;margin-top:.3rem}
+ .comparison>div{padding:.44rem}
+ .engine-summary{gap:.5rem}
+ .pager button{min-width:34px}
+ .transport{grid-template-columns:1fr auto}
+ .transport .clock{grid-row:2;grid-column:1;text-align:left}
+ .transport .minirow{grid-row:3;grid-column:1/-1}
+ .transport .minirow>*{flex:1}
+}
+.settings{display:flex;gap:1rem;flex-wrap:wrap}
+.settings .cap{display:block;padding-bottom:.42rem}
+@media(max-width:540px){.settings{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.settings .segmented button{padding-inline:.22rem;font-size:clamp(.72rem,3.15vw,.84rem)}
+.settings .cap{font-size:.66rem;letter-spacing:.06em}}
+a.brand{color:var(--ink);text-decoration:none}
+a.brand:hover{color:var(--amber)}
+.back{display:inline-flex;align-items:center;gap:.5rem;min-height:40px;padding:.4rem .85rem;border:1px solid #394c60;border-radius:2rem;font-weight:550;text-decoration:none;font-size:.89rem}
+.back:hover{border-color:var(--sky);background:#1b293b}
+.indexlinks{display:flex;align-items:center;gap:.8rem 1.4rem;flex-wrap:wrap}
+.byline{display:block;font-size:.85rem;margin-top:.76rem;color:var(--dim)}
+footer{padding-top:1.2rem;border-top:1px solid var(--border);gap:1rem}
+footer span{line-height:1.75}
+#camera-study .takeaway{margin-bottom:1.15rem}
+#camera-study h3.summary{font-size:1.08rem;margin-top:1.6rem;margin-bottom:.55rem}
+#camera-study .summary + p{max-width:78ch}
+@media(max-width:460px){
+ .back{font-size:.8rem;padding:.35rem .64rem;gap:.3rem}
+ .brand{font-size:.96rem}
+ .brand svg{width:24px}
+ .indexlinks{gap:.4rem .65rem}
+ .byline{font-size:.78rem}
+}
+</style>
+</head>
+<body>
+<header>
+ <a class="brand" href="https://rumirobotics.com/" aria-label="Rumi Robotics home"><svg width="35" height="30" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 34" fill="#ff6b2e">
+  <path d="M10 2h17.4c6.4 0 10.4 3.9 10.4 9.3 0 5.9-4.4 10.3-10.8 11.2l7.3 9.5H23.9l-9.8-13.1 1.3-3.9H26c2.4 0 3.6-1.3 3.6-3.1 0-1.5-1.1-2.5-3.1-2.5H7.7z"/>
+  <path d="M6.9 12h8.7L9.4 32H.7z"/>
+</svg>Rumi Robotics</a>
+ <a class="back" href="https://rumirobotics.com/research/briefs/camera-clearance/"><span aria-hidden="true">←</span> Research brief</a>
+</header>
+<main>
+ <section class="hero">
+  <div class="tag">Nightbench <em>/</em> Simulated camera test</div>
+  <h1>Will the part fit?</h1>
+  <p>Change the angle of a simulated camera. Would you push the part through a 32 mm opening? See how two reference marks change the decision, then compare the push in MuJoCo and Bullet.</p>
+  <div class="indexlinks"><span class="byline">H-Brian · <time datetime="2026-12-29">December 29, 2026</time></span><a href="#replay" class="byline">Jump to replay ↓</a><a href="#camera-study" class="byline">See results ↓</a></div>
+ </section>
+ <section aria-label="Camera and decision">
+  <div class="picker">
+   <label class="pick"><span class="cap">Example</span><select id="case"></select></label>
+   <div class="pager">
+    <button id="prev" aria-label="Previous example"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m10 3-5 5 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button id="next" aria-label="Next example"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+   </div>
+   <label class="pick"><span class="cap">Camera setting</span><select id="view"></select></label>
+  </div>
+  <div class="frame board">
+   <figure class="lens">
+    <div class="bar"><span id="resolution" class="micro"></span><label class="toggle"><input type="checkbox" id="guides" checked> Show guides</label></div>
+    <div class="stage">
+     <img id="capture" alt="Simulated side camera frame of the staged part">
+     <svg id="overlay" aria-hidden="true" preserveAspectRatio="none">
+      <line class="guide" id="line"/>
+      <line id="old" stroke="#efeae1" stroke-width="1.3" stroke-dasharray="5 5"/>
+      <path id="detected" stroke="#ffaa5e" stroke-width="1.9" fill="none" vector-effect="non-scaling-stroke"/>
+     </svg>
+    </div>
+    <figcaption><ul class="key">
+     <li><i style="border-color:var(--sky)"></i><span id="guideLabel">30 mm line</span></li>
+     <li><i style="border-color:#efeae1;border-top-style:dashed"></i>Fixed line</li>
+     <li><i style="border-color:var(--amber)"></i><span id="edgeLabel">Top edge</span></li>
+    </ul></figcaption>
+   </figure>
+   <div class="call">
+    <div class="cap">Using the markers</div>
+    <div class="answer" aria-live="polite"><b id="decision"></b><span id="margin"></span></div>
+    <p id="ruleText"></p>
+    <div class="comparison">
+     <div><span>Fixed line</span><b id="fixed"></b></div>
+     <div><span>Center ruler</span><b id="ruler"></b></div>
+    </div>
+    <div class="cap" id="decisionTitle">Simulated push · 32 mm</div>
+    <div class="engine-summary">
+     <div><span>MuJoCo</span><b class="pill" id="mjTest"></b></div>
+     <div><span>Bullet</span><b class="pill" id="btTest"></b></div>
+    </div>
+   </div>
+  </div>
+  <div class="context">
+   <div><h3 id="caseTitle"></h3><span class="meta" id="identity"></span></div>
+   <p id="note"></p>
+  </div>
+  <details><summary>How the camera makes a decision</summary>
+   <p>The camera sees an orange part and two cyan reference marks at 30 mm. The cyan line follows those marks. The dashed line stays where it was before the camera moved. When the camera is level, the lines can overlap.</p>
+   <p>The center ruler converts the part’s apparent height to millimeters using a scale set at the center of the bay. The marker check aims for 2 mm of space under the roof. Pixel rounding can reduce that margin. If the reading is unknown, treat it as a reason to inspect the image.</p>
+   <p id="truth"></p>
+  </details>
+ </section>
+
+ <section class="block" id="replay">
+  <div class="motion-title">
+   <div><span class="tag">Second station <em>/</em> Overhead view</span><h2>Does the push work?</h2></div>
+   <div class="settings">
+    <div><span class="cap">Opening</span><div class="segmented" role="group" aria-label="Opening height">
+    <button id="low" aria-pressed="true">32 mm</button><button id="high" aria-pressed="false">70 mm</button>
+    </div></div>
+    <div><span class="cap">Simulation step</span><div class="segmented" role="group" aria-label="Simulation step">
+    <button id="base" aria-pressed="true">1 ms</button><button id="fine" aria-pressed="false">0.5 ms</button>
+    </div></div>
+   </div>
+  </div>
+  <p id="fixture"></p>
+  <ul class="key">
+   <li><i style="background:var(--amber)"></i>Part</li>
+   <li><i style="background:#94b9fb"></i>Pusher</li>
+   <li><i style="background:#6b8098"></i>Roof and stop</li>
+   <li><i style="height:0;border-top:2px dashed var(--sky)"></i>112 mm finish</li>
+   <li><i style="height:0;border-top:2px dashed var(--rose)"></i>Lane edges</li>
+  </ul>
+  <div class="frame">
+   <div class="motion">
+    <figure id="mj"><div class="bar"><h3>MuJoCo</h3><span class="pill"></span></div>
+     <svg viewBox="0 0 432 408" role="img" aria-label="MuJoCo top view in millimeters"></svg>
+     <figcaption class="unit"><span class="back"></span><span class="margin"></span></figcaption>
+    </figure>
+    <figure id="bt"><div class="bar"><h3>Bullet</h3><span class="pill"></span></div>
+     <svg viewBox="0 0 432 408" role="img" aria-label="Bullet top view in millimeters"></svg>
+     <figcaption class="unit"><span class="back"></span><span class="margin"></span></figcaption>
+    </figure>
+   </div>
+   <div class="transport">
+    <div class="minirow">
+     <button id="play"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 18 18"><path fill="currentColor" id="icon" d="M4 2l12 7-12 7z"/></svg><span>Play</span></button>
+     <button id="earlier" class="step" aria-label="Previous frame"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path fill="currentColor" d="M2 2h2v12H2zM13 2v12L5 8z"/></svg></button>
+     <button id="later" class="step" aria-label="Next frame"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path fill="currentColor" d="M12 2h2v12h-2zM3 2v12l8-6z"/></svg></button>
+    </div>
+    <input aria-label="Replay time" id="scrub" type="range" step="1" min="0" max="1" value="0">
+    <span class="clock"><span id="now"></span> / <span id="duration"></span> s</span>
+    <select id="rate" aria-label="Replay speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+   </div>
+  </div>
+  <div class="trace-caption"><p class="reason" id="reason"></p><span class="meta" id="traceMeta"></span></div>
+  <p class="caption">Both runs start from the same pose. The moving blade must engage the part. Its back edge must clear 112 mm, and the part must remain in the lane and settle for the final quarter of a second. The badges show the final outcomes. Drag the slider to inspect positions recorded every 25 ms. Both step settings use the same 5 ms scoring interval.</p>
+ </section>
+ <section class="block" id="camera-study">
+  <div class="tag">Camera study <em>/</em> 32 mm opening</div>
+  <h2 id="headline"></h2>
+  <p class="takeaway">At a <strong>0.5° upward tilt</strong>, a fixed line in the picture allowed 44 pushes that jammed. Two reference marks avoided all 44 jams and kept <strong>99 of 105</strong> pushes that worked. They skipped the other six.</p>
+  <h3 class="summary">All three camera angles combined</h3>
+  <p id="description"></p>
+  <table aria-label="495 decisions across three camera angles">
+   <thead><tr><th scope="col">Decision rule</th><th scope="col">Tries</th><th scope="col">Failed tries</th><th scope="col">Missed wins</th><th scope="col">Unknown</th></tr></thead>
+   <tbody id="rows"></tbody>
+  </table>
+  <p id="footnote"></p>
+  <div class="insights">
+   <div class="card"><h3>Reading the counts</h3><p>A failed try means the rule allowed an unsuccessful push. A missed win means the rule withheld a push that worked. An unknown reading also withholds the push.</p></div>
+   <div class="card"><h3>Where this stops</h3><p>All camera images are simulated. The part was already in the loading bay, with the hand clear. A single view cannot verify both conditions. The two engines repeat only the pushing step. Neither supplies a physical measurement.</p></div>
+  </div>
+ </section>
+ <section class="block">
+  <div class="tag">Physics check <em>/</em> 107 successful simulated hand placements</div>
+  <h2>Crossing is only the first step.</h2>
+  <p>With 32 mm of room, both engines finished the same three pushes. At 70 mm, all 107 crossed. The table shows how many also stayed in the lane and settled at the taller opening.</p>
+  <table aria-label="107 simulated placements at the 70 mm opening">
+   <thead><tr><th scope="col">Simulation step</th><th scope="col">MuJoCo</th><th scope="col">Bullet</th><th scope="col">Both passed</th><th scope="col">Disagree</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">1 ms</th><td>68</td><td>72</td><td>56</td><td>28</td></tr>
+    <tr><th scope="row">0.5 ms</th><td>74</td><td>60</td><td>48</td><td>38</td></tr>
+   </tbody>
+  </table>
+  <p>Only 32 of the 107 finished at 70 mm in both engines at both time steps. One upright control in Bullet failed to settle at 1 ms. A separate tilted control in MuJoCo exceeded the 1 mm overlap limit at 0.5 ms. We would need a physical test to estimate how often a real push would work.</p>
+ </section>
+ <noscript>Enable JavaScript to use the replay, or <a href="https://rumirobotics.com/research/briefs/camera-clearance/">read the research brief</a>.</noscript>
+</main>
+<footer>
+ <span>Independent research by <a href="https://github.com/H-Brian">H-Brian</a> · <a href="https://rumirobotics.com/research/briefs/camera-clearance/">Read the camera study</a></span>
+ <span>Simulated views and pushes adapted from <a href="https://github.com/CyberOrigin2077/CyberStudio/tree/a2e99a60cf0aef9705c2c4a3762cd70fcf099c88/CyberAgent/cyberstudio/play/levels/pinch">CyberStudio by CyberOrigin</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+</footer>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>
+"use strict";
+(() => {
+ const data=JSON.parse(document.getElementById("data").textContent);
+ const $=id=>document.getElementById(id);
+ const text=(id,s)=>{$(id).textContent=s};
+ const show=(v,n=1)=>Number(v).toFixed(n).replace("-","−");
+ const num=v=>String(Number(Number(v).toFixed(2))).replace("-","−");
+ const cases=$("case"),view=$("view"),slider=$("scrub"),rate=$("rate");
+ let sample,step="base",gate="low",position=0,series=[],playing=false,clock0=0,t0=0,id=0;
+ data.cases.forEach((r,i)=>cases.add(new Option((i+1)+" · "+r.title,String(i))));
+ text("headline",data.headline);text("description",data.explanation);text("footnote",data.footnote);
+ for(const r of data.rows){
+    const tr=$("rows").insertRow(),th=document.createElement("th");
+    th.scope="row";th.textContent=r.rule;tr.append(th);
+    for(const k of ["tries","jams","misses","unknown"])tr.insertCell().textContent=r[k];
+ }
+ function badge(node,ok,prefix=""){
+    node.className="pill "+(ok?"pass":"fail");
+    node.textContent=prefix+(ok?"Passed":"Failed");
+ }
+ function prediction(id,decision){
+    const node=$(id);
+    node.textContent=decision;
+    node.className=decision==="Try"?"pass":decision==="Skip"?"fail":"warn";
+ }
+ function paintCamera(){
+    const v=sample.views[view.selectedIndex],w=v.w,h=v.h;
+    $("capture").src=v.img;
+    $("capture").alt=sample.title+" · "+v.label+" · virtual camera";
+    text("resolution",w+" × "+h+" · RGB");
+    prediction("decision",v.choice);
+    prediction("fixed",v.fixed);
+    prediction("ruler",v.ruler);
+    const guide=$("overlay");
+    guide.setAttribute("viewBox","0 0 "+w+" "+h);
+    guide.style.visibility=$("guides").checked?"visible":"hidden";
+    for(const [id,y] of [["line",v.line],["old",v.original]]){
+       const l=$(id);l.setAttribute("x1","0");l.setAttribute("x2",w);
+       l.setAttribute("y1",y??0);l.setAttribute("y2",y??0);
+       l.style.display=y==null?"none":"";
+    }
+    const edge=$("detected");
+    edge.setAttribute("d",v.edge==null?"":"M0 "+v.edge+"H"+(.11*w)+"M"+(.89*w)+" "+v.edge+"H"+w);
+    text("guideLabel",v.line==null?"Line missing":"30 mm line");
+    text("edgeLabel",v.edge==null?"No edge":"Top edge");
+    const delta=v.edge==null||v.line==null?null:v.edge-v.line;
+    const near=delta!=null&&Math.abs(delta)<.05;
+    text("margin",delta==null?"":near?"At the line":num(Math.abs(delta))+" px "+(delta>0?"below":"above"));
+    let copy=v.choice==="Try"?"The part appears low enough for a push.":v.choice==="Skip"?"The part appears too tall for this rule.":"A required reading is missing. Check the image before pushing.";
+    if(v.line==null)copy="The reference line is missing. Check the markers before pushing.";
+    if(v.edge==null)copy="The orange top edge is missing. Check the part before pushing.";
+    text("ruleText",copy);
+ }
+ const X=160,Y=194;
+ const panels=["mj","bt"].map(key=>{
+    const root=$(key),svg=root.querySelector("svg");
+    let grid="";
+    for(let x=-100;x<=250;x+=50){
+       grid+='<path d="M'+(X+x)+' 14V374" stroke="'+(x===0?"#4e617c":"#213249")+'" stroke-width=".8"/>'+
+             '<text x="'+(X+x)+'" y="389" text-anchor="middle">'+show(x,0)+'</text>';
+    }
+    for(let y=-180;y<=180;y+=60){
+       grid+='<path d="M35 '+(Y-y)+'H420" stroke="'+(y===0?"#4e617c":"#213249")+'" stroke-width=".8"/>'+
+             '<text x="30" y="'+(Y-y+3.6)+'" text-anchor="end">'+show(y,0)+'</text>';
+    }
+    svg.innerHTML='<defs><pattern id="stripe'+key+'" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="6" height="6" fill="#314559"/><path d="M0 0V6" stroke="#8ba3be" stroke-width="1"/></pattern></defs>'+
+      '<rect x="35" y="14" width="385" height="360" fill="#0b1521"/>'+
+      '<g fill="#392330" opacity=".72"><rect x="35" y="14" width="385" height="60"/><rect x="35" y="314" width="385" height="60"/></g>'+
+      '<g font-family="ui-monospace,monospace" font-size="10" fill="#a9bbcb">'+grid+'<text x="35" y="10">Y (mm)</text><text x="220" y="403" text-anchor="middle">X (mm)</text></g>'+
+      '<g stroke="#9baec4" stroke-width=".76" fill="url(#stripe'+key+')"><rect x="240" y="74" width="30" height="240" fill-opacity=".55"/><rect x="385" y="74" width="10" height="240"/></g>'+
+      '<rect class="blade" width="10" height="160" y="114" fill="#94b9fb" stroke="#dce7fa" stroke-width=".8"/>'+
+      '<polygon class="piece" fill="#fa9851" stroke="#ffd2a8" stroke-width="1.1" stroke-linejoin="round"/>'+
+      '<path d="M272 63V325" stroke="#74e7ea" stroke-width="1.25" stroke-dasharray="4 3"/>'+
+      '<path d="M35 74H420M35 314H420" stroke="#ffa99e" stroke-width="1.2" stroke-dasharray="5 4"/>';
+    return {key,blade:svg.querySelector(".blade"),piece:svg.querySelector(".piece"),rear:root.querySelector(".back"),margin:root.querySelector(".margin"),status:root.querySelector(".pill")};
+ });
+ function seek(index){
+    position=Math.max(0,Math.min(index,series.length-1));
+    slider.value=position;
+    const t=series[position][0];
+    text("now",show(t,3));slider.setAttribute("aria-valuetext",show(t,3)+" seconds");
+    for(const p of panels){
+       const [,front,points]=sample[gate][step][p.key].frames[position];
+       p.blade.setAttribute("x",X+front-10);
+       p.piece.setAttribute("points",points.map(([x,y])=>(X+x)+","+(Y-y)).join(" "));
+       const rear=Math.min(...points.map(q=>q[0])),clear=120-Math.max(...points.map(q=>Math.abs(q[1])));
+       p.rear.textContent="Back edge "+show(rear)+" mm";
+       p.margin.textContent=(clear<0?"Outside by ":"Inside by ")+show(Math.abs(clear))+" mm";
+       p.margin.className="margin "+(clear<0?"warn":"pass");
+    }
+    $("earlier").disabled=position===0;$("later").disabled=position===series.length-1;
+ }
+ function stop(){
+    playing=false;cancelAnimationFrame(id);
+    $("play").querySelector("span").textContent="Play";
+    $("icon").setAttribute("d","M4 2l12 7-12 7z");
+ }
+ function advance(clock){
+    if(!playing)return;
+    const target=t0+(clock-clock0)*Number(rate.value)/1000;
+    let next=position;
+    while(next<series.length-1&&series[next+1][0]<=target)next++;
+    if(next!==position)seek(next);
+    if(position===series.length-1)stop();
+    else id=requestAnimationFrame(advance);
+ }
+ function play(){
+    if(position===series.length-1)seek(0);
+    playing=true;t0=series[position][0];clock0=performance.now();
+    $("play").querySelector("span").textContent="Pause";
+    $("icon").setAttribute("d","M3 2h4v14H3zM11 2h4v14h-4z");
+    id=requestAnimationFrame(advance);
+ }
+ function pickGate(key,reset=false){
+    stop();gate=key;
+    for(const k of ["low","high"])$(k).setAttribute("aria-pressed",String(k===key));
+    const d=sample[gate][step];
+    series=d.mj.frames;
+    slider.max=series.length-1;text("duration",show(series[series.length-1][0],3));
+    text("fixture",gate==="low"?"The 32 mm opening is the one the camera rule was designed for. Both engines attempt the push even if the camera would skip it.":"The 70 mm opening tests whether the same push works with more room. The camera rule above still refers to the 32 mm opening.");
+    for(const p of panels)badge(p.status,d[p.key].ok,"Final · ");
+    const why=$("reason");why.replaceChildren();
+    for(const [k,name] of [["mj","MuJoCo"],["bt","Bullet"]]){
+        const label=document.createElement("b");label.textContent=name;
+        const detail=String(d[k].why|| (d[k].ok?"passed":"failed")).replaceAll("_"," ");
+        why.append(label," · "+detail+(k==="mj"?"　 ":""));
+    }
+    text("traceMeta","Run "+sample.uid+" · "+(gate==="low"?"32":"70")+" mm · "+(step==="base"?"1":"0.5")+" ms");
+    seek(reset?series.length-1:position);
+ }
+ function choose(index){
+    const n=data.cases.length;
+    cases.selectedIndex=(index+n)%n;sample=data.cases[cases.selectedIndex];
+    const old=view.options[view.selectedIndex]?.text;
+    view.replaceChildren();
+    sample.views.forEach((v,i)=>view.add(new Option(v.label,String(i))));
+    const match=sample.views.findIndex(v=>v.label===old);
+    view.selectedIndex=match<0?0:match;
+    text("caseTitle",sample.title);text("note",sample.note);
+    text("identity","Run "+sample.uid+" · "+sample.source+" · "+num(sample.thickness)+" mm thick");
+    text("truth","The top of this part was "+num(sample.top)+" mm above the table in the scene. That height comes from the simulator and is shown only as a reference.");
+    badge($("mjTest"),sample.low[step].mj.ok);badge($("btTest"),sample.low[step].bt.ok);
+    paintCamera();pickGate(gate,true);
+ }
+ cases.onchange=()=>choose(cases.selectedIndex);
+ $("prev").onclick=()=>choose(cases.selectedIndex-1);
+ $("next").onclick=()=>choose(cases.selectedIndex+1);
+ $("guides").onchange=paintCamera;view.onchange=paintCamera;
+ for(const scale of ["base","fine"])$(scale).onclick=()=>{
+    step=scale;
+    for(const key of ["base","fine"])$(key).setAttribute("aria-pressed",String(key===step));
+    badge($("mjTest"),sample.low[step].mj.ok);badge($("btTest"),sample.low[step].bt.ok);pickGate(gate);
+ };
+ $("low").onclick=()=>pickGate("low");$("high").onclick=()=>pickGate("high");
+ $("play").onclick=()=>playing?stop():play();
+ $("earlier").onclick=()=>{stop();seek(position-1)};
+ $("later").onclick=()=>{stop();seek(position+1)};
+ slider.oninput=()=>{stop();seek(Number(slider.value))};
+ rate.onchange=()=>{if(playing){t0=series[position][0];clock0=performance.now()}};
+ document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
+ choose(0);
+})();
+</script>
+</body>
+</html>
+

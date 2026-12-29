@@ -4,6 +4,7 @@ Would another camera help? Which demonstrations are worth keeping? When can you 
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
+- [Can a camera tell when a part will fit?](https://rumirobotics.com/research/briefs/camera-clearance/) Change the camera angle, then compare the same push in MuJoCo and Bullet. [Study and data](../studies/camera-clearance/)
 - [Does a robot lift straighter when it knows the weight?](https://rumirobotics.com/research/briefs/b601-controller/) Compare 36 lifts and 36 descents at three weight estimates. [Study and trial data](../studies/b601-controller/)
 - [Do five simulators agree on the same 128 placements?](https://rumirobotics.com/research/cross-simulator/) Compare individual trials, change the feedback conditions or [reproduce the analysis](../studies/arm-transfer/).
 - [Can a cube fit through the same hole in three simulators?](passive-insertion.md) — matched passive contact tests across three engines and two time steps.
