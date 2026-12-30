@@ -1,0 +1,3 @@
+# Follow-up after the fixed-angle comparison
+
+The static 16° case separated the methods. Repeat the earlier 16° hinge travel limit on every usable new layout. Compare each with an unmodified replay. Replay the same saved action sequence in both. Run six seconds each of waiting and withdrawal from matched states. Read both cameras after one second and six seconds. Use the frozen methods and original depth. Check the simulator state throughout both branches. Count each uncertain result separately. This is exploratory and uses the same layouts as the static test. The moving hand may still be visible after one second.

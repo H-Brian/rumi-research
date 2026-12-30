@@ -12,6 +12,12 @@ December 29, 2026 · Active research
 - **Rumi Judge** is an experimental checker. Evaluate timed evidence independently of the program’s own completion message. Keep unknown outcomes visible when a camera loses the object or the clocks cannot be aligned.
 - **Nightbench** is the public toolkit for checking recordings. Publish reproducible experiments here at Rumi Research. Move a check into [Nightbench](https://github.com/H-Brian/nightbench) when it helps a builder decide what to keep, repair or rerun.
 
+### Check the pod before closing the lid
+
+In 11 simulated layouts, measuring lid tilt after a one-second wait caught all 11 obstructed lids. Moving the gripper away for six seconds gave the same calls. With the lid shut, the filtered camera points were identical with and without a pod. [Coffee study and replay instructions](studies/coffee-lid/)
+
+Next, compare a final lid reading alone with an additional view just after release. Include missing pods, poor seating and pods that shift between views. Score against final simulator state. Count missed failures, false alarms and cases needing review. Keep the outcome unknown when a pod may have moved unseen.
+
 ### A moving target changes the result
 
 In a [preliminary CPU experiment](studies/observation-age/), the earlier-start routine passed 34 of 50 modeled insertions when the scene stopped for the planning delay. With the target moving and readings 200 ms old, it passed 11. Advancing the predicted target by the observation age brought the count to 33. Peak requested horizontal acceleration rose about 68%. All variants used the same simplified motor response and assumed gripper release point. The data are constructed, the target has constant acceleration and the scenes are visible. We did not run a foundation model or a physical arm. [Explore the comparison](https://rumirobotics.com/clock-check/).

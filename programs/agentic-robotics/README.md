@@ -1,5 +1,9 @@
 # Can we trust robot code written by AI?
 
+**December 29 · [Coffee lid study](../../studies/coffee-lid/)**
+
+On 10 of 11 new placements that passed the simulated coffee task, the controller reported failure. Keep the controller exit, camera reading and task outcome separate. [H-Brian’s ARISE proposal](https://github.com/YolandaXZhu/ARISE-harness/pull/1) would display disagreements without changing scores.
+
 **December 29 · Moving-target pilot** · [Reproduce the first timing check](../../studies/observation-age/) · [Follow the verification program](../../AGENDA.md#verifying-generated-routines)
 
 A program can execute every command correctly and still miss if its picture of the scene is old. With a 200 ms observation delay, advancing the target prediction raised the modeled total from 11 to 33 of 50. The faster correction asked for about 68% more peak acceleration. The next check is whether an independently timed view can tell when the object left the fingers. The separate shelf study below remains a proposal.

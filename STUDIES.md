@@ -4,6 +4,12 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## [Can a closed lid fool a robot?](studies/coffee-lid/)
+
+December 29 · CPU simulation · [Interactive comparison](https://rumirobotics.com/coffee-lid/)
+
+In 11 simulated layouts, measuring lid tilt after a one-second wait caught all 11 obstructed lids. Moving the gripper away for six seconds gave the same calls. With the lid shut, the filtered camera points were identical with and without a pod. On 88 staged views the tilt check made 73 correct calls and left 15 undecided.
+
 ## [How old was the observation when the robot moved?](studies/observation-age/)
 
 December 29 · CPU simulation · [Interactive comparison](https://rumirobotics.com/clock-check/)
