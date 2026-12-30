@@ -2,6 +2,8 @@
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent research lab led by [H. Brian](https://github.com/H-Brian). We turn ideas from mathematics, computer science and engineering into software for affordable robots. Our evidence comes from simulations, controlled software tests and public recordings. We have yet to run our own hardware trials.
 
+**[Robotics research, explained](FIELD_GUIDE.md)** Explore twelve open questions and the studies behind them, from how a robot finds its way to how people react when it gives bad advice. [Open the illustrated field guide](https://rumirobotics.com/field-guide/).
+
 **[What can the same arm do with better software?](AGENDA.md#research-program)** We study how robots learn from fewer examples, move under imperfect conditions, recover after a miss and check their work. We compare each idea with something a builder could try today.
 
 **[Next sprint · Which four pickups should we demonstrate?](AGENDA.md#four-more-demonstrations)** Compare ways to choose practice examples when an arm must locate the cube on camera. Keep the training budget fixed and score unassisted lifts. [Try the primer exercise](https://rumirobotics.com/primer/#borrowed-ideas) · [Read the papers behind the plan](READING.md).

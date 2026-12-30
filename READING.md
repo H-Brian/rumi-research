@@ -2,6 +2,8 @@
 
 Updated December 30, 2026 · H-Brian · [Research program](AGENDA.md#research-program)
 
+For an overview of academic robotics, start with the [field guide](FIELD_GUIDE.md). It pairs earlier work with recent studies and explains which questions are still open. The notes below follow ideas across disciplines.
+
 ## From another field to a robot experiment
 
 The papers below motivate proposed comparisons. The authors’ findings apply to their own settings. A transfer to our arm needs a separate test.

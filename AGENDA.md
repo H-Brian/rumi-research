@@ -6,6 +6,8 @@
 
 December 30, 2026 · [Interactive primer](https://rumirobotics.com/primer/#borrowed-ideas) · [Research notes](READING.md) · [Reproduce a study](START_HERE.md)
 
+The [robotics field guide](FIELD_GUIDE.md) connects twelve academic questions to this program. Before a new experiment, check which comparison a paper actually ran, what a simpler method could do and which result would change our plan. Revise the guide when a replication, a failure or a hardware test changes that decision.
+
 A tabletop arm has to find a cube, pick it up and fit it into an opening. There are several ways to improve the job. Each calls for a different experiment. The rows below give our planned order of work. The dated studies further down record what led to it.
 
 | Direction | Question for a builder | Proposed comparison | What matters |
