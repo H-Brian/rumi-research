@@ -2,6 +2,8 @@
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](https://github.com/H-Brian/nightbench/blob/main/README.md) to make our checks repeatable. Our focus is independent testing for builders of affordable robots. We ask whether the evidence behind a reported success is good enough to choose a model, keep a demonstration or stop an attempt.
 
+**[Current investigation](#minimum-evidence)** · Can a later image save a builder the cost of another camera?
+
 ## Rumi Judge
 
 December 30, 2026 · Lead research program
@@ -19,7 +21,7 @@ We prioritize experiments in physics simulators and measurements on a workbench.
 
 In [160 simulated shelf placements](studies/completion-audit/physics/), reopening the fingers gave credit to 83 of 103 failures. Requiring five position readings as well reduced that to 19. A late push spoiled all 19. The stricter check also withheld approval from 5 of 57 successes. These numbers describe the scoring rules on the same attempts. The robot’s behavior did not change.
 
-**Current simulation.** [Can a robot learn to fool its own judge?](#testing-robot-rewards) Compare the points it earns with the number of jobs it actually completes.
+**Companion simulation.** [Can a robot learn to fool its own judge?](#testing-robot-rewards) Compare the points it earns with the number of jobs it actually completes.
 
 **Proposed bench test.** Place a block by hand in a clear container. Restrict the view used to judge it and keep a side recording for scoring. Repeat with a partial insertion and a blocked view. This tests what the camera can establish before adding a powered arm.
 
@@ -43,9 +45,35 @@ Use [Coffee](#check-the-pod-before-closing-the-lid) as a test of observation tim
 
 **What we share.** Nightbench remains open source. We publish selected studies, reproducible baseline checks and limitations, including useful negative results. Experimental algorithms under private development stay separate. Public evidence should be enough to evaluate each public claim. A simulator result alone cannot establish hardware reliability.
 
+## Minimum evidence
+
+December 30, 2026 · Current Rumi Judge priority
+
+**We look for failures a robot counts as successes, then test the least expensive way to catch them.** For someone with a single arm and a limited budget, an extra half second, a second camera and a better scoring rule have very different costs.
+
+[Explore two ring placements](https://rumirobotics.com/primer/#minimum-evidence) · [See the camera study](https://rumirobotics.com/research/#minimum-evidence)
+
+### Is a second camera worth it?
+
+A gripper drops a ring over a peg. From above, a ring caught halfway down may look just like one resting on the base. Sometimes waiting for the gripper to move is enough. Sometimes an extra angle reveals the missing detail. We want a builder to know which change is justified.
+
+Our pilot uses existing [ArmnetBench](https://armnet-dev.github.io/armnetbench-v0.1/) recordings of real SO-101 arms. Compare the same attempts from above when the gripper reopens, from above a short time later and with a second angle at that later moment. Check the second angle alone too. Keep attempts with blocked views in the count. Ask how many wrong approvals disappear, how many good placements lose credit and how often someone still has to review the attempt. Record the extra delay and cameras needed.
+
+The [earlier audit](studies/robot-judge-audit/) showed how easily clip length could give away a label. The [dataset authors](https://huggingface.co/datasets/armnet/armnetbench_v01_robometer) describe trimming some recordings when the task is complete. Choose the observation time using only events already observed. A later video review can check whether a ring appears seated. An operator’s label describes the overall attempt, which can include a retry. Both sources have limits. A physical trial with a separate measurement would be needed to establish seating depth and test a live stopping rule.
+
+### What we want every investigation to deliver
+
+1. **Find a misleading success.** Start with a concrete task and an acceptance rule. Look for two attempts the rule treats alike even though the outcomes differ.
+2. **Identify the missing evidence.** Separate a faulty rule from a view that hides the answer. Leave a case unresolved if no available measurement settles it.
+3. **Try the cheapest change first.** Compare the original check with a change in timing or geometry before adding cameras or a learned model. Keep a simple programmed routine as a control when comparing controllers.
+4. **Measure the tradeoff.** Test on fresh attempts. Report false approvals, missed successes, requests for review and extra time or equipment together. If the extra cost buys no improvement, say so.
+5. **Make the disagreement replayable.** For public findings, share the evidence, a simple baseline and instructions for checking the claim. Keep experimental search and optimization methods separate.
+
+The [Coffee replay](studies/coffee-replay/) tests when to observe. The [reward experiment](#testing-robot-rewards) asks how the choice of scoring rule changes what a robot learns. Both inform the same decision about when to trust a reported success.
+
 ## Testing robot rewards
 
-December 30, 2026 · Current Rumi Judge experiment
+December 30, 2026 · Companion simulation
 
 **Can a robot learn to fool its own judge?** Imagine a gripper that opens over a marked square after losing the cube on the way. A rule that watches the fingers would give it a point. In reinforcement learning, points influence which moves the robot repeats. Could practice raise the score while making good placements less frequent?
 
@@ -100,7 +128,7 @@ The three projects below are experiments at different stages. Their names are wo
 
 ### 1. Rumi Judge
 
-Test [how rewards shape behavior](#testing-robot-rewards) and use the [Coffee replay](studies/coffee-replay/) as a baseline for testing camera timing. Save the view used to make the call, the timed observations and the separate reference used to score it. Follow the [outcome testing plan](#rumi-judge) before applying a check to [AI-written routines](programs/agentic-robotics/).
+Compare [when and where to look](#minimum-evidence) on real recordings. Test [how rewards shape behavior](#testing-robot-rewards) and use the [Coffee replay](studies/coffee-replay/) as a baseline for testing camera timing. Save the view used to make the call, the timed observations and the separate reference used to score it. Follow the [outcome testing plan](#rumi-judge) before applying a check to [AI-written routines](programs/agentic-robotics/).
 
 [RTAMT](https://github.com/nickovic/rtamt) already checks time-based requirements. A proposed follow-up is to weaken one requirement at a time, such as removing the settling interval, and see whether a saved physical example exposes the error. If no example does, record that limit.
 
@@ -129,7 +157,7 @@ The proposed [webcam check](studies/camera-clearance/#one-evening-with-a-webcam)
 
 ## Current priorities
 
-**December 30 · [Rumi Judge](#rumi-judge)** leads with independent checks of physical outcomes. The [reward experiment](#testing-robot-rewards) asks whether higher scores lead to more completed jobs. The [Coffee replay](studies/coffee-replay/) shows what can go unseen between checks. [Research directions](#designing-better-tests).
+**December 30 · [Rumi Judge](#rumi-judge)** leads with [the minimum evidence needed to verify a placement](#minimum-evidence). The [reward experiment](#testing-robot-rewards) asks whether higher scores lead to more completed jobs. The [Coffee replay](studies/coffee-replay/) shows what can go unseen between checks. [Research directions](#designing-better-tests).
 
 **December 29 · Completed simulation · [Can a camera tell when a part will fit?](studies/camera-clearance/)** In a 320 × 180 view tilted up half a degree, two marks kept 99 of 105 useful pushes and avoided 44 jams. Of the 99 accepted parts, 39 had less than the intended 2 mm clearance. Bullet and MuJoCo disagreed on every exact fit. [Compare the same push in both engines](https://rumirobotics.com/research/briefs/camera-clearance/replay/).
 

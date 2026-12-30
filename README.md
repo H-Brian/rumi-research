@@ -4,7 +4,9 @@ Rumi Robotics is an independent research lab led by [H. Brian](https://github.co
 
 **[Rumi Judge](AGENDA.md#rumi-judge)** is our lead research program. When a gripper opens, did the object stay where it belongs? We compare the robot’s report and camera evidence with an independent measurement. [Try three placements in the primer](https://rumirobotics.com/primer/#did-it-work).
 
-**[Can a robot learn to fool its own judge?](AGENDA.md#testing-robot-rewards)** Our current simulation tests whether practice earns more points while leaving fewer cubes in the right place. [Try three scoring rules](https://rumirobotics.com/primer/#reward-lab).
+**[Is a second camera worth it?](AGENDA.md#minimum-evidence)** We look for failures a robot counts as successes, then test the least expensive way to catch them. Our SO-101 pilot compares waiting for a clearer view with checking another angle. [Try the illustrated ring example](https://rumirobotics.com/primer/#minimum-evidence).
+
+**[Can a robot learn to fool its own judge?](AGENDA.md#testing-robot-rewards)** Our simulation tests whether practice earns more points while leaving fewer cubes in the right place. [Try three scoring rules](https://rumirobotics.com/primer/#reward-lab).
 
 **[Replay the Coffee camera checks](studies/coffee-replay/)** Recount 96 simulated attempts offline, then try a case where the pod moves just after the last image. The camera approves an empty machine.
 
