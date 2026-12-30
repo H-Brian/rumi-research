@@ -19,11 +19,29 @@ We prioritize experiments in physics simulators and measurements on a workbench.
 
 In [160 simulated shelf placements](studies/completion-audit/physics/), reopening the fingers gave credit to 83 of 103 failures. Requiring five position readings as well reduced that to 19. A late push spoiled all 19. The stricter check also withheld approval from 5 of 57 successes. These numbers describe the scoring rules on the same attempts. The robot’s behavior did not change.
 
-**Next simulation.** [Check the coffee pod before the lid closes](#check-the-pod-before-closing-the-lid). Keep the final simulated state hidden from the camera check. Any staged failure that gets approved rules out automatic sign-off for that version.
+**Current simulation.** [Check the coffee pod before the lid closes](#check-the-pod-before-closing-the-lid). Keep the final simulated state hidden from the camera check. Any staged failure that gets approved rules out automatic sign-off for that version.
 
 **Proposed bench test.** Place a block by hand in a clear container. Restrict the view used to judge it and keep a side recording for scoring. Repeat with a partial insertion and a blocked view. This tests what the camera can establish before adding a powered arm.
 
-**What we want to automate.** Start with a written task and have software suggest measurements, generate near misses and replay them. A builder fixes the success criteria and the independent reference before comparing routines. Save the smallest replay that shows a disagreement. Keep the generated code, the checker and the measurements available for inspection.
+**What we want to automate.** Start with a written task and have software suggest measurements, generate near misses and replay them. A builder fixes the success criteria and the independent reference before comparing routines. Save the smallest replay that shows a disagreement. For each public experiment, provide the controls, measurements and replay instructions needed to check its claims.
+
+### Designing better tests
+
+**Which observation is worth paying for?** If identical readings occur on both a successful and a failed attempt, a different scoring rule using only those readings cannot reliably tell the two apart. We want to help a builder decide whether to change the timing, move a camera, add a sensor or leave the outcome unresolved.
+
+Our software research draws on five areas of mathematics and computer science. Each has a practical test.
+
+| Field | Decision for a builder |
+| --- | --- |
+| Information theory | Can the available measurements distinguish a seated part from a near miss under realistic noise? |
+| Combinatorial optimization | Which combination of observations makes that distinction with the least extra equipment and delay? |
+| Computational geometry | Which small changes in clearance or alignment would expose an incomplete insertion? |
+| Experimental design | Which trials should we run next on a limited CPU budget? |
+| Numerical analysis | Would the conclusion change with a different solver, time step or simulator? |
+
+Start with [Coffee](#check-the-pod-before-closing-the-lid). Compare any proposed improvement with the best simple fixed check chosen on development scenes. Use new layouts for scoring and report false approvals, missed successes, undecided cases and observation costs together. Keep the simpler check if it performs as well. A useful improvement should also survive a change of task, starting with peg insertion, and an independent bench test.
+
+**What we share.** Nightbench remains open source. We publish selected studies, reproducible baseline checks and limitations, including useful negative results. Experimental algorithms under private development stay separate. Public evidence should be enough to evaluate each public claim. A simulator result alone cannot establish hardware reliability.
 
 ## Verifying generated routines
 
@@ -39,7 +57,7 @@ December 29, 2026 · Active research
 
 In 11 simulated layouts, measuring lid tilt after a one-second wait caught all 11 obstructed lids. Moving the gripper away for six seconds gave the same calls. With the lid shut, the filtered camera points were identical with and without a pod. [Coffee study and replay instructions](studies/coffee-lid/)
 
-Next, compare a final lid reading alone with an additional view just after release. Include missing pods, poor seating and pods that shift between views. Score against final simulator state. Count missed failures, false alarms and cases needing review. Keep the outcome unknown when a pod may have moved unseen.
+The current experiment compares a final lid check with observations between the release command and lid closure. Include missing, misplaced and partly seated pods, plus pods that shift after the first view. Score against final simulator state and distinguish staged faults from unmodified attempts. Count false approvals, missed successes and cases needing review. If a pod could move unseen, leave the outcome uncertain. [How we evaluate new tests](#designing-better-tests).
 
 ### A moving target changes the result
 
@@ -65,7 +83,7 @@ The three projects below are experiments at different stages. Their names are wo
 
 ### 1. Rumi Judge
 
-Build a small, inspectable check for [the next Coffee comparison](#check-the-pod-before-closing-the-lid). Save the view used to make the call, the timed observations and the separate reference used to score it. Follow the [outcome testing plan](#rumi-judge) before applying a check to [AI-written routines](programs/agentic-robotics/).
+Build a small, inspectable baseline for [the current Coffee comparison](#check-the-pod-before-closing-the-lid). Save the view used to make the call, the timed observations and the separate reference used to score it. Follow the [outcome testing plan](#rumi-judge) before applying a check to [AI-written routines](programs/agentic-robotics/).
 
 [RTAMT](https://github.com/nickovic/rtamt) already checks time-based requirements. A proposed follow-up is to weaken one requirement at a time, such as removing the settling interval, and see whether a saved physical example exposes the error. If no example does, record that limit.
 
@@ -94,7 +112,7 @@ The proposed [webcam check](studies/camera-clearance/#one-evening-with-a-webcam)
 
 ## Current priorities
 
-**December 30 · [Rumi Judge](#rumi-judge)** leads with independent checks of physical outcomes. The next simulation asks whether seeing a pod just after release helps detect a failed placement when the closed lid hides it.
+**December 30 · [Rumi Judge](#rumi-judge)** leads with independent checks of physical outcomes. The [Coffee sprint](#check-the-pod-before-closing-the-lid) asks when an extra observation is worth its cost. [Research directions](#designing-better-tests).
 
 **December 29 · Completed simulation · [Can a camera tell when a part will fit?](studies/camera-clearance/)** In a 320 × 180 view tilted up half a degree, two marks kept 99 of 105 useful pushes and avoided 44 jams. Of the 99 accepted parts, 39 had less than the intended 2 mm clearance. Bullet and MuJoCo disagreed on every exact fit. [Compare the same push in both engines](https://rumirobotics.com/research/briefs/camera-clearance/replay/).
 
