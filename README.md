@@ -1,8 +1,15 @@
 # Rumi Robotics Research
 
-Rumi Robotics is an independent research lab led by [H. Brian](https://github.com/H-Brian). We test the recordings that train affordable robots and the rules that decide whether a task succeeded. Our evidence comes from public data, controlled software tests and simulation. We have yet to run our own physical trials.
+[Rumi Robotics](https://rumirobotics.com/) is an independent research lab led by [H. Brian](https://github.com/H-Brian). We turn ideas from mathematics, computer science and engineering into software for affordable robots. Our evidence comes from simulations, controlled software tests and public recordings. We have yet to run our own hardware trials.
 
-**[Rumi Judge](AGENDA.md#rumi-judge)** is our lead research program. When a gripper opens, did the object stay where it belongs? We compare the robot’s report and camera evidence with an independent measurement. [Try three placements in the primer](https://rumirobotics.com/primer/#did-it-work).
+**[What can the same arm do with better software?](AGENDA.md#research-program)** We study how robots learn from fewer examples, move under imperfect conditions, recover after a miss and check their work. We compare each idea with something a builder could try today.
+
+**[Next sprint · Which four pickups should we demonstrate?](AGENDA.md#four-more-demonstrations)** Compare ways to choose practice examples when an arm must locate the cube on camera. Keep the training budget fixed and score unassisted lifts. [Try the primer exercise](https://rumirobotics.com/primer/#borrowed-ideas) · [Read the papers behind the plan](READING.md).
+
+- **Learning.** [When does keeping a correction help?](https://rumirobotics.com/pickup-handoffs/)
+- **Control.** [Predict a moving target or take another look?](AGENDA.md#predict-or-look-again)
+- **Recovery.** [When is a retry worth the time?](AGENDA.md#retry-or-reset)
+- **Verification.** [Rumi Judge](AGENDA.md#rumi-judge) studies how to tell whether an attempt succeeded. [Try three placements](https://rumirobotics.com/primer/#did-it-work).
 
 **[Is a second camera worth it?](AGENDA.md#minimum-evidence)** We look for failures a robot counts as successes, then test the least expensive way to catch them. Our SO-101 pilot compares waiting for a clearer view with checking another angle. [Try the illustrated ring example](https://rumirobotics.com/primer/#minimum-evidence).
 

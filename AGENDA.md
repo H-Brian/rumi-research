@@ -1,12 +1,47 @@
 # Rumi Robotics research agenda
 
-[Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](https://github.com/H-Brian/nightbench/blob/main/README.md) to make our checks repeatable. Our focus is independent testing for builders of affordable robots. We ask whether the evidence behind a reported success is good enough to choose a model, keep a demonstration or stop an attempt.
+[Rumi Robotics](https://rumirobotics.com/) is an independent, self-funded research lab. **How much more can an affordable robot do with the hardware a builder already owns?** We adapt ideas from mathematics, computer science and engineering into software that helps robots learn, move and recover from mistakes. We also study how to tell when a task really succeeded.
 
-**[Current investigation](#minimum-evidence)** · Can a later image save a builder the cost of another camera?
+## Research program
+
+December 30, 2026 · [Interactive primer](https://rumirobotics.com/primer/#borrowed-ideas) · [Research notes](READING.md) · [Reproduce a study](START_HERE.md)
+
+A tabletop arm has to find a cube, pick it up and fit it into an opening. There are several ways to improve the job. Each calls for a different experiment. The rows below give our planned order of work. The dated studies further down record what led to it.
+
+| Direction | Question for a builder | Proposed comparison | What matters |
+| --- | --- | --- | --- |
+| [Learning from demonstrations](#four-more-demonstrations) | Where should I show the next four pickups? | Choose starts using experimental design, even spacing or random selection. | Unassisted lifts on fresh starts for the same training budget |
+| [Sensing and control](#predict-or-look-again) | Should the arm predict motion or wait for a new image? | Compare both with acting on the last observation. | Completed insertions, time and acceleration |
+| [Recovery](#retry-or-reset) | After a miss, should the robot try again? | Compare a fresh look and one retry with an immediate reset. | Jobs per hour including resets and human interventions |
+| [Verification](#minimum-evidence) | What is the smallest consequential mistake this setup can reveal? | Vary the measured gap underneath a ring and compare camera views and timing. | Errors by gap size, unresolved cases, delay and cost |
+
+We also investigate smaller local models, AI-written robot routines, simulation and the quality of training data. [Nightbench](https://github.com/H-Brian/nightbench) is our open-source toolkit. Research prototypes start at Rumi and can grow into tools when they prove useful. So far our evidence comes from software, simulation and public robot recordings. Our own hardware trials are planned.
+
+### Four more demonstrations
+
+**Next sprint · Camera-guided pickup in simulation.** In the [earlier experiment](https://github.com/H-Brian/nightbench/tree/main/experiments/so101-next/), four evenly spaced additions to eight examples came within two successful lifts of a planner across 1,920 trials. The controller had the cube’s position. The harder question is which examples help when it has to locate the cube from an image.
+
+Start each learner with the same eight demonstrations. Each group gets four more. Select them by even spacing, by chance or by looking for gaps in the learner’s experience. Keep the model, training steps and collection allowance equal. Keep evaluation images and exact simulator coordinates out of the selector. Repeat with different training seeds and previously unseen starts. Count lifts held without help, report where each method gains or loses and include the time needed to choose examples. Keep even spacing if added complexity buys no dependable improvement.
+
+The [primer exercise](https://rumirobotics.com/primer/#borrowed-ideas) illustrates coverage with six examples. The training experiment must measure what the robot actually learns.
+
+### Predict or look again
+
+**Planned · Control under delay.** Starting with our [moving target study](studies/observation-age/), let the target change speed or direction unexpectedly. Compare acting immediately on the old image, projecting the target forward and spending time on a fresh view. Give each method the same deadline and motion limits. Count completed insertions, elapsed time and peak acceleration. Reject a speedup that depends on commands the arm cannot follow.
+
+### Retry or reset
+
+**Planned · Recovery after a missed grasp.** A failed pickup can move the cube. Start each routine from the same post-miss state. Compare resetting, repeating the move and locating the cube again before one more reach. Include the time and assistance required to restore the scene. Favor a retry only if it improves completed jobs per hour without creating more damaging contacts or human interventions. Keep a successful recovery separate from a successful first attempt.
+
+### From a paper to working code
+
+Search foundational papers and recent work together. Follow citations across fields, including statistics, geometry, optimization, control, software testing and measurement. Look for the strongest competing approach in robotics and the simplest tool already available to a builder. Record which assumption breaks when an idea meets a moving object, a noisy camera or a limited compute budget.
+
+Build a small prototype and compare it with the simpler method on fresh trials. Keep results tied to the decision they support. Evidence for each public finding should include the conditions, controls, limitations and a way to check the claim. Publish useful negative results too. Experimental algorithms can stay private. [Sources and proposed adaptations](READING.md) · [Emerging Technology Experiments](#emerging-technology-experiments)
 
 ## Rumi Judge
 
-December 30, 2026 · Lead research program
+December 30, 2026 · Verification research
 
 **Did the robot do the job?** The controller can finish opening the gripper while the cube falls beside the shelf. A blocked camera might leave us unable to tell. The physical outcome and what we can verify from a recording are two separate questions. [Judge three illustrated placements in the primer](https://rumirobotics.com/primer/#did-it-work).
 
@@ -47,11 +82,13 @@ Use [Coffee](#check-the-pod-before-closing-the-lid) as a test of observation tim
 
 ## Minimum evidence
 
-December 30, 2026 · Current Rumi Judge priority
+December 30, 2026 · Camera study
 
-**We look for failures a robot counts as successes, then test the least expensive way to catch them.** For someone with a single arm and a limited budget, an extra half second, a second camera and a better scoring rule have very different costs.
+**Rumi Judge looks for failures a robot counts as successes, then tests the least expensive way to catch them.** For someone with a single arm and a limited budget, an extra half second, a second camera and a better scoring rule have very different costs.
 
 [Explore two ring placements](https://rumirobotics.com/primer/#minimum-evidence) · [See the camera study](https://rumirobotics.com/research/#minimum-evidence)
+
+**Proposed bench follow-up.** Use measured spacers to set known gaps under a ring. Hide spacer size from the person or software judging the image. Compare a fixed front view, the same view after a short wait and a second angle under new lighting. Count wrong approvals, missed successes and uncertain calls at each gap. A small pilot can reveal where a setup struggles. Establishing a reliable detection limit requires a larger independent sample.
 
 ### Is a second camera worth it?
 
@@ -61,7 +98,9 @@ Our pilot uses existing [ArmnetBench](https://armnet-dev.github.io/armnetbench-v
 
 The [earlier audit](studies/robot-judge-audit/) showed how easily clip length could give away a label. The [dataset authors](https://huggingface.co/datasets/armnet/armnetbench_v01_robometer) describe trimming some recordings when the task is complete. Choose the observation time using only events already observed. A later video review can check whether a ring appears seated. An operator’s label describes the overall attempt, which can include a retry. Both sources have limits. A physical trial with a separate measurement would be needed to establish seating depth and test a live stopping rule.
 
-### What we want every investigation to deliver
+<a id="what-we-want-every-investigation-to-deliver"></a>
+
+### What a verification study should deliver
 
 1. **Find a misleading success.** Start with a concrete task and an acceptance rule. Look for two attempts the rule treats alike even though the outcomes differ.
 2. **Identify the missing evidence.** Separate a faulty rule from a view that hides the answer. Leave a case unresolved if no available measurement settles it.
@@ -122,17 +161,23 @@ December 30, 2026
 
 **Turn recurring problems into tools a builder can run.** Each sprint starts with a decision, a real example or a clearly labeled simulation, and a comparison with existing software. It ends with runnable code and evidence for keeping, changing or dropping it. We will track whether another person can reproduce a failure, how much work the tool saves, and how often it gives misleading advice.
 
-The three projects below are experiments at different stages. Their names are working titles. The [Nightbench diagnostic](https://rumirobotics.com/diagnose/) and [Inspect](https://github.com/H-Brian/nightbench/blob/main/INSPECT.md) remain the supported starting points.
+The next prototypes will help choose demonstrations, time a motion and decide whether to retry. Compare small local policies and hand-written routines before pursuing more expensive models. Build a reusable tool when the same approach helps on a second task.
+
+The three testing projects below are experiments at different stages. Their names are working titles. The [Nightbench diagnostic](https://rumirobotics.com/diagnose/) and [Inspect](https://github.com/H-Brian/nightbench/blob/main/INSPECT.md) remain the supported starting points.
 
 <a id="3-rumi-judge"></a>
 
-### 1. Rumi Judge
+<a id="1-rumi-judge"></a>
+
+### Rumi Judge
 
 Compare [when and where to look](#minimum-evidence) on real recordings. Test [how rewards shape behavior](#testing-robot-rewards) and use the [Coffee replay](studies/coffee-replay/) as a baseline for testing camera timing. Save the view used to make the call, the timed observations and the separate reference used to score it. Follow the [outcome testing plan](#rumi-judge) before applying a check to [AI-written routines](programs/agentic-robotics/).
 
 [RTAMT](https://github.com/nickovic/rtamt) already checks time-based requirements. A proposed follow-up is to weaken one requirement at a time, such as removing the settling interval, and see whether a saved physical example exposes the error. If no example does, record that limit.
 
-### 2. Rumi Breaker
+<a id="2-rumi-breaker"></a>
+
+### Rumi Breaker
 
 How close is a working robot routine to failing? Start with a simulated push and change one measured condition at a time. Return a nearby passing case, a failing case and the change in physical units. Compare the search with a simple sweep and seeded random trials under the same budget. Repeat candidate failures in a second engine and at a smaller time step when available.
 
@@ -140,7 +185,9 @@ How close is a working robot routine to failing? Start with a simulated push and
 
 <a id="1-nightbench-reproduce"></a>
 
-### 3. Nightbench Reproduce
+<a id="3-nightbench-reproduce"></a>
+
+### Nightbench Reproduce
 
 Can a builder give a maintainer a small failing test without sharing a private recording? Start with the [independently reproduced LeRobot window](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929) in which the last picture came from the next episode. Preserve the shared video, selected episode, frame identity and padding behavior. Generate a smaller example with synthetic frames, a clean counterpart and a regression test.
 
@@ -153,11 +200,13 @@ Build on [failure reduction in Hypothesis](https://hypothesis.readthedocs.io/en/
 - **Test.** Reproduce the result from a clean copy. Compare against the simplest working alternative and retain negative results. Review dependencies, data exposure and failure handling before release.
 - **Ship selectively.** Seek a second person’s successful rerun and evidence of a better decision before promoting a prototype into Nightbench. Keep unsupported cases explicit. No prototype authorizes a physical robot to move.
 
-The proposed [webcam check](studies/camera-clearance/#one-evening-with-a-webcam) remains open. Demonstration coaching and broader simulator comparisons can follow if builders show a need for them.
+The proposed [webcam check](studies/camera-clearance/#one-evening-with-a-webcam) remains open. The next learning pilot will test the value of choosing demonstrations before we build a coaching tool.
 
 ## Current priorities
 
-**December 30 · [Rumi Judge](#rumi-judge)** leads with [the minimum evidence needed to verify a placement](#minimum-evidence). The [reward experiment](#testing-robot-rewards) asks whether higher scores lead to more completed jobs. The [Coffee replay](studies/coffee-replay/) shows what can go unseen between checks. [Research directions](#designing-better-tests).
+**December 30 · [Research program](#research-program).** Start with [camera-guided learning](#four-more-demonstrations), then [motion under delay](#predict-or-look-again), [retry decisions](#retry-or-reset) and [physical gap measurements](#minimum-evidence). The [reward experiment](#testing-robot-rewards) and [Coffee replay](studies/coffee-replay/) remain active references for checking outcomes.
+
+### Earlier results and open follow-ups
 
 **December 29 · Completed simulation · [Can a camera tell when a part will fit?](studies/camera-clearance/)** In a 320 × 180 view tilted up half a degree, two marks kept 99 of 105 useful pushes and avoided 44 jams. Of the 99 accepted parts, 39 had less than the intended 2 mm clearance. Bullet and MuJoCo disagreed on every exact fit. [Compare the same push in both engines](https://rumirobotics.com/research/briefs/camera-clearance/replay/).
 
@@ -210,7 +259,7 @@ Rumi Robotics explores ideas from outside robotics. Nightbench is the open-sourc
 
 Choose a pilot for the decision it could change. The lab publishes exploratory studies here. Nightbench has a separate roadmap for its diagnostic and Inspect.
 
-1. Scout new work in video, small models, AI agents, mathematics, automated reasoning, software testing and memory compression. Ask what a low-cost robot builder could do differently. For Rumi Judge, use these ideas to design measurable experiments, expose missed failures or reduce the cost of checking a real task.
+1. Search recent work in video, vision, small models, AI agents, mathematics, automated reasoning, software testing and memory compression. Trace a relevant idea back to older research and forward to the closest robotics implementation. Ask what a builder could teach, move, recover or measure differently.
 2. Check prior robotics applications, code, weights, license and compute. Credit the original method and describe the adaptation.
 3. Prefer a one- or two-evening pilot. Define an independent outcome, simple baseline, cost and reason to stop before running it.
 4. Record informative failures and limits. Promote a check into Nightbench when others can repeat it and it changes a practical decision.
@@ -235,7 +284,7 @@ Choose a pilot for the decision it could change. The lab publishes exploratory s
 
 **Completed on December 27.** [Does a second gripper marker catch more falls?](studies/two-gripper-markers/) On fresh simulations with one marker briefly covered and a small distractor, the backup raised in-flight detections from 0/32 to 32/32 per engine. Neither method flagged a retained load. Both already caught 32/32 with a clear view. With two similar orange objects, the guarded rule returned unknown in all 64 cases per engine. Timing errors remain. No physical trials.
 
-**Next experiment.** Use a fixed phone camera, a marked carrier and a soft block over a tray. Time releases and controlled lowerings independently from another view. Alternate which marker is hidden and include trials where a look-alike is the only visible object. Freeze the color calibration on separate clips. Compare the same one- and two-marker rules on every test clip, count unknowns and late alerts, and keep the experiment offline.
+**Proposed follow-up for this line of work.** Use a fixed phone camera, a marked carrier and a soft block over a tray. Time releases and controlled lowerings independently from another view. Alternate which marker is hidden and include trials where a look-alike is the only visible object. Freeze the color calibration on separate clips. Compare the same one- and two-marker rules on every test clip, count unknowns and late alerts, and keep the experiment offline.
 
 **Completed follow-up:** [Can a gripper marker distinguish a fall from lowering?](studies/gripper-drop-timing/) A causal relative-motion rule caught 20/24 falls and triggered on 0/24 negatives in each of two Godot physics backends (96 scored episodes, matched seeds). The preset episode gate passed; the same four marker/distractor cases were missed, and exact interval matching was worse than acceleration. Research-only, stylized camera projections and support jaws; no physical validation.
 
@@ -427,7 +476,7 @@ Look for documented, consequential reports, reproduce the smallest useful case, 
 | Virtual robot model validation | High | High |
 | Independent bug investigations | High | High |
 
-These are working judgments, not market validation. The current priorities above govern sprint selection. The common research theme is verifying whether intentions become correct actions and outcomes as robotics software changes, while leaving room for data integrity, low-cost models, simulation and unrelated field investigations. Prioritize results that change a builder's decision. Stop or pivot if existing tests suffice, realistic failures cannot be reproduced, or the proposed improvement cannot beat a simple control. Record null results too.
+These are working judgments, not market validation. The current priorities above govern sprint selection. This list concerns software compatibility. The wider lab program includes learning, control, recovery and verification. Prioritize results that change a builder's decision. Stop or pivot if existing tests suffice, realistic failures cannot be reproduced, or the proposed improvement cannot beat a simple control. Record null results too.
 
 ## How we evaluate a result
 

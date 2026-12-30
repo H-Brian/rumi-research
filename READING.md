@@ -1,6 +1,22 @@
-# Reading notes · robot learning and independent evaluation
+# Reading notes · Ideas for affordable robotics
 
-December 26, 2026 · Public source map, not a Rumi result. The research agenda governs sprint selection; commercial claims and internal plans remain separate.
+Updated December 30, 2026 · H-Brian · [Research program](AGENDA.md#research-program)
+
+## From another field to a robot experiment
+
+The papers below motivate proposed comparisons. The authors’ findings apply to their own settings. A transfer to our arm needs a separate test.
+
+| Source | Idea we can borrow | Proposed experiment or limit |
+| --- | --- | --- |
+| [Krause, Singh and Guestrin, JMLR 2008](https://www.jmlr.org/papers/v9/krause08a.html) | Choose sensor locations that reveal information about unmeasured places. | Choose four more demonstration starts and compare with even spacing. A good sampling pattern alone cannot establish a better grasp. |
+| [Sirigiri and colleagues, FAKTUAL, 2026 preprint](https://arxiv.org/abs/2603.11634) | Select varied motion trajectories from existing demonstrations. | Compare against prior selection methods when recordings exist. Choosing what to record next has a different information budget. |
+| [Zhang and Shell, 2020](https://arxiv.org/abs/2005.10994) | Consider sensing and planning together. | Test whether a changed approach path keeps the target visible without adding time or disturbing the part. |
+| [Luby, Sinclair and Zuckerman, 1993, PDF](https://www.cs.utexas.edu/~diz/pubs/speedup.pdf) | Study when to restart a randomized computation. | Compare a retry and a reset. A missed grasp can move the object, so a new attempt depends on the old one. |
+| [Walke and colleagues, CoRL](https://proceedings.mlr.press/v205/walke23a.html) and [Chen and colleagues, CoRL](https://proceedings.mlr.press/v229/chen23e.html) | Robots can learn to reset tasks or switch skills to recover. | Test whether a simple repositioning rule suffices before training another policy. |
+| [NASA, detectable flaw sizes, 2023](https://ntrs.nasa.gov/citations/20230008599) | Relate inspection performance to physical defect size. | Use known gaps under a ring and separate measurements. Aerospace acceptance thresholds do not transfer to this task. |
+| [Chen, Hassani and Krause, AISTATS 2017](https://proceedings.mlr.press/v54/chen17b.html) | Choose tests when observations are noisy and correlated. | Compare another view with waiting. A moving object can change state between observations. |
+
+## Earlier sources and open questions
 
 | Source | Date | Question for an affordable-robot builder |
 |---|---|---|
@@ -13,6 +29,6 @@ December 26, 2026 · Public source map, not a Rumi result. The research agenda g
 | [Quality over Quantity](https://arxiv.org/abs/2603.09056) | March 10, 2026 | Do trajectory influence scores beat inexpensive data-selection controls? |
 | [Poke & Wiggle, reality-verified simulators](https://pokeandwiggle.com/blog/scaling-reality-verified-simulators) | Dec 10, 2026 | Which predictions survive physical trials? |
 | [RoboColosseum](https://huggingface.co/docs/lerobot/en/robocolosseum) | Nov 2026 paper | Can public physical recordings, including failures, serve as an independent outcome reference? Check license, revision and split first. |
-| [Foxglove Datasets](https://foxglove.dev/blog/introducing-foxglove-datasets) and [Rerun](https://rerun.com/docs/getting-started/what-is-rerun) | Current Dec 2026 | Reuse existing data viewers and curation tools; specialize in independent tests. |
+| [Foxglove Datasets](https://foxglove.dev/blog/introducing-foxglove-datasets) and [Rerun](https://rerun.com/docs/getting-started/what-is-rerun) | Current Dec 2026 | Reuse existing data viewers and curation tools. Build new code to address gaps that affect a robot’s performance. |
 
 Read the linked primary papers, release notes and transcripts before using a specific claim. Keep author claims, independently reproduced findings and proposed experiments separate. Do not present data quality proxies, simulations, or reports of deployment as proof of policy performance or real-world reliability.
