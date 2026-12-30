@@ -4,6 +4,8 @@ Rumi Robotics is an independent research lab led by [H. Brian](https://github.co
 
 **[Rumi Judge](AGENDA.md#rumi-judge)** is our lead research program. When a gripper opens, did the object stay where it belongs? We compare the robot’s report and camera evidence with an independent measurement. [Try three placements in the primer](https://rumirobotics.com/primer/#did-it-work).
 
+**[Can a robot learn to fool its own judge?](AGENDA.md#testing-robot-rewards)** Our current simulation tests whether practice earns more points while leaving fewer cubes in the right place. [Try three scoring rules](https://rumirobotics.com/primer/#reward-lab).
+
 **[Replay the Coffee camera checks](studies/coffee-replay/)** Recount 96 simulated attempts offline, then try a case where the pod moves just after the last image. The camera approves an empty machine.
 
 **[Can a closed lid fool a robot?](https://rumirobotics.com/coffee-lid/)** In 11 simulated layouts, measuring lid tilt after a one-second wait caught all 11 obstructed lids. Moving the gripper away for six seconds gave the same calls. With the lid shut, the filtered camera points were identical with and without a pod. [Code and results](studies/coffee-lid/)
