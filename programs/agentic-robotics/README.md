@@ -1,5 +1,9 @@
 # Can we trust robot code written by AI?
 
+**December 30 · [Rumi Judge](../../AGENDA.md#rumi-judge)**
+
+Start with the physical result. Compare a generated routine and a hand-written control on the same starting scenes. Keep the measurements used to score them separate from the evidence each routine can use. Our next [Coffee test](../../AGENDA.md#check-the-pod-before-closing-the-lid) asks whether an extra camera observation catches failures. Our own bench tests are still ahead.
+
 **December 29 · [Coffee lid study](../../studies/coffee-lid/)**
 
 On 10 of 11 new placements that passed the simulated coffee task, the controller reported failure. Keep the controller exit, camera reading and task outcome separate. [H-Brian’s ARISE proposal](https://github.com/YolandaXZhu/ARISE-harness/pull/1) would display disagreements without changing scores.

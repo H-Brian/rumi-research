@@ -2,6 +2,29 @@
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](https://github.com/H-Brian/nightbench/blob/main/README.md) to make our checks repeatable. Our focus is independent testing for builders of affordable robots. We ask whether the evidence behind a reported success is good enough to choose a model, keep a demonstration or stop an attempt.
 
+## Rumi Judge
+
+December 30, 2026 · Lead research program
+
+**Did the robot do the job?** The controller can finish opening the gripper while the cube falls beside the shelf. A blocked camera might leave us unable to tell. The physical outcome and what we can verify from a recording are two separate questions. [Judge three illustrated placements in the primer](https://rumirobotics.com/primer/#did-it-work).
+
+We prioritize experiments in physics simulators and measurements on a workbench. Formal proofs of software correctness are outside this program. We have used simulation and public recordings so far. Our own hardware trials are planned.
+
+### How we test an outcome
+
+1. **Define the job before the run.** For placement, specify where the object must rest, when the fingers must let go and how long it must stay there. For insertion, set a minimum depth. For recovery, check that the object returns to a usable state and remains there.
+2. **Make plausible failures happen.** Use the same starts for each comparison. Include clean successes, a slipping grasp, a partly inserted peg, a late push and a blocked view. Vary one condition at a time. Replay sensitive cases in a second simulator.
+3. **Keep an independent record.** Give the checker only the observations available to the robot. In simulation, reserve positions, contacts and timing for scoring. On a bench, use a separate unobstructed recording or a physical measurement. If the reference cannot establish the outcome, report that gap separately.
+4. **Test the checker.** Compare the controller’s report, a last-frame check and a check that watches through the settling period on the same held-back attempts. Use success, failure or uncertain. Count false approvals, missed successes and uncertain calls separately. Report how many attempts each method could decide.
+
+In [160 simulated shelf placements](studies/completion-audit/physics/), reopening the fingers gave credit to 83 of 103 failures. Requiring five position readings as well reduced that to 19. A late push spoiled all 19. The stricter check also withheld approval from 5 of 57 successes. These numbers describe the scoring rules on the same attempts. The robot’s behavior did not change.
+
+**Next simulation.** [Check the coffee pod before the lid closes](#check-the-pod-before-closing-the-lid). Keep the final simulated state hidden from the camera check. Any staged failure that gets approved rules out automatic sign-off for that version.
+
+**Proposed bench test.** Place a block by hand in a clear container. Restrict the view used to judge it and keep a side recording for scoring. Repeat with a partial insertion and a blocked view. This tests what the camera can establish before adding a powered arm.
+
+**What we want to automate.** Start with a written task and have software suggest measurements, generate near misses and replay them. A builder fixes the success criteria and the independent reference before comparing routines. Save the smallest replay that shows a disagreement. Keep the generated code, the checker and the measurements available for inspection.
+
 ## Verifying generated routines
 
 December 29, 2026 · Active research
@@ -32,17 +55,19 @@ Use the same moving scenes under a paused clock, stale observations and time-awa
 
 ## Software priorities
 
-December 29, 2026
+December 30, 2026
 
 **Turn recurring problems into tools a builder can run.** Each sprint starts with a decision, a real example or a clearly labeled simulation, and a comparison with existing software. It ends with runnable code and evidence for keeping, changing or dropping it. We will track whether another person can reproduce a failure, how much work the tool saves, and how often it gives misleading advice.
 
 The three projects below are experiments at different stages. Their names are working titles. The [Nightbench diagnostic](https://rumirobotics.com/diagnose/) and [Inspect](https://github.com/H-Brian/nightbench/blob/main/INSPECT.md) remain the supported starting points.
 
-### 1. Nightbench Reproduce
+<a id="3-rumi-judge"></a>
 
-Can a builder give a maintainer a small failing test without sharing a private recording? Start with the [independently reproduced LeRobot window](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929) in which the last picture came from the next episode. Preserve the shared video, selected episode, frame identity and padding behavior. Generate a smaller example with synthetic frames, a clean counterpart and a regression test.
+### 1. Rumi Judge
 
-Build on [failure reduction in Hypothesis](https://hypothesis.readthedocs.io/en/latest/tutorial/replaying-failures.html) and the [existing Nightbench example](https://github.com/H-Brian/nightbench/tree/main/experiments/video_boundary). Compare with [LeRobot dataset tools](https://huggingface.co/docs/lerobot/using_dataset_tools) and a manual reproduction. Keep the reduction only if the same failure survives and the control stays clean. Check intentional overlap and missing evidence. A synthetic example alone cannot establish what happened in an unlabeled video.
+Build a small, inspectable check for [the next Coffee comparison](#check-the-pod-before-closing-the-lid). Save the view used to make the call, the timed observations and the separate reference used to score it. Follow the [outcome testing plan](#rumi-judge) before applying a check to [AI-written routines](programs/agentic-robotics/).
+
+[RTAMT](https://github.com/nickovic/rtamt) already checks time-based requirements. A proposed follow-up is to weaken one requirement at a time, such as removing the settling interval, and see whether a saved physical example exposes the error. If no example does, record that limit.
 
 ### 2. Rumi Breaker
 
@@ -50,11 +75,13 @@ How close is a working robot routine to failing? Start with a simulated push and
 
 [Robowright](https://github.com/JeremiahM37/robowright) already supports robot tests, [ROBOGATE](https://arxiv.org/abs/2603.22126) searches near failure boundaries and [RoboMD](https://arxiv.org/abs/2412.02818) studies failure discovery. Our question is whether a builder can replay a small change that produces the same failure across settings. Report the closest tested failure. If the engines disagree, preserve that disagreement. A finite search cannot establish a safe operating limit.
 
-### 3. Rumi Judge
+<a id="1-nightbench-reproduce"></a>
 
-Can a test expose a robot routine that claims success too soon? Start with a part that crosses a line and then rolls out or fails to settle. Generate independent checks from a written task definition. Challenge them with incomplete actions, near misses, clean successes and missing observations. Compare the routine’s claim and a simple final-position check with separately recorded outcomes.
+### 3. Nightbench Reproduce
 
-[RTAMT](https://github.com/nickovic/rtamt) already checks time-based requirements. One planned test will deliberately weaken one scoring rule at a time and look for a saved trace that exposes the change. A rule that survives a limited test remains unresolved. Count false successes, missed successes and unknowns separately. Hold back examples until the rules are fixed. A checker that simply rejects everything fails the test. Start with the [handoff evidence](studies/camera-clearance/) before trying more general [AI-written robot routines](programs/agentic-robotics/).
+Can a builder give a maintainer a small failing test without sharing a private recording? Start with the [independently reproduced LeRobot window](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929) in which the last picture came from the next episode. Preserve the shared video, selected episode, frame identity and padding behavior. Generate a smaller example with synthetic frames, a clean counterpart and a regression test.
+
+Build on [failure reduction in Hypothesis](https://hypothesis.readthedocs.io/en/latest/tutorial/replaying-failures.html) and the [existing Nightbench example](https://github.com/H-Brian/nightbench/tree/main/experiments/video_boundary). Compare with [LeRobot dataset tools](https://huggingface.co/docs/lerobot/using_dataset_tools) and a manual reproduction. Keep the reduction only if the same failure survives and the control stays clean. Check intentional overlap and missing evidence. A synthetic example alone cannot establish what happened in an unlabeled video.
 
 ### From prototype to supported software
 
@@ -66,6 +93,8 @@ Can a test expose a robot routine that claims success too soon? Start with a par
 The proposed [webcam check](studies/camera-clearance/#one-evening-with-a-webcam) remains open. Demonstration coaching and broader simulator comparisons can follow if builders show a need for them.
 
 ## Current priorities
+
+**December 30 · [Rumi Judge](#rumi-judge)** leads with independent checks of physical outcomes. The next simulation asks whether seeing a pod just after release helps detect a failed placement when the closed lid hides it.
 
 **December 29 · Completed simulation · [Can a camera tell when a part will fit?](studies/camera-clearance/)** In a 320 × 180 view tilted up half a degree, two marks kept 99 of 105 useful pushes and avoided 44 jams. Of the 99 accepted parts, 39 had less than the intended 2 mm clearance. Bullet and MuJoCo disagreed on every exact fit. [Compare the same push in both engines](https://rumirobotics.com/research/briefs/camera-clearance/replay/).
 
@@ -118,7 +147,7 @@ Rumi Robotics explores ideas from outside robotics. Nightbench is the open-sourc
 
 Choose a pilot for the decision it could change. The lab publishes exploratory studies here. Nightbench has a separate roadmap for its diagnostic and Inspect.
 
-1. Scout new work in video, small models, AI agents, mathematics, automated reasoning, software testing and memory compression. Ask what a low-cost robot builder could do differently.
+1. Scout new work in video, small models, AI agents, mathematics, automated reasoning, software testing and memory compression. Ask what a low-cost robot builder could do differently. For Rumi Judge, use these ideas to design measurable experiments, expose missed failures or reduce the cost of checking a real task.
 2. Check prior robotics applications, code, weights, license and compute. Credit the original method and describe the adaptation.
 3. Prefer a one- or two-evening pilot. Define an independent outcome, simple baseline, cost and reason to stop before running it.
 4. Record informative failures and limits. Promote a check into Nightbench when others can repeat it and it changes a practical decision.
