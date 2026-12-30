@@ -4,6 +4,12 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## [When should the camera check the coffee pod?](studies/coffee-replay/)
+
+December 30 · CPU simulation · [Recount 96 attempts](studies/coffee-replay/#recount-all-96-attempts) · [Replay one layout](studies/coffee-replay/#repeat-the-simulation)
+
+Moving the check from 1.2 to 2 seconds turned 16 wrong approvals into requests for review. A separate test exposed the limit. When we moved the pod just after the two-second image, the check approved an empty machine.
+
 ## [Can a closed lid fool a robot?](studies/coffee-lid/)
 
 December 29 · CPU simulation · [Interactive comparison](https://rumirobotics.com/coffee-lid/)
