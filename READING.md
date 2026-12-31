@@ -4,6 +4,14 @@ Updated December 31, 2026 · H-Brian · [Research program](AGENDA.md#research-pr
 
 For an overview of academic robotics, start with the [field guide](FIELD_GUIDE.md). It pairs earlier work with recent studies and explains which questions are still open. The notes below follow ideas across disciplines.
 
+## General models and useful work
+
+**[Chris Paxton · Is Robot Learning Over?](https://itcanthink.substack.com/p/is-robot-learning-over)** If a general model can choose targets, ask which parts still require local sensing, feedback or new demonstrations. Track how long it takes to reach useful performance after the first successful example. [Try the debate and workload exercise](https://rumirobotics.com/primer/#is-robot-learning-over).
+
+**[Nguyen et al. · RoboColosseum](https://arxiv.org/html/2611.02497v1#S4.T2)** The open track tested unfamiliar tasks. The fine-tuning track gave specialist policies 100 demonstrations per job. The tasks, starting checkpoints and metrics also changed. Cross-track differences cannot isolate the effect of training. In our [recount](studies/so101-workload/), π0.5 earned 64% average progress on the cube-and-drawer task but completed 12 of 25 jobs. G0.5 averaged 63% progress and completed 15. Rewarding progress and paying for finished work can favor different choices.
+
+**[Dyna · Dyna-1](https://www.dyna.co/research/dyna-1)** The company reports more than 850 napkins folded over 24 hours, 99.4% success, about 60% of human speed and zero interventions. These figures address different questions. A buyer would also want the quality standard, staffing and restocking assumptions, failed runs and replication across shifts. Treat the account as one vendor’s report.
+
 ## End-of-year reading notes
 
 **[NVIDIA Seattle Robotics Lab](https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/)** · Six of 1,162 robotics submissions matched a search for data quality or curation in titles or keywords. The count says how papers were labeled. It misses relevant work under other names.

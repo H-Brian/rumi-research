@@ -4,7 +4,15 @@ December 31, 2026 · Rumi Robotics · H. Brian · [Illustrated field guide](http
 
 A robot misses the opening. Did it see the wrong spot, move too late or lose its grip? Start with one mistake and explore twelve questions in robotics, from the mechanics of a hand to the way people trust machines.
 
-[The State of Robotics · Six chapters and three decisions](https://rumirobotics.com/primer/#state-of-robotics) · [Seven methods](#seven-methods-for-a-missed-pickup)
+[The State of Robotics · Seven chapters and four decisions](https://rumirobotics.com/primer/#state-of-robotics) · [Seven methods](#seven-methods-for-a-missed-pickup)
+
+## Is Robot Learning Over?
+
+[Chris Paxton](https://itcanthink.substack.com/p/is-robot-learning-over) argues that general models could take over a growing share of robotic perception, reasoning and programming. A planner that finds the right cup still depends on software or a person to move the gripper. If the cup slips, better sensing and a short local feedback loop may help more than another planning step.
+
+Give a general model and a specialist the same task and motion tools. Record what each sees, the demonstrations it used, every retry, time waiting for a reply and human help. Try a fresh object and an unfamiliar instruction. Then change the share of the work that each job represents.
+
+[Try the workload lesson](https://rumirobotics.com/primer/#workload-lab). The [published SO-101 trials](https://arxiv.org/html/2611.02497v1#S4.T2) compare five fine-tuned specialist policies. They illustrate why the mix of jobs matters. They cannot tell us whether general agents beat specialists under identical conditions. Our [research agenda](https://rumirobotics.com/research/#time-to-useful-performance) compares how quickly a builder can reach and confirm useful performance with either approach.
 
 ## What works today?
 

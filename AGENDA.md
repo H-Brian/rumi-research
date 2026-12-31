@@ -21,6 +21,36 @@ December 31, 2026 · [The State of Robotics](https://rumirobotics.com/primer/#st
 
 [Nightbench](https://github.com/H-Brian/nightbench) is Rumi’s first product. Its free checks help builders diagnose recordings. We develop ideas across disciplines and compare them against simple alternatives. A practical advantage on fresh cases is the reason to make a research method part of a tool.
 
+## Time to useful performance
+
+**How long does a builder need to turn an existing robot into a useful worker on a specific job?** Use this question across the six directions. The controller might be a local feedback rule, a specialist policy or a general model using an API. Include any low-level controller, sensors and remote infrastructure in the comparison.
+
+Before testing, specify the job mix, what counts as finished and the operating window. Decide how much evidence is enough, which improvements matter, how often to check and when to stop. Keep unassisted completions separate from assisted jobs and preserve failures and unknowns.
+
+| Measure | What to record |
+|---|---|
+| Collection time | Human and robot minutes for teaching, failed demonstrations, probes, annotation and resets. Record any prior data supplied. |
+| Training and computing cost | Elapsed training time, compute hours, hardware rates, inference fees and unsuccessful versions. Label estimates. |
+| Useful output | Independently verified unassisted completions per operating hour, including waits, retries and resets. Report full completion rate separately from partial progress. |
+| Human help | Number of interventions per 100 assigned jobs, assisted jobs and operator minutes. Count routine restocking separately. |
+| Cost per successful job | Divide labor, compute, consumables and allocated equipment costs by verified completions. State how setup and training are amortized. If no job finishes, report the spend and leave the ratio undefined. |
+
+Start the elapsed clock with a working arm or simulator, a written task and the common starting data. Include preparation, failures, collection, training, deployment and verification. Stop at the first checkpoint that passes **all** declared targets on fresh evaluation cases. Keep a final untouched confirmation set. Report attempts that exhaust the budget, how long they ran and which target they missed. Parallel work can overlap in elapsed time. Sum its costs only once.
+
+### Three experiments
+
+1. **[RoboColosseum workload audit](studies/so101-workload/) · Recount complete.** In 625 published physical SO-101 trials, five specialist policies each attempted five tasks 25 times. Comparing two policies on a single task with their overall order gave 40 agreements, eight reversals and two ties across 50 comparisons. Comparing with the other four jobs instead gave 37 agreements, nine reversals and four ties. These comparisons share trials. [Adjust the job mix](https://rumirobotics.com/primer/#workload-lab).
+2. **[Time to a useful target](studies/useful-performance/) · Replay complete, prospective timing planned.** Using our archived simulation, a rule chose four evenly spaced demonstrations at an illustrative 95% target. The plan achieved 472 lifts in 480 check starts. Its additional simulated collection motion was 18.08 seconds per set. A fresh study will measure the entire clock above.
+3. **[Automated robot research](#automated-robot-research) · Baseline complete, AI experiment planned.** In the replay, a simple search inspected 1,920 development results to choose what a fixed plan achieved with 480. Test whether more sophisticated proposals justify their overhead on unfamiliar tasks.
+
+### Automated robot research
+
+Give a fixed plan, a simple search and an AI agent the same initial examples, permitted changes, evaluation schedule, compute budget and deadline. The agent can suggest one revision in simulation after each development batch. Record the rationale and expected benefit before scoring, including proposals that fail. Keep the evaluator, success rule and final trials outside the agent’s control.
+
+Compare time to a confirmed target, total cost, regressions, human review and how often each method finishes within budget. Repeat across fresh starting conditions. Require an independent rerun of the frozen choice and publish failed searches as well as wins. Only supervised follow-up can establish a hardware result. Our [72-job recovery pilot](studies/recovery-after-miss/PILOT.md) remains the first planned physical test.
+
+[Read Chris Paxton’s argument](https://itcanthink.substack.com/p/is-robot-learning-over) · [Examine the evidence](https://rumirobotics.com/research/reading/#paxton) · [Try the new primer chapter](https://rumirobotics.com/primer/#is-robot-learning-over)
+
 ## Four studies and a hardware pilot
 
 ### 1. [Which four pickups should we demonstrate?](studies/camera-practice/)

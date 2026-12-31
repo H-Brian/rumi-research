@@ -4,6 +4,11 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## December 31 · Time to useful performance
+
+- **[Which controller fits the workload?](studies/so101-workload/)** GR00T N1.7 completed 103 of 125 published SO-101 attempts. π0.5 completed 97, but led 21 to 17 on cube stacking. [Change the mix and timing](https://rumirobotics.com/primer/#workload-lab).
+- **[Did the search save practice?](studies/useful-performance/)** A rule inspected four times as many development outcomes as a fixed plan. Both ended up with 472 lifts in 480 check starts in an archived simulation. [See how we will measure elapsed time](AGENDA.md#time-to-useful-performance).
+
 ## December 31 · Software for affordable arms
 
 ### 1. [Which four pickups should we demonstrate?](studies/camera-practice/)
