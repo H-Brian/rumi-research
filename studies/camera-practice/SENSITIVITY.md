@@ -1,0 +1,3 @@
+# Exploratory camera sensitivity check
+
+Added while the main study was running. Use the first eight held-out starts in each of the 24 blocks. Replay the four-even-additions student with its usual calibration and then apply a horizontal +2 pixel bias at inference only. This is a 10.625 mm localization shift at the calibrated plane. Keep all training imagery, control commands generation, test seeds and scoring rules otherwise fixed. Report the two counts over 192 matched starts, compare unshifted outcomes to the main study, and resample starter blocks. This narrow stress test measures sensitivity to an imposed deployment calibration error. It cannot estimate how frequent such shifts are.

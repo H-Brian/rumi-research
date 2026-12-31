@@ -1,17 +1,19 @@
 # Rumi Robotics Research
 
-[Rumi Robotics](https://rumirobotics.com/) is an independent research lab led by [H. Brian](https://github.com/H-Brian). We turn ideas from mathematics, computer science and engineering into software for affordable robots. Our evidence comes from simulations, controlled software tests and public recordings. We have yet to run our own hardware trials.
+**How much more can a robot do with better software?**
 
-**[Robotics research, explained](FIELD_GUIDE.md)** Explore twelve open questions and the studies behind them, from how a robot finds its way to how people react when it gives bad advice. [Open the illustrated field guide](https://rumirobotics.com/field-guide/).
+[Rumi Robotics](https://rumirobotics.com/) is an independent applied research lab led by [H. Brian](https://github.com/H-Brian). We turn ideas from mathematics, computer science and engineering into software for robots people already own. Our evidence comes from simulation, controlled software tests and public recordings. Our first physical SO-101 pilot is planned.
 
-**[What can the same arm do with better software?](AGENDA.md#research-program)** We study how robots learn from fewer examples, move under imperfect conditions, recover after a miss and check their work. We compare each idea with something a builder could try today.
+[Six research directions](AGENDA.md#research-program) · [The State of Robotics](https://rumirobotics.com/primer/#state-of-robotics) · [Academic field guide](FIELD_GUIDE.md) · [Nightbench](https://github.com/H-Brian/nightbench)
 
-**[Next sprint · Which four pickups should we demonstrate?](AGENDA.md#four-more-demonstrations)** Compare ways to choose practice examples when an arm must locate the cube on camera. Keep the training budget fixed and score unassisted lifts. [Try the primer exercise](https://rumirobotics.com/primer/#borrowed-ideas) · [Read the papers behind the plan](READING.md).
+## What should I change next?
 
-- **Learning.** [When does keeping a correction help?](https://rumirobotics.com/pickup-handoffs/)
-- **Control.** [Predict a moving target or take another look?](AGENDA.md#predict-or-look-again)
-- **Recovery.** [When is a retry worth the time?](AGENDA.md#retry-or-reset)
-- **Verification.** [Rumi Judge](AGENDA.md#rumi-judge) studies how to tell whether an attempt succeeded. [Try three placements](https://rumirobotics.com/primer/#did-it-work).
+- **[Which four pickups should we demonstrate?](studies/camera-practice/)** Four evenly spaced demonstrations matched the failure-guided plan at 944 lifts in 960 simulated starts. The four extra attempts needed to find misses doubled collection motion time, from 18.08 to 36.16 seconds. The arm used a calibrated camera and one red cube.
+- **[Could a robot judge pass by watching the clock?](studies/recording-shortcuts/)** A judge using only clip length scored 87.6% balanced accuracy on 2,047 ArmnetBench attempts when trained on other ArmnetBench policies. With the same training budget drawn from coffee recordings it scored 53.5%. Tasks and labeling also differed.
+- **[Which controller would you choose for one job?](studies/so101-ranking/)** The five controllers kept the same overall order. Across 50 comparisons within jobs, 34 agreed, five reversed and 11 tied in at least one setting. With nine trials per job, none of the five physical gaps in the reversals cleared a two-sided exact paired test at 5% under any possible pairing.
+- **[Should the gripper aim again after a miss?](studies/recovery-after-miss/)** With 5 mm of simulated position error per axis, re-aiming recovered 36 of 36 misses in Jolt and 39 of 55 in Godot Physics. Repeating the original aim recovered 12 in each. At 30 mm, re-aiming tied or lost. The test used idealized gripper pads and synthetic errors.
+
+[Try three research decisions](https://rumirobotics.com/primer/#research-lessons) · [Physical pilot protocol](studies/recovery-after-miss/PILOT.md) · [Reproduction guide](START_HERE.md)
 
 **[Is a second camera worth it?](AGENDA.md#minimum-evidence)** We look for failures a robot counts as successes, then test the least expensive way to catch them. Our SO-101 pilot compares waiting for a clearer view with checking another angle. [Try the illustrated ring example](https://rumirobotics.com/primer/#minimum-evidence).
 

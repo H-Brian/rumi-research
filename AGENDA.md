@@ -1,31 +1,67 @@
 # Rumi Robotics research agenda
 
-[Rumi Robotics](https://rumirobotics.com/) is an independent, self-funded research lab. **How much more can an affordable robot do with the hardware a builder already owns?** We adapt ideas from mathematics, computer science and engineering into software that helps robots learn, move and recover from mistakes. We also study how to tell when a task really succeeded.
+**How much more can a robot do with better software?**
+
+Rumi Robotics is an independent applied research lab. We use mathematics, computer science and engineering to help robots learn faster, do more useful work and recover from mistakes. We are self-funded. We test ideas in simulation and against public recordings. Our first physical SO-101 study is planned.
 
 ## Research program
 
-December 30, 2026 · [Interactive primer](https://rumirobotics.com/primer/#borrowed-ideas) · [Research notes](READING.md) · [Reproduce a study](START_HERE.md)
+December 31, 2026 · [The State of Robotics](https://rumirobotics.com/primer/#state-of-robotics) · [Field guide](FIELD_GUIDE.md) · [Research notes](READING.md) · [Reproduce a study](START_HERE.md)
 
-The [robotics field guide](FIELD_GUIDE.md) connects twelve academic questions to this program. Before a new experiment, check which comparison a paper actually ran, what a simpler method could do and which result would change our plan. Revise the guide when a replication, a failure or a hardware test changes that decision.
+| Research direction | Priority | Test |
+|---|---|---|
+| [Data efficiency](https://rumirobotics.com/research/#practice) | Highest | Give each learner the same eight examples. Add four by chance, by spacing them evenly or by targeting gaps. Count unassisted lifts on unfamiliar starts. |
+| [Learning from failure](https://rumirobotics.com/research/#retry) | Highest | A missed grasp can move the cube. Test a new estimate against repeating the same reach and resetting. Separately, ask whether demonstrating a missed case helps future attempts. |
+| [Evaluation validity](https://rumirobotics.com/research/#outcome) | Highest | A recording’s length can give away the label. Compare against a judge that sees only the clock, then change the source of its training examples. |
+| [Hybrid intelligence](https://rumirobotics.com/research/#motion) | High | Compare a local motion predictor with a fresh image or a heavier model. Keep the clock running and respect the same motor limits. |
+| [Simulation fidelity](https://rumirobotics.com/research/#transfer) | High | Check the order for the specific job. A leaderboard can rank every system correctly overall and still steer a builder wrong for a single placement. |
+| [Operational performance](https://rumirobotics.com/research/#throughput) | High | Count completed jobs after resets and delays. Price the team’s time and compute separately. Track damage and human interventions alongside throughput. |
 
-A tabletop arm has to find a cube, pick it up and fit it into an opening. There are several ways to improve the job. Each calls for a different experiment. The rows below give our planned order of work. The dated studies further down record what led to it.
+**Verification applies to all six.** Define the job, record its outcome independently of the controller, and preserve failures and unresolved attempts. Report confirmed completions per elapsed hour and per dollar when costs are known. Label assumed costs and check whether the decision changes under other assumptions.
 
-| Direction | Question for a builder | Proposed comparison | What matters |
-| --- | --- | --- | --- |
-| [Learning from demonstrations](#four-more-demonstrations) | Where should I show the next four pickups? | Choose starts using experimental design, even spacing or random selection. | Unassisted lifts on fresh starts for the same training budget |
-| [Sensing and control](#predict-or-look-again) | Should the arm predict motion or wait for a new image? | Compare both with acting on the last observation. | Completed insertions, time and acceleration |
-| [Recovery](#retry-or-reset) | After a miss, should the robot try again? | Compare a fresh look and one retry with an immediate reset. | Jobs per hour including resets and human interventions |
-| [Verification](#minimum-evidence) | What is the smallest consequential mistake this setup can reveal? | Vary the measured gap underneath a ring and compare camera views and timing. | Errors by gap size, unresolved cases, delay and cost |
+[Nightbench](https://github.com/H-Brian/nightbench) is Rumi’s first product. Its free checks help builders diagnose recordings. We develop ideas across disciplines and compare them against simple alternatives. A practical advantage on fresh cases is the reason to make a research method part of a tool.
 
-We also investigate smaller local models, AI-written robot routines, simulation and the quality of training data. [Nightbench](https://github.com/H-Brian/nightbench) is our open-source toolkit. Research prototypes start at Rumi and can grow into tools when they prove useful. So far our evidence comes from software, simulation and public robot recordings. Our own hardware trials are planned.
+## Four studies and a hardware pilot
+
+### 1. [Which four pickups should we demonstrate?](studies/camera-practice/)
+
+Four evenly spaced demonstrations matched the failure-guided plan at 944 lifts in 960 simulated starts. The four extra attempts needed to find misses doubled collection motion time, from 18.08 to 36.16 seconds. The arm used a calibrated camera and one red cube.
+
+### 2. [Could a robot judge pass by watching the clock?](studies/recording-shortcuts/)
+
+A judge using only clip length scored 87.6% balanced accuracy on 2,047 ArmnetBench attempts when trained on other ArmnetBench policies. With the same training budget drawn from coffee recordings it scored 53.5%. Tasks and labeling also differed.
+
+### 3. [Which controller would you choose for one job?](studies/so101-ranking/)
+
+The five controllers kept the same overall order. Across 50 comparisons within jobs, 34 agreed, five reversed and 11 tied in at least one setting. With nine trials per job, none of the five physical gaps in the reversals cleared a two-sided exact paired test at 5% under any possible pairing.
+
+### 4. [Should the gripper aim again after a miss?](studies/recovery-after-miss/)
+
+With 5 mm of simulated position error per axis, re-aiming recovered 36 of 36 misses in Jolt and 39 of 55 in Godot Physics. Repeating the original aim recovered 12 in each. At 30 mm, re-aiming tied or lost. The test used idealized gripper pads and synthetic errors.
+
+### 5. [Physical SO-101 pilot](studies/recovery-after-miss/PILOT.md)
+
+We plan to compare resetting, repeating and re-aiming in 24 randomized blocks of three jobs. Independent video will check the lift. The sheet records time, help and position error. No Rumi hardware trials have run.
+
+## Ideas from other fields
+
+| Field | Question | Test |
+|---|---|---|
+| Optimal experimental design | [Which pickup should we teach next?](https://rumirobotics.com/primer/#budget-lab) | Pick a position where another demonstration could change what the arm learns. Compare it with evenly spaced starts under the same budget. |
+| Information theory | [What does another camera add?](https://rumirobotics.com/primer/#minimum-evidence) | Find a success and a failure that look alike from above. Check whether a second angle can separate them after accounting for noise and delay. |
+| Sequential decision theory | [When is one more try worthwhile?](https://rumirobotics.com/research/#retry) | After a miss, compare acting now, looking again, resetting and asking for help. Each choice changes the state and the time left. |
+| Control theory | [Can a small model keep up?](https://rumirobotics.com/clock-check/) | Predict where the target will be when the command arrives. Compare the result with a fresh image under the same motor limits. |
+| Reliability engineering | [Which conditions break a working grasp?](https://rumirobotics.com/research/cross-simulator/#matrix) | Vary surface friction, position and rotation together. Repeat the worst cases with a second simulator and log the failures each one misses. |
+| Causal inference | [Did the change cause the gain?](https://rumirobotics.com/primer/#camera-lab) | Test both versions on the same layouts. Randomize which runs first. Keep the camera settings and success rule fixed or measure their effects separately. |
+| Operations research | [How much work gets done?](https://rumirobotics.com/primer/#reliability) | Include charge time, retries, restocking, operator minutes and compute. Divide verified jobs by total hours and by total cost. |
+
+The sections below preserve related work and follow-ups. Dated notes describe what was known at the time.
 
 ### Four more demonstrations
 
-**Next sprint · Camera-guided pickup in simulation.** In the [earlier experiment](https://github.com/H-Brian/nightbench/tree/main/experiments/so101-next/), four evenly spaced additions to eight examples came within two successful lifts of a planner across 1,920 trials. The controller had the cube’s position. The harder question is which examples help when it has to locate the cube from an image.
+In the [original simulation](https://github.com/H-Brian/nightbench/tree/main/experiments/so101-next/), a planner beat random positions by 75 lifts in 1,920 trials and beat even spacing by just two. The arm knew where the cube was. The [camera follow-up](studies/camera-practice/) tests failures and gaps against simple alternatives while charging for the extra attempts. A separate two-pixel error reduced lifts from 187 to 157 across 192 matched starts. Check calibration before adding more practice.
 
-Start each learner with the same eight demonstrations. Each group gets four more. Select them by even spacing, by chance or by looking for gaps in the learner’s experience. Keep the model, training steps and collection allowance equal. Keep evaluation images and exact simulator coordinates out of the selector. Repeat with different training seeds and previously unseen starts. Count lifts held without help, report where each method gains or loses and include the time needed to choose examples. Keep even spacing if added complexity buys no dependable improvement.
-
-The [primer exercise](https://rumirobotics.com/primer/#borrowed-ideas) illustrates coverage with six examples. The training experiment must measure what the robot actually learns.
+[Allocate your teaching budget](https://rumirobotics.com/primer/#budget-lab) · [Explore coverage](https://rumirobotics.com/primer/#borrowed-ideas)
 
 ### Predict or look again
 
@@ -33,7 +69,7 @@ The [primer exercise](https://rumirobotics.com/primer/#borrowed-ideas) illustrat
 
 ### Retry or reset
 
-**Planned · Recovery after a missed grasp.** A failed pickup can move the cube. Start each routine from the same post-miss state. Compare resetting, repeating the move and locating the cube again before one more reach. Include the time and assistance required to restore the scene. Favor a retry only if it improves completed jobs per hour without creating more damaging contacts or human interventions. Keep a successful recovery separate from a successful first attempt.
+**Two-engine pilot completed.** The [recovery study](studies/recovery-after-miss/) uses a free cube and idealized pads. Its result depends on observation quality and reset time. The [physical protocol](studies/recovery-after-miss/PILOT.md) will measure elapsed time, interventions and incidents on a real arm before making a hardware recommendation.
 
 ### From a paper to working code
 

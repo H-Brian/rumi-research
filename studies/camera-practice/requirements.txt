@@ -1,0 +1,8 @@
+numpy==2.6.0
+duckdb==2.0.1
+so101-nexus==0.9.1
+mujoco==3.17.0
+gymnasium==1.4.0
+trimesh==4.12.2
+scipy==1.18.1
+PyOpenGL==4.0.0

@@ -1,0 +1,110 @@
+{
+  "seed": 20261231,
+  "draws": 200,
+  "class_size": 24,
+  "replays": 5000,
+  "armnet": {
+    "n": 2047,
+    "cutoff_seconds_by_holdout": {
+      "act": 17.6,
+      "diffusion": 17.35,
+      "grootn1.7": 17.7,
+      "molmoact2": 18.0,
+      "pi0": 17.475,
+      "pi0.5": 17.475,
+      "smolvla": 17.55
+    },
+    "confusion_tn_fp_fn_tp": [
+      1421,
+      111,
+      87,
+      428
+    ],
+    "balanced_accuracy": 87.931,
+    "session_resampling": {
+      "cells": 56,
+      "sessions": 96,
+      "cells_with_one_session": 23,
+      "valid": 5000,
+      "balanced_accuracy_5_50_95": [
+        86.772,
+        87.913,
+        89.064
+      ]
+    },
+    "source_sensitivity": {
+      "same": {
+        "pooled_balanced_accuracy": 87.61,
+        "balanced_accuracy_5_50_95": [
+          84.505,
+          87.82,
+          89.329
+        ]
+      },
+      "other": {
+        "pooled_balanced_accuracy": 53.46,
+        "balanced_accuracy_5_50_95": [
+          52.458,
+          53.365,
+          54.821
+        ]
+      }
+    }
+  },
+  "coffee": {
+    "n": 180,
+    "cutoff_seconds_by_holdout": {
+      "coffee_new01": 6.65,
+      "coffee_new02": 7.1,
+      "coffee_new03": 7.0167,
+      "coffee_new04": 6.9583,
+      "coffee_new05": 6.7833,
+      "coffee_new06": 7.1333,
+      "coffee_new07": 7.1167,
+      "coffee_new08": 6.9417,
+      "coffee_new09": 6.9583,
+      "coffee_new10": 7.225,
+      "coffee_new11": 6.975,
+      "coffee_new12": 7.275,
+      "coffee_new13": 7.2167,
+      "coffee_new14": 7.1,
+      "coffee_new15": 7.1083
+    },
+    "confusion_tn_fp_fn_tp": [
+      18,
+      13,
+      47,
+      102
+    ],
+    "balanced_accuracy": 63.26,
+    "session_resampling": {
+      "cells": 1,
+      "sessions": 15,
+      "cells_with_one_session": 0,
+      "valid": 5000,
+      "balanced_accuracy_5_50_95": [
+        55.139,
+        63.099,
+        71.13
+      ]
+    },
+    "source_sensitivity": {
+      "same": {
+        "pooled_balanced_accuracy": 63.08,
+        "balanced_accuracy_5_50_95": [
+          60.976,
+          63.195,
+          65.209
+        ]
+      },
+      "other": {
+        "pooled_balanced_accuracy": 50.621,
+        "balanced_accuracy_5_50_95": [
+          50.0,
+          50.0,
+          51.613
+        ]
+      }
+    }
+  }
+}

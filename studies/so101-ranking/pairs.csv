@@ -1,0 +1,51 @@
+family,first,second,sim_gap,sim_jiang,sim_p_min,sim_p_max,sim_exact,arm_gap,arm_jiang,arm_p_min,arm_p_max,arm_exact,order,min_outcomes_to_tie
+1-object bin,agent,galaxea,1,provably_not_significant,1.0,1.0,no_pairing,0,no_improvement,1.0,1.0,no_pairing,tie,0
+1-object bin,agent,groot,0,no_improvement,1.0,1.0,no_pairing,4,indeterminate,0.125,0.2890625,no_pairing,tie,0
+1-object bin,agent,pi05,2,indeterminate,0.5,0.5,no_pairing,4,indeterminate,0.125,0.2890625,no_pairing,agreement,2
+1-object bin,agent,molmo,4,provably_significant,0.125,0.125,no_pairing,2,indeterminate,0.5,0.6875,no_pairing,agreement,2
+1-object bin,galaxea,groot,-1,no_improvement,1.0,1.0,no_pairing,4,indeterminate,0.125,0.2890625,no_pairing,reversal,1
+1-object bin,galaxea,pi05,1,provably_not_significant,1.0,1.0,no_pairing,4,indeterminate,0.125,0.2890625,no_pairing,agreement,1
+1-object bin,galaxea,molmo,3,indeterminate,0.25,0.375,no_pairing,2,indeterminate,0.5,0.6875,no_pairing,agreement,2
+1-object bin,groot,pi05,2,indeterminate,0.5,0.5,no_pairing,0,no_improvement,1.0,1.0,no_pairing,tie,0
+1-object bin,groot,molmo,4,provably_significant,0.125,0.125,no_pairing,-2,no_improvement,0.5,0.7265625,no_pairing,reversal,2
+1-object bin,pi05,molmo,2,indeterminate,0.5,0.6875,no_pairing,-2,no_improvement,0.5,0.7265625,no_pairing,reversal,2
+4-object bin,agent,galaxea,0,no_improvement,1.0,1.0,no_pairing,-1,no_improvement,1.0,1.0,no_pairing,tie,0
+4-object bin,agent,groot,4,indeterminate,0.125,0.2890625,no_pairing,4,provably_significant,0.125,0.125,no_pairing,agreement,4
+4-object bin,agent,pi05,2,indeterminate,0.5,0.6875,no_pairing,2,indeterminate,0.5,0.6875,no_pairing,agreement,2
+4-object bin,agent,molmo,7,provably_significant,0.015625,0.015625,all_pairings,4,provably_significant,0.125,0.125,no_pairing,agreement,4
+4-object bin,galaxea,groot,4,indeterminate,0.125,0.2890625,no_pairing,5,provably_significant,0.0625,0.0625,no_pairing,agreement,4
+4-object bin,galaxea,pi05,2,indeterminate,0.5,0.6875,no_pairing,3,indeterminate,0.25,0.453125,no_pairing,agreement,2
+4-object bin,galaxea,molmo,7,provably_significant,0.015625,0.015625,all_pairings,5,provably_significant,0.0625,0.0625,no_pairing,agreement,5
+4-object bin,groot,pi05,-2,no_improvement,0.5,0.7265625,no_pairing,-2,no_improvement,0.5,0.5,no_pairing,agreement,2
+4-object bin,groot,molmo,3,provably_significant,0.25,0.25,no_pairing,0,no_improvement,1.0,1.0,no_pairing,tie,0
+4-object bin,pi05,molmo,5,provably_significant,0.0625,0.0625,no_pairing,2,indeterminate,0.5,0.5,no_pairing,agreement,2
+Next to,agent,galaxea,4,indeterminate,0.125,0.21875,no_pairing,6,provably_significant,0.03125,0.0703125,some_pairings,agreement,4
+Next to,agent,groot,2,indeterminate,0.5,0.625,no_pairing,6,provably_significant,0.03125,0.0703125,some_pairings,agreement,2
+Next to,agent,pi05,5,provably_significant,0.0625,0.125,no_pairing,7,provably_significant,0.015625,0.0390625,all_pairings,agreement,5
+Next to,agent,molmo,4,indeterminate,0.125,0.21875,no_pairing,7,provably_significant,0.015625,0.0390625,all_pairings,agreement,4
+Next to,galaxea,groot,-2,no_improvement,0.5,0.7265625,no_pairing,0,no_improvement,1.0,1.0,no_pairing,tie,0
+Next to,galaxea,pi05,1,provably_not_significant,1.0,1.0,no_pairing,1,provably_not_significant,1.0,1.0,no_pairing,agreement,1
+Next to,galaxea,molmo,0,no_improvement,1.0,1.0,no_pairing,1,provably_not_significant,1.0,1.0,no_pairing,tie,0
+Next to,groot,pi05,3,indeterminate,0.25,0.5078125,no_pairing,1,provably_not_significant,1.0,1.0,no_pairing,agreement,1
+Next to,groot,molmo,2,indeterminate,0.5,0.7265625,no_pairing,1,provably_not_significant,1.0,1.0,no_pairing,agreement,1
+Next to,pi05,molmo,-1,no_improvement,1.0,1.0,no_pairing,0,no_improvement,1.0,1.0,no_pairing,tie,0
+Between,agent,galaxea,2,indeterminate,0.5,0.6875,no_pairing,-1,no_improvement,1.0,1.0,no_pairing,reversal,1
+Between,agent,groot,4,indeterminate,0.125,0.2890625,no_pairing,3,indeterminate,0.25,0.453125,no_pairing,agreement,3
+Between,agent,pi05,6,provably_significant,0.03125,0.0703125,some_pairings,4,indeterminate,0.125,0.21875,no_pairing,agreement,4
+Between,agent,molmo,7,provably_significant,0.015625,0.015625,all_pairings,5,provably_significant,0.0625,0.0625,no_pairing,agreement,5
+Between,galaxea,groot,2,indeterminate,0.5,0.7265625,no_pairing,4,indeterminate,0.125,0.2890625,no_pairing,agreement,2
+Between,galaxea,pi05,4,indeterminate,0.125,0.21875,no_pairing,5,provably_significant,0.0625,0.125,no_pairing,agreement,4
+Between,galaxea,molmo,5,provably_significant,0.0625,0.0625,no_pairing,6,provably_significant,0.03125,0.03125,all_pairings,agreement,5
+Between,groot,pi05,2,indeterminate,0.5,0.625,no_pairing,1,provably_not_significant,1.0,1.0,no_pairing,agreement,1
+Between,groot,molmo,3,provably_significant,0.25,0.25,no_pairing,2,indeterminate,0.5,0.5,no_pairing,agreement,2
+Between,pi05,molmo,1,provably_not_significant,1.0,1.0,no_pairing,1,provably_not_significant,1.0,1.0,no_pairing,agreement,1
+Move,agent,galaxea,1,provably_not_significant,1.0,1.0,no_pairing,1,provably_not_significant,1.0,1.0,no_pairing,agreement,1
+Move,agent,groot,3,indeterminate,0.25,0.453125,no_pairing,1,provably_not_significant,1.0,1.0,no_pairing,agreement,1
+Move,agent,pi05,1,provably_not_significant,1.0,1.0,no_pairing,4,indeterminate,0.125,0.21875,no_pairing,agreement,1
+Move,agent,molmo,5,provably_significant,0.0625,0.1796875,no_pairing,4,indeterminate,0.125,0.21875,no_pairing,agreement,4
+Move,galaxea,groot,2,indeterminate,0.5,0.7265625,no_pairing,0,no_improvement,1.0,1.0,no_pairing,tie,0
+Move,galaxea,pi05,0,no_improvement,1.0,1.0,no_pairing,3,indeterminate,0.25,0.375,no_pairing,tie,0
+Move,galaxea,molmo,4,indeterminate,0.125,0.2890625,no_pairing,3,indeterminate,0.25,0.375,no_pairing,agreement,3
+Move,groot,pi05,-2,no_improvement,0.5,0.7265625,no_pairing,3,indeterminate,0.25,0.375,no_pairing,reversal,2
+Move,groot,molmo,2,indeterminate,0.5,0.6875,no_pairing,3,indeterminate,0.25,0.375,no_pairing,agreement,2
+Move,pi05,molmo,4,indeterminate,0.125,0.2890625,no_pairing,0,no_improvement,1.0,1.0,no_pairing,tie,0

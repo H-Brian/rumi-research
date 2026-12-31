@@ -1,0 +1,209 @@
+{
+  "held_out_placements": 960,
+  "starter_sets": 24,
+  "unique_teaching_attempts": 591,
+  "teaching_misses": 9,
+  "probes": 96,
+  "probe_misses": 37,
+  "promoted": 36,
+  "same_order_as_gap": 6,
+  "missing_test_images": 0,
+  "median_p95_max_position_error_mm": [
+    0.694,
+    1.624,
+    3.171
+  ],
+  "extra_motion_seconds": {
+    "before": 0.0,
+    "random": 18.08,
+    "even": 18.08,
+    "gap": 18.08,
+    "failure": 36.16,
+    "even8": 36.16
+  },
+  "min_steps_1": {
+    "successes": {
+      "before": 871,
+      "random": 901,
+      "even": 944,
+      "gap": 943,
+      "failure": 944,
+      "even8": 944
+    },
+    "failure_minus": {
+      "before": {
+        "pp": 7.604,
+        "ci95": [
+          5.104,
+          10.312
+        ],
+        "starter_wins": 21,
+        "starter_ties": 3,
+        "starter_losses": 0,
+        "gains": 73,
+        "losses": 0
+      },
+      "random": {
+        "pp": 4.479,
+        "ci95": [
+          2.812,
+          6.354
+        ],
+        "starter_wins": 19,
+        "starter_ties": 5,
+        "starter_losses": 0,
+        "gains": 43,
+        "losses": 0
+      },
+      "even": {
+        "pp": 0.0,
+        "ci95": [
+          -0.625,
+          0.521
+        ],
+        "starter_wins": 3,
+        "starter_ties": 19,
+        "starter_losses": 2,
+        "gains": 4,
+        "losses": 4
+      },
+      "gap": {
+        "pp": 0.104,
+        "ci95": [
+          -0.208,
+          0.417
+        ],
+        "starter_wins": 2,
+        "starter_ties": 21,
+        "starter_losses": 1,
+        "gains": 2,
+        "losses": 1
+      },
+      "even8": {
+        "pp": 0.0,
+        "ci95": [
+          -0.417,
+          0.521
+        ],
+        "starter_wins": 1,
+        "starter_ties": 21,
+        "starter_losses": 2,
+        "gains": 2,
+        "losses": 2
+      }
+    },
+    "even_minus_random": {
+      "pp": 4.479,
+      "ci95": [
+        2.917,
+        6.354
+      ],
+      "starter_wins": 20,
+      "starter_ties": 4,
+      "starter_losses": 0,
+      "gains": 44,
+      "losses": 1
+    }
+  },
+  "min_steps_10": {
+    "successes": {
+      "before": 866,
+      "random": 898,
+      "even": 942,
+      "gap": 941,
+      "failure": 942,
+      "even8": 942
+    },
+    "failure_minus": {
+      "before": {
+        "pp": 7.917,
+        "ci95": [
+          5.625,
+          10.417
+        ],
+        "starter_wins": 22,
+        "starter_ties": 2,
+        "starter_losses": 0,
+        "gains": 76,
+        "losses": 0
+      },
+      "random": {
+        "pp": 4.583,
+        "ci95": [
+          3.021,
+          6.354
+        ],
+        "starter_wins": 20,
+        "starter_ties": 4,
+        "starter_losses": 0,
+        "gains": 44,
+        "losses": 0
+      },
+      "even": {
+        "pp": 0.0,
+        "ci95": [
+          -0.625,
+          0.521
+        ],
+        "starter_wins": 3,
+        "starter_ties": 19,
+        "starter_losses": 2,
+        "gains": 5,
+        "losses": 5
+      },
+      "gap": {
+        "pp": 0.104,
+        "ci95": [
+          -0.312,
+          0.521
+        ],
+        "starter_wins": 3,
+        "starter_ties": 19,
+        "starter_losses": 2,
+        "gains": 3,
+        "losses": 2
+      },
+      "even8": {
+        "pp": 0.0,
+        "ci95": [
+          -0.521,
+          0.625
+        ],
+        "starter_wins": 2,
+        "starter_ties": 19,
+        "starter_losses": 3,
+        "gains": 3,
+        "losses": 3
+      }
+    },
+    "even_minus_random": {
+      "pp": 4.583,
+      "ci95": [
+        3.021,
+        6.458
+      ],
+      "starter_wins": 20,
+      "starter_ties": 4,
+      "starter_losses": 0,
+      "gains": 44,
+      "losses": 0
+    }
+  },
+  "stress": {
+    "paired": 192,
+    "normal": 187,
+    "shifted": 157,
+    "shifted_minus_normal": {
+      "pp": -15.625,
+      "ci95": [
+        -20.833,
+        -10.417
+      ],
+      "starter_wins": 0,
+      "starter_ties": 7,
+      "starter_losses": 17,
+      "gains": 0,
+      "losses": 30
+    }
+  }
+}

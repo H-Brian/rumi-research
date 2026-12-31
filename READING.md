@@ -1,8 +1,24 @@
 # Reading notes · Ideas for affordable robotics
 
-Updated December 30, 2026 · H-Brian · [Research program](AGENDA.md#research-program)
+Updated December 31, 2026 · H-Brian · [Research program](AGENDA.md#research-program)
 
 For an overview of academic robotics, start with the [field guide](FIELD_GUIDE.md). It pairs earlier work with recent studies and explains which questions are still open. The notes below follow ideas across disciplines.
+
+## End-of-year reading notes
+
+**[NVIDIA Seattle Robotics Lab](https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/)** · Six of 1,162 robotics submissions matched a search for data quality or curation in titles or keywords. The count says how papers were labeled. It misses relevant work under other names.
+
+**[Mulligan](https://arxiv.org/abs/2610.05882)** · The authors used failures and gaps in practice to guide teaching on three physical tasks. Our simulation tests a simple version and charges for the time spent finding misses.
+
+**[Jiang and colleagues](https://github.com/ripl/ManipulationBenchmarkAudit/blob/a5ad04ab0f26d46680c4d1c24911c728d37f7d16/analysis/release_current_values/statistical_significance_pie_counts.csv)** · Of 789 LIBERO comparisons across three suites, 144 met the October significance criterion (18.3%), 165 were inconclusive, 117 improved too little to qualify and 363 showed no gain. The June figure of 19.8% used the earlier analysis.
+
+**[SO-101 Bench](https://arxiv.org/html/2610.36420v1#A2.T7)** · The systems ranked in the same order across 45 layouts overall. Our recount found five ranking reversals in 50 within-job comparisons. Nine layouts per job make the gaps uncertain.
+
+**[AllenAI’s evaluation release](https://github.com/allenai/vla-evaluation-harness/releases/tag/v0.11.0)** · Correcting a camera input changed the GR00T N1.6 mean on six SimplerEnv tasks from 59.0% to 70.8%. Check the software used to run the test before attributing a gain to training.
+
+**[Physical Intelligence’s π1 report](https://www.pi.website/blog/pi1)** · The reported horizon of nearly seven minutes uses a human expert’s task time at 50% estimated progress. Robot uptime requires its own measurement.
+
+[Try a controller choice](https://rumirobotics.com/primer/#leaderboard-lab) · [Technical recount](studies/so101-ranking/)
 
 ## From another field to a robot experiment
 

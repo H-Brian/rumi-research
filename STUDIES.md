@@ -4,6 +4,28 @@ We test how affordable robots learn, how to tell when a task succeeded and which
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## December 31 · Software for affordable arms
+
+### 1. [Which four pickups should we demonstrate?](studies/camera-practice/)
+
+Four evenly spaced demonstrations matched the failure-guided plan at 944 lifts in 960 simulated starts. The four extra attempts needed to find misses doubled collection motion time, from 18.08 to 36.16 seconds. The arm used a calibrated camera and one red cube.
+
+### 2. [Could a robot judge pass by watching the clock?](studies/recording-shortcuts/)
+
+A judge using only clip length scored 87.6% balanced accuracy on 2,047 ArmnetBench attempts when trained on other ArmnetBench policies. With the same training budget drawn from coffee recordings it scored 53.5%. Tasks and labeling also differed.
+
+### 3. [Which controller would you choose for one job?](studies/so101-ranking/)
+
+The five controllers kept the same overall order. Across 50 comparisons within jobs, 34 agreed, five reversed and 11 tied in at least one setting. With nine trials per job, none of the five physical gaps in the reversals cleared a two-sided exact paired test at 5% under any possible pairing.
+
+### 4. [Should the gripper aim again after a miss?](studies/recovery-after-miss/)
+
+With 5 mm of simulated position error per axis, re-aiming recovered 36 of 36 misses in Jolt and 39 of 55 in Godot Physics. Repeating the original aim recovered 12 in each. At 30 mm, re-aiming tied or lost. The test used idealized gripper pads and synthetic errors.
+
+### 5. [Physical SO-101 pilot](studies/recovery-after-miss/PILOT.md)
+
+We plan to compare resetting, repeating and re-aiming in 24 randomized blocks of three jobs. Independent video will check the lift. The sheet records time, help and position error. No Rumi hardware trials have run.
+
 ## [When should the camera check the coffee pod?](studies/coffee-replay/)
 
 December 30 · CPU simulation · [Recount 96 attempts](studies/coffee-replay/#recount-all-96-attempts) · [Replay one layout](studies/coffee-replay/#repeat-the-simulation)

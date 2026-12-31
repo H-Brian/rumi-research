@@ -1,0 +1,6 @@
+family,n,agent_sim,agent_arm,galaxea_sim,galaxea_arm,groot_sim,groot_arm,pi05_sim,pi05_arm,molmo_sim,molmo_arm
+1-object bin,9,9,7,8,7,9,3,7,3,5,5
+4-object bin,9,7,4,7,5,3,0,5,2,0,0
+Next to,9,8,8,4,2,6,2,3,1,4,1
+Between,9,7,5,5,6,3,2,1,1,0,0
+Move,9,7,5,6,4,4,4,6,1,2,1

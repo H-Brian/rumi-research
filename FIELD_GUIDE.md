@@ -1,8 +1,10 @@
 # Robotics research, explained
 
-December 30, 2026 · Rumi Robotics · H. Brian · [Illustrated field guide](https://rumirobotics.com/field-guide/) · [Research agenda](AGENDA.md#research-program)
+December 31, 2026 · Rumi Robotics · H. Brian · [Illustrated field guide](https://rumirobotics.com/field-guide/) · [Research agenda](AGENDA.md#research-program)
 
 A robot misses the opening. Did it see the wrong spot, move too late or lose its grip? Start with one mistake and explore twelve questions in robotics, from the mechanics of a hand to the way people trust machines.
+
+[The State of Robotics · Six chapters and three decisions](https://rumirobotics.com/primer/#state-of-robotics) · [Seven methods](#seven-methods-for-a-missed-pickup)
 
 ## What works today?
 
@@ -261,23 +263,37 @@ In our earlier Nightbench simulation, choosing four extra positions with a plann
 
 [Compare the papers](https://rumirobotics.com/field-guide/#demos) · [Inspect the simulation](https://github.com/H-Brian/nightbench/tree/main/experiments/so101-next/)
 
-### Proposed experiments
+### Camera follow-up
 
-**[Choosing examples](https://rumirobotics.com/research/#practice) · Statistics · Next study**
+Four evenly spaced demonstrations matched the failure-guided plan at 944 lifts in 960 simulated starts. The four extra attempts needed to find misses doubled collection motion time, from 18.08 to 36.16 seconds. The arm used a calibrated camera and one red cube. [Inspect the trial data](studies/camera-practice/) · [Compare budgets](https://rumirobotics.com/primer/#budget-lab)
 
-A method for choosing informative sensor locations suggests a way to choose practice positions. In the next simulation, each learner starts with the same eight demonstrations. Add four more by looking for gaps, spacing them evenly or choosing at random. Give each learner the same training time. Count lifts held without help on unseen starts. Keep even spacing if the gain is unreliable. [Krause, Singh & Guestrin · 2008](https://www.jmlr.org/papers/v9/krause08a.html)
+## Seven methods for a missed pickup
 
-**[Keeping the target in sight](https://rumirobotics.com/research/#motion) · Geometry**
+| Field | Question | Test |
+|---|---|---|
+| Optimal experimental design | [Which pickup should we teach next?](https://rumirobotics.com/primer/#budget-lab) | Pick a position where another demonstration could change what the arm learns. Compare it with evenly spaced starts under the same budget. |
+| Information theory | [What does another camera add?](https://rumirobotics.com/primer/#minimum-evidence) | Find a success and a failure that look alike from above. Check whether a second angle can separate them after accounting for noise and delay. |
+| Sequential decision theory | [When is one more try worthwhile?](https://rumirobotics.com/research/#retry) | After a miss, compare acting now, looking again, resetting and asking for help. Each choice changes the state and the time left. |
+| Control theory | [Can a small model keep up?](https://rumirobotics.com/clock-check/) | Predict where the target will be when the command arrives. Compare the result with a fresh image under the same motor limits. |
+| Reliability engineering | [Which conditions break a working grasp?](https://rumirobotics.com/research/cross-simulator/#matrix) | Vary surface friction, position and rotation together. Repeat the worst cases with a second simulator and log the failures each one misses. |
+| Causal inference | [Did the change cause the gain?](https://rumirobotics.com/primer/#camera-lab) | Test both versions on the same layouts. Randomize which runs first. Keep the camera settings and success rule fixed or measure their effects separately. |
+| Operations research | [How much work gets done?](https://rumirobotics.com/primer/#reliability) | Include charge time, retries, restocking, operator minutes and compute. Divide verified jobs by total hours and by total cost. |
 
-If the gripper blocks the camera, a change in the approach path might help. Compare acting on the last image, predicting the motion and looking again. Count completed insertions and measure delay. [Zhang & Shell · 2020](https://arxiv.org/abs/2005.10994)
+[Six research directions](AGENDA.md#research-program) · [Four studies and a hardware pilot](AGENDA.md#four-studies-and-a-hardware-pilot)
 
-**[Recovering after a miss](https://rumirobotics.com/research/#retry) · Computer science**
+## How to interpret this year’s results
 
-Research on restarting a computation suggests a question about retries. A missed grasp can move the part. Compare a fresh look and one retry with an immediate reset. Count jobs per hour including human help. [Luby, Sinclair & Zuckerman · 1993](https://www.cs.utexas.edu/~diz/pubs/speedup.pdf)
+**[NVIDIA Seattle Robotics Lab](https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/)** · Six of 1,162 robotics submissions matched a search for data quality or curation in titles or keywords. The count says how papers were labeled. It misses relevant work under other names.
 
-**[Knowing when to stop](https://rumirobotics.com/research/#outcome) · Inspection engineering**
+**[Mulligan](https://arxiv.org/abs/2610.05882)** · The authors used failures and gaps in practice to guide teaching on three physical tasks. Our simulation tests a simple version and charges for the time spent finding misses.
 
-Inspection engineers ask how small a flaw their instruments can detect. Put known gaps under a ring and compare what different cameras can see. Record false passes and cases where the view leaves the answer uncertain. [NASA · 2023](https://ntrs.nasa.gov/citations/20230008599)
+**[Jiang and colleagues](https://github.com/ripl/ManipulationBenchmarkAudit/blob/a5ad04ab0f26d46680c4d1c24911c728d37f7d16/analysis/release_current_values/statistical_significance_pie_counts.csv)** · Of 789 LIBERO comparisons across three suites, 144 met the October significance criterion (18.3%), 165 were inconclusive, 117 improved too little to qualify and 363 showed no gain. The June figure of 19.8% used the earlier analysis.
+
+**[SO-101 Bench](https://arxiv.org/html/2610.36420v1#A2.T7)** · The systems ranked in the same order across 45 layouts overall. Our recount found five ranking reversals in 50 within-job comparisons. Nine layouts per job make the gaps uncertain.
+
+**[AllenAI’s evaluation release](https://github.com/allenai/vla-evaluation-harness/releases/tag/v0.11.0)** · Correcting a camera input changed the GR00T N1.6 mean on six SimplerEnv tasks from 59.0% to 70.8%. Check the software used to run the test before attributing a gain to training.
+
+**[Physical Intelligence’s π1 report](https://www.pi.website/blog/pi1)** · The reported horizon of nearly seven minutes uses a human expert’s task time at 50% estimated progress. Robot uptime requires its own measurement.
 
 ## Books and reviews
 

@@ -1,0 +1,111 @@
+{
+  "alpha": 0.05,
+  "layouts_per_family": 9,
+  "overall_successes_sim_then_arm": {
+    "agent": [
+      38,
+      29
+    ],
+    "galaxea": [
+      30,
+      24
+    ],
+    "groot": [
+      25,
+      11
+    ],
+    "pi05": [
+      22,
+      8
+    ],
+    "molmo": [
+      11,
+      7
+    ]
+  },
+  "overall_order_sim_then_arm": [
+    [
+      "agent",
+      "galaxea",
+      "groot",
+      "pi05",
+      "molmo"
+    ],
+    [
+      "agent",
+      "galaxea",
+      "groot",
+      "pi05",
+      "molmo"
+    ]
+  ],
+  "family_pairs": {
+    "agreement": 34,
+    "reversal": 5,
+    "tie": 11
+  },
+  "by_family": {
+    "1-object bin": {
+      "agreement": 4,
+      "reversal": 3,
+      "tie": 3
+    },
+    "4-object bin": {
+      "agreement": 8,
+      "tie": 2
+    },
+    "Next to": {
+      "agreement": 7,
+      "tie": 3
+    },
+    "Between": {
+      "agreement": 9,
+      "reversal": 1
+    },
+    "Move": {
+      "agreement": 6,
+      "reversal": 1,
+      "tie": 3
+    }
+  },
+  "reversals_one_changed_outcome_from_tie": 2,
+  "reversals_with_arm_p_min_below_alpha": 0,
+  "by_domain": {
+    "sim": {
+      "jiang_first_vs_second": {
+        "indeterminate": 23,
+        "no_improvement": 9,
+        "provably_not_significant": 6,
+        "provably_significant": 12
+      },
+      "two_sided_exact": {
+        "all_pairings": 3,
+        "no_pairing": 46,
+        "some_pairings": 1
+      },
+      "exact_bonferroni_possible": 0
+    },
+    "arm": {
+      "jiang_first_vs_second": {
+        "indeterminate": 19,
+        "no_improvement": 12,
+        "provably_not_significant": 8,
+        "provably_significant": 11
+      },
+      "two_sided_exact": {
+        "all_pairings": 3,
+        "no_pairing": 45,
+        "some_pairings": 2
+      },
+      "exact_bonferroni_possible": 0
+    }
+  },
+  "libero": {
+    "no_improvement": 363,
+    "provably_not_significant": 117,
+    "indeterminate": 165,
+    "provably_significant": 144,
+    "total": 789,
+    "significant_percent": 18.3
+  }
+}
