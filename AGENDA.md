@@ -23,6 +23,12 @@ December 31, 2026 · [The State of Robotics](https://rumirobotics.com/primer/#st
 
 [Nightbench](https://github.com/H-Brian/nightbench) is Rumi’s first product. Its free checks help builders diagnose recordings. We develop ideas across disciplines and compare them against simple alternatives. A practical advantage on fresh cases is the reason to make a research method part of a tool.
 
+## Choosing a first grasp with a retry in mind
+
+**[Rumi Adaptive Grasp](studies/adaptive-grasp/)** asks whether a robot can turn a miss into a successful lift. We built a controller, trained it in Jolt, and ran it unchanged in Godot Physics. It completed 492 versus 489 jobs in Jolt and 424 versus 417 in Godot Physics against the strongest of five baselines in each engine. The primary test used 512 matched layouts per engine. Both estimates remain compatible with no gain. The study missed our thresholds for completions and resets. On a separate set of thinner blocks with larger position errors, we gained 33 jobs in Jolt and lost 16 in Godot Physics against the same rule.
+
+**What to change next.** In Jolt, even choosing the best available pair with hindsight could have added only 13 jobs over the baseline. Before training a more elaborate controller, test a new movement that can reach cases the current grasps miss. Measure first-miss detection errors separately. Our simulation supplied a perfect signal. Keep the [proposed 48-job follow-up](studies/adaptive-grasp/PILOT.md) on hold. The [earlier sensing pilot](studies/recovery-after-miss/PILOT.md) addresses a different question.
+
 ## Time to useful performance
 
 **How long does a builder need to turn an existing robot into a useful worker on a specific job?** Use this question across the six directions. The controller might be a local feedback rule, a specialist policy, or a general model using an API. Include any low-level controller, sensors, and remote infrastructure in the comparison.

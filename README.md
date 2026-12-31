@@ -10,6 +10,8 @@ We develop software for existing robots. Our evidence comes from simulation, con
 
 ## What should I change next?
 
+- **[Can a gripper make better use of two tries?](studies/adaptive-grasp/)** Rumi’s controller completed three extra pickups in Jolt and seven in Godot Physics against the strongest baseline in each simulation. Each test had 512 starts. Both margins were too small to justify a hardware trial. [Compare the eight methods](https://rumirobotics.com/research/adaptive-grasp/).
+
 - **[Which controller fits the workload?](studies/so101-workload/)** GR00T N1.7 completed 103 of 125 published SO-101 attempts. π0.5 completed 97, but led 21 to 17 on cube stacking. [Change the mix and timing](https://rumirobotics.com/primer/#workload-lab).
 - **[Did the search save practice?](studies/useful-performance/)** A rule inspected four times as many development outcomes as a fixed plan. Both ended up with 472 lifts in 480 check starts in an archived simulation. [See how we will measure elapsed time](AGENDA.md#time-to-useful-performance).
 - **[Which four pickups should we demonstrate?](studies/camera-practice/)** Four evenly spaced demonstrations matched the failure-guided plan at 944 lifts in 960 simulated starts. The four extra attempts needed to find misses doubled collection motion time, from 18.08 to 36.16 seconds. The arm used a calibrated camera and one red cube.

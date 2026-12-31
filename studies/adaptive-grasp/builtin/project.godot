@@ -1,0 +1,10 @@
+config_version=5
+[application]
+config/name="Two attempts"
+[physics]
+3d/physics_engine="GodotPhysics3D"
+3d/default_gravity=9.81
+[rendering]
+renderer/rendering_method="gl_compatibility"
+[threading]
+worker_pool/max_threads=1

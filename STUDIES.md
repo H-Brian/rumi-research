@@ -4,6 +4,14 @@
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## December 31 · Adaptive grasping
+
+### [Which misses can a robot recover from?](studies/adaptive-grasp/)
+
+On the same 512 starts, our two-attempt controller completed 492 lifts in Jolt and 424 in Godot Physics. The strongest baselines completed 489 and 417. Both paired intervals include zero. We kept the separate test with thinner blocks out of this decision.
+
+[Interactive comparison](https://rumirobotics.com/research/adaptive-grasp/) · [Outcomes by job](studies/adaptive-grasp/outcomes.csv) · [Score the runs](studies/adaptive-grasp/score.py) · [Proposed follow-up on an SO-101](studies/adaptive-grasp/PILOT.md)
+
 ## December 31 · Time to useful performance
 
 - **[Which controller fits the workload?](studies/so101-workload/)** GR00T N1.7 completed 103 of 125 published SO-101 attempts. π0.5 completed 97, but led 21 to 17 on cube stacking. [Change the mix and timing](https://rumirobotics.com/primer/#workload-lab).
