@@ -6,7 +6,7 @@ A simulated robot finished with the puck on target in 87 of 128 tries. We asked 
 
 ## Why a tie can fool you
 
-Imagine you want to find the starting positions that give your robot trouble. You might replay the misses, record better demonstrations there and train again. If the simulator changes which attempts fail, that training plan changes even when the score stays flat.
+Imagine you want to find the starting positions that give your robot trouble. You might replay the misses, record better demonstrations there, and train again. If the simulator changes which attempts fail, that training plan changes even when the score stays flat.
 
 In an earlier test, two simulators agreed on when an arm reached a target. Changing how they calculated motion pushed some reaches just past the deadline. We wanted to see whether this mattered on tasks other researchers use.
 
@@ -14,7 +14,7 @@ In an earlier test, two simulators agreed on when an arm reached a target. Chang
 
 In Fetch Slide, a simulated arm hits a puck toward a target. Every 40 milliseconds, the controller gets the current positions and speeds. Between commands, the simulator normally calculates motion 20 times. We tried 40 and 80 calculations in that same interval.
 
-Each pair began with the same robot, puck, target and first command. The trained controller stayed the same. It could react differently as the puck moved. We counted a success if the center of the puck was less than 5 centimeters from the target after 50 commands.
+Each pair began with the same robot, puck, target, and first command. The trained controller stayed the same. It could react differently as the puck moved. We counted a success if the center of the puck was less than 5 centimeters from the target after 50 commands.
 
 ![Across two groups of 128 starts, eight losses and eight gains in the first, one loss and 24 gains in the second.](../studies/benchmark-deadlines/starts.svg)
 

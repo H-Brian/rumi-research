@@ -12,7 +12,7 @@ We trained a small neural network to control a simulated two-joint arm. It knew 
 
 ## One command, two starting speeds
 
-When the software switched immediately, the fingertip moved a median 2.43 mm farther from the new target in 20 milliseconds. We copied each arm at the instant of the change, set its joint speeds to zero and replayed the very same motor command. All 192 copies moved toward the new target, by a median 3.24 mm.
+When the software switched immediately, the fingertip moved a median 2.43 mm farther from the new target in 20 milliseconds. We copied each arm at the instant of the change, set its joint speeds to zero, and replayed the very same motor command. All 192 copies moved toward the new target, by a median 3.24 mm.
 
 The moving arm also turned back. After 160 milliseconds it was closer to the new target in every case. We checked each case by asking for the original color from exactly the same position and speed. Changing the color made a measurable difference every time.
 
@@ -35,7 +35,7 @@ We counted a reach once the fingertip stayed within 15 mm for three readings in 
 
 The extra commands cost a median 180 milliseconds to reach the new target. At the shorter deadline, 26 reaches missed in the later runs. Those misses came from 11 of the 32 layouts. All caught up by the longer deadline.
 
-We had decided to pursue timing further only if the difference was at least 15 percentage points in each training run. The gaps were 15.6, 7.8 and 17.2 points. The second run fell short.
+We had decided to pursue timing further only if the difference was at least 15 percentage points in each training run. The gaps were 15.6, 7.8, and 17.2 points. The second run fell short.
 
 ## Would a different simulator agree?
 
@@ -65,6 +65,6 @@ The targets were deliberately placed to make the arm reverse. We used exact coor
 
 ## What builders can do
 
-Record when you changed the instruction, when the software accepted each prediction, which command actually ran and how fast the joints were moving. Check several samples before deciding to retrain.
+Record when you changed the instruction, when the software accepted each prediction, which command actually ran, and how fast the joints were moving. Check several samples before deciding to retrain.
 
 [Study and code](../studies/learned-redirection/) · [All pairs](../studies/learned-redirection/pairs.csv) · [Earlier scripted test](instruction-changes.md) · [All briefs](README.md)

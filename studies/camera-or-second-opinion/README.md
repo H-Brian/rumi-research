@@ -26,12 +26,12 @@ The front and two-camera programs are small classifiers trained on examples of s
 ### What the totals hide
 
 * **Two cameras changed five decisions.** One error was corrected and four new ones appeared. On the ring task the front classifier got 26/28 right versus 24/28 with both views. On the basket task it got 24/28 versus 23/28. Three fewer correct calls overall is a small difference.
-* **Two AI checks tied but disagreed on 14 attempts.** With the same model, prompt and input size, switching the neutral review from front to overhead rescued seven successes and lost seven others. Both scored 40/56. All 14 disagreements involved successful attempts.
+* **Two AI checks tied but disagreed on 14 attempts.** With the same model, prompt, and input size, switching the neutral review from front to overhead rescued seven successes and lost seven others. Both scored 40/56. All 14 disagreements involved successful attempts.
 * **Skepticism changed answers even with a blank image.** With a uniform gray image the 256M model answered Yes to the ring question under the neutral prompt and No under the skeptical one. It answered No to both basket prompts. A stricter answer alone gives no assurance that the model saw a mistake.
 
 ## How well did this hold up?
 
-**Earlier sample.** We reproduced all 84 paired image digests and all 252 front, overhead and combined classifier decisions from our [previous study](../robot-judge-audit/). On those 84 attempts the front classifier wrongly approved 11/42 failures and missed 4/42 successes. Neutral front review brought those counts to 6 and 24. Skeptical front review brought them to 2 and 30. The two-camera classifier got 68/84 right versus 69/84 for front alone. These recordings were already studied and supplied training examples for other policy families. All 22 sessions represented in the fresh set also appeared in the reference sample. We report the sets separately.
+**Earlier sample.** We reproduced all 84 paired image digests and all 252 front, overhead, and combined classifier decisions from our [previous study](../robot-judge-audit/). On those 84 attempts the front classifier wrongly approved 11/42 failures and missed 4/42 successes. Neutral front review brought those counts to 6 and 24. Skeptical front review brought them to 2 and 30. The two-camera classifier got 68/84 right versus 69/84 for front alone. These recordings were already studied and supplied training examples for other policy families. All 22 sessions represented in the fresh set also appeared in the reference sample. We report the sets separately.
 
 **Cheaper checks.** On the fresh set, overhead alone scored 45/56. Requiring both camera classifiers to agree on success scored 46/56. Increasing the front threshold from 0.50 to 0.60 scored 44/56. Each alternative missed more successes than the original front classifier.
 
@@ -43,7 +43,7 @@ The front and two-camera programs are small classifiers trained on examples of s
 
 **Keep the front classifier as the baseline.** For this setup, send disagreements to a person for review before throwing away a recording. We did not test the performance or cost of human review.
 
-Our [advance rule](PLAN.md) required at least three fewer wrong approvals, at most one extra missed success and no increase in total errors on either task. The front model made just one wrong approval. That left too little room for any alternative to qualify. The result cannot establish which method catches failures most reliably. The next useful test would use a different recording setup with enough independently verified near misses to measure this tradeoff.
+Our [advance rule](PLAN.md) required at least three fewer wrong approvals, at most one extra missed success, and no increase in total errors on either task. The front model made just one wrong approval. That left too little room for any alternative to qualify. The result cannot establish which method catches failures most reliably. The next useful test would use a different recording setup with enough independently verified near misses to measure this tradeoff.
 
 The test covers only two tasks and final images. Some successful clips are trimmed. The label describes the whole attempt, which a single image may not resolve. We would need independently timed footage to study when to stop a robot. This test does not establish whether buying another camera is worthwhile.
 

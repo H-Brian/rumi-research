@@ -20,6 +20,6 @@ We replayed ManiSkill upright peg placement. All 83,200 lift frame flags match t
 
 ## What to do on a low-cost arm
 
-Keep the raw recording and the time at which success is first declared. Check independently that the intended object was lifted, released acceptably, occupies the destination and remains there. If release or identity is unclear, report unknown. Keep automatic stopping disabled until a fresh, independently annotated test measures both wrong approvals and missed completions.
+Keep the raw recording and the time at which success is first declared. Check independently that the intended object was lifted, released acceptably, occupies the destination, and remains there. If release or identity is unclear, report unknown. Keep automatic stopping disabled until a fresh, independently annotated test measures both wrong approvals and missed completions.
 
 [Full study, code, source pins and evidence](../studies/completion-audit/) · [Research agenda](../AGENDA.md)

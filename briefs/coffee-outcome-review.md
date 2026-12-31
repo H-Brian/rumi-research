@@ -12,7 +12,7 @@ A task-only baseline approved 6 of 31 failed attempts and 36 of 149 successes at
 
 ## Watch the label history
 
-For two recordings, the raw and converted episode summaries say success while the published merged label says failure. The original run logs include later `label_review` events changing them to failure. This is evidence of different label versions, not an accusation of incorrect final labels. Seven episode-end references also need more than an ID to join safely. Matching task, cycle, frame count and recorded end timestamp resolved all 184 retained records.
+For two recordings, the raw and converted episode summaries say success while the published merged label says failure. The original run logs include later `label_review` events changing them to failure. This is evidence of different label versions, not an accusation of incorrect final labels. Seven episode-end references also need more than an ID to join safely. Matching task, cycle, frame count, and recorded end timestamp resolved all 184 retained records.
 
 ## An easy way to cheat accidentally
 
@@ -20,6 +20,6 @@ The operator retried failed steps. Looking ahead at the next retained step found
 
 ## What builders can do
 
-Use fixed observation windows, hold out entire recording sessions and keep the label history. Compare with a simple task-only baseline and measure failed attempts approved, successful attempts missed, and unknowns. For the coffee button, add an independently timed view of actual actuation, not the operator's recording-end event. Keep automatic stopping off.
+Use fixed observation windows, hold out entire recording sessions, and keep the label history. Compare with a simple task-only baseline and measure failed attempts approved, successful attempts missed, and unknowns. For the coffee button, add an independently timed view of actual actuation, not the operator's recording-end event. Keep automatic stopping off.
 
 [Full study, reproducible code, input pins and derived results](../studies/coffee-outcome-review/) · [Research agenda](../AGENDA.md) · [Source dataset](https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/tree/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d)

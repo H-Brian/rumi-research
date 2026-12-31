@@ -36,7 +36,7 @@ If you use audio from this export, regenerate the WAVs from the original recordi
 
 ## Where the evidence ends
 
-This check concerns the audio in one community conversion. We compared five selected sessions in full. Both decoders used the same step to change the wrist recording’s sample rate. We did not establish when each microphone started relative to video, run a hardware trial or measure a model’s accuracy.
+This check concerns the audio in one community conversion. We compared five selected sessions in full. Both decoders used the same step to change the wrist recording’s sample rate. We did not establish when each microphone started relative to video, run a hardware trial, or measure a model’s accuracy.
 
 ## Studies and sources
 

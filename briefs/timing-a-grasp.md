@@ -10,7 +10,7 @@ Picture a gripper a few centimeters above a tray. Is it lowering the cube into p
 
 If the arm reaches the tray but hangs on to the cube, is the problem what it can see or when it thinks it should act?
 
-In our eight-second simulation, success required lifting the cube, carrying it to the target and leaving it in place with the gripper open for the final 0.3 seconds.
+In our eight-second simulation, success required lifting the cube, carrying it to the target, and leaving it in place with the gripper open for the final 0.3 seconds.
 
 ## Does fixing the recording fix the robot?
 
@@ -26,7 +26,7 @@ We deliberately shifted the commands in the training recordings. The robot still
 
 ## Take away the clock
 
-Without elapsed time, the model trained on clean examples carried the cube 83 times in 96 attempts and never completed a placement. We trained separate versions with other ways to tell how far the task had progressed. All had current joint angles, the cube’s starting coordinates and the requested turn.
+Without elapsed time, the model trained on clean examples carried the cube 83 times in 96 attempts and never completed a placement. We trained separate versions with other ways to tell how far the task had progressed. All had current joint angles, the cube’s starting coordinates, and the requested turn.
 
 | Extra information | First 96 starts | 96 new starts |
 |---|---:|---:|
@@ -48,7 +48,7 @@ The arm already recorded its joint angles. Giving the model a short history of t
 
 ## What builders can do
 
-Count lifts, carries and releases separately. If the arm carries the cube but never lets go, inspect the moments before release. Keep the original recordings and compare any timing repair on a copy.
+Count lifts, carries, and releases separately. If the arm carries the cube but never lets go, inspect the moments before release. Keep the original recordings and compare any timing repair on a copy.
 
 ## Where the evidence ends
 

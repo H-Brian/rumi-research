@@ -10,7 +10,7 @@ We used two real SO-101 arms from one pair. The follower is the working arm and 
 
 ## What worked
 
-The delay estimate looks back three seconds, estimates how long each motor takes to respond and shifts that joint's commands by that much. The simulator also uses the original researchers' physical calibration for each arm.
+The delay estimate looks back three seconds, estimates how long each motor takes to respond, and shifts that joint's commands by that much. The simulator also uses the original researchers' physical calibration for each arm.
 
 The simplest correction adds each joint's average error over the past three seconds to the simulator's next prediction. The hybrid asks [The Forecasting Company's T0-beta](https://huggingface.co/theforecastingcompany/t0-beta-onnx-int8) to predict that changing error instead. We used the released weights without training.
 
@@ -24,7 +24,7 @@ The simplest correction adds each joint's average error over the past three seco
 
 Lower is better. Each error is the mean of six recordings' root mean square joint errors in milliradians across the next second. About 17.45 milliradians equals one degree. B is the source's locked test set. C is a separate check from the same session. Each comparison above uses a common 64 Hz grid. CPU times are warm single-thread measurements on this host.
 
-**Decision** — Stop here with this model. We required at least 10% lower error on both arms in B, at least four wins in six recordings on each, further improvement in C and no loss at the final tick. The hybrid won once on the follower and twice on the leader in B. In C it won once on the follower and never on the leader. At the one-second endpoint, both AI methods also had higher mean errors than the simple correction on each arm in both sets.
+**Decision** — Stop here with this model. We required at least 10% lower error on both arms in B, at least four wins in six recordings on each, further improvement in C, and no loss at the final tick. The hybrid won once on the follower and twice on the leader in B. In C it won once on the follower and never on the leader. At the one-second endpoint, both AI methods also had higher mean errors than the simple correction on each arm in both sets.
 
 ## What to check on your own arm
 
@@ -34,7 +34,7 @@ Lower is better. Each error is the mean of six recordings' root mean square join
 
 ## Limits and evidence
 
-One forecast per file, three starting poses, one device pair and no new Rumi hardware trials. The upcoming commands were treated as known. This test says little about unpredictable human commands, interaction with objects, task success, other robots or models trained specifically for motor dynamics. The physical model had access to prior calibration. The delay estimate needed only the same short history available to T0.
+One forecast per file, three starting poses, one device pair, and no new Rumi hardware trials. The upcoming commands were treated as known. This test says little about unpredictable human commands, interaction with objects, task success, other robots, or models trained specifically for motor dynamics. The physical model had access to prior calibration. The delay estimate needed only the same short history available to T0.
 
 Before scoring, we reproduced all 28 values in the [source's command and manual-fit rows](https://github.com/KarinaKKarinaK/ActuatorID.jl/blob/3435bd3f3f95c191fe59a960542ca69f32857cd5/hardware/results/so101_session_2026-12-15.md) at the published precision. Those scores use full recordings and a different sampling convention. They are separate from the one-second comparison above.
 

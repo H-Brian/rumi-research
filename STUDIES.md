@@ -1,6 +1,6 @@
 # Rumi Robotics study index
 
-We test how affordable robots learn, how to tell when a task succeeded and which new techniques help builders. [H-Brian](https://github.com/H-Brian) publishes the lab’s studies here.
+[H. Brian](https://github.com/H-Brian) publishes Rumi’s studies here. Each starts with a question about what robots can learn, where they can work, or how they can help people. Follow the links to see how we tested an idea and what the evidence supports.
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
@@ -21,7 +21,7 @@ A judge using only clip length scored 87.6% balanced accuracy on 2,047 ArmnetBen
 
 ### 3. [Which controller would you choose for one job?](studies/so101-ranking/)
 
-The five controllers kept the same overall order. Across 50 comparisons within jobs, 34 agreed, five reversed and 11 tied in at least one setting. With nine trials per job, none of the five physical gaps in the reversals cleared a two-sided exact paired test at 5% under any possible pairing.
+The five controllers kept the same overall order. Across 50 comparisons within jobs, 34 agreed, five reversed, and 11 tied in at least one setting. With nine trials per job, none of the five physical gaps in the reversals cleared a two-sided exact paired test at 5% under any possible pairing.
 
 ### 4. [Should the gripper aim again after a miss?](studies/recovery-after-miss/)
 
@@ -29,7 +29,7 @@ With 5 mm of simulated position error per axis, re-aiming recovered 36 of 36 mis
 
 ### 5. [Physical SO-101 pilot](studies/recovery-after-miss/PILOT.md)
 
-We plan to compare resetting, repeating and re-aiming in 24 randomized blocks of three jobs. Independent video will check the lift. The sheet records time, help and position error. No Rumi hardware trials have run.
+We plan to compare resetting, repeating, and re-aiming in 24 randomized blocks of three jobs. Independent video will check the lift. The sheet records time, help, and position error. No Rumi hardware trials have run.
 
 ## [When should the camera check the coffee pod?](studies/coffee-replay/)
 
@@ -57,7 +57,7 @@ Choose an experiment by the decision you need to make, explore paired results on
 
 [Can AI teach a robot how its own body works?](briefs/robot-calibration.md) brings together three SO-101 studies on why a simulator can predict a movement well with the wrong settings.
 
-[Browse all research briefs](briefs/) for plain-English explanations of recording errors, AI judgments, video timing, training examples and simulator scores. Each links to the original evidence and explains what a builder can check.
+[Browse all research briefs](briefs/) for plain-English explanations of recording errors, AI judgments, video timing, training examples, and simulator scores. Each links to the original evidence and explains what a builder can check.
 
 ## Recent studies
 
@@ -67,13 +67,13 @@ Choose an experiment by the decision you need to make, explore paired results on
 
 **[Which test should we run next?](studies/test-selection/)** · December 26, 2026. On 64 held-out rotated starts, adaptive selection tied a physics-informed control at 13 of 40 disagreements in 20 tests. It passed the promotion gate only in the four-engine sensitivity analysis (9 of 22 versus 7). Archived replay, not new simulator runs. [Frozen plan](studies/test-selection/PLAN.md)
 
-**[Does a placement fix work across five simulators?](studies/arm-transfer/)** · December 26, 2026. All five implementations lifted and carried the cube 128 times. They split on 67 final placements. A known 2 mm shift helped in four implementations and lost more placements than it saved in Drake. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix) · [Feedback, bias and play](https://rumirobotics.com/research/cross-simulator/#feedback)
+**[Does a placement fix work across five simulators?](studies/arm-transfer/)** · December 26, 2026. All five implementations lifted and carried the cube 128 times. They split on 67 final placements. A known 2 mm shift helped in four implementations and lost more placements than it saved in Drake. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix) · [Feedback, bias, and play](https://rumirobotics.com/research/cross-simulator/#feedback)
 
 **[Can a robot look lined up and still miss?](studies/scara-insertion/)** · December 26, 2026. In MuJoCo, an articulated arm passed the approach check yet missed 16/16 tight, offset placements after lowering. A scripted 2 mm correction restored 16/16 with known error direction. [Paired data](studies/scara-insertion/results.csv)
 
-**[Does lowering the cube before release improve insertion?](briefs/contact-grasp-insertion.md)** · December 25, 2026. Contact-based, force-limited two-finger rig in Bullet, MuJoCo and Godot/Jolt. All 384 trials lifted and carried; 302 placed. All 192 wide-opening trials succeeded; narrow opening fell from 86/96 centered to 24/96 with 3 mm offset. All 192 lower-first runs met an approach proxy but 48 failed completion. Bullet's high/lower preference reversed with the timestep. Jolt repeat matched all sampled numeric values and final outcomes but not every native contact flag. All 24 controls passed. No articulated or physical robot or contact calibration. [Methods, code and raw data](studies/contact-grasp-insertion/).
+**[Does lowering the cube before release improve insertion?](briefs/contact-grasp-insertion.md)** · December 25, 2026. Contact-based, force-limited two-finger rig in Bullet, MuJoCo, and Godot/Jolt. All 384 trials lifted and carried; 302 placed. All 192 wide-opening trials succeeded; narrow opening fell from 86/96 centered to 24/96 with 3 mm offset. All 192 lower-first runs met an approach proxy but 48 failed completion. Bullet's high/lower preference reversed with the timestep. Jolt repeat matched all sampled numeric values and final outcomes but not every native contact flag. All 24 controls passed. No articulated or physical robot or contact calibration. [Methods, code, and raw data](studies/contact-grasp-insertion/).
 
-**[Can a cube fit through the same hole in three simulators?](briefs/passive-insertion.md)** · December 25, 2026. A passive contact-only test of 64 starts at two physics rates across Bullet, MuJoCo and Godot/Jolt: 384 trials, all six control pairs passed. At 240 Hz 32/38/20 passes, at 480 Hz 21/37/20; Jolt changed two individual verdicts despite unchanged totals. A same-machine rerun matched every sampled trajectory. No robot policy or physical validation. [Methods and evidence](studies/passive-insertion/).
+**[Can a cube fit through the same hole in three simulators?](briefs/passive-insertion.md)** · December 25, 2026. A passive contact-only test of 64 starts at two physics rates across Bullet, MuJoCo, and Godot/Jolt: 384 trials, all six control pairs passed. At 240 Hz 32/38/20 passes, at 480 Hz 21/37/20; Jolt changed two individual verdicts despite unchanged totals. A same-machine rerun matched every sampled trajectory. No robot policy or physical validation. [Methods and evidence](studies/passive-insertion/).
 
 **[Can extra reference markers make a robot’s camera judge more reliable?](briefs/fixture-calibration.md)** · December 25, 2026. Seven anchors improve camera position but correct Bullet approvals change 6→12/30 on archived paths, 6→4/12 on fresh paths; zero incorrect final clearance approvals for both boards, provisional errors remain. Exact-camera oracle still misses both fresh lost cases. [Methods and evidence](studies/fixture-calibration/).
 
@@ -83,11 +83,11 @@ Choose an experiment by the decision you need to make, explore paired results on
 
 **[Can a change in the room fool a robot’s success detector?](briefs/visual-state-robustness.md)** · December 25, 2026. Across 18 synthetic perturbations of 28 held button attempts, a red lighting step made the original cue approve all 16 no-transition clips; registered local contrast approved none, but missed 11 of 12 transitions at +8° camera roll. In a separate SoTac case-control slice, stable-grasp tags appeared in all five successes and five non-successes. No independent physical outcome or real-camera validation. [Methods and evidence](studies/visual-state-robustness/).
 
-**[Can the robot see that a button press worked?](briefs/coffee-vision-indicator.md)** · December 25, 2026. On 28 held-out physical SO-101 button attempts, a tiny fixed-camera indicator check approved 6/11 successes and 0/16 failures by three seconds versus 5/11 and 2/16 for prior joint motion plus task. By four seconds it approved 10 successes, no failures and one unstable attempt. Visual-state evidence is not a verified stop rule. [Methods and evidence](studies/coffee-vision-indicator/).
+**[Can the robot see that a button press worked?](briefs/coffee-vision-indicator.md)** · December 25, 2026. On 28 held-out physical SO-101 button attempts, a tiny fixed-camera indicator check approved 6/11 successes and 0/16 failures by three seconds versus 5/11 and 2/16 for prior joint motion plus task. By four seconds it approved 10 successes, no failures, and one unstable attempt. Visual-state evidence is not a verified stop rule. [Methods and evidence](studies/coffee-vision-indicator/).
 
 **[Can a small robot tell that it made a mistake?](briefs/coffee-outcome-review.md)** · December 25, 2026. On 184 published physical SO-101 attempts across 15 coffee runs, two-second joint telemetry improved failure ranking but increased incorrect approvals from 6/31 to 11/31. Simple task/order review caught 18/31 failures in 30 reviews versus 16/31 for telemetry plus task. Raw logs revealed two later label revisions and seven end-event ID ambiguities, all resolved by metadata matching. [Methods and evidence](studies/coffee-outcome-review/).
 
-**[Did the robot finish, or did it just open its gripper?](briefs/completion-audit.md)** · December 25, 2026. In 160 engineered MuJoCo attempts, reopening approved 83/103 failures; pose plus release approved 19/103 and withheld 5/57 successes. A provisional monitor later revoked all 19 before the planned cutoff. Public ManiSkill and Exylos recordings show why geometry, object identity and release quality need separate checks. [Methods and evidence](studies/completion-audit/).
+**[Did the robot finish, or did it just open its gripper?](briefs/completion-audit.md)** · December 25, 2026. In 160 engineered MuJoCo attempts, reopening approved 83/103 failures; pose plus release approved 19/103 and withheld 5/57 successes. A provisional monitor later revoked all 19 before the planned cutoff. Public ManiSkill and Exylos recordings show why geometry, object identity, and release quality need separate checks. [Methods and evidence](studies/completion-audit/).
 
 **[How can 87 successes hide 16 changed outcomes?](briefs/benchmark-deadlines.md)** · December 25, 2026. In the Fetch Slide simulation, smaller physics steps changed 16 of 128 outcomes while the score stayed at 87. On 128 new starts, 25 outcomes changed and the score rose from 79 to 102. Five other tasks stayed below our threshold.
 
@@ -113,7 +113,7 @@ Choose an experiment by the decision you need to make, explore paired results on
 
 ## Emerging Technology
 
-We borrow ideas from other fields and compare them with the simplest method a builder could use. Before a test, define the decision, baseline, independent outcome and stopping rule. Publish the cost, code, failures and limits alongside the result.
+We borrow ideas from other fields and compare them with the simplest method a builder could use. Before a test, define the decision, baseline, independent outcome, and stopping rule. Publish the cost, code, failures, and limits alongside the result.
 
 | Question | What we learned |
 |---|---|
@@ -123,8 +123,8 @@ We borrow ideas from other fields and compare them with the simplest method a bu
 
 ## Where work belongs
 
-New exploratory studies, including agent evaluation and emerging methods, belong here. Each study should distinguish simulated trials, recorded examples and physical tests. Earlier code and data remain at their original links so published instructions still work.
+New exploratory studies, including agent evaluation and emerging methods, belong here. Each study should distinguish simulated trials, recorded examples, and physical tests. Earlier code and data remain at their original links so published instructions still work.
 
-[**Nightbench**](https://github.com/H-Brian/nightbench) is the lab’s open-source toolkit. A finding can become a tool when a builder can reproduce the check, understand its limits and use it to decide what to do next.
+[**Nightbench**](https://github.com/H-Brian/nightbench) is the lab’s open-source toolkit. A finding can become a tool when a builder can reproduce the check, understand its limits, and use it to decide what to do next.
 
 [Check a public dataset](https://rumirobotics.com/diagnose/) · [Inspect recordings locally](https://github.com/H-Brian/nightbench/blob/main/INSPECT.md)

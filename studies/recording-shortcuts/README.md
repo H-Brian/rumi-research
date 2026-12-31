@@ -2,7 +2,7 @@
 
 **Rumi Robotics · 31 December 2026 · Offline study of published SO-101 attempts**
 
-A judge saw only how long a recording lasted. It had no images, joint positions, actions or task names. On 2,047 ArmnetBench attempts, its balanced accuracy was **87.6%** when it learned the timing rule from other ArmnetBench policies. It fell to **53.5%** when it learned from a second collection of SO-101 coffee attempts. We held the test recordings and number of training examples fixed.
+A judge saw only how long a recording lasted. It had no images, joint positions, actions, or task names. On 2,047 ArmnetBench attempts, its balanced accuracy was **87.6%** when it learned the timing rule from other ArmnetBench policies. It fell to **53.5%** when it learned from a second collection of SO-101 coffee attempts. We held the test recordings and number of training examples fixed.
 
 For anyone evaluating an automated judge, add a recording-length control and test the same system on separately collected attempts. A strong score inside one collection can depend on timing information that disappears elsewhere. Duration becomes available only after the attempt has ended, so this rule cannot tell a robot when to stop.
 
@@ -26,17 +26,17 @@ We also trained the same rule on **all** available examples outside each fold of
 | ArmnetBench | 87.93% | 86.77%–89.06% |
 | Coffee | 63.26% | 55.14%–71.13% |
 
-ArmnetBench resampling retained the number of sessions per task and policy across 56 combinations. Of those, 23 had just one session and could never change. For coffee we drew 15 whole runs with replacement. These are descriptive sensitivity ranges conditional on the released sessions and frozen predictions. We did not generate fresh scenes, refit per replay or estimate real-world confidence intervals.
+ArmnetBench resampling retained the number of sessions per task and policy across 56 combinations. Of those, 23 had just one session and could never change. For coffee we drew 15 whole runs with replacement. These are descriptive sensitivity ranges conditional on the released sessions and frozen predictions. We did not generate fresh scenes, refit per replay, or estimate real-world confidence intervals.
 
 ## How far the result goes
 
-The exercise adapts the shortcut, sample sensitivity and data-source questions from [Jiang et al.](https://arxiv.org/abs/2606.04233v1) to **outcome classification**. It extends [our previous duration audit](../robot-judge-audit/) with a simple threshold and a second dataset. It does not replicate the paper's manipulation-policy experiments or establish creeping overfitting. Training collections differ in task, endpoint rules, labels, camera timing, operator choices and duration distribution. Which factor drives the drop remains open. ArmnetBench documents trimming some successful episodes. Natural completion times and time limits can also carry information.
+The exercise adapts the shortcut, sample sensitivity, and data-source questions from [Jiang et al.](https://arxiv.org/abs/2606.04233v1) to **outcome classification**. It extends [our previous duration audit](../robot-judge-audit/) with a simple threshold and a second dataset. It does not replicate the paper's manipulation-policy experiments or establish creeping overfitting. Training collections differ in task, endpoint rules, labels, camera timing, operator choices, and duration distribution. Which factor drives the drop remains open. ArmnetBench documents trimming some successful episodes. Natural completion times and time limits can also carry information.
 
 These are publisher labels on physical recordings from other groups. Rumi did no new hardware runs or independent relabeling. No deployed judge was evaluated. For a cleaner test, collect the same task and policies under two recording protocols, retain complete footage, and score several fixed observation windows with the outcome labels hidden.
 
 ## Reproduce
 
-We used the public results from [ArmnetBench](../robot-judge-audit/README.md) and [the SO-101 coffee study](../coffee-outcome-review/README.md) at [this Rumi commit](https://github.com/H-Brian/rumi-research/tree/253eaa9dc8a7a0debbf31aa7ce3e4b6f76d85118/studies). Source links, licensing and label provenance are documented there. We used the eight-task successful/failure subset for ArmnetBench, excluding teleoperation and suboptimal episodes. Coffee uses 149 successes and 31 failures, excluding four unstable outcomes. We converted ArmnetBench duration in seconds and coffee frame counts at 30 Hz to a common integer clock. No prior model predictions were used. This is exploratory work on data whose earlier results were known.
+We used the public results from [ArmnetBench](../robot-judge-audit/README.md) and [the SO-101 coffee study](../coffee-outcome-review/README.md) at [this Rumi commit](https://github.com/H-Brian/rumi-research/tree/253eaa9dc8a7a0debbf31aa7ce3e4b6f76d85118/studies). Source links, licensing, and label provenance are documented there. We used the eight-task successful/failure subset for ArmnetBench, excluding teleoperation and suboptimal episodes. Coffee uses 149 successes and 31 failures, excluding four unstable outcomes. We converted ArmnetBench duration in seconds and coffee frame counts at 30 Hz to a common integer clock. No prior model predictions were used. This is exploratory work on data whose earlier results were known.
 
 Run with the Python standard library from this folder. Tested on CPython 3.12.16, CPU only.
 
@@ -45,4 +45,4 @@ python3 -B probes.py
 python3 -B -m unittest -v test_probes
 ```
 
-The first command reads the two sibling studies and checks both file digests. For a standalone copy, use `python3 -B probes.py --online` to read the same pinned files from GitHub. Tests can also recount the saved results offline without those studies. [Results](results.json) include seed, fold cutoffs and percentiles. [ArmnetBench rows](armnet.csv) and [coffee rows](coffee.csv) include source episode IDs, binary labels, the full-training held-out prediction, and the number of positive predictions out of 200 for each training source.
+The first command reads the two sibling studies and checks both file digests. For a standalone copy, use `python3 -B probes.py --online` to read the same pinned files from GitHub. Tests can also recount the saved results offline without those studies. [Results](results.json) include seed, fold cutoffs, and percentiles. [ArmnetBench rows](armnet.csv) and [coffee rows](coffee.csv) include source episode IDs, binary labels, the full-training held-out prediction, and the number of positive predictions out of 200 for each training source.

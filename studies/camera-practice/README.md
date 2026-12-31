@@ -15,7 +15,7 @@ In a camera-guided SO-101 simulation, four evenly spaced demonstrations and four
 | Four after probing for misses | 8 | 36.16 s | 944 (98.3%) | 942 |
 | Eight evenly spaced | 8 | 36.16 s | 944 (98.3%) | 942 |
 
-**Does targeting misses help?** Compared with four evenly spaced additions, the failure-guided plan had a net advantage of 0.00 percentage points (95% interval −0.625 to +0.521). Across 24 starter sets, it won three, tied 19 and lost two. Against filling gaps without probes, the difference was +0.10 percentage points (95% interval −0.21 to +0.42). Against eight evenly spaced additions with the same motion budget, it was 0.00 percentage points (95% interval −0.42 to +0.52). Four evenly spaced additions beat four random additions by 4.48 percentage points (95% interval +2.92 to +6.35).
+**Does targeting misses help?** Compared with four evenly spaced additions, the failure-guided plan had a net advantage of 0.00 percentage points (95% interval −0.625 to +0.521). Across 24 starter sets, it won three, tied 19, and lost two. Against filling gaps without probes, the difference was +0.10 percentage points (95% interval −0.21 to +0.42). Against eight evenly spaced additions with the same motion budget, it was 0.00 percentage points (95% interval −0.42 to +0.52). Four evenly spaced additions beat four random additions by 4.48 percentage points (95% interval +2.92 to +6.35).
 
 The original student missed 37 of 96 probes. We requested demonstrations at 36 of those missed starts. The teacher missed 9 of its 591 distinct attempts. Median camera error was 0.69 mm, with detections on all 960 test placements.
 
@@ -36,17 +36,17 @@ Every policy in a group encountered the same 40 new test starts. We included the
 ### How we spent the budget
 
 - **Random** uses the next four eligible simulator resets from the original pool. They tend to land near the middle of the range.
-- **Even spacing** aims at 16.0, 23.8, 31.7 and 39.5 cm. The eight-addition version spreads eight targets over the same interval.
+- **Even spacing** aims at 16.0, 23.8, 31.7, and 39.5 cm. The eight-addition version spreads eight targets over the same interval.
 - **Fill gaps** chooses the distance farthest from existing and already planned distances on a 1 mm grid. Each target is matched to the nearest unused placement in the group.
 - **Failure first** runs the original student once at each of the four evenly spaced positions. It requests demonstrations at up to two failed starts in near-to-far order, then fills gaps. The dedicated probes stay separate from the final test. Each demonstration and each probe occupies 226 × 0.02 seconds of simulated motion. If failure logs already exist, the cost of collecting them may be sunk.
 
-The last approach adapts [Ankile et al., Mulligan, §3.1](https://mulligan.page/assets/paper.pdf#page=5). Their work also studies human intervention, later learning rounds and a value model. We tested the public sampling idea on one easy task with a single round and a distance-only coverage rule. The findings here apply to that narrow adaptation.
+The last approach adapts [Ankile et al., Mulligan, §3.1](https://mulligan.page/assets/paper.pdf#page=5). Their work also studies human intervention, later learning rounds, and a value model. We tested the public sampling idea on one easy task with a single round and a distance-only coverage rule. The findings here apply to that narrow adaptation.
 
 ## How to check this result
 
-The [plan](PLAN.md) records the main comparison. The [stress check](SENSITIVITY.md) was added separately. The intervals resample 24 whole matched starter groups with replacement 20,000 times. Each group includes its eight starting examples, the fitted controllers and 40 shared tests. Comparisons beyond the main one are exploratory, without multiplicity adjustment. The groups share a teacher, renderer, task and physics engine. The 5,760 policy evaluations cover 960 different placements. We checked for exact position overlap with the placement bank and found none. A separate replay with freshly downloaded inputs reproduced all 240 outcomes in the first group.
+The [plan](PLAN.md) records the main comparison. The [stress check](SENSITIVITY.md) was added separately. The intervals resample 24 whole matched starter groups with replacement 20,000 times. Each group includes its eight starting examples, the fitted controllers, and 40 shared tests. Comparisons beyond the main one are exploratory, without multiplicity adjustment. The groups share a teacher, renderer, task, and physics engine. The 5,760 policy evaluations cover 960 different placements. We checked for exact position overlap with the placement bank and found none. A separate replay with freshly downloaded inputs reproduced all 240 outcomes in the first group.
 
-[trials.csv](trials.csv) contains the longest qualifying run in steps for each method at each start, together with the initial camera localization error in millimeters. A zero means the attempt missed. [collection.json](collection.json) records each starter list, four probe pairs (seed, longest run), the additions per method and all teacher run lengths by seed. [stress.csv](stress.csv) stores the paired runs for the bias check. [summary.json](summary.json) reports the counts, changes in percentage points, intervals and wins or losses by group.
+[trials.csv](trials.csv) contains the longest qualifying run in steps for each method at each start, together with the initial camera localization error in millimeters. A zero means the attempt missed. [collection.json](collection.json) records each starter list, four probe pairs (seed, longest run), the additions per method, and all teacher run lengths by seed. [stress.csv](stress.csv) stores the paired runs for the bias check. [summary.json](summary.json) reports the counts, changes in percentage points, intervals, and wins or losses by group.
 
 ### Audit the stored evidence
 
@@ -60,7 +60,7 @@ python score.py
 
 ### Rerun the simulations
 
-Use a clean copy because a complete rerun writes new trial logs. We used Linux x86-64, Python 3.12.16, an Intel Xeon Platinum 8573C CPU and EGL rendering. The simulation requires an OpenGL context. Rendering and contact dynamics can vary across systems. [fetch.py](fetch.py) verifies the original data, placement bank and two source files from the pinned repositories before use. No hardware connection is needed.
+Use a clean copy because a complete rerun writes new trial logs. We used Linux x86-64, Python 3.12.16, an Intel Xeon Platinum 8573C CPU, and EGL rendering. The simulation requires an OpenGL context. Rendering and contact dynamics can vary across systems. [fetch.py](fetch.py) verifies the original data, placement bank, and two source files from the pinned repositories before use. No hardware connection is needed.
 
 ```sh
 python -m venv .venv
@@ -80,4 +80,4 @@ An implementation check caught a mismatch in how a draft calculated later covera
 
 ### Where this can break
 
-One red cube on gray, a known fixed camera, a smooth teacher from the same model family and a repeatable reset make this a favorable case. The visual front end is a color rule. The learner fits motor commands using the detected position. A cluttered scene, an occlusion, camera movement or inconsistent human demonstrations could change the comparison. A physical test would need to count resets, annotation and operator attention in addition to motion time. This study supplies no direct hardware evidence.
+One red cube on gray, a known fixed camera, a smooth teacher from the same model family, and a repeatable reset make this a favorable case. The visual front end is a color rule. The learner fits motor commands using the detected position. A cluttered scene, an occlusion, camera movement, or inconsistent human demonstrations could change the comparison. A physical test would need to count resets, annotation, and operator attention in addition to motion time. This study supplies no direct hardware evidence.

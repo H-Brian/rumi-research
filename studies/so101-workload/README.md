@@ -44,9 +44,9 @@ At **60% stacking**, both give **69.6%**. At 80% stacking the estimates are 68.8
 
 **The crossover is uncertain.** One trial moves a cell by four percentage points. Change any one of those four completion counts by one in either direction and solve again. The crossover ranges from 54.5% to 66.7%. This sensitivity check measures how one outcome affects the calculation. Sampling variation and differences across sites could have much larger effects.
 
-**How much slower could the leader be?** With the original five jobs equally represented, GR00T and π0.5 would finish the same number of jobs per hour if GR00T took 103/97 times as long per attempt, about 6.2% longer. The same ratio applies separately to average cost per attempt for jobs per dollar. Divide the success fraction by average elapsed time or cost, including failures, resets and assistance. No actual cycle times, intervention counts, costs or staffing levels are inferred. The recording date and video duration cannot establish the time until the station is ready for another job.
+**How much slower could the leader be?** With the original five jobs equally represented, GR00T and π0.5 would finish the same number of jobs per hour if GR00T took 103/97 times as long per attempt, about 6.2% longer. The same ratio applies separately to average cost per attempt for jobs per dollar. Divide the success fraction by average elapsed time or cost, including failures, resets, and assistance. No actual cycle times, intervention counts, costs, or staffing levels are inferred. The recording date and video duration cannot establish the time until the station is ready for another job.
 
-For a local test, fix the job mix and scoring rule first. Randomize the policy order on fresh matched layouts. Record the entire cycle, every failed job, assistance and setup time. Check the holdout results before switching. This benchmark compares fine-tuned policies under one protocol. It cannot settle how frontier agents compare in the separate Open Track or how soon any system becomes economical to deploy.
+For a local test, fix the job mix and scoring rule first. Randomize the policy order on fresh matched layouts. Record the entire cycle, every failed job, assistance, and setup time. Check the holdout results before switching. This benchmark compares fine-tuned policies under one protocol. It cannot settle how frontier agents compare in the separate Open Track or how soon any system becomes economical to deploy.
 
 ## Reproduce
 
@@ -57,12 +57,12 @@ python audit.py
 python -B -m unittest -v test_audit.py
 ```
 
-The first command fetches only the source CSV, checks its SHA-256, requires runs 1–25 exactly once per task and policy, checks scores and rewrites the three files below. To use a local copy, run `python audit.py /path/to/results.csv`. Tests compare every published SO-101 progress and completion percentage to Table 2, including the five policy averages.
+The first command fetches only the source CSV, checks its SHA-256, requires runs 1–25 exactly once per task and policy, checks scores, and rewrites the three files below. To use a local copy, run `python audit.py /path/to/results.csv`. Tests compare every published SO-101 progress and completion percentage to Table 2, including the five policy averages.
 
 - [Standings](standings.csv) shows completion and progress with tied ranks. Policy IDs use the source spelling.
 - [All 50 comparisons](comparisons.csv) gives signed differences, policy A minus policy B. Run numbers do not imply matched starting scenes.
 - [Workload estimates](mix.csv) gives one row per percentage point of stacking. The last column gives the GR00T-to-π0.5 average time or cost ratio that equalizes output per hour or dollar for that mix.
 
-[Source and limitations](https://huggingface.co/datasets/RoboColosseum/RoboColosseum-25K/tree/92ce78c1e34068547a8a7759736671081373316b) · RoboColosseum-25K, Fine-tune SO-101 · Apache 2.0. The source uses `stack_white_bowls` and `screwdriver_box_to_table` for the first two tasks. Scores depend on evaluator judgments. We used the released task, policy, run and score columns only.
+[Source and limitations](https://huggingface.co/datasets/RoboColosseum/RoboColosseum-25K/tree/92ce78c1e34068547a8a7759736671081373316b) · RoboColosseum-25K, Fine-tune SO-101 · Apache 2.0. The source uses `stack_white_bowls` and `screwdriver_box_to_table` for the first two tasks. Scores depend on evaluator judgments. We used the released task, policy, run, and score columns only.
 
 Source SHA-256 `c2599abc47527996b2d4f0d9c58d72d82edd1408c5c54908d81c4f4f5782e6b5`

@@ -1,16 +1,16 @@
 # Research Briefs
 
-Would another camera help? Which demonstrations are worth keeping? When can you trust a simulation? These briefs explain what we tried, what changed the outcome and what to check on your own robot.
+Would another camera help? Which demonstrations are worth keeping? When can you trust a simulation? These briefs explain what we tried, what changed the outcome, and what to check on your own robot.
 
 [Read on Rumi Robotics](https://rumirobotics.com/research/briefs/) · [Lab Journal](https://rumirobotics.com/library/) · [Research agenda](../AGENDA.md)
 
 - [Can a camera tell when a part will fit?](https://rumirobotics.com/research/briefs/camera-clearance/) Change the camera angle, then compare the same push in MuJoCo and Bullet. [Study and data](../studies/camera-clearance/)
 - [Does a robot lift straighter when it knows the weight?](https://rumirobotics.com/research/briefs/b601-controller/) Compare 36 lifts and 36 descents at three weight estimates. [Study and trial data](../studies/b601-controller/)
-- [Do five simulators agree on the same 128 placements?](https://rumirobotics.com/research/cross-simulator/) Compare individual trials, change the feedback conditions or [reproduce the analysis](../studies/arm-transfer/).
+- [Do five simulators agree on the same 128 placements?](https://rumirobotics.com/research/cross-simulator/) Compare individual trials, change the feedback conditions, or [reproduce the analysis](../studies/arm-transfer/).
 - [Can a cube fit through the same hole in three simulators?](passive-insertion.md) — matched passive contact tests across three engines and two time steps.
 
 - [Can a robot look lined up and still miss?](../studies/scara-insertion/) — 128 simulated SCARA attempts and a scripted correction test.
-- [Does lowering the cube before release improve insertion?](contact-grasp-insertion.md) — force-limited contact, clearance and repeatability across three engines.
+- [Does lowering the cube before release improve insertion?](contact-grasp-insertion.md) — force-limited contact, clearance, and repeatability across three engines.
 
 ## [Can extra reference markers make a robot’s camera judge more reliable?](fixture-calibration.md)
 
@@ -112,7 +112,7 @@ The last frame can show someone setting up the next attempt. Looking back four s
 
 A robot can follow every instruction and leave a box empty. In one simulation archive, 1,217 of 1,578 attempts with all commands marked successful still failed the task.
 
-*Simulator logs, scripted cases and staged images*
+*Simulator logs, scripted cases, and staged images*
 
 ## [Does every command have the right picture?](matching-pictures.md)
 

@@ -1,6 +1,6 @@
 # Reproduce the B601-RS CPU study
 
-Run these commands in Bash on Linux, from a fresh copy of the unpacked study directory. Scoring replaces generated tables. A new simulation also replaces its raw traces, so keep the original archive intact. The drivers use in-memory motors and a simulated clock. Leave physical hardware disconnected. These tests require no GPU, paid service or training.
+Run these commands in Bash on Linux, from a fresh copy of the unpacked study directory. Scoring replaces generated tables. A new simulation also replaces its raw traces, so keep the original archive intact. The drivers use in-memory motors and a simulated clock. Leave physical hardware disconnected. These tests require no GPU, paid service, or training.
 
 ## Unpack the traces
 
@@ -37,13 +37,13 @@ python transfer_score.py
 
 The first two commands after installation score 24 tuning squares and 96 comparison squares. The selected damping in `chosen.txt` should be 0.15. The audit checks matched trajectories up to the first correction request and the last 200 ms at each successful corner. Read failures in `test.csv` alongside the scores. Zero correction can stall when the arm misses a corner.
 
-The load checks compare 24 squares with 100 g attached and 12 vertical lifts with holds. `check.py` independently recomputes the distances on 96 square edges and 12 lift segments. The transfer experiment compares four compensation schedules across two directions, four new lateral positions and three loads, giving 96 trials. The two square studies use different metrics. The first scores the entire edge including settling. The load study scores the middle 80% by projected distance.
+The load checks compare 24 squares with 100 g attached and 12 vertical lifts with holds. `check.py` independently recomputes the distances on 96 square edges and 12 lift segments. The transfer experiment compares four compensation schedules across two directions, four new lateral positions, and three loads, giving 96 trials. The two square studies use different metrics. The first scores the entire edge including settling. The load study scores the middle 80% by projected distance.
 
-Each NPZ holds a status, target vertices in metres and a sample matrix. Its columns are elapsed simulated seconds, edge or phase number, X, Y, Z in metres, angular error in degrees, correction calls, nonzero proposals and accepted nonzero increments. Lift phase 1 is travel and phase 2 is the three-second hold. Each completed hold has 750 samples. Commands for the transfer run include the path fraction and compensation fraction. The unit of comparison is a matched trial, with the 250 Hz samples used to score it.
+Each NPZ holds a status, target vertices in metres, and a sample matrix. Its columns are elapsed simulated seconds, edge or phase number, X, Y, Z in metres, angular error in degrees, correction calls, nonzero proposals, and accepted nonzero increments. Lift phase 1 is travel and phase 2 is the three-second hold. Each completed hold has 750 samples. Commands for the transfer run include the path fraction and compensation fraction. The unit of comparison is a matched trial, with the 250 Hz samples used to score it.
 
 ## Rebuild the simulation environment
 
-Use a separate fresh directory containing the study scripts for a full rerun. The recorded run used Debian 13, x86-64 and CPython 3.12.16. These commands use a standard virtual environment. Pinocchio 3.9.0 loaded the URDFDOM 4.0 and TinyXML2 10 shared libraries in the trial environment. Installing their matching packages directly avoids requiring a second library path. Ensure Linux has the OpenGL runtime library available for the MuJoCo import. No rendering is needed.
+Use a separate fresh directory containing the study scripts for a full rerun. The recorded run used Debian 13, x86-64, and CPython 3.12.16. These commands use a standard virtual environment. Pinocchio 3.9.0 loaded the URDFDOM 4.0 and TinyXML2 10 shared libraries in the trial environment. Installing their matching packages directly avoids requiring a second library path. Ensure Linux has the OpenGL runtime library available for the MuJoCo import. No rendering is needed.
 
 ```bash
 set -e
@@ -59,7 +59,7 @@ python -c 'import mujoco, pinocchio, torch, motorbridge, ompl, scipy, yaml'
 
 ## Obtain the pinned inputs
 
-The upstream sources, calibration, models and weights stay with their publishers. The [29 December SDK](https://github.com/LAN-GER/Rebot-PolicyIK/tree/dfc257204f18efd5987b02f2a9dba24fd068362f) supplies the square and load study. The [16 December SDK and CSV](https://github.com/LAN-GER/Rebot-PolicyIK/blob/1c2b46e8a5a3ac0631425c2a8df7ab95d74443cc/docs/pose-comparison.csv) and its [dynamics dependency](https://github.com/pioneer-yolo-12/rebot-dynamics-id/tree/50fda2f058c8c3f3d53c931daa6e83d718d00906) are for the historical check. Use Git with sparse-checkout support. Review the source and applicable terms before running third-party code or loading weights.
+The upstream sources, calibration, models, and weights stay with their publishers. The [29 December SDK](https://github.com/LAN-GER/Rebot-PolicyIK/tree/dfc257204f18efd5987b02f2a9dba24fd068362f) supplies the square and load study. The [16 December SDK and CSV](https://github.com/LAN-GER/Rebot-PolicyIK/blob/1c2b46e8a5a3ac0631425c2a8df7ab95d74443cc/docs/pose-comparison.csv) and its [dynamics dependency](https://github.com/pioneer-yolo-12/rebot-dynamics-id/tree/50fda2f058c8c3f3d53c931daa6e83d718d00906) are for the historical check. Use Git with sparse-checkout support. Review the source and applicable terms before running third-party code or loading weights.
 
 ```bash
 fetch_study_revision() {
@@ -84,7 +84,7 @@ export PYTHONPATH="$PWD/upstream"
 python headless.py
 ```
 
-Both revisions have identical RS weights and arm, collision and reach XML files. The pose weight file has Git blob ID `3ef0e7e29cf76e4a737c225cf307213e3209f31a`. The headless model uses the supplied collision hulls and omits visual meshes. The original calibration, actuator settings and contact checks remain in the simulation.
+Both revisions have identical RS weights and arm, collision, and reach XML files. The pose weight file has Git blob ID `3ef0e7e29cf76e4a737c225cf307213e3209f31a`. The headless model uses the supplied collision hulls and omits visual meshes. The original calibration, actuator settings, and contact checks remain in the simulation.
 
 ## Verify the earlier benchmark
 
@@ -118,7 +118,7 @@ python transfer.py
 python transfer_score.py
 ```
 
-The advance check requires four completed vertical squares and a median paired drift reduction of at least 20% with the correct mass. If that check fails, inspect the paired rows in `load.csv` before proceeding. The load is rigidly attached at the simulated tool centre. This study cannot establish real-arm precision, whether a gripper can pick up the load or whether it will slip.
+The advance check requires four completed vertical squares and a median paired drift reduction of at least 20% with the correct mass. If that check fails, inspect the paired rows in `load.csv` before proceeding. The load is rigidly attached at the simulated tool centre. This study cannot establish real-arm precision, whether a gripper can pick up the load, or whether it will slip.
 
 ## Check the exploratory timing comparison
 
@@ -128,4 +128,4 @@ Read `transfer_pairs.csv` and `earlier_pairs.csv` together with their separate p
 
 ## Weight error test
 
-Review the recorded decision rule in WEIGHT_PLAN.md. Run `python weights_score.py` for a NumPy-only recount from the supplied 144 trace files. To regenerate these trials with the simulation environment, run `python weights.py` first. The extra command column records the effective gravity compensation mass in grams before the usual controller torque limits. The simulation helper allows up to 180 g for the high estimate. The plant still uses only 50, 100 or 150 g. Optional charts can be rebuilt with `python figure.py` and `python weight_plot.py` with Matplotlib installed.
+Review the recorded decision rule in WEIGHT_PLAN.md. Run `python weights_score.py` for a NumPy-only recount from the supplied 144 trace files. To regenerate these trials with the simulation environment, run `python weights.py` first. The extra command column records the effective gravity compensation mass in grams before the usual controller torque limits. The simulation helper allows up to 180 g for the high estimate. The plant still uses only 50, 100, or 150 g. Optional charts can be rebuilt with `python figure.py` and `python weight_plot.py` with Matplotlib installed.

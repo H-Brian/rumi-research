@@ -6,7 +6,7 @@ In a previous test, a small color rule detected a coffee machine's new indicator
 
 ## A light can be misleading
 
-In the original 28 held-out clips, 12 had visible indicator transitions and 16 did not. A simulated red lighting change made the original fixed detector approve all 16 no-transition clips. Relative color comparison with a neighboring area avoided those false confirmations and recovered all 12 observed transitions under dim, warm and cool lighting. The simple camera tracker was not robust to rotation or scale: at +8 degrees it confirmed only one of 12 transitions and flagged 23 of 28 clips as alignment-unknown. A pre-lit target patch was withheld by all five rules. A real world change may be much harder than a 2D transform.
+In the original 28 held-out clips, 12 had visible indicator transitions and 16 did not. A simulated red lighting change made the original fixed detector approve all 16 no-transition clips. Relative color comparison with a neighboring area avoided those false confirmations and recovered all 12 observed transitions under dim, warm, and cool lighting. The simple camera tracker was not robust to rotation or scale: at +8 degrees it confirmed only one of 12 transitions and flagged 23 of 28 clips as alignment-unknown. A pre-lit target patch was withheld by all five rules. A real world change may be much harder than a 2D transform.
 
 ## A grasp is not a finished placement
 

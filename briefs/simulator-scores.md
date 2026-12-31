@@ -28,7 +28,7 @@ We also found that the cube sank slightly into the tabletop in many Bullet runs 
 
 ## Drop a cube into a bin
 
-In a separate test we simulated 128 releases in both simulators. At 480 physics updates per second, a rule using the cube’s center inside a circle below the rim gave different final verdicts on seven releases. A rule checking the square opening, height and speed gave the same 90 passes in both.
+In a separate test we simulated 128 releases in both simulators. At 480 physics updates per second, a rule using the cube’s center inside a circle below the rim gave different final verdicts on seven releases. A rule checking the square opening, height, and speed gave the same 90 passes in both.
 
 A stricter rule required every corner to stay inside as the cube settled. Now the engines disagreed five times. In all five, a Bullet corner crossed a wall by less than 0.02 millimeters. An extra 0.05 millimeters of allowance removed the disagreements. We tried that allowance after seeing the results.
 

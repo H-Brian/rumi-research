@@ -2,7 +2,9 @@
 
 **How much more can a robot do with better software?**
 
-[Rumi Robotics](https://rumirobotics.com/) is an independent applied research lab led by [H. Brian](https://github.com/H-Brian). We turn ideas from mathematics, computer science and engineering into software for robots people already own. Our evidence comes from simulation, controlled software tests and public recordings. Our first physical SO-101 pilot is planned.
+[Rumi Robotics](https://rumirobotics.com/) is an independent applied research lab led by [H. Brian](https://github.com/H-Brian). We combine robotics research, computer science, and mathematics to expand what robots can learn, where they can work, and what they can do for people.
+
+We develop software for existing robots. Our evidence comes from simulation, controlled software tests, and public recordings. Our first physical SO-101 pilot is planned.
 
 [Six research directions](AGENDA.md#research-program) · [The State of Robotics](https://rumirobotics.com/primer/#state-of-robotics) · [Academic field guide](FIELD_GUIDE.md) · [Nightbench](https://github.com/H-Brian/nightbench)
 
@@ -12,7 +14,7 @@
 - **[Did the search save practice?](studies/useful-performance/)** A rule inspected four times as many development outcomes as a fixed plan. Both ended up with 472 lifts in 480 check starts in an archived simulation. [See how we will measure elapsed time](AGENDA.md#time-to-useful-performance).
 - **[Which four pickups should we demonstrate?](studies/camera-practice/)** Four evenly spaced demonstrations matched the failure-guided plan at 944 lifts in 960 simulated starts. The four extra attempts needed to find misses doubled collection motion time, from 18.08 to 36.16 seconds. The arm used a calibrated camera and one red cube.
 - **[Could a robot judge pass by watching the clock?](studies/recording-shortcuts/)** A judge using only clip length scored 87.6% balanced accuracy on 2,047 ArmnetBench attempts when trained on other ArmnetBench policies. With the same training budget drawn from coffee recordings it scored 53.5%. Tasks and labeling also differed.
-- **[Which controller would you choose for one job?](studies/so101-ranking/)** The five controllers kept the same overall order. Across 50 comparisons within jobs, 34 agreed, five reversed and 11 tied in at least one setting. With nine trials per job, none of the five physical gaps in the reversals cleared a two-sided exact paired test at 5% under any possible pairing.
+- **[Which controller would you choose for one job?](studies/so101-ranking/)** The five controllers kept the same overall order. Across 50 comparisons within jobs, 34 agreed, five reversed, and 11 tied in at least one setting. With nine trials per job, none of the five physical gaps in the reversals cleared a two-sided exact paired test at 5% under any possible pairing.
 - **[Should the gripper aim again after a miss?](studies/recovery-after-miss/)** With 5 mm of simulated position error per axis, re-aiming recovered 36 of 36 misses in Jolt and 39 of 55 in Godot Physics. Repeating the original aim recovered 12 in each. At 30 mm, re-aiming tied or lost. The test used idealized gripper pads and synthetic errors.
 
 [Try four research decisions](https://rumirobotics.com/primer/#research-lessons) · [Physical pilot protocol](studies/recovery-after-miss/PILOT.md) · [Reproduction guide](START_HERE.md)
@@ -31,7 +33,7 @@
 
 **[Does a robot lift straighter when it knows the weight?](studies/b601-controller/)** In 144 simulated moves, changing when the arm compensated for a load reduced sideways drift on all 36 matched lifts. When the estimate was 20% low, the change helped on only 5 of 12 descents. [Explore the results](https://rumirobotics.com/research/briefs/b601-controller/) · [Check the numbers](studies/b601-controller/recount.py)
 
-**[Can we trust robot code written by AI?](https://rumirobotics.com/research/agentic-robotics/)** Imagine a gripper that opens over a shelf. The program reports success. A moment later the cube falls. Our [proposed agentic robotics study](programs/agentic-robotics/) asks whether a fix still works on unfamiliar starting positions. We plan to compare the original code, a revision and a hand-written routine, then check independently whether the cube stayed on the shelf.
+**[Can we trust robot code written by AI?](https://rumirobotics.com/research/agentic-robotics/)** Imagine a gripper that opens over a shelf. The program reports success. A moment later the cube falls. Our [proposed agentic robotics study](programs/agentic-robotics/) asks whether a fix still works on unfamiliar starting positions. We plan to compare the original code, a revision, and a hand-written routine, then check independently whether the cube stayed on the shelf.
 
 [**Start the workshop**](https://rumirobotics.com/workshop/) · [Five selected studies](https://rumirobotics.com/research/highlights/) · [Run a check](REPLICATE.md) · [Lab Journal](https://rumirobotics.com/library/)
 

@@ -17,6 +17,6 @@ Choose one question. Work in a fresh checkout and record the commit with `git re
 
 ## Share a result
 
-[Open a GitHub issue](https://github.com/H-Brian/rumi-research/issues/new) with the study name, code revision, OS, package versions, exact command, input revision, expected count and observed count. Describe what changed. Include the smallest shareable example and any skipped checks. Keep private recordings, identifying details, credentials and machine paths out of the issue.
+[Open a GitHub issue](https://github.com/H-Brian/rumi-research/issues/new) with the study name, code revision, OS, package versions, exact command, input revision, expected count, and observed count. Describe what changed. Include the smallest shareable example and any skipped checks. Keep private recordings, identifying details, credentials, and machine paths out of the issue.
 
-Use **recount** for existing rows, **rerun** for new execution of the same code, or **independent implementation** for a separate method. Say whether the evidence came from simulation, public recordings or physical hardware. A result on a second simulation engine does not establish hardware performance. A mismatch is as useful as a match.
+Use **recount** for existing rows, **rerun** for new execution of the same code, or **independent implementation** for a separate method. Say whether the evidence came from simulation, public recordings, or physical hardware. A result on a second simulation engine does not establish hardware performance. A mismatch is as useful as a match.

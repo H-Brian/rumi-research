@@ -8,7 +8,7 @@ Rumi Robotics · December 24, 2026 · Offline analysis of public [ActuatorID.jl 
 
 A motor can ease into a move or respond to a much faster internal target. Can we tell which setting it uses just by watching the joint angles? That could help builders set up a simulator when a recording omits the settings.
 
-We trained a classifier entirely on 12,000 simulated steps. It recognized 1,942 of 2,000 fresh simulated examples. Then we gave it ten seconds of recorded commands and joint angles at a time. It had no access to the arm name, motor settings or previous calibration. We also tried a simpler rule. Check whether the joint has already moved halfway by the time a standard ramp would reach the midpoint.
+We trained a classifier entirely on 12,000 simulated steps. It recognized 1,942 of 2,000 fresh simulated examples. Then we gave it ten seconds of recorded commands and joint angles at a time. It had no access to the arm name, motor settings, or previous calibration. We also tried a simpler rule. Check whether the joint has already moved halfway by the time a standard ramp would reach the midpoint.
 
 The source documented a useful contrast. Five of the leader arm's six motors had different nominal acceleration limits between settings. Shoulder lift kept the same limit. We also checked the follower, where all six motors had the standard limit. We repeated each check in three starting poses.
 

@@ -22,6 +22,6 @@ A zero-cost CPU color check can sometimes provide better evidence about the worl
 
 The light does not guarantee that the episode was stable, the switch actually actuated according to an independent sensor, or coffee was dispensed. We don't know why the operator marked the unstable attempt as such. Different camera positions, room lighting, and already-on target indicators remain untested. The footage was operator-ended and labels from the publisher, not Rumi's own physical trial. None of this justifies automatic stopping.
 
-Next, use independently timed contact or switch evidence with different camera positions, deliberate near misses and already-lit controls, and report missed, false and unresolved approvals at a fixed horizon. The source only has 18 failures, below our required 20 independently confirmed failures.
+Next, use independently timed contact or switch evidence with different camera positions, deliberate near misses, and already-lit controls, and report missed, false, and unresolved approvals at a fixed horizon. The source only has 18 failures, below our required 20 independently confirmed failures.
 
 [Technical results and reproducible code](../studies/coffee-vision-indicator/) · [Original pinned dataset](https://huggingface.co/datasets/nevertmr/so101_coffee_rollouts/tree/eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d)

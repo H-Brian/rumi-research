@@ -28,7 +28,7 @@ For the cup, that means the virtual wrist could reproduce the original reach bea
 
 ## 3. Choose the next calibration move
 
-Each method could choose two movements from four sizes, roughly 6°, 9°, 17° and 26°. We gave it a quarter-second of observations per move. A fixed pair chosen on separate examples performed about as well as a planner that adapted its second move after seeing the first.
+Each method could choose two movements from four sizes, roughly 6°, 9°, 17°, and 26°. We gave it a quarter-second of observations per move. A fixed pair chosen on separate examples performed about as well as a planner that adapted its second move after seeing the first.
 
 | Test | Fixed pair | AI planner |
 |---|---:|---:|

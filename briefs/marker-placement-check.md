@@ -2,7 +2,7 @@
 
 December 25, 2026 · H-Brian / Rumi Robotics Research
 
-A robot can hold an object in the correct-looking place without actually letting go. We tested inexpensive printed fiducial markers in MuJoCo, with independent simulator measurements of lift, support, attachment and later stability. The scripted grasp uses a weld proxy, not real finger forces.
+A robot can hold an object in the correct-looking place without actually letting go. We tested inexpensive printed fiducial markers in MuJoCo, with independent simulator measurements of lift, support, attachment, and later stability. The scripted grasp uses a weld proxy, not real finger forces.
 
 In 100 held simulated attempts, the open command approved 60 of 70 unsuccessful attempts. Recalibrating the camera from fixed markers, and checking the object's position for two seconds, confirmed 18 of 30 successes and incorrectly confirmed 10 failures. All ten were objects still attached to the gripper. A diagnostic using the actual simulated release bit eliminated those final false approvals, but that bit is not available from ordinary RGB.
 

@@ -21,11 +21,11 @@ The rule compares the first 12 starter sets with 40 test placements each. It fre
 
 **The search has a cost.** At 95%, four random additions also reached the target in development (456/480), but the even plan scored higher (472/480). A single fixed plan would require only 480 development outcomes for the same check of its eligibility. The search read 1,920. Those are logged outcomes, with repeated starts across plans. We have no measured savings in elapsed time.
 
-Each demonstration or probe occupies 226 simulated steps of 0.02 seconds. We count the extra motions of the selected plan per training set, including probes. The recorded logs already exist. Those 18.08 seconds exclude the starting eight demonstrations, other plans, evaluation, reset time, training, computation and human work.
+Each demonstration or probe occupies 226 simulated steps of 0.02 seconds. We count the extra motions of the selected plan per training set, including probes. The recorded logs already exist. Those 18.08 seconds exclude the starting eight demonstrations, other plans, evaluation, reset time, training, computation, and human work.
 
 ## Reproduce the decisions
 
-Use Python 3.9 or newer from this folder in a checkout of the repository. No third-party packages, network or robot are required. The input is the adjacent [per-start log at the original revision](https://github.com/H-Brian/rumi-research/blob/1576ea96e1616993626d947a7a8b805604825caa/studies/camera-practice/trials.csv). The replay checks its SHA-256 digest.
+Use Python 3.9 or newer from this folder in a checkout of the repository. No third-party packages, network, or robot are required. The input is the adjacent [per-start log at the original revision](https://github.com/H-Brian/rumi-research/blob/1576ea96e1616993626d947a7a8b805604825caa/studies/camera-practice/trials.csv). The replay checks its SHA-256 digest.
 
 ```sh
 python replay.py > check.json
@@ -37,7 +37,7 @@ python -m unittest -v test_replay
 
 ## Next experiment · time to useful performance
 
-1. Define a useful job with the builder. Set minimum completion and jobs per hour, maximum interventions and cost per completed job, a fixed evaluation schedule and a stopping budget. Decide how to handle uncertainty and failures before the first run.
-2. Compare a fixed four-example plan, this rule and a constrained AI agent proposing practice changes. Give each the same starting data, action choices, simulator access, time and spending limits. Log proposals, rejected changes, failed runs, inference and verification. Keep control software, scoring code and final evaluation data outside the agent’s write access.
-3. Start the clock when the team receives the starting data. Run through collection, resets, training, selection and evaluation. Report elapsed time to the first qualifying checkpoint, operator minutes, compute and API charges separately. Preserve every run that misses the deadline. Repeat with fresh starting sets.
+1. Define a useful job with the builder. Set minimum completion and jobs per hour, maximum interventions and cost per completed job, a fixed evaluation schedule, and a stopping budget. Decide how to handle uncertainty and failures before the first run.
+2. Compare a fixed four-example plan, this rule, and a constrained AI agent proposing practice changes. Give each the same starting data, action choices, simulator access, time, and spending limits. Log proposals, rejected changes, failed runs, inference, and verification. Keep control software, scoring code, and final evaluation data outside the agent’s write access.
+3. Start the clock when the team receives the starting data. Run through collection, resets, training, selection, and evaluation. Report elapsed time to the first qualifying checkpoint, operator minutes, compute, and API charges separately. Preserve every run that misses the deadline. Repeat with fresh starting sets.
 4. Freeze each selected version and use a separate evaluator on fresh layouts. Count accepted jobs per operating hour and per dollar, including interventions and retries. Report how often the chosen version misses the target here. Require supervised physical confirmation before making a hardware claim.

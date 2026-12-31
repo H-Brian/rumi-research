@@ -1,5 +1,5 @@
 # Start here: reproduce a practical robot-learning result
-Rumi Robotics is independent, software-first research for affordable robots. [Nightbench](https://github.com/H-Brian/nightbench) is our dataset inspection toolkit. The studies here are separate, exploratory research, not promised toolkit features.
+[Rumi Robotics](https://rumirobotics.com/) studies how software can expand what robots learn, where they work, and how they help people. Pick a question below to reproduce a result. [Nightbench](https://github.com/H-Brian/nightbench) is our first product. The experiments here explore ideas that may never become toolkit features.
 
 ## Pick a decision
 | Decision | Practical starting point | Evidence and limitation |
@@ -18,8 +18,8 @@ Rumi Robotics is independent, software-first research for affordable robots. [Ni
 
 ## Reproduce in one evening
 - **Browser, no downloads:** [interactive evidence](https://rumirobotics.com/research/interactive/) and [dataset diagnostic](https://rumirobotics.com/diagnose/). Inspect a result; do not interpret a clear report as proof a policy worked.
-- **CPU, small installation:** [passive insertion](studies/passive-insertion/) — rerun the scorer on archived trajectory CSVs without installing physics engines, or run all three. It reports per-start outcomes, sanity controls and time-step changes.
+- **CPU, small installation:** [passive insertion](studies/passive-insertion/) — rerun the scorer on archived trajectory CSVs without installing physics engines, or run all three. It reports per-start outcomes, sanity controls, and time-step changes.
 - **Existing LeRobot dataset:** [Nightbench Inspect](https://github.com/H-Brian/nightbench/blob/main/INSPECT.md) — run the synthetic demo first, then sample your own recordings. Do not remove flagged data before inspecting it.
-- **Research method:** preserve the baseline, exact revision, inputs, thresholds and per-attempt outcomes. Hold out fresh starts. Record misses and negative results.
+- **Research method:** preserve the baseline, exact revision, inputs, thresholds, and per-attempt outcomes. Hold out fresh starts. Record misses and negative results.
 
 Evidence labels: controlled simulation, published physical recordings (other teams' data), independent rerun tied to a specific artifact, or hypothesis. Repeatability on the same machine is not independent replication. No own physical robot trials have been claimed. [Curated highlights](https://rumirobotics.com/research/highlights/) · [Primer](https://rumirobotics.com/primer/) · [Research agenda](AGENDA.md)

@@ -54,9 +54,9 @@ The scorer uses only the coded view and estimated tilt. The simulator independen
 
 ## Repeat the simulation
 
-Use a separate Linux directory for the [pinned public Coffee study](https://github.com/H-Brian/rumi-research/tree/79fc1203840797f1ac1fb51e2a40566b44d160c1/studies/coffee-lid). Follow its [setup](https://github.com/H-Brian/rumi-research/blob/79fc1203840797f1ac1fb51e2a40566b44d160c1/studies/coffee-lid/REPRODUCE.md) through fetching the pinned dependencies. The example uses a CPU, Python 3.10, MuJoCo 2.3.2 and Mesa EGL. Allow several GB for dependencies and temporary files. Respect the [MimicGen research and evaluation restriction](https://github.com/NVlabs/mimicgen/blob/c0fbff22ba40060f05a917a80817f3f5c20731e7/LICENSE). Run only in simulation.
+Use a separate Linux directory for the [pinned public Coffee study](https://github.com/H-Brian/rumi-research/tree/79fc1203840797f1ac1fb51e2a40566b44d160c1/studies/coffee-lid). Follow its [setup](https://github.com/H-Brian/rumi-research/blob/79fc1203840797f1ac1fb51e2a40566b44d160c1/studies/coffee-lid/REPRODUCE.md) through fetching the pinned dependencies. The example uses a CPU, Python 3.10, MuJoCo 2.3.2, and Mesa EGL. Allow several GB for dependencies and temporary files. Respect the [MimicGen research and evaluation restriction](https://github.com/NVlabs/mimicgen/blob/c0fbff22ba40060f05a917a80817f3f5c20731e7/LICENSE). Run only in simulation.
 
-In Bash, start in this folder and set `SIM` to the absolute path of the prepared public study. The commands below generate one layout from scratch, check all six cases and run the separate challenge.
+In Bash, start in this folder and set `SIM` to the absolute path of the prepared public study. The commands below generate one layout from scratch, check all six cases, and run the separate challenge.
 
 ```bash
 set -eu
@@ -69,7 +69,7 @@ python collect.py src/arise "$OUT/starts" 7201000
 LP_NUM_THREADS=1 python "$CHECK/verify_layout.py" "$OUT/starts/7201000.json" --all-cases --challenge
 ```
 
-The replay resets each branch and runs the controller with recorded actions. It checks the action digest and initial state, the ordinary terminal state, camera codes, numerical estimates at the stored precision and final simulator outcomes. If a check differs, investigate the versions, renderer and commands. Preserve discrepancies. Repeat with seeds 7201001 through 7201015 to rerun the remaining layouts. The original 0.50 and 1.20 s reads and the supplementary 2.00 s read came from matched runs. This script reads them in one run per branch.
+The replay resets each branch and runs the controller with recorded actions. It checks the action digest and initial state, the ordinary terminal state, camera codes, numerical estimates at the stored precision, and final simulator outcomes. If a check differs, investigate the versions, renderer, and commands. Preserve discrepancies. Repeat with seeds 7201001 through 7201015 to rerun the remaining layouts. The original 0.50 and 1.20 s reads and the supplementary 2.00 s read came from matched runs. This script reads them in one run per branch.
 
 The ordinary case follows the original motion. The absent and beside conditions move the pod out of the scene or above a different part of the table after step 8. The shallow condition raises the holder floor by 16 mm as the fingers start opening. All 16 raised pods met the simulator's pod criterion but held the lid open. Shift and late move the pod after steps 15 and 24. These are interventions followed by simulated physics.
 

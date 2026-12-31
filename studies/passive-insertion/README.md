@@ -1,11 +1,11 @@
 # Passive square-hole insertion: three physics backends
-December 25, 2026 · Controlled exploratory simulation. No physical trials, learned policy or robotic arm; no claim of real-world accuracy.
+December 25, 2026 · Controlled exploratory simulation. No physical trials, learned policy, or robotic arm; no claim of real-world accuracy.
 
 ## Decision
 Before choosing a contact-rich controller solely by simulation score, test clearance and physics time step. A change in total can hide a different set of individual successes, even with unchanged totals.
 
 ## Method
-See the frozen [plan](PLAN.md). 40 mm, 50 g cube released from rest 200 mm above floor; aperture plate spans z=100–120 mm. Four square apertures, four yaw angles and four lateral offsets, 64 paired cases, each at 240 and 480 Hz. All three CPU physics backends used nominal friction 0.5 and zero bounce. The solvers, margins, material-combination laws and default friction details are not calibrated to equivalent physical contact. Godot/Jolt is a general-purpose game physics backend. The same start is tested in each backend; Godot uses separated cells (0.5 m spacing). No grasp attachment. At final six 20 Hz samples, pass requires center below 75 mm, horizontal distance <100 mm and speed <30 mm/s in every sample. This is a passive insertion component, not a policy score.
+See the frozen [plan](PLAN.md). 40 mm, 50 g cube released from rest 200 mm above floor; aperture plate spans z=100–120 mm. Four square apertures, four yaw angles, and four lateral offsets, 64 paired cases, each at 240 and 480 Hz. All three CPU physics backends used nominal friction 0.5 and zero bounce. The solvers, margins, material-combination laws, and default friction details are not calibrated to equivalent physical contact. Godot/Jolt is a general-purpose game physics backend. The same start is tested in each backend; Godot uses separated cells (0.5 m spacing). No grasp attachment. At final six 20 Hz samples, pass requires center below 75 mm, horizontal distance <100 mm, and speed <30 mm/s in every sample. This is a passive insertion component, not a policy score.
 
 ## Results
 | Backend | 240 Hz | 480 Hz | Individual verdicts changed |

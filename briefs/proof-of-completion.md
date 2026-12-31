@@ -4,9 +4,9 @@
 
 **A robot can follow every instruction and leave a box empty. In one simulation archive, 1,217 of 1,578 attempts with all commands marked successful still failed the task.**
 
-*Simulator logs, scripted cases and staged images*
+*Simulator logs, scripted cases, and staged images*
 
-Imagine a packing station. An arm moves over a box, opens its gripper and reports that the command worked. The part bounces out. Should the next machine seal the box?
+Imagine a packing station. An arm moves over a box, opens its gripper, and reports that the command worked. The part bounces out. Should the next machine seal the box?
 
 A signal that the gripper opened is useful for diagnosing a stuck gripper. To decide whether to seal the box, you need evidence that the part stayed inside. We looked at how often those two kinds of success come apart in simulated tasks and what extra information can help a program tell the difference.
 
@@ -22,7 +22,7 @@ With height and lift information, a classifier trained on difficult cases accept
 
 ## Count the times you can’t tell
 
-We staged 680 images in MuJoCo to test whether a puck reached a fixed spot on a table. We moved cameras, shifted reference markers and sometimes supplied old pictures. We compared a check calibrated once with one that also checked the markers and timing.
+We staged 680 images in MuJoCo to test whether a puck reached a fixed spot on a table. We moved cameras, shifted reference markers, and sometimes supplied old pictures. We compared a check calibrated once with one that also checked the markers and timing.
 
 | Check | Incorrect approvals out of 400 | Correct approvals out of 280 | Unresolved out of 680 |
 |---|---:|---:|---:|
@@ -35,11 +35,11 @@ Even a perfect overhead position measurement would leave a question open. Is the
 
 ## What builders can do
 
-Write down what counts as finished. For a placement, check release, location and whether the object stays put. Include a held object and a near miss in the test. If the camera loses sight of the object, keep an explicit “unknown” outcome.
+Write down what counts as finished. For a placement, check release, location, and whether the object stays put. Include a held object and a near miss in the test. If the camera loses sight of the object, keep an explicit “unknown” outcome.
 
 ## Where the evidence ends
 
-The log count, scripted pairs and staged images are separate tests. The staged images used imposed positions with no moving robot. These deliberately difficult examples cannot establish failure rates or safety on physical arms.
+The log count, scripted pairs, and staged images are separate tests. The staged images used imposed positions with no moving robot. These deliberately difficult examples cannot establish failure rates or safety on physical arms.
 
 ## Studies and sources
 

@@ -8,9 +8,9 @@ Rumi Robotics · December 24, 2026 · Two simulation tests and an offline replay
 
 Imagine calibrating a joint with time to observe only two short movements. Is it better to choose both in advance, or let the first result guide the next choice?
 
-We offered four step sizes, about 6°, 9°, 17° and 26°. Every method got two different steps and a quarter-second of response from each. The time budget covers observations only. The 17° and 26° pair used more commanded travel than the other pairs.
+We offered four step sizes, about 6°, 9°, 17°, and 26°. Every method got two different steps and a quarter-second of response from each. The time budget covers observations only. The 17° and 26° pair used more commanded travel than the other pairs.
 
-We let a learned planner and a physics-based planner each choose the first move and react to its result. Both chose the largest opening. A separate search on development data picked the two largest steps as the best fixed pair. We then froze the planners, fitted the same motor model to each selected pair and tested how well it predicted different movements.
+We let a learned planner and a physics-based planner each choose the first move and react to its result. Both chose the largest opening. A separate search on development data picked the two largest steps as the best fixed pair. We then froze the planners, fitted the same motor model to each selected pair, and tested how well it predicted different movements.
 
 | Test | Fixed pair | AI choice | Physics choice | Random pair |
 |---|---:|---:|---:|---:|

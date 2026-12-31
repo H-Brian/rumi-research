@@ -2,21 +2,21 @@
 
 December 31, 2026 · Rumi Robotics · H. Brian · [Illustrated field guide](https://rumirobotics.com/field-guide/) · [Research agenda](AGENDA.md#research-program)
 
-A robot misses the opening. Did it see the wrong spot, move too late or lose its grip? Start with one mistake and explore twelve questions in robotics, from the mechanics of a hand to the way people trust machines.
+A robot misses the opening. Did it see the wrong spot, move too late, or lose its grip? Start with one mistake and explore twelve questions in robotics, from the mechanics of a hand to the way people trust machines.
 
 [The State of Robotics · Seven chapters and four decisions](https://rumirobotics.com/primer/#state-of-robotics) · [Seven methods](#seven-methods-for-a-missed-pickup)
 
 ## Is Robot Learning Over?
 
-[Chris Paxton](https://itcanthink.substack.com/p/is-robot-learning-over) argues that general models could take over a growing share of robotic perception, reasoning and programming. A planner that finds the right cup still depends on software or a person to move the gripper. If the cup slips, better sensing and a short local feedback loop may help more than another planning step.
+[Chris Paxton](https://itcanthink.substack.com/p/is-robot-learning-over) argues that general models could take over a growing share of robotic perception, reasoning, and programming. A planner that finds the right cup still depends on software or a person to move the gripper. If the cup slips, better sensing and a short local feedback loop may help more than another planning step.
 
-Give a general model and a specialist the same task and motion tools. Record what each sees, the demonstrations it used, every retry, time waiting for a reply and human help. Try a fresh object and an unfamiliar instruction. Then change the share of the work that each job represents.
+Give a general model and a specialist the same task and motion tools. Record what each sees, the demonstrations it used, every retry, time waiting for a reply, and human help. Try a fresh object and an unfamiliar instruction. Then change the share of the work that each job represents.
 
 [Try the workload lesson](https://rumirobotics.com/primer/#workload-lab). The [published SO-101 trials](https://arxiv.org/html/2611.02497v1#S4.T2) compare five fine-tuned specialist policies. They illustrate why the mix of jobs matters. They cannot tell us whether general agents beat specialists under identical conditions. Our [research agenda](https://rumirobotics.com/research/#time-to-useful-performance) compares how quickly a builder can reach and confirm useful performance with either approach.
 
 ## What works today?
 
-Robots can navigate Mars, assemble furniture in a lab and follow unfamiliar written requests. A central question is how well a skill carries over to a new object, room or machine. Researchers call that generalization. Another is how to recover when the skill fails.
+Robots can navigate Mars, assemble furniture in a lab, and follow unfamiliar written requests. A central question is how well a skill carries over to a new object, room, or machine. Researchers call that generalization. Another is how to recover when the skill fails.
 
 **Divide the job**
 
@@ -32,7 +32,7 @@ In the RATULS trial, 770 people were assigned to three groups after a stroke. On
 
 **Beyond the workbench**
 
-The field also asks how to power a robot for longer, make devices small enough to travel inside the body and decide who is responsible for harm. Compare two snapshots of the questions researchers considered important, eight years apart.
+The field also asks how to power a robot for longer, make devices small enough to travel inside the body, and decide who is responsible for harm. Compare two snapshots of the questions researchers considered important, eight years apart.
 
 [Science Robotics · 2018](https://pubmed.ncbi.nlm.nih.gov/33141701/) · [Science Robotics · 2026](https://doi.org/10.1126/scirobotics.aej7050)
 
@@ -49,7 +49,7 @@ This is a selective introduction, weighted toward robots that handle objects. We
 
 **What can a robot know about the world?**
 
-A hand, a camera and a fingertip sensor give a robot very different kinds of information. Some problems get easier when an engineer changes the shape of the hand.
+A hand, a camera, and a fingertip sensor give a robot very different kinds of information. Some problems get easier when an engineer changes the shape of the hand.
 
 ### 01 · Mechanics & soft robotics
 
@@ -83,7 +83,7 @@ Which clues can a robot trust when someone moves a chair it used as a landmark, 
 
 **Can a robot feel when a plug gets stuck?**
 
-The fingers hide the tip just when alignment matters most. A camera can guide the approach. Pressure, tiny vibrations or a change in grip can tell the robot what happens at contact.
+The fingers hide the tip just when alignment matters most. A camera can guide the approach. Pressure, tiny vibrations, or a change in grip can tell the robot what happens at contact.
 
 - [Dong et al. · Cable manipulation with a tactile-reactive gripper](https://www.roboticsproceedings.org/rss16/p029.html) · RSS, 2020 · Hardware. Sensors in the fingertips helped a robot follow a meter of loose cable, adjusting its grip as the cable slid. Following a cable and seating a plug require different contact decisions.
 
@@ -123,11 +123,11 @@ Each foot can push only where it touches the ground. A controller can predict wh
 
 - [Hoeller et al. · ANYmal parkour](https://doi.org/10.1126/scirobotics.adi7566) · Science Robotics, 2024 · Hardware. A four-legged robot learned skills such as climbing over obstacles and combined them to cross a course. It had to estimate the terrain as well as control its legs.
 
-- [Schperberg et al. · MOBIUS](https://roboticsproceedings.org/rss22/p024.html) · RSS, 2026 · Hardware. One two-legged machine walked, crawled, climbed and rolled. The design gave its controller several ways through an obstacle. The three studies used different robots and courses.
+- [Schperberg et al. · MOBIUS](https://roboticsproceedings.org/rss22/p024.html) · RSS, 2026 · Hardware. One two-legged machine walked, crawled, climbed, and rolled. The design gave its controller several ways through an obstacle. The three studies used different robots and courses.
 
 **Still open**
 
-Which strategy still works on loose footing, with a tired battery or after a sensor loses sight of the next step?
+Which strategy still works on loose footing, with a tired battery, or after a sensor loses sight of the next step?
 
 ### 06 · Multi-robot systems
 
@@ -137,11 +137,11 @@ The shortest route for every cart can create a traffic jam. A longer path for on
 
 - [Wurman, D’Andrea & Mountz · Warehouse coordination](https://aaai.org/Papers/AAAI/2007/AAAI07-282.pdf) · IAAI, 2007 · Engineers’ deployment report. The Kiva team described how robots brought shelves to human pickers in a purpose-built warehouse. The layout and the division of work were part of the solution.
 
-- [Zang et al. · Online guidance for multi-agent path finding](https://ojs.aaai.org/index.php/AAAI/article/download/33614/35769) · AAAI, 2025 · Simulation. In a simulated warehouse with 600 agents, changing route guidance with traffic raised completed goals per time step from 6.42 to 8.66 on one map. Translating that into orders per hour requires travel, loading and waiting times.
+- [Zang et al. · Online guidance for multi-agent path finding](https://ojs.aaai.org/index.php/AAAI/article/download/33614/35769) · AAAI, 2025 · Simulation. In a simulated warehouse with 600 agents, changing route guidance with traffic raised completed goals per time step from 6.42 to 8.66 on one map. Translating that into orders per hour requires travel, loading, and waiting times.
 
 **Still open**
 
-Do the gains survive when carts stop to charge, people cross the route and one broken cart blocks an aisle?
+Do the gains survive when carts stop to charge, people cross the route, and one broken cart blocks an aisle?
 
 ## 3. Learning and reasoning
 
@@ -177,7 +177,7 @@ In reinforcement learning, a score called a reward encourages some actions over 
 
 **Still open**
 
-When a grasp slips, does one more attempt finish more jobs per hour than a reset? Count human help, time spent putting things back and any damage.
+When a grasp slips, does one more attempt finish more jobs per hour than a reset? Count human help, time spent putting things back, and any damage.
 
 ### 09 · Vision, language & action
 
@@ -187,11 +187,11 @@ A vision-language-action model, or VLA, takes in a picture and a request and pro
 
 - [Zitkovich et al. · RT-2](https://proceedings.mlr.press/v229/zitkovich23a.html) · CoRL, 2023 · Hardware. Training on robot actions alongside images and text from the web helped with unfamiliar requests, including placing an object on a given symbol. The robot still needed examples of physical movements.
 
-- [Yan et al. · VLA-FixBench](https://proceedings.mlr.press/v306/yan26r.html) · ICML, 2026 · Simulation and hardware. The team tested how well 20 models that read images and text could spot errors in perception, planning and movement. They tested ways to return to an earlier step. Human experts supplied the study’s upper estimate of possible gains.
+- [Yan et al. · VLA-FixBench](https://proceedings.mlr.press/v306/yan26r.html) · ICML, 2026 · Simulation and hardware. The team tested how well 20 models that read images and text could spot errors in perception, planning, and movement. They tested ways to return to an earlier step. Human experts supplied the study’s upper estimate of possible gains.
 
 **Still open**
 
-Can a model tell that a cup slipped, choose a safe place to restart and finish the job? Naming the error and fixing it need separate tests.
+Can a model tell that a cup slipped, choose a safe place to restart, and finish the job? Naming the error and fixing it need separate tests.
 
 ## 4. Reliability and people
 
@@ -233,7 +233,7 @@ Would showing uncertainty or giving a clear alternative help people reject bad a
 
 **What does “better” mean?**
 
-One lab might count a job as complete when the robot releases the object. Another might wait to see whether it stays put. A benchmark is a shared test. The choice of task, start and scoring rule determines which claim the result can support.
+One lab might count a job as complete when the robot releases the object. Another might wait to see whether it stays put. A benchmark is a shared test. The choice of task, start, and scoring rule determines which claim the result can support.
 
 - [Heo et al. · FurnitureBench](https://roboticsproceedings.org/rss19/p041.html) · RSS, 2023 · Hardware and dataset. Printable parts and specified starting conditions let different labs attempt the same furniture assembly tasks. Tight control makes comparisons easier, while limiting the range of surprises.
 
@@ -241,7 +241,7 @@ One lab might count a job as complete when the robot releases the object. Anothe
 
 **Still open**
 
-Would the winner change if we required the object to stay put after the gripper left, charged for resets and tested in a new room?
+Would the winner change if we required the object to stay put after the gripper left, charged for resets, and tested in a new room?
 
 ## Reading a result on a real robot
 
@@ -253,7 +253,7 @@ It depends on the job. In ArmnetBench, researchers adapted the same starting mod
 
 - Put a candle in a lantern and close the door — 30%
 
-A person scored each attempt. Only a full success counted. The tasks, examples and trained models differed, so the gap cannot tell us why one job was harder. Ask which job you need done before using a score to choose a robot.
+A person scored each attempt. Only a full success counted. The tasks, examples, and trained models differed, so the gap cannot tell us why one job was harder. Ask which job you need done before using a score to choose a robot.
 
 [Selvaraj et al. · 2026 preprint, Tables 4 & 6](https://arxiv.org/pdf/2607.24481) · [ArmnetBench v0.1 · Data and videos](https://armnet-dev.github.io/armnetbench-v0.1/)
 
@@ -261,7 +261,7 @@ A person scored each attempt. Only a full success counted. The tasks, examples a
 
 **What can we improve on the same arm?**
 
-Rumi Robotics is H. Brian’s independent lab. We use affordable arms as a way to study a bigger question. When money, examples and computing power are limited, which software change is worth making? Our evidence so far comes from simulations, software tests and public robot recordings. Our own hardware trials are still ahead.
+Rumi Robotics is H. Brian’s independent applied research lab. We combine robotics research, computer science, and mathematics to expand what robots can learn, where they can work, and what they can do for people. Affordable arms give us a place to start. When money, examples, and computing power are limited, which software change is worth making? Our evidence so far comes from simulations, software tests, and public robot recordings. Our own hardware trials are still ahead.
 
 ### Should we repeat a lesson or try something new?
 
@@ -281,11 +281,11 @@ Four evenly spaced demonstrations matched the failure-guided plan at 944 lifts i
 |---|---|---|
 | Optimal experimental design | [Which pickup should we teach next?](https://rumirobotics.com/primer/#budget-lab) | Pick a position where another demonstration could change what the arm learns. Compare it with evenly spaced starts under the same budget. |
 | Information theory | [What does another camera add?](https://rumirobotics.com/primer/#minimum-evidence) | Find a success and a failure that look alike from above. Check whether a second angle can separate them after accounting for noise and delay. |
-| Sequential decision theory | [When is one more try worthwhile?](https://rumirobotics.com/research/#retry) | After a miss, compare acting now, looking again, resetting and asking for help. Each choice changes the state and the time left. |
+| Sequential decision theory | [When is one more try worthwhile?](https://rumirobotics.com/research/#retry) | After a miss, compare acting now, looking again, resetting, and asking for help. Each choice changes the state and the time left. |
 | Control theory | [Can a small model keep up?](https://rumirobotics.com/clock-check/) | Predict where the target will be when the command arrives. Compare the result with a fresh image under the same motor limits. |
-| Reliability engineering | [Which conditions break a working grasp?](https://rumirobotics.com/research/cross-simulator/#matrix) | Vary surface friction, position and rotation together. Repeat the worst cases with a second simulator and log the failures each one misses. |
+| Reliability engineering | [Which conditions break a working grasp?](https://rumirobotics.com/research/cross-simulator/#matrix) | Vary surface friction, position, and rotation together. Repeat the worst cases with a second simulator and log the failures each one misses. |
 | Causal inference | [Did the change cause the gain?](https://rumirobotics.com/primer/#camera-lab) | Test both versions on the same layouts. Randomize which runs first. Keep the camera settings and success rule fixed or measure their effects separately. |
-| Operations research | [How much work gets done?](https://rumirobotics.com/primer/#reliability) | Include charge time, retries, restocking, operator minutes and compute. Divide verified jobs by total hours and by total cost. |
+| Operations research | [How much work gets done?](https://rumirobotics.com/primer/#reliability) | Include charge time, retries, restocking, operator minutes, and compute. Divide verified jobs by total hours and by total cost. |
 
 [Six research directions](AGENDA.md#research-program) · [Four studies and a hardware pilot](AGENDA.md#four-studies-and-a-hardware-pilot)
 
@@ -295,7 +295,7 @@ Four evenly spaced demonstrations matched the failure-guided plan at 944 lifts i
 
 **[Mulligan](https://arxiv.org/abs/2610.05882)** · The authors used failures and gaps in practice to guide teaching on three physical tasks. Our simulation tests a simple version and charges for the time spent finding misses.
 
-**[Jiang and colleagues](https://github.com/ripl/ManipulationBenchmarkAudit/blob/a5ad04ab0f26d46680c4d1c24911c728d37f7d16/analysis/release_current_values/statistical_significance_pie_counts.csv)** · Of 789 LIBERO comparisons across three suites, 144 met the October significance criterion (18.3%), 165 were inconclusive, 117 improved too little to qualify and 363 showed no gain. The June figure of 19.8% used the earlier analysis.
+**[Jiang and colleagues](https://github.com/ripl/ManipulationBenchmarkAudit/blob/a5ad04ab0f26d46680c4d1c24911c728d37f7d16/analysis/release_current_values/statistical_significance_pie_counts.csv)** · Of 789 LIBERO comparisons across three suites, 144 met the October significance criterion (18.3%), 165 were inconclusive, 117 improved too little to qualify, and 363 showed no gain. The June figure of 19.8% used the earlier analysis.
 
 **[SO-101 Bench](https://arxiv.org/html/2610.36420v1#A2.T7)** · The systems ranked in the same order across 45 layouts overall. Our recount found five ranking reversals in 50 within-job comparisons. Nine layouts per job make the gaps uncertain.
 
@@ -311,6 +311,6 @@ Four evenly spaced demonstrations matched the failure-guided plan at 944 lifts i
 
 ## Keeping this guide useful
 
-A new study earns a revision when it changes a practical choice, reveals a boundary or challenges a result. Look for an independent team, the same task and scoring rule, and evidence from physical trials. Record what changed and keep contrary results visible.
+A new study earns a revision when it changes a practical choice, reveals a boundary, or challenges a result. Look for an independent team, the same task and scoring rule, and evidence from physical trials. Record what changed and keep contrary results visible.
 
 [Borrowed ideas](READING.md) · [Reproduce a study](START_HERE.md) · [Beginner’s interactive primer](https://rumirobotics.com/primer/)

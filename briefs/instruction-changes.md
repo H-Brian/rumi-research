@@ -35,6 +35,6 @@ LeRobot documents the option to keep accepted movements for continuity. The coun
 
 ## What a builder can check
 
-Record when the instruction changed, when the software accepted a prediction and which prediction produced each command. Check the first fresh answer before deciding whether to retrain.
+Record when the instruction changed, when the software accepted a prediction, and which prediction produced each command. Check the first fresh answer before deciding whether to retrain.
 
 [Study and code](../studies/instruction-changes/) · [Numbers](../studies/instruction-changes/results.json) · [Hugging Face’s cube example](https://huggingface.co/blog/lerobot/language-conditioned-policies) · [LeRobot’s guide to changing instructions](https://github.com/huggingface/lerobot/blob/9f4476652dc4371618fcbe1607620e2e3b9e46a2/docs/source/inference.mdx#L435) · [All briefs](README.md)
