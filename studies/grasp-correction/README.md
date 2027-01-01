@@ -34,6 +34,8 @@ We resampled 32 paired batches of 64 jobs 10,000 times within each engine. The l
 
 ## What if the visual landmarks move together?
 
+**[Worked example · Can two cameras agree and both be wrong?](CAMERA_AGREEMENT.md)** [Move a block or shift the reference](https://rumirobotics.com/research/camera-agreement/) to see why two identical readings can call for different corrections. In a [separate four-engine check](../second-view/), we counted how often another image rescued a grasp or spoiled a successful one.
+
 A camera can give a precise reading relative to a marker that has slipped. We deliberately moved a group of landmarks and tested the same 384 layouts at two distances. The direction of motion was 0°, 30°, 60°, or 90° to a seam in the tabletop. Each cell shows verified pickups out of 384.
 
 | Engine | Landmark shift | Previous | Halfway | Risk limit |

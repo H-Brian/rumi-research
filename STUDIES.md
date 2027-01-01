@@ -4,6 +4,12 @@
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## January 1, 2027 · Camera agreement
+
+**[When does a second image help a robot recover?](studies/second-view/)** Each of four simulators ran 192 layouts with two causes of an apparent shift. When only the camera coordinates moved, the original controller recovered 103 of 768 grasps. A second image with the same error recovered 15, while one with an independent reference recovered 684. [Compare the causes](https://rumirobotics.com/research/camera-agreement/#results) or [recount the results](studies/second-view/check.py). This exploratory check reused simulated starts.
+
+**[Can two cameras agree and both be wrong?](studies/grasp-correction/CAMERA_AGREEMENT.md)** Four examples give the same two position readings for different reasons. [Try the interactive diagram](https://rumirobotics.com/research/camera-agreement/) or [run the arithmetic check](studies/grasp-correction/camera_agreement.py). This lesson uses illustrative distances and accompanies the [landmark simulation](studies/grasp-correction/).
+
 ## December 31 · Grasp correction
 
 **[How far should a robot correct a missed grasp?](studies/grasp-correction/)** A halfway correction tied our risk limit in Jolt and finished one more pickup in Godot Physics. Each simulation used 2,048 jobs. [Move the landmarks](https://rumirobotics.com/research/grasp-correction/) to see when the gap grew. In the [follow-up](studies/grasp-correction/FOLLOWUP.md), an adaptive correction gained 38 and 61 pickups over halfway on a new mix of 2,048 jobs per engine. Almost all of the improvement came from the added challenges.

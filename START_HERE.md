@@ -4,6 +4,8 @@
 ## Pick a decision
 | Decision | Practical starting point | Evidence and limitation |
 |---|---|---|
+| When does an extra image help a retry? | Run `python3 studies/second-view/check.py` from the repository root. | [Matched changes](studies/second-view/) in four simulations. This checks the published arithmetic only. |
+| Can two cameras share a positioning error? | Run `python3 studies/grasp-correction/camera_agreement.py` from the repository root. | [Four worked examples](studies/grasp-correction/CAMERA_AGREEMENT.md). One-dimensional arithmetic with a fixed or moving reference mark. |
 | How far should the gripper move after a miss? | [Compare the two engines](https://rumirobotics.com/research/grasp-correction/) and [check the counts](studies/grasp-correction/). | Two simulations. Sliding landmarks can change which correction works best. |
 | Does the workload matter? | [Move the slider](https://rumirobotics.com/primer/#workload-lab) then [recount the trials](studies/so101-workload/). | 625 published physical attempts. The timing assumptions are illustrative. |
 | How much practice clears a target? | [Run the replay and separate checker](studies/useful-performance/). | Archived simulated collection time. Full time to a useful policy remains open. |
