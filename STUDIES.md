@@ -6,7 +6,7 @@
 
 ## December 31 · Grasp correction
 
-**[How far should a robot correct a missed grasp?](studies/grasp-correction/)** A halfway correction tied our risk limit in Jolt and finished one more pickup in Godot Physics. Each simulation used 2,048 jobs. [Move the landmarks](https://rumirobotics.com/research/grasp-correction/) to see when the gap grew.
+**[How far should a robot correct a missed grasp?](studies/grasp-correction/)** A halfway correction tied our risk limit in Jolt and finished one more pickup in Godot Physics. Each simulation used 2,048 jobs. [Move the landmarks](https://rumirobotics.com/research/grasp-correction/) to see when the gap grew. In the [follow-up](studies/grasp-correction/FOLLOWUP.md), an adaptive correction gained 38 and 61 pickups over halfway on a new mix of 2,048 jobs per engine. Almost all of the improvement came from the added challenges.
 
 A more selective limit reduced large aiming errors compared with our previous controller. In a separate test where the reference marks slid at shallow angles, the halfway rule finished 51 more pickups in Jolt and 92 more in Godot Physics than the risk limit. Each engine ran 384 jobs in that test.
 

@@ -4,6 +4,8 @@ Rumi Robotics · December 31, 2026 · Simulation study · [Explore the results](
 
 **A simple halfway correction matched or beat our new risk limit on completed pickups.** When the robot missed a block, two estimates of where to retry could disagree. The halfway comparison split the difference in the uncertain direction. We tested whether a more selective limit could prevent large mistakes and finish more work.
 
+[Follow-up study](FOLLOWUP.md) · On a new mix of simulated jobs, an adaptive correction gained 38 and 61 pickups over halfway. [Change the mix](https://rumirobotics.com/research/grasp-correction/#followup) to see where the gains came from.
+
 ## Main comparison
 
 We set aside 2,048 layouts after development and ran the same layouts in each physics engine. All three methods shared the first grasp, observations, extra pictures, and retry opportunities. A job allowed at most one retry. A verified pickup required a block-center height of at least 70 mm throughout the last quarter-second of the lift and a consistent outcome report. Unknown and conflicting reports earned no credit.

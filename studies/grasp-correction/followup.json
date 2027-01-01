@@ -1,0 +1,128 @@
+{
+  "Jolt": {
+    "retries": 854,
+    "requests": 861,
+    "extra_images": 134,
+    "rescued": 45,
+    "lost": 7,
+    "reported_intervals": {
+      "halfway": [
+        21.06529,
+        15.05527,
+        27.24501
+      ],
+      "best_in_each_sample": [
+        7.86029,
+        3.46006,
+        12.46203
+      ]
+    },
+    "methods": {
+      "original controller": {
+        "original": 973,
+        "added": 900,
+        "pickups": 1873,
+        "errors": 70,
+        "modeled_per_hour": 498.60537
+      },
+      "risk limit": {
+        "original": 979,
+        "added": 868,
+        "pickups": 1847,
+        "errors": 100,
+        "modeled_per_hour": 485.15467
+      },
+      "halfway": {
+        "original": 980,
+        "added": 927,
+        "pickups": 1907,
+        "errors": 43,
+        "modeled_per_hour": 516.75082
+      },
+      "median": {
+        "original": 977,
+        "added": 950,
+        "pickups": 1927,
+        "errors": 23,
+        "modeled_per_hour": 527.73154
+      },
+      "restricted variant": {
+        "original": 978,
+        "added": 953,
+        "pickups": 1931,
+        "errors": 20,
+        "modeled_per_hour": 529.95581
+      },
+      "adaptive": {
+        "original": 978,
+        "added": 967,
+        "pickups": 1945,
+        "errors": 9,
+        "modeled_per_hour": 537.81611
+      }
+    }
+  },
+  "Godot Physics": {
+    "retries": 1402,
+    "requests": 1406,
+    "extra_images": 215,
+    "rescued": 71,
+    "lost": 10,
+    "reported_intervals": {
+      "halfway": [
+        25.24646,
+        19.00213,
+        31.69225
+      ],
+      "best_in_each_sample": [
+        8.01267,
+        3.86022,
+        10.76644
+      ]
+    },
+    "methods": {
+      "original controller": {
+        "original": 903,
+        "added": 808,
+        "pickups": 1711,
+        "errors": 107,
+        "modeled_per_hour": 385.55405
+      },
+      "risk limit": {
+        "original": 909,
+        "added": 740,
+        "pickups": 1649,
+        "errors": 179,
+        "modeled_per_hour": 361.75569
+      },
+      "halfway": {
+        "original": 908,
+        "added": 827,
+        "pickups": 1735,
+        "errors": 79,
+        "modeled_per_hour": 395.11715
+      },
+      "median": {
+        "original": 907,
+        "added": 870,
+        "pickups": 1777,
+        "errors": 51,
+        "modeled_per_hour": 412.35093
+      },
+      "restricted variant": {
+        "original": 909,
+        "added": 867,
+        "pickups": 1776,
+        "errors": 47,
+        "modeled_per_hour": 411.93302
+      },
+      "adaptive": {
+        "original": 910,
+        "added": 886,
+        "pickups": 1796,
+        "errors": 24,
+        "modeled_per_hour": 420.36361
+      }
+    }
+  }
+}
