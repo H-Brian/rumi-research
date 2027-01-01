@@ -23,6 +23,12 @@ December 31, 2026 · [The State of Robotics](https://rumirobotics.com/primer/#st
 
 [Nightbench](https://github.com/H-Brian/nightbench) is Rumi’s first product. Its free checks help builders diagnose recordings. We develop ideas across disciplines and compare them against simple alternatives. A practical advantage on fresh cases is the reason to make a research method part of a tool.
 
+## How much computation does a second try need?
+
+**[A better position estimate or a bigger network?](studies/efficient-recovery/)** Correcting what a small controller saw added seven pickups in Jolt and 88 in Godot Physics. Enlarging the network alone added three and 26. Each main test had 1,024 jobs. [Try the difficult cases](https://rumirobotics.com/research/efficient-recovery/).
+
+Compare the cost of seeing clearly with the cost of a bigger model. Count harmful corrections and unresolved jobs. Test new camera positions, object motion, and missing landmarks on matched starts. A recorded demonstration can measure imitation error, while a closed-loop test reveals what happens after the robot actually moves.
+
 ## Choosing a first grasp with a retry in mind
 
 **[Rumi Adaptive Grasp](studies/adaptive-grasp/)** asks whether a robot can turn a miss into a successful lift. We built a controller, trained it in Jolt, and ran it unchanged in Godot Physics. It completed 492 versus 489 jobs in Jolt and 424 versus 417 in Godot Physics against the strongest of five baselines in each engine. The primary test used 512 matched layouts per engine. Both estimates remain compatible with no gain. The study missed our thresholds for completions and resets. On a separate set of thinner blocks with larger position errors, we gained 33 jobs in Jolt and lost 16 in Godot Physics against the same rule.

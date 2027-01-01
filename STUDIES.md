@@ -4,6 +4,12 @@
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## December 31 · Efficient recovery
+
+**[A better position estimate or a bigger network?](studies/efficient-recovery/)** Correcting what a small controller saw added seven pickups in Jolt and 88 in Godot Physics. Enlarging the network alone added three and 26. Each main test had 1,024 jobs. [Try the difficult cases](https://rumirobotics.com/research/efficient-recovery/).
+
+Visual stress eliminated the savings in neural calls. We also compared movement speeds and checked when SmolVLA could reuse a plan on recordings. [Aggregate results](studies/efficient-recovery/evidence.json) · [Check the arithmetic](studies/efficient-recovery/verify.py)
+
 ## December 31 · Adaptive grasping
 
 ### [Which misses can a robot recover from?](studies/adaptive-grasp/)

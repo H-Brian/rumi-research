@@ -10,6 +10,8 @@ We develop software for existing robots. Our evidence comes from simulation, con
 
 ## What should I change next?
 
+- **[A better position estimate or a bigger network?](studies/efficient-recovery/)** Correcting what a small controller saw added seven pickups in Jolt and 88 in Godot Physics. Enlarging the network alone added three and 26. Each main test had 1,024 jobs. [Try the difficult cases](https://rumirobotics.com/research/efficient-recovery/).
+
 - **[Can a gripper make better use of two tries?](studies/adaptive-grasp/)** Rumi’s controller completed three extra pickups in Jolt and seven in Godot Physics against the strongest baseline in each simulation. Each test had 512 starts. Both margins were too small to justify a hardware trial. [Compare the eight methods](https://rumirobotics.com/research/adaptive-grasp/).
 
 - **[Which controller fits the workload?](studies/so101-workload/)** GR00T N1.7 completed 103 of 125 published SO-101 attempts. π0.5 completed 97, but led 21 to 17 on cube stacking. [Change the mix and timing](https://rumirobotics.com/primer/#workload-lab).

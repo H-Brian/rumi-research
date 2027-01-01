@@ -1,0 +1,212 @@
+{
+  "simulation": {
+    "jolt": {
+      "main": {
+        "jobs": 1024,
+        "first_lifts": 557,
+        "retry_requests": 438,
+        "executed_retries": 435,
+        "skipped_network": 304,
+        "verified_pickups": {
+          "prior": 918,
+          "small_raw": 983,
+          "larger_raw": 986,
+          "geometry": 987,
+          "small_corrected": 990,
+          "larger_corrected": 990,
+          "selective": 991
+        },
+        "small_correction_gains_per_64_jobs": [0, 0, 1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1],
+        "corrected_small_minus_larger_per_64_jobs": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "small_correction_ci95_pp": [0.292969, 1.074219],
+        "corrected_small_minus_larger_ci95_pp": [0, 0]
+      },
+      "stress": {
+        "jobs": 512,
+        "first_lifts": 294,
+        "retry_requests": 202,
+        "executed_retries": 200,
+        "skipped_network": 0,
+        "verified_pickups": {
+          "prior": 463,
+          "small_raw": 493,
+          "larger_raw": 492,
+          "geometry": 473,
+          "small_corrected": 493,
+          "larger_corrected": 493,
+          "selective": 493
+        },
+        "small_correction_gains_per_64_jobs": [0, 0, 0, 0, 0, 0, 0, 0],
+        "corrected_small_minus_larger_per_64_jobs": [-1, 1, 0, 0, 0, 0, 0, 0],
+        "small_correction_ci95_pp": [0, 0],
+        "corrected_small_minus_larger_ci95_pp": [-0.585938, 0.585938]
+      },
+      "main_cpu_ms": {
+        "paired_requests": 64,
+        "larger_corrected": 11.0402,
+        "selective": 9.7329,
+        "median_savings_ci95": [-0.9407, 4.2403]
+      },
+      "speed": {
+        "standard": {
+          "retry_ticks": 208800,
+          "pickups": 990,
+          "gained": 0,
+          "lost": 0,
+          "pickups_per_hour": 557.8067
+        },
+        "pilot_matched": {
+          "retry_ticks": 178350,
+          "pickups": 990,
+          "gained": 0,
+          "lost": 0,
+          "pickups_per_hour": 569.1077
+        },
+        "intermediate": {
+          "retry_ticks": 172260,
+          "pickups": 990,
+          "gained": 0,
+          "lost": 0,
+          "pickups_per_hour": 571.4231
+        },
+        "adaptive": {
+          "retry_ticks": 177437,
+          "pickups": 990,
+          "gained": 0,
+          "lost": 0,
+          "pickups_per_hour": 569.4536
+        },
+        "fast": {
+          "retry_ticks": 135720,
+          "pickups": 990,
+          "gained": 0,
+          "lost": 0,
+          "pickups_per_hour": 585.7208
+        }
+      }
+    },
+    "godot_physics": {
+      "main": {
+        "jobs": 1024,
+        "first_lifts": 268,
+        "retry_requests": 727,
+        "executed_retries": 726,
+        "skipped_network": 518,
+        "verified_pickups": {
+          "prior": 702,
+          "small_raw": 849,
+          "larger_raw": 875,
+          "geometry": 921,
+          "small_corrected": 937,
+          "larger_corrected": 928,
+          "selective": 936
+        },
+        "small_correction_gains_per_64_jobs": [8, 4, 4, 5, 3, 9, 4, 9, 8, 5, 2, 6, 5, 4, 3, 9],
+        "corrected_small_minus_larger_per_64_jobs": [1, 1, -1, 2, 1, 1, -1, 0, 1, 0, 1, 2, 1, 0, -1, 1],
+        "small_correction_ci95_pp": [6.933594, 10.449219],
+        "corrected_small_minus_larger_ci95_pp": [0.097656, 1.5625]
+      },
+      "stress": {
+        "jobs": 512,
+        "first_lifts": 139,
+        "retry_requests": 357,
+        "executed_retries": 357,
+        "skipped_network": 0,
+        "verified_pickups": {
+          "prior": 371,
+          "small_raw": 427,
+          "larger_raw": 434,
+          "geometry": 405,
+          "small_corrected": 435,
+          "larger_corrected": 440,
+          "selective": 441
+        },
+        "small_correction_gains_per_64_jobs": [1, 1, 2, 0, 1, 2, 0, 1],
+        "corrected_small_minus_larger_per_64_jobs": [-3, 2, -1, -1, -2, -1, 1, 0],
+        "small_correction_ci95_pp": [0.78125, 2.34375],
+        "corrected_small_minus_larger_ci95_pp": [-2.539063, 0.585938]
+      },
+      "main_cpu_ms": {
+        "paired_requests": 64,
+        "larger_corrected": 8.5259,
+        "selective": 7.8713,
+        "median_savings_ci95": [-0.3538, 2.6058]
+      },
+      "speed": {
+        "standard": {
+          "retry_ticks": 348480,
+          "pickups": 937,
+          "gained": 0,
+          "lost": 0,
+          "pickups_per_hour": 452.7943
+        },
+        "pilot_matched": {
+          "retry_ticks": 297660,
+          "pickups": 939,
+          "gained": 2,
+          "lost": 0,
+          "pickups_per_hour": 467.9408
+        },
+        "intermediate": {
+          "retry_ticks": 287496,
+          "pickups": 940,
+          "gained": 4,
+          "lost": 1,
+          "pickups_per_hour": 471.6613
+        },
+        "adaptive": {
+          "retry_ticks": 293251,
+          "pickups": 940,
+          "gained": 3,
+          "lost": 0,
+          "pickups_per_hour": 470.0902
+        },
+        "fast": {
+          "retry_ticks": 226512,
+          "pickups": 937,
+          "gained": 5,
+          "lost": 5,
+          "pickups_per_hour": 485.944
+        }
+      }
+    }
+  },
+  "smolvla": {
+    "windows": 12,
+    "frames_per_window": 40,
+    "replay": {
+      "every_10": {
+        "calls": 48,
+        "mae": 0.18635046,
+        "matched_hold_mae": 0.297366176,
+        "windows_beating_hold": 9
+      },
+      "every_20": {
+        "calls": 24,
+        "mae": 0.21008535,
+        "matched_hold_mae": 0.438070379,
+        "windows_beating_hold": 10
+      },
+      "every_40": {
+        "calls": 12,
+        "mae": 0.277407032,
+        "matched_hold_mae": 0.675899704,
+        "windows_beating_hold": 10
+      },
+      "adaptive": {
+        "calls": 40,
+        "mae": 0.192958143,
+        "matched_hold_mae": 0.345804044,
+        "windows_beating_hold": 9
+      }
+    },
+    "copy_each_frame_mae": 0.16744,
+    "equal_call_schedules_mae": 0.195303,
+    "adaptive_minus_equal_calls_ci95": [-0.01093, 0.004106],
+    "adaptive_minus_10_frames_ci95": [-0.002391, 0.015519],
+    "synthetic_input_pairs": 6,
+    "five_steps_faster": 3,
+    "median_seconds_10_steps": 15.738,
+    "median_seconds_5_steps": 16.388
+  }
+}
