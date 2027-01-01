@@ -4,6 +4,12 @@
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## December 31 · Grasp correction
+
+**[How far should a robot correct a missed grasp?](studies/grasp-correction/)** A halfway correction tied our risk limit in Jolt and finished one more pickup in Godot Physics. Each simulation used 2,048 jobs. [Move the landmarks](https://rumirobotics.com/research/grasp-correction/) to see when the gap grew.
+
+A more selective limit reduced large aiming errors compared with our previous controller. In a separate test where the reference marks slid at shallow angles, the halfway rule finished 51 more pickups in Jolt and 92 more in Godot Physics than the risk limit. Each engine ran 384 jobs in that test.
+
 ## December 31 · Efficient recovery
 
 **[A better position estimate or a bigger network?](studies/efficient-recovery/)** Correcting what a small controller saw added seven pickups in Jolt and 88 in Godot Physics. Enlarging the network alone added three and 26. Each main test had 1,024 jobs. [Try the difficult cases](https://rumirobotics.com/research/efficient-recovery/).

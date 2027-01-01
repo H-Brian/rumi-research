@@ -1,0 +1,330 @@
+{
+  "simulation": {
+    "jolt": {
+      "main": {
+        "jobs": 2048,
+        "executed_retries": 895,
+        "verified_pickups": {
+          "previous": 1966,
+          "halfway": 1978,
+          "risk_limit": 1978
+        },
+        "extreme_errors": {
+          "previous": 14,
+          "halfway": 5,
+          "risk_limit": 4
+        },
+        "verified_first_lifts": 1091,
+        "retry_requests": 899,
+        "extra_images": 99,
+        "modeled_pickups_per_hour": {
+          "previous": 546.0951,
+          "halfway": 553.01257,
+          "risk_limit": 553.01257
+        },
+        "paired_pickup_changes": {
+          "risk_limit_vs_previous": {
+            "gained": 14,
+            "lost": 2
+          },
+          "risk_limit_vs_halfway": {
+            "gained": 3,
+            "lost": 3
+          }
+        },
+        "rate_differences": {
+          "risk_limit_vs_previous": {
+            "estimate": 6.91747,
+            "reported_ci95": [
+              2.3132,
+              12.05071
+            ]
+          },
+          "risk_limit_vs_halfway": {
+            "estimate": 0.0,
+            "reported_ci95": [
+              -3.5182,
+              3.47305
+            ]
+          },
+          "risk_limit_vs_best_control": {
+            "estimate": 0.0,
+            "reported_ci95": [
+              -3.53723,
+              0.57991
+            ]
+          }
+        },
+        "flagged_jobs": 0,
+        "verified_pickups_in_flagged_jobs": {
+          "previous": 0,
+          "halfway": 0,
+          "risk_limit": 0
+        }
+      },
+      "shift_30": {
+        "jobs": 384,
+        "executed_retries": 166,
+        "verified_pickups": {
+          "previous": 349,
+          "halfway": 371,
+          "risk_limit": 373
+        },
+        "extreme_errors": {
+          "previous": 20,
+          "halfway": 2,
+          "risk_limit": 0
+        }
+      },
+      "shift_55": {
+        "jobs": 384,
+        "executed_retries": 166,
+        "verified_pickups": {
+          "previous": 332,
+          "halfway": 348,
+          "risk_limit": 327
+        },
+        "extreme_errors": {
+          "previous": 40,
+          "halfway": 26,
+          "risk_limit": 31
+        }
+      },
+      "new_angles_55": {
+        "jobs": 384,
+        "executed_retries": 152,
+        "verified_pickups": {
+          "previous": 349,
+          "halfway": 357,
+          "risk_limit": 306
+        },
+        "extreme_errors": {
+          "previous": 18,
+          "halfway": 12,
+          "risk_limit": 62
+        },
+        "by_degrees": {
+          "15": {
+            "jobs": 96,
+            "executed_retries": 35,
+            "verified_pickups": {
+              "previous": 87,
+              "halfway": 90,
+              "risk_limit": 66
+            },
+            "extreme_errors": {
+              "previous": 4,
+              "halfway": 5,
+              "risk_limit": 29
+            }
+          },
+          "25": {
+            "jobs": 96,
+            "executed_retries": 37,
+            "verified_pickups": {
+              "previous": 86,
+              "halfway": 89,
+              "risk_limit": 68
+            },
+            "extreme_errors": {
+              "previous": 7,
+              "halfway": 5,
+              "risk_limit": 33
+            }
+          },
+          "35": {
+            "jobs": 96,
+            "executed_retries": 42,
+            "verified_pickups": {
+              "previous": 87,
+              "halfway": 88,
+              "risk_limit": 86
+            },
+            "extreme_errors": {
+              "previous": 4,
+              "halfway": 1,
+              "risk_limit": 0
+            }
+          },
+          "45": {
+            "jobs": 96,
+            "executed_retries": 38,
+            "verified_pickups": {
+              "previous": 89,
+              "halfway": 90,
+              "risk_limit": 86
+            },
+            "extreme_errors": {
+              "previous": 3,
+              "halfway": 1,
+              "risk_limit": 0
+            }
+          }
+        }
+      }
+    },
+    "godot_physics": {
+      "main": {
+        "jobs": 2048,
+        "executed_retries": 1458,
+        "verified_pickups": {
+          "previous": 1825,
+          "halfway": 1837,
+          "risk_limit": 1836
+        },
+        "extreme_errors": {
+          "previous": 19,
+          "halfway": 7,
+          "risk_limit": 5
+        },
+        "verified_first_lifts": 526,
+        "retry_requests": 1463,
+        "extra_images": 147,
+        "modeled_pickups_per_hour": {
+          "previous": 429.58556,
+          "halfway": 434.79833,
+          "risk_limit": 434.36174
+        },
+        "paired_pickup_changes": {
+          "risk_limit_vs_previous": {
+            "gained": 19,
+            "lost": 8
+          },
+          "risk_limit_vs_halfway": {
+            "gained": 6,
+            "lost": 7
+          }
+        },
+        "rate_differences": {
+          "risk_limit_vs_previous": {
+            "estimate": 4.77617,
+            "reported_ci95": [
+              0.0,
+              9.91315
+            ]
+          },
+          "risk_limit_vs_halfway": {
+            "estimate": -0.4366,
+            "reported_ci95": [
+              -3.54493,
+              2.58619
+            ]
+          },
+          "risk_limit_vs_best_control": {
+            "estimate": -0.4366,
+            "reported_ci95": [
+              -3.56179,
+              1.73206
+            ]
+          }
+        },
+        "flagged_jobs": 45,
+        "verified_pickups_in_flagged_jobs": {
+          "previous": 1,
+          "halfway": 1,
+          "risk_limit": 1
+        }
+      },
+      "shift_30": {
+        "jobs": 384,
+        "executed_retries": 272,
+        "verified_pickups": {
+          "previous": 308,
+          "halfway": 330,
+          "risk_limit": 329
+        },
+        "extreme_errors": {
+          "previous": 24,
+          "halfway": 2,
+          "risk_limit": 0
+        }
+      },
+      "shift_55": {
+        "jobs": 384,
+        "executed_retries": 272,
+        "verified_pickups": {
+          "previous": 280,
+          "halfway": 290,
+          "risk_limit": 276
+        },
+        "extreme_errors": {
+          "previous": 56,
+          "halfway": 39,
+          "risk_limit": 42
+        }
+      },
+      "new_angles_55": {
+        "jobs": 384,
+        "executed_retries": 263,
+        "verified_pickups": {
+          "previous": 316,
+          "halfway": 316,
+          "risk_limit": 224
+        },
+        "extreme_errors": {
+          "previous": 26,
+          "halfway": 16,
+          "risk_limit": 117
+        },
+        "by_degrees": {
+          "15": {
+            "jobs": 96,
+            "executed_retries": 62,
+            "verified_pickups": {
+              "previous": 82,
+              "halfway": 79,
+              "risk_limit": 39
+            },
+            "extreme_errors": {
+              "previous": 7,
+              "halfway": 9,
+              "risk_limit": 55
+            }
+          },
+          "25": {
+            "jobs": 96,
+            "executed_retries": 67,
+            "verified_pickups": {
+              "previous": 76,
+              "halfway": 75,
+              "risk_limit": 42
+            },
+            "extreme_errors": {
+              "previous": 8,
+              "halfway": 5,
+              "risk_limit": 61
+            }
+          },
+          "35": {
+            "jobs": 96,
+            "executed_retries": 68,
+            "verified_pickups": {
+              "previous": 79,
+              "halfway": 78,
+              "risk_limit": 71
+            },
+            "extreme_errors": {
+              "previous": 6,
+              "halfway": 1,
+              "risk_limit": 1
+            }
+          },
+          "45": {
+            "jobs": 96,
+            "executed_retries": 66,
+            "verified_pickups": {
+              "previous": 79,
+              "halfway": 84,
+              "risk_limit": 72
+            },
+            "extreme_errors": {
+              "previous": 5,
+              "halfway": 1,
+              "risk_limit": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

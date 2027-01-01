@@ -4,6 +4,7 @@
 ## Pick a decision
 | Decision | Practical starting point | Evidence and limitation |
 |---|---|---|
+| How far should the gripper move after a miss? | [Compare the two engines](https://rumirobotics.com/research/grasp-correction/) and [check the counts](studies/grasp-correction/). | Two simulations. Sliding landmarks can change which correction works best. |
 | Does the workload matter? | [Move the slider](https://rumirobotics.com/primer/#workload-lab) then [recount the trials](studies/so101-workload/). | 625 published physical attempts. The timing assumptions are illustrative. |
 | How much practice clears a target? | [Run the replay and separate checker](studies/useful-performance/). | Archived simulated collection time. Full time to a useful policy remains open. |
 | Would a simulator change my choice of controller? | Run `cd studies/so101-ranking && python3 analyze.py` from the repository root. | [Fifty comparisons](studies/so101-ranking/). Published family counts leave uncertainty about the paired outcomes. |

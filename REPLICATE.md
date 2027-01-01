@@ -4,6 +4,7 @@ Choose one question. Work in a fresh checkout and record the commit with `git re
 
 | Question | Where to start | First check |
 |---|---|---|
+| Does preventing a large aiming error guarantee more pickups? | [Grasp correction](studies/grasp-correction/) | Run `python3 verify.py` in the study folder. Compare the main pickup totals with the separate 55 mm test. The checker uses aggregate counts. |
 | Can two visible marks catch parts that will jam? | [Camera clearance](studies/camera-clearance/) | Run `python verify.py` in the study folder. Compare the two camera rules at each tilt and inspect the 15 exact fits separately. |
 | Does weight compensation help on the way down? | [B601 controller](studies/b601-controller/) | Run `python recount.py` in the study folder. Split the 72 pairs by weight estimate and direction. |
 | Does an aligned approach guarantee insertion? | [SCARA](studies/scara-insertion/) | Run `python verify.py` on the CSVs. For a new simulation, follow the study instructions. |

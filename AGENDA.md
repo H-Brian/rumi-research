@@ -25,6 +25,8 @@ December 31, 2026 · [The State of Robotics](https://rumirobotics.com/primer/#st
 
 ## How much computation does a second try need?
 
+**[How far should a robot correct a missed grasp?](studies/grasp-correction/)** A halfway correction tied our risk limit in Jolt and finished one more pickup in Godot Physics. Each simulation used 2,048 jobs. [Move the landmarks](https://rumirobotics.com/research/grasp-correction/) to see when the gap grew.
+
 **[A better position estimate or a bigger network?](studies/efficient-recovery/)** Correcting what a small controller saw added seven pickups in Jolt and 88 in Godot Physics. Enlarging the network alone added three and 26. Each main test had 1,024 jobs. [Try the difficult cases](https://rumirobotics.com/research/efficient-recovery/).
 
 Compare the cost of seeing clearly with the cost of a bigger model. Count harmful corrections and unresolved jobs. Test new camera positions, object motion, and missing landmarks on matched starts. A recorded demonstration can measure imitation error, while a closed-loop test reveals what happens after the robot actually moves.
