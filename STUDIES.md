@@ -6,6 +6,8 @@
 
 ## January 2, 2027 · Evaluating robot software
 
+**[Did the robot improve, or did the score change?](studies/robot-progress/)** The same 151 successes looked 21.4% faster when we timed shorter clips. In a separate simulation, software earned 568 more camera approvals but put 97 fewer objects on target. [Change what counts](https://rumirobotics.com/research/robot-progress/#compare) or [check the arithmetic](studies/robot-progress/verify.py).
+
 **[Can a stricter check change which robot wins?](studies/marker-evaluation/)** Across 350 public marker attempts, a strict single-image rule approved no recorded failures and withheld 23 successes. In one comparison it reversed a 24–23 lead. [Try the comparison](https://rumirobotics.com/research/marker-evaluation/) or [check the counts](studies/marker-evaluation/verify.py).
 
 ## January 1, 2027 · Checking marker placement

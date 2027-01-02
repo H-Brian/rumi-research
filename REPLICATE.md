@@ -4,6 +4,7 @@ Choose one question. Work in a fresh checkout and record the commit with `git re
 
 | Question | Where to start | First check |
 |---|---|---|
+| Can shorter clips make a robot look faster? | [Measuring progress](studies/robot-progress/) | Run `python3 verify.py` inside the study folder. Compare original and reviewed time with all 151 successes held fixed. The checker verifies the arithmetic only. |
 | Can an evaluator miss the better result? | [Marker evaluation](studies/marker-evaluation/) | Run `python3 verify.py` in the study folder. Compare the 24–23 recorded lead with 18–19 under a stricter cutoff. |
 | When are reference marks worth the time? | [Marker placement](studies/marker-verification/) | Run `python3 check.py` in the study folder. Compare the three assumed workloads using the aggregate counts and elapsed seconds. |
 | Does preventing a large aiming error guarantee more pickups? | [Grasp correction](studies/grasp-correction/) | Run `python3 verify.py` in the study folder. Compare the main pickup totals with the separate 55 mm test. The checker uses aggregate counts. |

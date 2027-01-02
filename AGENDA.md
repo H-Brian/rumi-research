@@ -18,7 +18,11 @@ January 2, 2027 · [The State of Robotics](https://rumirobotics.com/primer/#stat
 2. **Test a change.** Compare the proposed correction with unchanged software and a simple alternative on matched starts. Include jobs the original version handled well.
 3. **Verify independently.** Use fresh cases and a separate outcome check. Count useful jobs completed, successes lost, unresolved calls, interventions and elapsed time.
 
-In [350 recorded marker attempts](studies/marker-evaluation/), a stricter single-image rule approved no recorded failures yet reversed one ranking. [Switch the scoring rule](https://rumirobotics.com/research/marker-evaluation/#ranking) to see how the result changes. Our next experiment asks whether a diagnostic agent can flag an unreliable observation before it recommends a software change.
+In [350 recorded marker attempts](studies/marker-evaluation/), a stricter single-image rule approved no recorded failures yet reversed one ranking. [Switch the scoring rule](https://rumirobotics.com/research/marker-evaluation/#ranking) to see how the result changes. When we [compared the two clocks](studies/robot-progress/), the same 151 credited jobs yielded 21.4% more successes per recorded minute on the shorter clips.
+
+**How long until the robot does useful work reliably?** Set the quality standard before testing. Count every assignment from the start of the job until the robot is ready again, including time spent on resets and human help. After a program first passes, test it again on fresh work. In our simulation 15 of 66 stations that passed two checks failed the next one. [Explore the evidence and limitations](https://rumirobotics.com/research/robot-progress/).
+
+We are investigating how to distinguish a software problem from a change in the camera or gripper when both could explain the same failed job. A useful diagnosis should help a builder decide when to test another explanation before changing the robot.
 
 ### Six contributing directions
 

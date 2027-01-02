@@ -1,0 +1,37 @@
+{
+  "marker_recordings": {
+    "frames_per_second": 15,
+    "success": {"attempts": 151, "usable_at_original_stop": 150, "original_frames": 48337, "reviewed_frames": 46859},
+    "failure": {"attempts": 92, "usable_at_original_stop": 89, "original_frames": 25357, "reviewed_frames": 19779},
+    "timeout": {"attempts": 107, "usable_at_original_stop": 34, "original_frames": 70179, "reviewed_frames": 51870}
+  },
+  "simulated_placements": {
+    "stations": 32, "starts_per_station": 48,
+    "camera_approvals": {"original": 519, "revised": 1087},
+    "on_target": {"original": 948, "revised": 851, "gained": 241, "lost": 338}
+  },
+  "simulated_sensor_shifts": {
+    "one_view": {"shifted": 456, "flagged": 455},
+    "both_views": {"shifted": 466, "flagged": 0}
+  },
+  "simulated_diagnosis": {
+    "two_causes": {"cases_per_cause": 64, "mechanical_correct": 61, "software_correct": 63},
+    "automatic": {"cases": 320, "correct": 252, "wrong": 7, "undecided": 61},
+    "fixed": {"cases": 320, "correct": 136, "wrong": 5, "undecided": 179},
+    "automatic_combined": {"cases": 64, "correct": 0, "wrong": 38, "undecided": 26}
+  },
+  "simulated_work_rate": {
+    "jobs": 4608,
+    "seconds": {"job": 6, "retry": 5, "check": 2, "rejection": 12},
+    "every_fourth": {"checks": 1152, "retries": 1843, "accepted": 3047, "elapsed": 57899},
+    "every_job": {"checks": 4608, "retries": 1705, "accepted": 3135, "elapsed": 63065}
+  },
+  "simulated_qualification": {
+    "stations": 80, "passed_two": 66, "never_passed_two": 14, "passed_follow_up": 51
+  },
+  "illustrative_comparison": {
+    "paired_starts": 24, "failure_a": 0.006, "failure_b": 0.003, "both_fail": 0.0015,
+    "fixed": {"pairs": 5700, "correct_with_gain": 0.806429, "false_choice_at_tie": 0.032365},
+    "planned_stops": {"max_pairs": 5800, "mean_pairs_with_gain": 4848.448, "mean_pairs_at_tie": 5782.636, "correct_with_gain": 0.808598, "false_choice_at_tie": 0.032039}
+  }
+}

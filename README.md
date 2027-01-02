@@ -10,6 +10,8 @@ Our main research program is [Verified Autonomous Robot Improvement](AGENDA.md#v
 
 ## What should I change next?
 
+- **[Did the robot improve, or did the score change?](studies/robot-progress/)** The same 151 successes looked 21.4% faster when we timed shorter clips. In a separate simulation, software earned 568 more camera approvals but put 97 fewer objects on target. [Change what counts](https://rumirobotics.com/research/robot-progress/#compare) or [check the arithmetic](studies/robot-progress/verify.py).
+
 - **[Can a stricter check change which robot wins?](studies/marker-evaluation/)** On 50 matched starts, one check withheld six successes from one policy and four from another. A 24–23 lead became an 18–19 loss. [Switch the scoring rule](https://rumirobotics.com/research/marker-evaluation/#ranking) or [check the arithmetic](studies/marker-evaluation/verify.py).
 - **[Why did a good placement fail the camera check?](studies/marker-verification/)** Turning a simulated rack 15° cut automatic approvals from 113 to one among 159 correct placements. The square cap looked wider. [Turn the rack](https://rumirobotics.com/research/marker-verification/) and see what changed when we measured area instead.
 - **[When does a second image help a robot recover?](studies/second-view/)** In a balanced simulation, recovery rose from 47.5% to 92.5% with an independent reference. With a shared positioning error, it reached 49.0%. [Try the camera lesson](https://rumirobotics.com/research/camera-agreement/) or [compare the four engines](https://rumirobotics.com/research/camera-agreement/#results).

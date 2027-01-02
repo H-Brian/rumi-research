@@ -4,6 +4,7 @@
 ## Pick a decision
 | Decision | Practical starting point | Evidence and limitation |
 |---|---|---|
+| Did the robot really speed up? | Run `python3 studies/robot-progress/verify.py` from the repository root. | [Check the counts and time budgets](studies/robot-progress/) for 350 attempts. These totals cannot establish output per shift. |
 | Can stricter scoring reverse a ranking? | Run `python3 studies/marker-evaluation/verify.py` from the repository root. | [Recount approvals](studies/marker-evaluation/) across 350 recorded attempts. The script checks aggregate arithmetic. |
 | Can rotation fool a placement check? | Run `python3 studies/marker-verification/check.py` from the repository root. | [Check the geometry and weighted rates](studies/marker-verification/). The images are synthetic and the clock is modeled. |
 | When does an extra image help a retry? | Run `python3 studies/second-view/check.py` from the repository root. | [Matched changes](studies/second-view/) in four simulations. This checks the published arithmetic only. |
