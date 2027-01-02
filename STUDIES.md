@@ -4,6 +4,10 @@
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## January 1, 2027 · Checking marker placement
+
+**[Why did a good placement fail the camera check?](studies/marker-verification/)** A 15° turn made a square look 22% wider. Measuring colored area helped until another orange cap appeared. In a separate model of 768 jobs, two reference marks increased verified work per hour by 9.95% in one mix and reduced it by 29.58% when the marks often slipped. [Try the lesson](https://rumirobotics.com/research/marker-verification/) or [check the arithmetic](studies/marker-verification/check.py).
+
 ## January 1, 2027 · Camera agreement
 
 **[When does a second image help a robot recover?](studies/second-view/)** Each of four simulators ran 192 layouts with two causes of an apparent shift. When only the camera coordinates moved, the original controller recovered 103 of 768 grasps. A second image with the same error recovered 15, while one with an independent reference recovered 684. [Compare the causes](https://rumirobotics.com/research/camera-agreement/#results) or [recount the results](studies/second-view/check.py). This exploratory check reused simulated starts.

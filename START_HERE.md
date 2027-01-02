@@ -4,6 +4,7 @@
 ## Pick a decision
 | Decision | Practical starting point | Evidence and limitation |
 |---|---|---|
+| Can rotation fool a placement check? | Run `python3 studies/marker-verification/check.py` from the repository root. | [Check the geometry and weighted rates](studies/marker-verification/). The images are synthetic and the clock is modeled. |
 | When does an extra image help a retry? | Run `python3 studies/second-view/check.py` from the repository root. | [Matched changes](studies/second-view/) in four simulations. This checks the published arithmetic only. |
 | Can two cameras share a positioning error? | Run `python3 studies/grasp-correction/camera_agreement.py` from the repository root. | [Four worked examples](studies/grasp-correction/CAMERA_AGREEMENT.md). One-dimensional arithmetic with a fixed or moving reference mark. |
 | How far should the gripper move after a miss? | [Compare the two engines](https://rumirobotics.com/research/grasp-correction/) and [check the counts](studies/grasp-correction/). | Two simulations. Sliding landmarks can change which correction works best. |
