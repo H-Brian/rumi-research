@@ -4,6 +4,10 @@
 
 [Research agenda](AGENDA.md) · [Lab Journal](https://rumirobotics.com/library/) · [Rumi Robotics](https://rumirobotics.com/)
 
+## January 2, 2027 · Evaluating robot software
+
+**[Can a stricter check change which robot wins?](studies/marker-evaluation/)** Across 350 public marker attempts, a strict single-image rule approved no recorded failures and withheld 23 successes. In one comparison it reversed a 24–23 lead. [Try the comparison](https://rumirobotics.com/research/marker-evaluation/) or [check the counts](studies/marker-evaluation/verify.py).
+
 ## January 1, 2027 · Checking marker placement
 
 **[Why did a good placement fail the camera check?](studies/marker-verification/)** A 15° turn made a square look 22% wider. Measuring colored area helped until another orange cap appeared. In a separate model of 768 jobs, two reference marks increased verified work per hour by 9.95% in one mix and reduced it by 29.58% when the marks often slipped. [Try the lesson](https://rumirobotics.com/research/marker-verification/) or [check the arithmetic](studies/marker-verification/check.py).

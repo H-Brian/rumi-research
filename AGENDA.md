@@ -8,15 +8,27 @@ Our six research directions ask how better software can help existing robots lea
 
 ## Research program
 
-December 31, 2026 · [The State of Robotics](https://rumirobotics.com/primer/#state-of-robotics) · [Field guide](FIELD_GUIDE.md) · [Research notes](READING.md) · [Reproduce a study](START_HERE.md)
+January 2, 2027 · [The State of Robotics](https://rumirobotics.com/primer/#state-of-robotics) · [Field guide](FIELD_GUIDE.md) · [Research notes](READING.md) · [Reproduce a study](START_HERE.md)
+
+### Verified Autonomous Robot Improvement
+
+**Can a robot learn from its mistakes without learning to fool its evaluator?** This is our main research program. Suppose a gripper appears to miss a slot. The robot could have aimed poorly, the camera could have looked too soon, or the scoring rule could have missed a good insertion. Each explanation calls for a different response.
+
+1. **Diagnose the attempt.** Check the recording, the observation time and the physical evidence. Leave the cause open when the evidence is insufficient.
+2. **Test a change.** Compare the proposed correction with unchanged software and a simple alternative on matched starts. Include jobs the original version handled well.
+3. **Verify independently.** Use fresh cases and a separate outcome check. Count useful jobs completed, successes lost, unresolved calls, interventions and elapsed time.
+
+In [350 recorded marker attempts](studies/marker-evaluation/), a stricter single-image rule approved no recorded failures yet reversed one ranking. [Switch the scoring rule](https://rumirobotics.com/research/marker-evaluation/#ranking) to see how the result changes. Our next experiment asks whether a diagnostic agent can flag an unreliable observation before it recommends a software change.
+
+### Six contributing directions
 
 | Research direction | Priority | Test |
 |---|---|---|
 | [Data efficiency](https://rumirobotics.com/research/#practice) | Highest | Give each learner the same eight examples. Add four by chance, by spacing them evenly, or by targeting gaps. Count unassisted lifts on unfamiliar starts. |
 | [Learning from failure](https://rumirobotics.com/research/#retry) | Highest | A missed grasp can move the cube. Test a new estimate against repeating the same reach and resetting. Separately, ask whether demonstrating a missed case helps future attempts. |
-| [Evaluation validity](https://rumirobotics.com/research/#outcome) | Highest | A recording’s length can give away the label. Compare against a judge that sees only the clock, then change the source of its training examples. |
+| [Evaluation validity](https://rumirobotics.com/research/#outcome) | Highest | Check whether an evaluator changes which policy wins. Count withheld successes and false approvals separately, then vary the observation time. |
 | [Hybrid intelligence](https://rumirobotics.com/research/#motion) | High | Compare a local motion predictor with a fresh image or a heavier model. Keep the clock running and respect the same motor limits. |
-| [Simulation fidelity](https://rumirobotics.com/research/#transfer) | High | Check the order for the specific job. A leaderboard can rank every system correctly overall and still steer a builder wrong for a single placement. |
+| [Simulation fidelity](https://rumirobotics.com/research/#transfer) | Highest | Check the order for the specific job. A leaderboard can rank every system correctly overall and still steer a builder wrong for a single placement. |
 | [Operational performance](https://rumirobotics.com/research/#throughput) | High | Count completed jobs after resets and delays. Price the team’s time and compute separately. Track damage and human interventions alongside throughput. |
 
 **Verification applies to all six.** Define the job, record its outcome independently of the controller, and preserve failures and unresolved attempts. Report confirmed completions per elapsed hour and per dollar when costs are known. Label assumed costs and check whether the decision changes under other assumptions.
@@ -288,7 +300,9 @@ The proposed [webcam check](studies/camera-clearance/#one-evening-with-a-webcam)
 
 ## Current priorities
 
-**December 30 · [Research program](#research-program).** Start with [camera-guided learning](#four-more-demonstrations), then [motion under delay](#predict-or-look-again), [retry decisions](#retry-or-reset), and [physical gap measurements](#minimum-evidence). The [reward experiment](#testing-robot-rewards) and [Coffee replay](studies/coffee-replay/) remain active references for checking outcomes.
+**January 2 · [Verified Autonomous Robot Improvement](#verified-autonomous-robot-improvement).** First test diagnosis without permission to edit the robot. Compare a short four-image check and a request for a second observation. Then test bounded corrections in simulation, including cases where the robot can earn a reward without completing the job. Compare any resulting improvement loop with fixed software under equal budgets. Physical validation remains planned.
+
+The [camera-guided learning](#four-more-demonstrations), [motion under delay](#predict-or-look-again), [retry decisions](#retry-or-reset) and [physical gap measurement](#minimum-evidence) studies supply comparison cases. The [reward experiment](#testing-robot-rewards) and [Coffee replay](studies/coffee-replay/) test how a judge can be misled.
 
 ### Earlier results and open follow-ups
 

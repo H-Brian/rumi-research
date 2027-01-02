@@ -4,12 +4,13 @@
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent applied research lab led by [H. Brian](https://github.com/H-Brian). We combine robotics research, computer science, and mathematics to expand what robots can learn, where they can work, and what they can do for people.
 
-We develop software for existing robots. Our evidence comes from simulation, controlled software tests, and public recordings. Our first physical SO-101 pilot is planned.
+Our main research program is [Verified Autonomous Robot Improvement](AGENDA.md#verified-autonomous-robot-improvement). When a robot appears to fail, should we change its software or check how we judged the attempt? We test this question in simulation, controlled software experiments and public recordings. Our first physical SO-101 pilot is planned.
 
 [Six research directions](AGENDA.md#research-program) · [The State of Robotics](https://rumirobotics.com/primer/#state-of-robotics) · [Academic field guide](FIELD_GUIDE.md) · [Nightbench](https://github.com/H-Brian/nightbench)
 
 ## What should I change next?
 
+- **[Can a stricter check change which robot wins?](studies/marker-evaluation/)** On 50 matched starts, one check withheld six successes from one policy and four from another. A 24–23 lead became an 18–19 loss. [Switch the scoring rule](https://rumirobotics.com/research/marker-evaluation/#ranking) or [check the arithmetic](studies/marker-evaluation/verify.py).
 - **[Why did a good placement fail the camera check?](studies/marker-verification/)** Turning a simulated rack 15° cut automatic approvals from 113 to one among 159 correct placements. The square cap looked wider. [Turn the rack](https://rumirobotics.com/research/marker-verification/) and see what changed when we measured area instead.
 - **[When does a second image help a robot recover?](studies/second-view/)** In a balanced simulation, recovery rose from 47.5% to 92.5% with an independent reference. With a shared positioning error, it reached 49.0%. [Try the camera lesson](https://rumirobotics.com/research/camera-agreement/) or [compare the four engines](https://rumirobotics.com/research/camera-agreement/#results).
 - **[How far should a robot correct a missed grasp?](studies/grasp-correction/)** A halfway correction tied our risk limit in Jolt and finished one more pickup in Godot Physics. Each simulation used 2,048 jobs. [Move the landmarks](https://rumirobotics.com/research/grasp-correction/) to see when the gap grew. In the [follow-up](studies/grasp-correction/FOLLOWUP.md), an adaptive correction gained 38 and 61 pickups over halfway on a new mix of 2,048 jobs per engine. Almost all of the improvement came from the added challenges.

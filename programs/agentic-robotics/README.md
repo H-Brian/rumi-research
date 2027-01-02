@@ -1,5 +1,9 @@
 # Can we trust robot code written by AI?
 
+**January 2 · [Diagnose the failure before changing the code](../../AGENDA.md#verified-autonomous-robot-improvement)**
+
+A robot may need a different action, another observation or a better test. In [350 public marker attempts](../../studies/marker-evaluation/), one confidence rule approved no recorded failures and still reversed a software ranking. Our next test asks whether an agent can recognize when it lacks the evidence to recommend a change.
+
 **December 30 · [Rumi Judge](../../AGENDA.md#rumi-judge)**
 
 Start with the physical result. Compare a generated routine and a hand-written control on the same starting scenes. Keep the measurements used to score them separate from the evidence each routine can use. Our next [Coffee test](../../AGENDA.md#check-the-pod-before-closing-the-lid) asks whether an extra camera observation catches failures. Our own bench tests are still ahead.

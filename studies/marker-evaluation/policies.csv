@@ -1,0 +1,8 @@
+block,policy,attempts,credited,one70,one95,four70,four95,explicit,explicit_with_gripper
+R2-b01,HG-DAgger,50,13,13,12,13,13,13,11
+R2-b01,HG-DAgger+Mulligan,50,23,23,19,23,22,22,22
+R2-b03,HG-DAgger+Mulligan,50,24,24,18,24,24,24,20
+R2-b03,HiL-IDQL+Mulligan,50,23,23,19,23,23,23,20
+R3-b01,HG-DAgger,50,20,20,18,20,20,20,20
+R3-b01,HG-DAgger+Mulligan,50,21,21,19,21,21,21,18
+R3-b01,HiL-IDQL+Mulligan,50,27,27,23,27,27,27,27

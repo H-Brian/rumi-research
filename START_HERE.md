@@ -4,6 +4,7 @@
 ## Pick a decision
 | Decision | Practical starting point | Evidence and limitation |
 |---|---|---|
+| Can stricter scoring reverse a ranking? | Run `python3 studies/marker-evaluation/verify.py` from the repository root. | [Recount approvals](studies/marker-evaluation/) across 350 recorded attempts. The script checks aggregate arithmetic. |
 | Can rotation fool a placement check? | Run `python3 studies/marker-verification/check.py` from the repository root. | [Check the geometry and weighted rates](studies/marker-verification/). The images are synthetic and the clock is modeled. |
 | When does an extra image help a retry? | Run `python3 studies/second-view/check.py` from the repository root. | [Matched changes](studies/second-view/) in four simulations. This checks the published arithmetic only. |
 | Can two cameras share a positioning error? | Run `python3 studies/grasp-correction/camera_agreement.py` from the repository root. | [Four worked examples](studies/grasp-correction/CAMERA_AGREEMENT.md). One-dimensional arithmetic with a fixed or moving reference mark. |

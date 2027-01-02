@@ -1,0 +1,6 @@
+method,attempts,correct_approvals,false_approvals,successful_jobs_rejected,failures_rejected,unclear_successes,unclear_failures,unclear,agreement
+one70,350,151,0,0,164,0,35,35,315
+one95,350,128,0,0,164,23,35,58,292
+four70,350,151,0,0,195,0,4,4,346
+four95,350,150,0,0,195,1,4,5,345
+explicit,350,150,0,0,197,1,2,3,347
